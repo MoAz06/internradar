@@ -66,7 +66,7 @@ export default function EditionCountry({ options, total }: { options: CountryOpt
       <select
         value={code}
         onChange={(ev) => setCode(ev.target.value)}
-        className="min-h-11 border border-line bg-surface px-3 text-[16px] text-ink focus:border-ink focus:outline-none"
+        className="h-11 rounded-[2px] border border-ink bg-surface px-3 text-[15px] text-ink focus:outline-none max-md:text-[16px]"
       >
         <option value="">All of Europe ({total})</option>
         {options.map((o) => (

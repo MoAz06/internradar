@@ -44,7 +44,7 @@ export default function FollowButton({ slug, name, plain = false }: { slug: stri
       onClick={() => flip()}
       aria-pressed={on}
       data-track={on ? "unfollow" : "follow"}
-      className={`flex h-11 items-center gap-2 rounded-md border px-4 font-sans text-[15px] font-semibold ${
+      className={`mono flex h-10 items-center gap-2 rounded-[2px] border px-4 text-[11px] font-semibold tracking-[0.08em] uppercase transition-colors cursor-pointer ${
         on ? "border-accent bg-accent text-bg" : "border-ink text-ink hover:bg-raised"
       }`}
     >

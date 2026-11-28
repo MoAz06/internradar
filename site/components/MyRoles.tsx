@@ -231,7 +231,7 @@ export default function MyRoles({ items, waits }: { items: Item[]; waits: Waits 
             id={select}
             value={p?.stage ?? ""}
             onChange={(e) => setStage(x.id, e.target.value as Stage | "")}
-            className="h-8 rounded-md border border-line bg-surface px-2 text-[14px]"
+            className="h-9 rounded-[2px] border border-ink bg-surface px-2.5 text-[13.5px] text-ink"
             data-track="mine-stage"
           >
             <option value="">Not applied yet</option>
@@ -295,7 +295,7 @@ export default function MyRoles({ items, waits }: { items: Item[]; waits: Waits 
             readOnly
             value={shareLink}
             onFocus={(e) => e.currentTarget.select()}
-            className="mt-1 h-9 w-full rounded-md border border-line bg-surface px-2 text-[14px]"
+            className="mt-1 h-9 w-full rounded-[2px] border border-ink bg-surface px-2.5 text-[14px]"
           />
         </p>
       )}

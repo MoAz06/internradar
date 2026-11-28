@@ -9,7 +9,7 @@ export default function Section({
 }) {
   return (
     <section id={id} className={className}>
-      <div className="mx-auto max-w-[1200px] px-4 sm:px-6">{children}</div>
+      <div className="mx-auto max-w-[1360px] px-4 sm:px-6 lg:px-10">{children}</div>
     </section>
   );
 }

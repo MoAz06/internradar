@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import Icon from "@/components/Icon";
 import { fields } from "@/lib/items";
 import { levels, type Level } from "@/lib/eligibility";
 
@@ -23,22 +22,34 @@ export type SheetFilters = {
   saved: boolean;
 };
 
-const statusNames: Record<Status, string> = { open: "Open", soon: "Opening soon", new: "New", all: "All, also closed" };
-
-function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
+function Cell({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
     <button
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`h-11 rounded-full border px-3.5 text-[15px] whitespace-nowrap ${on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-muted"}`}
+      className={`min-h-10 rounded-[2px] border px-3 py-1.5 font-sans text-[13.5px] whitespace-nowrap transition-colors cursor-pointer ${
+        on
+          ? "border-ink bg-ink font-semibold text-bg"
+          : "border-line bg-surface text-ink hover:border-ink"
+      }`}
     >
       {children}
     </button>
   );
 }
 
-/** "More filters": the filters that are not on the row itself, in a sheet from the bottom on phones and a panel on wider screens. */
+function GroupHead({ num, title }: { num: string; title: string }) {
+  return (
+    <p className="mono mb-2 flex items-center gap-2 text-[10.5px] tracking-[0.1em] uppercase">
+      <span className="text-dim">{num}</span>
+      <span className="font-semibold text-ink">{title}</span>
+    </p>
+  );
+}
+
+/** Editorial Filter Sheet: sticky header with Reset + × close, numbered sections with sharp 2px toggle cells,
+ * and sticky full-width ink footer bar. */
 export default function FilterSheet({
   f,
   set,
@@ -50,21 +61,19 @@ export default function FilterSheet({
   tools,
   onCalendar,
   onCopyLink,
+  triggerClassName = "",
 }: {
   f: SheetFilters;
   set: (patch: Partial<SheetFilters>) => void;
   count: number;
   counts: { open: number; soon: number; new: number };
-  /** the profile in words, or null when there is none */
   profile: string | null;
-  /** how many of the filters in the sheet are on */
   on: number;
-  /** how many roles are saved in this browser */
   saved: number;
-  /** the test tools named on the list, with their open roles */
   tools: { name: string; count: number }[];
   onCalendar: () => void;
   onCopyLink: () => void;
+  triggerClassName?: string;
 }) {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
@@ -78,7 +87,7 @@ export default function FilterSheet({
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
       if (e.key !== "Tab" || !sheet.current) return;
-      const all = [...sheet.current.querySelectorAll<HTMLElement>("button, select")];
+      const all = [...sheet.current.querySelectorAll<HTMLElement>("a, button, select")];
       const first = all[0];
       const last = all[all.length - 1];
       if (e.shiftKey && (document.activeElement === first || document.activeElement === sheet.current)) {
@@ -97,6 +106,8 @@ export default function FilterSheet({
     };
   }, [open]);
 
+  const countBadge = on > 0 ? ` · ${String(on).padStart(2, "0")}` : "";
+
   return (
     <>
       <button
@@ -105,16 +116,21 @@ export default function FilterSheet({
         onClick={() => setOpen(true)}
         aria-expanded={open}
         aria-controls="filters"
-        className="flex h-11 items-center justify-center gap-1.5 rounded-md border border-ink bg-transparent px-3.5 text-[15px] text-ink hover:bg-raised max-md:flex-[1_1_40%]"
+        className={`mono flex h-11 shrink-0 items-center justify-center gap-1.5 bg-ink px-4 text-[11px] font-semibold tracking-[0.07em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer ${triggerClassName}`}
         data-track="filters-open"
       >
-        <Icon name="filter" />
-        More filters{on ? ` (${on})` : ""}
+        Filters{countBadge}
       </button>
 
       {open && (
-        <div className="fixed inset-0 z-40">
-          <button type="button" tabIndex={-1} aria-hidden="true" onClick={() => setOpen(false)} className="absolute inset-0 h-full w-full bg-black/35" />
+        <div className="fixed inset-0 z-50">
+          <button
+            type="button"
+            tabIndex={-1}
+            aria-hidden="true"
+            onClick={() => setOpen(false)}
+            className="absolute inset-0 h-full w-full bg-black/55"
+          />
           <div
             ref={sheet}
             id="filters"
@@ -122,142 +138,222 @@ export default function FilterSheet({
             aria-modal="true"
             aria-labelledby="filters-title"
             tabIndex={-1}
-            className="absolute inset-x-0 bottom-0 max-h-[85vh] overflow-y-auto rounded-t-2xl bg-bg px-4 pt-2 pb-5 focus:outline-none md:inset-x-auto md:top-[8vh] md:bottom-auto md:left-1/2 md:w-[520px] md:-translate-x-1/2 md:rounded-2xl md:border md:border-line md:px-6 md:pt-5 md:shadow-xl"
+            className="absolute inset-x-0 bottom-0 flex max-h-[88vh] flex-col border-t-2 border-ink bg-bg focus:outline-none md:inset-x-auto md:top-[6vh] md:bottom-auto md:left-1/2 md:max-h-[86vh] md:w-[560px] md:-translate-x-1/2 md:rounded-[2px] md:border md:border-ink md:shadow-2xl"
           >
-            <div className="mx-auto mb-2 h-1 w-9 rounded-full bg-line md:hidden" />
-            <div className="flex items-center justify-between">
-              <h2 id="filters-title" className="text-[18px] font-bold">
+            {/* Sticky Editorial Sheet Header */}
+            <div className="flex shrink-0 items-center justify-between border-b border-ink bg-surface px-5 py-3.5">
+              <h2 id="filters-title" className="font-display text-[20px] leading-none font-bold text-ink">
                 Filters
               </h2>
+              <div className="flex items-center gap-4">
+                <button
+                  type="button"
+                  onClick={() =>
+                    set({
+                      status: "open",
+                      field: "",
+                      level: "",
+                      visa: false,
+                      english: false,
+                      noClearance: false,
+                      relocation: false,
+                      test: "",
+                      fit: false,
+                      saved: false,
+                    })
+                  }
+                  className="mono h-9 px-1 text-[11px] font-semibold tracking-[0.08em] uppercase text-accent hover:underline cursor-pointer"
+                >
+                  Reset
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  aria-label="Close filters"
+                  className="mono flex h-9 w-9 items-center justify-center rounded-[2px] border border-line text-[16px] text-ink hover:border-ink cursor-pointer"
+                >
+                  ×
+                </button>
+              </div>
+            </div>
+
+            {/* Scrollable Body */}
+            <div className="flex-1 space-y-5 overflow-y-auto px-5 py-4">
+              {/* Profile Match Callout */}
+              <div className="rounded-[2px] border border-line bg-surface p-3.5">
+                {profile ? (
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="mono text-[10px] font-semibold tracking-[0.1em] uppercase text-accent">
+                        Match to profile
+                      </p>
+                      <p className="mt-1 font-sans text-[13.5px] font-medium text-ink">{profile}</p>
+                      <Link href="/profile/" className="mono mt-1.5 inline-block text-[10.5px] tracking-[0.06em] uppercase text-link underline underline-offset-2">
+                        Edit profile →
+                      </Link>
+                    </div>
+                    <button
+                      type="button"
+                      aria-pressed={f.fit}
+                      onClick={() => set({ fit: !f.fit })}
+                      className={`mono h-9 shrink-0 rounded-[2px] px-3 text-[10.5px] font-semibold tracking-[0.08em] uppercase cursor-pointer ${
+                        f.fit ? "bg-accent text-bg" : "border border-ink text-ink hover:bg-raised"
+                      }`}
+                    >
+                      {f.fit ? "On" : "Off"}
+                    </button>
+                  </div>
+                ) : (
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="font-sans text-[13.5px] leading-[1.45] text-muted">
+                      Set your study level, countries and visa once — the list starts with roles that fit you.
+                    </p>
+                    <Link
+                      href="/profile/"
+                      className="mono shrink-0 rounded-[2px] border border-ink px-3 py-2 text-[10.5px] font-semibold tracking-[0.07em] uppercase text-ink hover:bg-ink hover:text-bg"
+                      data-track="profile-from-sheet"
+                    >
+                      Set profile
+                    </Link>
+                  </div>
+                )}
+              </div>
+
+              <div>
+                <GroupHead num="01" title="Status" />
+                <div className="flex flex-wrap gap-2">
+                  {(["open", "soon", "new", "all"] as Status[]).map((s) => (
+                    <Cell key={s} on={f.status === s} onClick={() => set({ status: s })}>
+                      {s === "open"
+                        ? `Open · ${counts.open}`
+                        : s === "soon"
+                          ? `Opening soon · ${counts.soon}`
+                          : s === "new"
+                            ? `New · ${counts.new}`
+                            : "All incl. closed"}
+                    </Cell>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <GroupHead num="02" title="Field" />
+                <div className="flex flex-wrap gap-2">
+                  {fields.map((x) => (
+                    <Cell key={x} on={f.field === x} onClick={() => set({ field: f.field === x ? "" : x })}>
+                      {x}
+                    </Cell>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <GroupHead num="03" title="Study level" />
+                <div className="flex flex-wrap gap-2">
+                  {levels.map((l) => (
+                    <Cell key={l.value} on={f.level === l.value} onClick={() => set({ level: f.level === l.value ? "" : l.value })}>
+                      {l.label}
+                    </Cell>
+                  ))}
+                </div>
+                <p className="mt-1.5 font-sans text-[12px] text-dim">Roles that name no level stay in.</p>
+              </div>
+
+              <div>
+                <GroupHead num="04" title="Visa, clearance & language" />
+                <div className="flex flex-wrap gap-2">
+                  <Cell on={f.visa} onClick={() => set({ visa: !f.visa })}>
+                    I need a visa
+                  </Cell>
+                  <Cell on={f.noClearance} onClick={() => set({ noClearance: !f.noClearance })}>
+                    No security clearance
+                  </Cell>
+                  <Cell on={f.english} onClick={() => set({ english: !f.english })}>
+                    English only
+                  </Cell>
+                  <Cell on={f.relocation} onClick={() => set({ relocation: !f.relocation })}>
+                    Relocation / housing help
+                  </Cell>
+                </div>
+                <p className="mt-1.5 font-sans text-[12px] text-dim">
+                  Hides roles that say they don&apos;t sponsor, need clearance, or ask for another language.
+                </p>
+              </div>
+
+              {tools.length > 0 && (
+                <div>
+                  <GroupHead num="05" title="Online test tool" />
+                  <div className="flex flex-wrap gap-2">
+                    {tools.map((t) => (
+                      <Cell key={t.name} on={f.test === t.name} onClick={() => set({ test: f.test === t.name ? "" : t.name })}>
+                        {t.name} · {t.count}
+                      </Cell>
+                    ))}
+                    <Cell on={f.test === "none"} onClick={() => set({ test: f.test === "none" ? "" : "none" })}>
+                      No tool named
+                    </Cell>
+                  </div>
+                  <p className="mt-1.5 font-sans text-[12px] text-dim">
+                    From the hiring steps each company describes. No tool named doesn&apos;t mean there is no test.
+                  </p>
+                </div>
+              )}
+
+              <div>
+                <GroupHead num={tools.length > 0 ? "06" : "05"} title="Saved roles" />
+                {saved ? (
+                  <>
+                    <div className="flex flex-wrap gap-2">
+                      <Cell on={f.saved} onClick={() => set({ saved: !f.saved })}>
+                        Only saved · {saved}
+                      </Cell>
+                    </div>
+                    <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-sans text-[13.5px]">
+                      <Link href="/mine/" className="link flex h-9 items-center" data-track="to-mine">
+                        My applications
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onCalendar();
+                          setOpen(false);
+                        }}
+                        className="link h-9 cursor-pointer"
+                        data-track="saved-calendar"
+                      >
+                        To my calendar
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onCopyLink();
+                          setOpen(false);
+                        }}
+                        className="link h-9 cursor-pointer"
+                        data-track="saved-link"
+                      >
+                        Open on another device
+                      </button>
+                    </p>
+                  </>
+                ) : (
+                  <p className="font-sans text-[13.5px] leading-[1.45] text-muted">
+                    Tap the bookmark next to any role to keep it here.
+                  </p>
+                )}
+              </div>
+            </div>
+
+            {/* Sticky Full-Width Ink Footer */}
+            <div className="shrink-0 border-t border-ink bg-surface px-5 py-3.5 pb-[calc(0.875rem+env(safe-area-inset-bottom))]">
               <button
                 type="button"
-                onClick={() => set({ status: "open", field: "", level: "", visa: false, english: false, noClearance: false, relocation: false, test: "", fit: false, saved: false })}
-                className="h-10 px-1 text-[15px] text-link underline underline-offset-2"
+                onClick={() => setOpen(false)}
+                className="mono h-11 w-full rounded-[2px] bg-ink text-[11.5px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
               >
-                Clear
+                Show {count} {count === 1 ? "matching role" : "matching roles"} →
               </button>
             </div>
-
-            <p className="mt-2 text-[13px] font-semibold text-muted">My profile</p>
-            {profile ? (
-              <>
-                <div className="mt-1 flex flex-wrap items-center gap-1.5">
-                  <Chip on={f.fit} onClick={() => set({ fit: !f.fit })}>
-                    Only roles that fit me
-                  </Chip>
-                  <Link href="/profile/" className="flex h-11 items-center px-1 text-[15px] text-link underline underline-offset-2">
-                    Edit
-                  </Link>
-                </div>
-                <p className="mt-1 text-[12px] text-muted">{profile}</p>
-              </>
-            ) : (
-              <p className="mt-1 text-[14px] leading-[1.5] text-muted">
-                <Link href="/profile/" className="link" data-track="profile-from-sheet">
-                  Set your level, countries and visa once
-                </Link>{" "}
-                and the list starts with the roles that fit you.
-              </p>
-            )}
-
-            <p className="mt-3 text-[13px] font-semibold text-muted">Status</p>
-            <div className="mt-1 flex flex-wrap gap-1.5">
-              {(["open", "soon", "new", "all"] as Status[]).map((s) => (
-                <Chip key={s} on={f.status === s} onClick={() => set({ status: s })}>
-                  {s === "open" ? `Open ${counts.open}` : s === "soon" ? `Soon ${counts.soon}` : s === "new" ? `New ${counts.new}` : "All"}
-                </Chip>
-              ))}
-            </div>
-
-            <p className="mt-3 text-[13px] font-semibold text-muted">Field</p>
-            <div className="mt-1 flex flex-wrap gap-1.5">
-              {fields.map((x) => (
-                <Chip key={x} on={f.field === x} onClick={() => set({ field: f.field === x ? "" : x })}>
-                  {x}
-                </Chip>
-              ))}
-            </div>
-
-            <p className="mt-3 text-[13px] font-semibold text-muted">Your study level</p>
-            <div className="mt-1 flex flex-wrap gap-1.5">
-              {levels.map((l) => (
-                <Chip key={l.value} on={f.level === l.value} onClick={() => set({ level: f.level === l.value ? "" : l.value })}>
-                  {l.label}
-                </Chip>
-              ))}
-            </div>
-            <p className="mt-1 text-[12px] text-muted">Roles that name no level stay in.</p>
-
-            <p className="mt-3 text-[13px] font-semibold text-muted">Visa, clearance and language</p>
-            <div className="mt-1 flex flex-wrap gap-1.5">
-              <Chip on={f.visa} onClick={() => set({ visa: !f.visa })}>
-                I need a visa
-              </Chip>
-              <Chip on={f.noClearance} onClick={() => set({ noClearance: !f.noClearance })}>
-                No security clearance
-              </Chip>
-              <Chip on={f.english} onClick={() => set({ english: !f.english })}>
-                English only
-              </Chip>
-            </div>
-            <p className="mt-1 text-[12px] text-muted">Hides roles that say they don't sponsor, that need a security clearance, or that ask for another language.</p>
-
-            <p className="mt-3 text-[13px] font-semibold text-muted">Moving</p>
-            <div className="mt-1 flex flex-wrap gap-1.5">
-              <Chip on={f.relocation} onClick={() => set({ relocation: !f.relocation })}>
-                Relocation or housing help named
-              </Chip>
-            </div>
-            <p className="mt-1 text-[12px] text-muted">From the company&apos;s own pages. Some help is for some postings only: the role page quotes the line.</p>
-
-            {tools.length > 0 && (
-              <>
-                <p className="mt-3 text-[13px] font-semibold text-muted">Online test</p>
-                <div className="mt-1 flex flex-wrap gap-1.5">
-                  {tools.map((t) => (
-                    <Chip key={t.name} on={f.test === t.name} onClick={() => set({ test: f.test === t.name ? "" : t.name })}>
-                      {t.name} {t.count}
-                    </Chip>
-                  ))}
-                  <Chip on={f.test === "none"} onClick={() => set({ test: f.test === "none" ? "" : "none" })}>
-                    No tool named
-                  </Chip>
-                </div>
-                <p className="mt-1 text-[12px] text-muted">From the hiring steps each company describes. No tool named doesn't mean there is no test.</p>
-              </>
-            )}
-
-            <p className="mt-3 text-[13px] font-semibold text-muted">Saved roles</p>
-            {saved ? (
-              <>
-                <div className="mt-1 flex flex-wrap gap-1.5">
-                  <Chip on={f.saved} onClick={() => set({ saved: !f.saved })}>
-                    Only saved ({saved})
-                  </Chip>
-                </div>
-                <p className="mt-1 flex flex-wrap gap-x-4 text-[15px]">
-                  <Link href="/mine/" className="flex h-11 items-center text-link underline underline-offset-2" data-track="to-mine">
-                    My applications
-                  </Link>
-                  <button type="button" onClick={() => { onCalendar(); setOpen(false); }} className="h-11 text-link underline underline-offset-2" data-track="saved-calendar">
-                    To my calendar
-                  </button>
-                  <button type="button" onClick={() => { onCopyLink(); setOpen(false); }} className="h-11 text-link underline underline-offset-2" data-track="saved-link">
-                    Open on another device
-                  </button>
-                </p>
-              </>
-            ) : (
-              <p className="mt-1 text-[14px] leading-[1.5] text-muted">Tap the bookmark next to a role to keep it here.</p>
-            )}
-
-            <button
-              type="button"
-              onClick={() => setOpen(false)}
-              className="mt-4 h-11 w-full rounded-md bg-ink text-[16px] font-semibold text-bg"
-            >
-              Show {count} {count === 1 ? "role" : "roles"}
-            </button>
           </div>
         </div>
       )}

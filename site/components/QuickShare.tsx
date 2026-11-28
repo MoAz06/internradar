@@ -16,8 +16,8 @@ function months(): string[] {
   return Array.from({ length: 15 }, (_, i) => new Date(d.getFullYear(), d.getMonth() - i, 1).toLocaleDateString("en-GB", { month: "long", year: "numeric" }));
 }
 
-const label = "block font-sans text-[15px] font-semibold";
-const field = "mt-1 block h-11 w-full rounded-md border border-muted bg-surface px-3 text-[16px] text-ink";
+const label = "block font-sans text-[14px] font-semibold text-ink";
+const field = "mt-1.5 block h-11 w-full rounded-[2px] border border-ink bg-surface px-3 text-[15px] text-ink max-md:text-[16px]";
 
 /** The short version of the share form: company, role, when, how far, which test, how long. About a minute.
  * It sends the same fields as the full form, so the Worker and the inbox read it the same way. */
@@ -171,7 +171,7 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
               type="button"
               aria-pressed={end === x.id}
               onClick={() => setEnd(x.id)}
-              className={`min-h-11 rounded-full border px-4 py-2 text-left font-sans text-[15px] ${end === x.id ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-muted"}`}
+              className={`min-h-10 rounded-[2px] border px-3.5 py-2 text-left font-sans text-[14px] cursor-pointer ${end === x.id ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"}`}
             >
               {x.label}
             </button>
@@ -188,7 +188,7 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
               type="button"
               aria-pressed={test === t}
               onClick={() => setTest(test === t ? "" : t)}
-              className={`h-11 rounded-full border px-4 font-sans text-[15px] ${test === t ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-muted"}`}
+              className={`h-10 rounded-[2px] border px-3.5 font-sans text-[14px] cursor-pointer ${test === t ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"}`}
             >
               {t}
             </button>
@@ -248,10 +248,10 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
       <button
         type="submit"
         disabled={state === "sending"}
-        className="h-11 rounded-md bg-ink px-5 font-sans text-[15px] font-semibold text-bg hover:bg-muted disabled:opacity-60"
+        className="mono h-11 rounded-[2px] bg-ink px-6 text-[11.5px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 disabled:opacity-60 cursor-pointer"
         data-track="share-quick-send"
       >
-        {state === "sending" ? "Sending..." : "Send"}
+        {state === "sending" ? "Sending…" : "Submit report →"}
       </button>
     </form>
   );

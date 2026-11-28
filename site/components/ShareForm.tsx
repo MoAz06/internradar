@@ -10,9 +10,9 @@ export type FormCountry = { code: string; name: string; companies: { slug: strin
 type Props = { countries: FormCountry[]; endpoint: string; siteKey: string; githubForm: string };
 
 const OTHER = "other";
-const field = "mt-1 block w-full border border-muted bg-surface px-3 py-2 text-[16px] text-ink placeholder:text-dim";
-const label = "block text-[16px] font-semibold";
-const hint = "mt-0.5 block text-[14px] font-normal text-dim";
+const field = "mt-1.5 block w-full rounded-[2px] border border-ink bg-surface px-3 py-2 text-[15px] text-ink placeholder:text-dim max-md:text-[16px]";
+const label = "block font-sans text-[14.5px] font-semibold text-ink";
+const hint = "mt-0.5 block font-sans text-[13px] font-normal text-dim";
 
 export default function ShareForm({ countries, endpoint, siteKey, githubForm }: Props) {
   const [country, setCountry] = useState("");

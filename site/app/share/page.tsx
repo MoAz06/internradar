@@ -31,60 +31,59 @@ export default function SharePage() {
   return (
     <Section className="pt-8 pb-16 sm:pt-10">
       <div className="max-w-[680px]">
-        <h1 className="text-[28px] leading-tight font-bold sm:text-[36px]">Share your process</h1>
-        <p className="mt-3 text-[17px] leading-[1.6] text-muted">
-          Companies describe their process in a few lines. What they leave out is what you want to know before you
-          apply: how long the test really was, how many days until they answered, and what came after. If you went
-          through one of the processes on this list, a minute of your time saves the next person a lot of guessing.
+        <p className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-accent">
+          Anonymous · Takes 60 seconds
+        </p>
+        <h1 className="mt-1.5 font-display text-[28px] leading-tight font-bold sm:text-[38px]">Share your process</h1>
+        <p className="mt-2.5 font-serif text-[16.5px] leading-[1.55] text-muted">
+          Help the next student know which online test to expect, how many weeks it took, and what came after. No account, no name required.
+          {total > 0 ? ` So far ${total} ${total === 1 ? "person has" : "people have"} shared theirs.` : ""}
         </p>
 
-        <h2 className="mt-8 border-t-2 border-ink pt-3 text-[20px] font-bold">What I don&apos;t want</h2>
-        <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[16px] leading-[1.55] text-muted">
-          <li>The questions from the test or the interviews. Describe the format, not the content.</li>
-          <li>Names of recruiters or interviewers.</li>
-          <li>Your own name, unless you want it there. Reports show up without one.</li>
-        </ul>
-
-        <h2 id="form" className="mt-8 border-t-2 border-ink pt-3 text-[20px] font-bold">
-          Your process
-        </h2>
-        {links.shareEndpoint ? (
-          <>
-            <p className="mt-2 mb-5 text-[15px] leading-[1.55] text-muted">
-              No account needed. The quick form takes about a minute; the full one also takes dates and notes. I read
-              every report before it goes on the company page, and I may shorten it.
-              {total > 0 ? ` So far ${total} ${total === 1 ? "person has" : "people have"} shared theirs.` : ""}
-            </p>
+        <div id="form" className="mt-6 border-t-2 border-ink pt-5">
+          {links.shareEndpoint ? (
             <ShareTabs
               countries={formCountries}
               endpoint={links.shareEndpoint}
               siteKey={links.turnstileSiteKey}
               githubForm={links.shareProcess}
             />
-          </>
-        ) : (
-          <>
-            <p className="mt-3">
-              <a
-                href={links.shareProcess}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-block bg-ink px-4 py-2.5 text-[15px] font-semibold text-bg hover:bg-muted"
-                data-track="share-form"
-              >
-                Open the form on GitHub
-                <NewTab />
-              </a>
-            </p>
-            <p className="mt-3 text-[15px] leading-[1.55] text-muted">
-              You need a GitHub account for now. A form without an account is on its way. I read every report before
-              it goes on the company page, and I may shorten it.
-              {total > 0 ? ` So far ${total} ${total === 1 ? "person has" : "people have"} shared theirs.` : ""}
-            </p>
-          </>
-        )}
-        <p className="mt-6 text-[15px] text-muted">
-          Looking for a company first? <Link href="/companies/" className="link">All companies</Link>.
+          ) : (
+            <>
+              <p className="mt-1">
+                <a
+                  href={links.shareProcess}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mono inline-flex h-11 items-center rounded-[2px] bg-ink px-5 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90"
+                  data-track="share-form"
+                >
+                  Open the form on GitHub
+                  <NewTab />
+                </a>
+              </p>
+              <p className="mt-3 text-[15px] leading-[1.55] text-muted">
+                You need a GitHub account for now. I read every report before it goes on the company page, and I may shorten it.
+              </p>
+            </>
+          )}
+        </div>
+
+        <section className="mt-10 rounded-[2px] border border-line bg-surface p-4.5">
+          <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-muted">Editorial guidelines</h2>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5 font-sans text-[13.5px] leading-[1.5] text-muted">
+            <li>Describe the format and timing — please don&apos;t share exact test or interview questions.</li>
+            <li>Leave out names of recruiters or interviewers.</li>
+            <li>Reports are published anonymously; every submission is reviewed before going live.</li>
+          </ul>
+        </section>
+
+        <p className="mt-6 font-sans text-[14px] text-muted">
+          Looking for a company first?{" "}
+          <Link href="/companies/" className="link font-medium">
+            All companies
+          </Link>
+          .
         </p>
       </div>
     </Section>

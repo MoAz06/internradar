@@ -20,13 +20,15 @@ export default function ShareTabs(props: Props) {
     top.current?.scrollIntoView();
   };
   const tabClass = (on: boolean) =>
-    `h-11 flex-1 rounded-full px-4 font-sans text-[15px] sm:flex-none ${on ? "bg-ink font-semibold text-bg" : "text-ink hover:bg-raised"}`;
+    `mono h-10 flex-1 px-4 text-[11px] tracking-[0.07em] uppercase transition-colors sm:flex-none cursor-pointer ${
+      on ? "bg-ink font-semibold text-bg" : "text-ink hover:bg-raised"
+    }`;
 
   return (
     <div ref={top} className="scroll-mt-20">
-      <div role="tablist" aria-label="Which form" className="mb-5 flex gap-1 rounded-full border border-line bg-surface p-0.5 sm:inline-flex">
+      <div role="tablist" aria-label="Which form" className="mb-6 flex divide-x divide-line rounded-[2px] border border-ink bg-surface sm:inline-flex">
         <button type="button" role="tab" aria-selected={tab === "quick"} onClick={() => setTab("quick")} className={tabClass(tab === "quick")}>
-          Quick, one minute
+          Quick · 60 sec
         </button>
         <button type="button" role="tab" aria-selected={tab === "full"} onClick={() => setTab("full")} className={tabClass(tab === "full")}>
           Full timeline

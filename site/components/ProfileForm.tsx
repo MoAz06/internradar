@@ -21,7 +21,9 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`h-11 rounded-full border px-4 font-sans text-[15px] ${on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-muted"}`}
+      className={`min-h-10 rounded-[2px] border px-3.5 py-1.5 font-sans text-[14px] transition-colors cursor-pointer ${
+        on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"
+      }`}
     >
       {children}
     </button>
@@ -119,12 +121,17 @@ export default function ProfileForm({ countries, roles }: { countries: Country[]
         </p>
       </section>
 
-      <div className="sticky bottom-0 z-10 mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-t-2 border-ink bg-bg py-3 app:bottom-[calc(56px+env(safe-area-inset-bottom))]">
-        <p aria-live="polite" className="font-sans text-[15px]">
-          <b className="tabular-nums">{n}</b> open {n === 1 ? "role fits" : "roles fit"}
+      <div className="sticky bottom-0 z-10 mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-t-2 border-ink bg-bg py-3 max-md:bottom-[calc(3rem+env(safe-area-inset-bottom))]">
+        <p aria-live="polite" className="mono text-[12px] tracking-[0.05em] uppercase text-ink">
+          <b className="font-semibold text-accent">{n}</b> open {n === 1 ? "role fits" : "roles fit"}
         </p>
-        <button type="button" onClick={save} className="flex h-11 items-center rounded-md bg-ink px-5 font-sans text-[15px] font-semibold text-bg hover:bg-muted" data-track="profile-save">
-          Save
+        <button
+          type="button"
+          onClick={save}
+          className="mono flex h-10 items-center rounded-[2px] bg-ink px-5 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 cursor-pointer"
+          data-track="profile-save"
+        >
+          Save profile
         </button>
         {had && (
           <>

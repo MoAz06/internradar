@@ -46,10 +46,10 @@ export default function FollowEmail({ slug, name, endpoint, siteKey }: { slug: s
         type="button"
         onClick={() => setOpen(true)}
         data-track="follow-email-open"
-        className="flex h-11 items-center gap-2 rounded-md border border-line px-4 font-sans text-[15px] text-ink hover:bg-raised"
+        className="mono flex h-10 items-center gap-2 rounded-[2px] border border-line bg-surface px-4 text-[11px] font-semibold tracking-[0.07em] uppercase text-ink hover:border-ink cursor-pointer"
       >
-        <Icon name="mail" className="h-[18px] w-[18px]" />
-        Email me when {name} opens a role
+        <Icon name="mail" className="h-4 w-4" />
+        Email alerts
       </button>
     );
 
@@ -80,15 +80,15 @@ export default function FollowEmail({ slug, name, endpoint, siteKey }: { slug: s
           autoComplete="email"
           autoFocus
           maxLength={200}
-          placeholder="you@example.com"
-          className="min-h-11 min-w-0 flex-1 border border-line bg-surface px-3 py-2 text-[16px]"
+          placeholder="you@university.edu"
+          className="h-10 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[14px] text-ink placeholder:text-dim"
         />
         <button
           type="submit"
           disabled={state === "sending"}
-          className="min-h-11 bg-ink px-4 py-2 text-[15px] font-semibold text-bg hover:bg-muted disabled:opacity-60"
+          className="mono h-10 shrink-0 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 disabled:opacity-60 cursor-pointer"
         >
-          {state === "sending" ? "Sending..." : "Email me"}
+          {state === "sending" ? "Sending…" : "Email me"}
         </button>
       </div>
       {/* a field people don't see, so bots that fill in everything give themselves away */}

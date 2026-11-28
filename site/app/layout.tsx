@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Libre_Baskerville, Source_Serif_4 } from "next/font/google";
+import { IBM_Plex_Mono, Inter, Libre_Baskerville, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
@@ -13,6 +13,7 @@ import { og } from "@/lib/og";
 const display = Libre_Baskerville({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-libre" });
 const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-source" });
 const sans = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-ibm-mono" });
 
 const blurb = "Tech internships and new grad roles in Europe, with the hiring process at each company.";
 
@@ -34,8 +35,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f5f0e6" },
-    { media: "(prefers-color-scheme: dark)", color: "#161a17" },
+    { media: "(prefers-color-scheme: light)", color: "#f4efe6" },
+    { media: "(prefers-color-scheme: dark)", color: "#121513" },
   ],
   colorScheme: "light dark",
 };
@@ -43,11 +44,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     // the theme script sets data-theme on <html> before React runs, hence suppressHydrationWarning
-    <html lang="en" className={`${display.variable} ${serif.variable} ${sans.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${display.variable} ${serif.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-screen flex flex-col app:pb-[calc(3.5rem+env(safe-area-inset-bottom))]">
+      <body className="min-h-screen flex flex-col max-md:pb-[calc(3.25rem+env(safe-area-inset-bottom))]">
         <a
           href="#main"
           className="sr-only bg-ink px-4 py-2.5 text-sm font-semibold text-bg focus:not-sr-only focus:fixed focus:top-3 focus:left-4 focus:z-50"

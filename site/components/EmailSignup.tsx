@@ -29,14 +29,14 @@ export default function EmailSignup({
     >
       {links.mailEditions && (
         <>
-          <label htmlFor={`${id}-edition`} className="text-[14px] text-muted">
+          <label htmlFor={`${id}-edition`} className="mono block text-[10.5px] font-medium tracking-[0.08em] uppercase text-muted">
             Edition
           </label>
           <select
             id={`${id}-edition`}
             name="tag"
             defaultValue={edition}
-            className="mt-1 mb-2 block min-h-11 w-full border border-line bg-surface px-3 py-2 text-[16px]"
+            className="mt-1 mb-2 block h-10 w-full rounded-[2px] border border-ink bg-bg px-3 text-[14px] text-ink"
           >
             {editions.map((e) => (
               <option key={e.code} value={e.tag}>
@@ -46,7 +46,7 @@ export default function EmailSignup({
           </select>
         </>
       )}
-      <div className="flex gap-2">
+      <div className="flex flex-col gap-2 sm:flex-row">
         <label htmlFor={id} className="sr-only">
           Your email
         </label>
@@ -55,11 +55,14 @@ export default function EmailSignup({
           type="email"
           name="email"
           required
-          placeholder="you@example.com"
-          className="min-h-11 min-w-0 flex-1 border border-line bg-surface px-3 py-2 text-[16px]"
+          placeholder="you@university.edu"
+          className="h-10 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[14px] text-ink placeholder:text-dim"
         />
-        <button type="submit" className="min-h-11 bg-ink px-4 py-2 text-[15px] font-semibold text-bg hover:bg-muted">
-          Sign up
+        <button
+          type="submit"
+          className="mono h-10 shrink-0 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.09em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
+        >
+          Subscribe
         </button>
       </div>
       {/* said where the address goes at the moment it's asked for */}

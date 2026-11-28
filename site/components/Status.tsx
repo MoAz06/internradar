@@ -15,7 +15,7 @@ export function Dot({ status, className = "" }: { status: Status | "window"; cla
 export function StatusLabel({ status, text }: { status: Status; text?: string }) {
   const s = styles[status];
   return (
-    <span className={`flex items-center gap-2 text-[13px] ${s.text}`}>
+    <span className={`inline-flex items-center gap-2 font-sans text-[13px] font-medium ${s.text}`}>
       <Dot status={status} />
       {text ?? s.label}
     </span>

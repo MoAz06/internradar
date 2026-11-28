@@ -3,57 +3,56 @@
 /* the installed app on a phone: Chrome or Safari opened it from the home screen */
 @custom-variant app (@media (display-mode: standalone) and (width < 48rem));
 
-/* "Archief": off-white paper, green-black ink, bottle green for the brand and your own things,
-   rust for anything that needs attention soon. The dark set below swaps the same names. */
+/* Off-white paper, dark ink, pine for links/brand, vermilion for deadlines and re-apply rules. */
 @theme {
-  --color-bg: #f5f0e6;
-  --color-surface: #fbf8f2;
-  --color-raised: #ebe4d6;
-  --color-line: #d9d1c1;
-  --color-ink: #1f2421;
-  --color-muted: #4b5048;
-  --color-dim: #5d6258;
-  --color-link: #0f5a46;
-  --color-accent: #0f5a46;
-  --color-signal: #2b6a2b;
-  --color-soon: #a3421a;
+  --color-bg: #f4efe6;
+  --color-surface: #fbf9f4;
+  --color-raised: #eae3d5;
+  --color-line: #d8d0c0;
+  --color-ink: #121513;
+  --color-muted: #4e544f;
+  --color-dim: #777d78;
+  --color-link: #0d4f3c;
+  --color-accent: #0d4f3c;
+  --color-signal: #0d4f3c;
+  --color-soon: #c23b1a;
   --color-closed: #a3171f;
   --font-display: var(--font-libre), Georgia, "Times New Roman", serif;
   --font-serif: var(--font-source), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-mono: var(--font-ibm-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-/* dark follows the system, unless the visitor picked a theme with the sun and moon (data-theme on <html>) */
+/* dark follows the system, unless the visitor picked a theme with the switch (data-theme on <html>) */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --color-bg: #161a17;
-    --color-surface: #1d221e;
-    --color-raised: #262c27;
-    --color-line: #353c35;
-    --color-ink: #ebe5d8;
-    --color-muted: #bdb7a8;
-    --color-dim: #a39e92;
-    --color-link: #7fcfae;
+    --color-bg: #121513;
+    --color-surface: #191e1b;
+    --color-raised: #202723;
+    --color-line: #2a322d;
+    --color-ink: #efeae0;
+    --color-muted: #b0aba0;
+    --color-dim: #7e7a72;
+    --color-link: #6cc3a2;
     --color-accent: #6cc3a2;
-    --color-signal: #8fd18f;
-    --color-soon: #ee8b5c;
+    --color-signal: #6cc3a2;
+    --color-soon: #ee825e;
     --color-closed: #f08a8a;
   }
 }
 
 :root[data-theme="dark"] {
-  --color-bg: #161a17;
-  --color-surface: #1d221e;
-  --color-raised: #262c27;
-  --color-line: #353c35;
-  --color-ink: #ebe5d8;
-  --color-muted: #bdb7a8;
-  --color-dim: #a39e92;
-  --color-link: #7fcfae;
+  --color-bg: #121513;
+  --color-surface: #191e1b;
+  --color-raised: #202723;
+  --color-line: #2a322d;
+  --color-ink: #efeae0;
+  --color-muted: #b0aba0;
+  --color-dim: #7e7a72;
+  --color-link: #6cc3a2;
   --color-accent: #6cc3a2;
-  --color-signal: #8fd18f;
-  --color-soon: #ee8b5c;
+  --color-signal: #6cc3a2;
+  --color-soon: #ee825e;
   --color-closed: #f08a8a;
   color-scheme: dark;
 }
@@ -83,7 +82,7 @@ html {
   h3 {
     font-family: var(--font-display);
   }
-  /* names and stories are serif; the things you press, count and filter are sans */
+  /* names and stories are serif; controls, counts and labels are sans/mono */
   button,
   input,
   select,
@@ -99,14 +98,35 @@ html {
   }
 }
 
+/* Keep native <select> clean across browsers without injecting duplicate chevrons */
+select {
+  line-height: 1.3;
+}
+
 body {
   background: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
 }
 
 .mono {
+  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
+}
+
+.double-rule {
+  border-top: 2px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-ink);
+  height: 5px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 .link {
@@ -123,7 +143,7 @@ body {
 }
 .scrollbar-thin::-webkit-scrollbar-thumb {
   background: var(--color-line);
-  border-radius: 4px;
+  border-radius: 2px;
 }
 
 /* the poster page prints only its sheet: no menu, footer or app tabs, and no page margin */
@@ -134,6 +154,7 @@ body {
   }
   body:has(.poster-sheet) {
     background: #fff;
+    padding-bottom: 0 !important;
   }
   body:has(.poster-sheet) > :not(main) {
     display: none !important;

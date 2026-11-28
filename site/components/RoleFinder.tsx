@@ -88,17 +88,104 @@ const CHIPS_WIDE = 4;
 /** On phones the home page asks for application stories after this many rows. */
 const SHARE_AFTER = 6;
 
+/** Crisp custom editorial dropdown for toolbar controls (Type & Sort) — vertically centered, single chevron,
+ * zero cross-browser native <select> inconsistencies. */
+function ToolbarMenu({
+  id,
+  label,
+  value,
+  options,
+  onChange,
+  className = "",
+}: {
+  id: string;
+  label: string;
+  value: string;
+  options: { value: string; label: string }[];
+  onChange: (v: string) => void;
+  className?: string;
+}) {
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => {
+      if (box.current && !box.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  const current = options.find((o) => o.value === value)?.label ?? options[0]?.label ?? "";
+
+  return (
+    <div ref={box} className={`relative flex items-stretch ${className}`}>
+      <button
+        id={id}
+        type="button"
+        aria-label={label}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+        className="mono flex h-11 w-full items-center justify-between gap-2 bg-surface px-3 text-[10.5px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink transition-colors hover:bg-raised cursor-pointer"
+      >
+        <span className="truncate">{current}</span>
+        <span aria-hidden="true" className="shrink-0 text-[9px] text-muted">
+          {open ? "▴" : "▾"}
+        </span>
+      </button>
+      {open && (
+        <ul
+          role="listbox"
+          aria-label={label}
+          className="absolute top-full left-0 z-40 mt-1 min-w-full rounded-[2px] border border-ink bg-surface py-1 shadow-xl"
+        >
+          {options.map((o) => {
+            const on = o.value === value;
+            return (
+              <li key={o.value} role="option" aria-selected={on}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onChange(o.value);
+                    setOpen(false);
+                  }}
+                  className={`mono block w-full px-3 py-2 text-left text-[11px] tracking-[0.04em] whitespace-nowrap uppercase cursor-pointer ${
+                    on ? "bg-ink font-semibold text-bg" : "text-ink hover:bg-raised"
+                  }`}
+                >
+                  {o.label}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 function Select({
   id,
   label,
   value,
   onChange,
+  className = "",
   children,
 }: {
   id: string;
   label: string;
   value: string;
   onChange: (v: string) => void;
+  className?: string;
   children: React.ReactNode;
 }) {
   return (
@@ -110,7 +197,7 @@ function Select({
         id={id}
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="h-11 rounded-md border border-line bg-surface px-2.5 text-[15px] text-ink hover:border-muted max-md:flex-[1_1_40%] md:max-w-[190px]"
+        className={`h-11 bg-surface px-3 text-[13.5px] font-medium text-ink focus:outline-none cursor-pointer ${className}`}
       >
         {children}
       </select>
@@ -609,63 +696,81 @@ export default function RoleFinder({
     ...(f.saved ? [{ label: "Only saved", clear: { saved: false } }] : []),
   ];
   const day = (x: Item) => closesShort(x, headings) ?? shortWhen(x);
-  const newBadge = <span className="mr-1.5 rounded-sm bg-ink px-1 py-px align-[2px] font-sans text-[10px] font-semibold tracking-wide text-bg uppercase">New</span>;
+  const newBadge = (
+    <span className="mono mr-1.5 inline-block rounded-[2px] bg-ink px-1.5 py-px align-[1px] text-[9.5px] font-semibold tracking-[0.06em] text-bg uppercase">
+      New
+    </span>
+  );
 
-  /** What opens under a role: its dates, process, pay, rules and links. */
+  /** What opens under a role: its dates, process, pay, rules and clean 2-button editorial action bar. */
   const details = (x: Item) => (
-    <>
-      <p className={`font-sans text-[13px] ${x.old ? "text-soon" : "text-muted"}`}>
-        {x.when}. {x.kind}, {x.field}. {!x.start || /^not stated/i.test(x.start) ? "" : `Starts ${x.start}. `}
-        {x.posted && postedWords(x.posted, now) ? `${postedWords(x.posted, now)}. ` : ""}Checked {shortDate(x.checked)}
-        {x.old ? ", over 3 months ago" : ""}.
+    <div className="space-y-2">
+      <p className={`mono text-[11px] tracking-[0.04em] ${x.old ? "text-soon" : "text-dim"}`}>
+        {x.when} · {x.kind} · {x.field}
+        {!x.start || /^not stated/i.test(x.start) ? "" : ` · Starts ${x.start}`}
+        {x.posted && postedWords(x.posted, now) ? ` · ${postedWords(x.posted, now)}` : ""} · Checked {shortDate(x.checked)}
+        {x.old ? " (over 3 months ago)" : ""}
       </p>
-      <p className="mt-1">
+      <p className="font-serif text-[14.5px] leading-[1.5] text-ink">
         <Process x={x} />
       </p>
       {x.pay && (
-        <p className="mt-1">
-          <span className="font-semibold">Pay:</span> {x.pay.label}
+        <p className="font-sans text-[13.5px] text-ink">
+          <span className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-muted">Pay · </span>
+          {x.pay.label}
         </p>
       )}
       {x.tests.length > 0 && (
-        <p className="mt-1">
-          <span className="font-semibold">Online rounds:</span> {x.tests.map(toolWords).join(", ")}, as {x.company} names them in its hiring steps.
+        <p className="font-sans text-[13.5px] text-muted">
+          <span className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-ink">Online rounds · </span>
+          {x.tests.map(toolWords).join(", ")}, as {x.company} names them in its hiring steps.
         </p>
       )}
-      {x.languages.length > 0 && <p className="mt-1 text-muted">Asks for {x.languages.join(" and ")}.</p>}
-      {x.clearance && <p className="mt-1 text-muted">Needs a security clearance, or the right to get one.</p>}
-      {x.relocation && <p className="mt-1 text-muted">{x.company} names help with moving or housing. The role page quotes it.</p>}
+      {x.languages.length > 0 && <p className="font-sans text-[13px] text-muted">Asks for {x.languages.join(" and ")}.</p>}
+      {x.clearance && <p className="font-sans text-[13px] text-muted">Needs a security clearance, or the right to get one.</p>}
+      {x.relocation && <p className="font-sans text-[13px] text-muted">{x.company} names help with moving or housing. The role page quotes it.</p>}
       {x.reapply && (
-        <p className="mt-1 text-soon">
-          <span className="font-semibold">Re-apply rule:</span> {x.reapply}
+        <p className="font-sans text-[13.5px] text-soon">
+          <span className="mono text-[11px] font-semibold tracking-[0.06em] uppercase">Re-apply rule · </span>
+          {x.reapply}
         </p>
       )}
-      <div className="mt-2 flex flex-wrap items-baseline gap-x-5 gap-y-1 font-sans text-[14px]">
-        <a href={x.source} target="_blank" rel="noreferrer" className="link font-semibold" data-track="posting">
-          Posting
+      <div className="flex flex-wrap items-center gap-2.5 pt-2">
+        <a
+          href={x.source}
+          target="_blank"
+          rel="noreferrer"
+          className="mono inline-flex h-9 items-center gap-1.5 rounded-[2px] bg-ink px-3.5 text-[10.5px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90"
+          data-track="posting"
+        >
+          Apply on site
+          <Icon name="ext" className="h-3 w-3" />
           <NewTab />
         </a>
-        <Link href={roleHref(x.key)} className="link">
-          Role page
+        <Link
+          href={`/companies/${x.slug}/`}
+          className="mono inline-flex h-9 items-center rounded-[2px] border border-ink px-3 text-[10.5px] font-semibold tracking-[0.06em] uppercase text-ink transition-colors hover:bg-raised"
+        >
+          How {x.company} hires →
         </Link>
-        <Link href={`/companies/${x.slug}/`} className="link">
-          How {x.company} hires
+      </div>
+      <div className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 pt-0.5 font-sans text-[12.5px] text-muted">
+        <Link href={roleHref(x.key)} className="link font-medium">
+          Role sheet
         </Link>
         {!scope && x.countryName && !f.countries.includes(x.country) && (
-          // phones only: there the place sits in the part you tap to open the role, which can't hold a link;
-          // wider screens have it in the City column
           <a href={countryHref(x.country)} onClick={(e) => pickCountry(e, x.country)} className="link md:hidden">
             {x.countryName} only
           </a>
         )}
         <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} />
-        <a href={reportUrl(x)} target="_blank" rel="noreferrer" className="text-muted underline underline-offset-2 hover:text-ink">
-          Something wrong?
-          <span className="sr-only"> Report a mistake in {x.title} at {x.company}</span>
+        <a href={reportUrl(x)} target="_blank" rel="noreferrer" className="text-dim underline underline-offset-2 hover:text-ink">
+          Report error
+          <span className="sr-only"> in {x.title} at {x.company}</span>
           <NewTab />
         </a>
       </div>
-    </>
+    </div>
   );
 
   const saveButton = (x: Item, align: string, size: string) => {
@@ -730,7 +835,9 @@ export default function RoleFinder({
     const n = heads.get(h) ?? 0;
     return `${n} ${n === 1 ? "role" : "roles"}`;
   };
-  const chip = (r: Row, open: boolean) => <CountChip text={r.chip ?? ""} open={open} />;
+  const chip = (r: Row, open: boolean, scopeName?: "outer" | "inner") => (
+    <CountChip text={r.chip ?? ""} open={open} scope={scopeName} />
+  );
 
   // the country after the city, unless one country is picked already or the page is about one city
   const withCountry = (x: Item) => !(f.countries.length === 1 || scope || !x.countryName || x.city.includes(x.countryName));
@@ -767,21 +874,21 @@ export default function RoleFinder({
     const open = openRows.has(x.id);
     return (
       <Fragment key={x.id}>
-        <tr className={`border-line ${open ? "bg-raised/60" : `border-b hover:bg-raised/40 ${inner ? "bg-raised/30" : ""}`}`}>
-          <td className="align-top">{saveButton(x, "justify-center", "h-[18px] w-[18px]")}</td>
-          <td className="py-2.5 pr-3 align-top leading-snug">
+        <tr className={`border-line transition-colors ${open ? "bg-surface" : `border-b hover:bg-surface/70 ${inner ? "bg-surface/40" : ""}`}`}>
+          <td className="align-top">{saveButton(x, "justify-center", "h-[17px] w-[17px]")}</td>
+          <td className="py-3 pr-3 align-top leading-snug">
             {!inner && (
-              <Link href={`/companies/${x.slug}/`} className="font-display text-[15px] font-bold hover:underline">
+              <Link href={`/companies/${x.slug}/`} className="font-display text-[14.5px] font-bold text-ink hover:underline">
                 {x.company}
               </Link>
             )}
           </td>
-          <td className="py-1 pr-3 align-top">
+          <td className="py-1.5 pr-3 align-top">
             <button
               type="button"
               onClick={() => flipRow(x.id)}
               aria-expanded={open}
-              className={`flex min-h-9 w-full items-start py-1.5 text-left font-serif leading-snug ${inner ? "pl-3 text-[15px]" : "text-[16px]"}`}
+              className={`flex min-h-9 w-full items-start py-1.5 text-left font-serif font-semibold leading-snug text-ink cursor-pointer ${inner ? "pl-3 text-[15px]" : "text-[16.5px]"}`}
             >
               <span>
                 {isNew(x) && newBadge}
@@ -789,19 +896,23 @@ export default function RoleFinder({
                 <CountChip text="" open={open} />
               </span>
             </button>
-            {!inner && howLine(x, "-mt-1 mb-1.5 text-[13.5px]")}
+            {!inner && !open && howLine(x, "-mt-1 mb-1.5 text-[12.5px]")}
           </td>
-          <td className="py-2.5 pr-3 align-top font-sans text-[13px] leading-snug text-muted">
+          <td className="py-3 pr-3 align-top font-sans text-[12.5px] leading-snug text-muted">
             {placeCell(x)}
             {age(x)}
           </td>
-          <td className="py-2.5 pr-3 align-top font-sans text-[13px] leading-snug text-muted tabular-nums">{x.pay ? payCell(x.pay.short) : notStated}</td>
-          <td className={`py-2.5 pr-2 align-top font-sans text-[13px] leading-snug font-semibold whitespace-nowrap tabular-nums ${statusColor(x)}`}>{day(x)}</td>
+          <td className="mono py-3 pr-3 text-right align-top text-[12.5px] font-semibold leading-snug text-ink">
+            {x.pay ? payCell(x.pay.short) : notStated}
+          </td>
+          <td className={`mono py-3 pr-2 text-right align-top text-[11.5px] font-semibold tracking-[0.04em] leading-snug whitespace-nowrap uppercase ${statusColor(x)}`}>
+            {day(x)}
+          </td>
         </tr>
         {open && (
-          <tr className="border-b border-line bg-raised/60">
+          <tr className="border-b border-line bg-surface">
             <td />
-            <td colSpan={5} className="pr-4 pb-3.5 text-[15px] leading-[1.55]">
+            <td colSpan={5} className="pr-5 pb-4 pt-0.5 text-[14.5px] leading-[1.5]">
               {details(x)}
             </td>
           </tr>
@@ -810,143 +921,224 @@ export default function RoleFinder({
     );
   };
 
-  /** Desktop: a row with several roles. The chip opens the roles, each with its own bookmark and details. */
+  /** Desktop: a row with several roles. The count indicator opens the roles, each with its own bookmark and details. */
   const groupRow = (r: Row) => {
     const x = r.items[0];
     const pay = payOf(r);
     const open = openRows.has(`group:${r.id}`);
     return (
       <Fragment key={r.id}>
-        <tr className={`border-line hover:bg-raised/40 ${open ? "" : "border-b"}`}>
-          <td className="align-top">{groupSave(r, "justify-center", "h-[18px] w-[18px]")}</td>
-          <td className="py-2.5 pr-3 align-top leading-snug">
-            <Link href={`/companies/${x.slug}/`} className="font-display text-[15px] font-bold hover:underline">
+        <tr className={`border-line transition-colors hover:bg-surface/70 ${open ? "bg-surface/60" : "border-b"}`}>
+          <td className="align-top">{groupSave(r, "justify-center", "h-[17px] w-[17px]")}</td>
+          <td className="py-3 pr-3 align-top leading-snug">
+            <Link href={`/companies/${x.slug}/`} className="font-display text-[14.5px] font-bold text-ink hover:underline">
               {x.company}
             </Link>
+            {r.chip && (
+              <button
+                type="button"
+                onClick={() => flipRow(`group:${r.id}`)}
+                className="mono mt-0.5 block text-[10px] font-medium tracking-[0.05em] uppercase text-accent cursor-pointer hover:underline"
+              >
+                {r.chip} {open ? "▴" : "▾"}
+              </button>
+            )}
           </td>
-          <td className="py-1 pr-3 align-top">
+          <td className="py-1.5 pr-3 align-top">
             <button
               type="button"
               onClick={() => flipRow(`group:${r.id}`)}
               aria-expanded={open}
-              className="flex min-h-9 w-full items-start py-1.5 text-left font-serif text-[16px] leading-snug"
+              className="flex min-h-9 w-full items-start py-1.5 text-left font-serif text-[16.5px] font-semibold leading-snug text-ink cursor-pointer"
             >
               <span>
                 {r.items.some(isNew) && newBadge}
                 <span className="hover:underline">{r.title}</span>
-                {chip(r, open)}
               </span>
             </button>
-            {howLine(x, "-mt-1 mb-1.5 text-[13.5px]")}
+            {howLine(x, "-mt-1 mb-1.5 text-[12.5px]")}
           </td>
-          <td className="py-2.5 pr-3 align-top font-sans text-[13px] leading-snug text-muted">
+          <td className="py-3 pr-3 align-top font-sans text-[12.5px] leading-snug text-muted">
             {placeOfCell(r)}
-            {newestAge(r) && <span className="block text-[12px] text-dim">Newest {newestAge(r)}</span>}
+            {newestAge(r) && <span className="mono block text-[10.5px] text-dim">Newest {newestAge(r)}</span>}
           </td>
-          <td className="py-2.5 pr-3 align-top font-sans text-[13px] leading-snug text-muted tabular-nums">{pay ? payCell(pay) : r.items.every((y) => !y.pay) ? notStated : ""}</td>
-          <td className={`py-2.5 pr-2 align-top font-sans text-[13px] leading-snug font-semibold whitespace-nowrap tabular-nums ${statusColor(x)}`}>{day(x)}</td>
+          <td className="mono py-3 pr-3 text-right align-top text-[12.5px] font-semibold leading-snug text-ink">
+            {pay ? payCell(pay) : r.items.every((y) => !y.pay) ? notStated : ""}
+          </td>
+          <td className={`mono py-3 pr-2 text-right align-top text-[11.5px] font-semibold tracking-[0.04em] leading-snug whitespace-nowrap uppercase ${statusColor(x)}`}>
+            {day(x)}
+          </td>
         </tr>
         {open && r.items.map((y) => itemRow(y, true))}
       </Fragment>
     );
   };
 
-  /** Phones: one role, the details open on a tap. `inner` for a role inside a merged row. */
+  /** Phones: one editorial role row; details open in press-white panel on tap without duplicating text. */
   const itemCard = (x: Item, inner = false) => {
-    const hot = x.status === "soon" ? "text-soon" : x.urgent ? "font-semibold text-soon" : "text-muted";
+    const hot = x.status === "soon" || x.urgent ? "font-semibold text-soon" : "text-dim";
     return (
-      <li key={x.id} className={`relative border-line ${inner ? "border-t pl-3" : "border-b"}`}>
-        <details className="group" onToggle={(e) => e.currentTarget.open && saw(x.id)}>
-          <summary className="block cursor-pointer list-none py-2.5 pr-11 [&::-webkit-details-marker]:hidden">
+      <li key={x.id} className={`relative border-line ${inner ? "border-t bg-surface/60 pl-3" : "border-b"}`}>
+        <details className="group/inner" onToggle={(e) => e.currentTarget.open && saw(x.id)}>
+          <summary className="block cursor-pointer list-none py-3 pr-11 group-open/inner:bg-surface group-open/inner:px-3 group-open/inner:-mx-3 group-open/inner:pr-12 [&::-webkit-details-marker]:hidden">
             {!inner && (
               <span className="flex items-baseline gap-2">
                 <span className="min-w-0 flex-1 truncate">
                   {isNew(x) && newBadge}
-                  <b className="font-display text-[15px] font-bold">{x.company}</b>
+                  <b className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-ink">{x.company}</b>
                 </span>
-                <span className={`shrink-0 font-sans text-[13px] whitespace-nowrap tabular-nums ${hot}`}>{day(x)}</span>
+                <span className={`mono shrink-0 text-[10.5px] tracking-[0.06em] whitespace-nowrap uppercase ${hot}`}>{day(x)}</span>
               </span>
             )}
-            <span className={`block font-serif leading-snug ${inner ? "text-[15px]" : "mt-0.5 text-[16px]"}`}>
+            <span className={`block font-serif font-semibold leading-snug text-ink ${inner ? "text-[15px]" : "mt-1 text-[16.5px]"}`}>
               {inner && isNew(x) && newBadge}
               {x.title}
-              <CountChip text="" />
+              <CountChip text="" scope="inner" />
             </span>
-            {!inner && howLine(x, "mt-0.5 text-[13px]")}
+            {!inner && <span className="group-open/inner:hidden">{howLine(x, "mt-1 text-[12.5px]")}</span>}
             {inner ? (
-              <span className="mt-0.5 flex gap-2 font-sans text-[13px] text-muted">
-                <span className="min-w-0 flex-1">{[place(x), x.pay?.short].filter(Boolean).join(" · ")}</span>
-                <span className={`shrink-0 tabular-nums ${hot}`}>{day(x)}</span>
+              <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[12.5px] text-muted">
+                <span className="min-w-0 truncate">{place(x)}</span>
+                <span className="flex shrink-0 items-baseline gap-2.5">
+                  {x.pay?.short && <span className="mono text-[12px] font-semibold text-ink">{x.pay.short}</span>}
+                  <span className={`mono text-[10.5px] uppercase ${hot}`}>{day(x)}</span>
+                </span>
               </span>
             ) : (
-              <span className="mt-0.5 block font-sans text-[13px] text-muted">{[place(x), x.pay?.short, x.posted && postedAgo(x.posted, now)].filter(Boolean).join(" · ")}</span>
+              <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[12.5px] text-muted">
+                <span className="min-w-0 truncate">{[place(x), x.posted && postedAgo(x.posted, now)].filter(Boolean).join(" · ")}</span>
+                {x.pay?.short && <span className="mono shrink-0 text-[12px] font-semibold text-ink">{x.pay.short}</span>}
+              </span>
             )}
           </summary>
-          {seen.has(x.id) && <div className="pr-1 pb-3 text-[14px] leading-[1.5]">{details(x)}</div>}
+          {seen.has(x.id) && (
+            <div className="-mx-3 border-t border-line bg-surface px-3 py-3.5 text-[14px] leading-[1.5]">
+              {details(x)}
+            </div>
+          )}
         </details>
-        <div className="absolute top-0 right-0">{saveButton(x, "justify-end", "h-5 w-5")}</div>
+        <div className="absolute top-0.5 right-0">{saveButton(x, "justify-end", "h-[18px] w-[18px]")}</div>
       </li>
     );
   };
 
-  /** Phones: a row with several roles; a tap shows them. */
+  /** Phones: a grouped row with several roles; uses `group/outer` independently from nested `group/inner` items. */
   const groupCard = (r: Row) => {
     const x = r.items[0];
-    const hot = x.urgent ? "font-semibold text-soon" : "text-muted";
+    const hot = x.urgent ? "font-semibold text-soon" : "text-dim";
+    const pay = payOf(r);
     return (
       <li key={r.id} className="relative border-b border-line">
-        <details className="group" onToggle={(e) => e.currentTarget.open && saw(`group:${r.id}`)}>
-          <summary className="block cursor-pointer list-none py-2.5 pr-11 [&::-webkit-details-marker]:hidden">
+        <details className="group/outer" onToggle={(e) => e.currentTarget.open && saw(`group:${r.id}`)}>
+          <summary className="block cursor-pointer list-none py-3 pr-11 [&::-webkit-details-marker]:hidden">
             <span className="flex items-baseline gap-2">
               <span className="min-w-0 flex-1 truncate">
                 {r.items.some(isNew) && newBadge}
-                <b className="font-display text-[15px] font-bold">{x.company}</b>
+                <b className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-ink">{x.company}</b>
+                {chip(r, false, "outer")}
               </span>
-              <span className={`shrink-0 font-sans text-[13px] whitespace-nowrap tabular-nums ${hot}`}>{day(x)}</span>
+              <span className={`mono shrink-0 text-[10.5px] tracking-[0.06em] whitespace-nowrap uppercase ${hot}`}>{day(x)}</span>
             </span>
-            <span className="mt-0.5 block font-serif text-[16px] leading-snug">
-              {r.title}
-              {chip(r, false)}
+            <span className="mt-1 block font-serif text-[16.5px] font-semibold leading-snug text-ink">{r.title}</span>
+            {howLine(x, "mt-1 text-[12.5px]")}
+            <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[12.5px] text-muted">
+              <span className="min-w-0 truncate">{[placeOf(r), newestAge(r) && `newest ${newestAge(r)}`].filter(Boolean).join(" · ")}</span>
+              {pay && <span className="mono shrink-0 text-[12px] font-semibold text-ink">{pay}</span>}
             </span>
-            {howLine(x, "mt-0.5 text-[13px]")}
-            <span className="mt-0.5 block font-sans text-[13px] text-muted">{[placeOf(r), payOf(r), newestAge(r) && `newest ${newestAge(r)}`].filter(Boolean).join(" · ")}</span>
           </summary>
-          {seen.has(`group:${r.id}`) && <ul className="mb-2">{r.items.map((y) => itemCard(y, true))}</ul>}
+          {seen.has(`group:${r.id}`) && <ul className="mb-2 border-l-2 border-ink/20 pl-1">{r.items.map((y) => itemCard(y, true))}</ul>}
         </details>
-        <div className="absolute top-0 right-0">{groupSave(r, "justify-end", "h-5 w-5")}</div>
+        <div className="absolute top-0.5 right-0">{groupSave(r, "justify-end", "h-[18px] w-[18px]")}</div>
       </li>
     );
   };
 
   return (
     <div ref={top} id="roles" className="max-md:scroll-mt-16">
-      <div className="flex flex-wrap gap-2">
-        <label htmlFor="role-search" className="sr-only">
-          Search companies or roles
-        </label>
-        <input
-          ref={search}
-          id="role-search"
-          type="search"
-          value={f.q}
-          onChange={(e) => set({ q: e.target.value })}
-          placeholder="Search companies or roles"
-          autoComplete="off"
-          className="h-11 min-w-0 flex-[1_1_260px] rounded-md border border-line bg-surface px-3 text-[16px] text-ink placeholder:text-dim hover:border-muted"
-        />
-        {/* the countries as chips, one tap each, so a visitor sees their own country before touching anything.
-            Phones swipe through the whole row under the search; wider screens show the biggest few under the
-            row and keep the rest in the panel. */}
+      {/* Architectural Split Search, Type, Sort & Filter Bar + Underline Country Index */}
+      <div className="border-y border-ink">
+        <div className="flex flex-col bg-surface md:flex-row md:items-stretch">
+          <div className="flex min-w-0 flex-1 items-center gap-2.5 px-3">
+            <label htmlFor="role-search" className="sr-only">
+              Search companies, roles or cities
+            </label>
+            <Icon name="search" className="h-4 w-4 shrink-0 text-dim" />
+            <input
+              ref={search}
+              id="role-search"
+              type="search"
+              value={f.q}
+              onChange={(e) => set({ q: e.target.value })}
+              placeholder="Search companies, roles, or cities…"
+              autoComplete="off"
+              className="h-11 min-w-0 flex-1 bg-transparent font-sans text-[14.5px] text-ink placeholder:text-dim focus:outline-none max-md:text-[16px]"
+            />
+          </div>
+
+          <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_auto] border-t border-line md:flex md:items-stretch md:border-t-0">
+            <ToolbarMenu
+              id="role-type"
+              label="Role type"
+              value={f.kind}
+              options={[{ value: "", label: "Type: All" }, ...kinds.map((k) => ({ value: k, label: k }))]}
+              onChange={(v) => set({ kind: v })}
+              className="md:border-l md:border-line"
+            />
+            <ToolbarMenu
+              id="role-sort"
+              label="Sort order"
+              value={f.sort}
+              options={[
+                { value: "deadline", label: "Soonest" },
+                { value: "pay", label: `Highest pay (${withPay})` },
+                { value: "new", label: "Newest" },
+              ]}
+              onChange={(v) => set({ sort: v as Sort })}
+              className="border-l border-line"
+            />
+            <FilterSheet
+              f={f}
+              set={set}
+              count={shownCount}
+              counts={counts}
+              profile={profileText}
+              on={on.length}
+              saved={saved.length}
+              tools={tools}
+              onCalendar={downloadCalendar}
+              onCopyLink={copyLink}
+              triggerClassName="border-l border-ink"
+            />
+          </div>
+        </div>
+
+        {/* Country tabs */}
         {!scope && (
           <div
             ref={chipRow}
             onScroll={chipsScrolled}
             role="group"
             aria-label="Countries"
-            className={`flex basis-full gap-1.5 max-md:-mx-4 max-md:basis-[calc(100%+2rem)] max-md:overflow-x-auto max-md:px-4 max-md:[scrollbar-width:none] sm:max-md:-mx-6 sm:max-md:basis-[calc(100%+3rem)] sm:max-md:px-6 md:order-last md:flex-wrap ${
+            className={`no-scrollbar flex items-center gap-4 overflow-x-auto border-t border-line bg-bg px-3 ${
               chipsMore ? "max-md:[mask-image:linear-gradient(to_right,#000_calc(100%-2.5rem),transparent)]" : ""
             }`}
           >
+            <button
+              type="button"
+              aria-pressed={f.countries.length === 0}
+              onClick={() => set({ countries: [] })}
+              className={`mono flex h-10 shrink-0 items-baseline gap-1.5 border-b-2 text-[11px] tracking-[0.06em] whitespace-nowrap uppercase transition-colors cursor-pointer ${
+                f.countries.length === 0
+                  ? "border-ink font-semibold text-ink"
+                  : "border-transparent font-medium text-muted hover:text-ink"
+              }`}
+            >
+              <span>All</span>
+              <span className={`text-[10px] font-normal ${f.countries.length === 0 ? "text-accent" : "text-dim"}`}>
+                {pre ? view.shown : anyCountry.filter(statusOk).length}
+              </span>
+            </button>
+
             {chipOrder.map((k, i) => {
               const on = f.countries.includes(k.code);
               const n = chipCount(k);
@@ -957,13 +1149,20 @@ export default function RoleFinder({
                   aria-pressed={on}
                   onClick={() => toggleCountry(k.code)}
                   data-track="country-chip"
-                  className={`h-11 shrink-0 rounded-full border px-3.5 text-[15px] whitespace-nowrap ${on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-muted"} ${i >= CHIPS_WIDE && !on ? "md:hidden" : ""}`}
+                  className={`mono flex h-10 shrink-0 items-baseline gap-1.5 border-b-2 text-[11px] tracking-[0.06em] whitespace-nowrap uppercase transition-colors cursor-pointer ${
+                    on
+                      ? "border-ink font-semibold text-ink"
+                      : "border-transparent font-medium text-muted hover:text-ink"
+                  } ${i >= CHIPS_WIDE && !on ? "md:hidden" : ""}`}
                 >
-                  {k.name}
-                  {n !== null && <span className={on ? "font-normal" : "text-muted"}> {n}</span>}
+                  <span>{k.name}</span>
+                  {n !== null && (
+                    <span className={`text-[10px] font-normal ${on ? "text-accent" : "text-dim"}`}>{n}</span>
+                  )}
                 </button>
               );
             })}
+
             {countries.length > CHIPS_WIDE && (
               <button
                 ref={countryButton}
@@ -972,34 +1171,18 @@ export default function RoleFinder({
                 aria-expanded={countryOpen}
                 aria-controls="role-countries"
                 data-track="countries-open"
-                className={`flex h-11 shrink-0 items-center gap-1.5 rounded-full border bg-surface px-3.5 text-[15px] whitespace-nowrap text-ink hover:border-muted max-md:hidden ${countryOpen ? "border-ink" : "border-line"}`}
+                className={`mono ml-auto flex h-10 shrink-0 items-center gap-1 border-b-2 text-[11px] font-medium tracking-[0.06em] whitespace-nowrap uppercase transition-colors cursor-pointer max-md:hidden ${
+                  countryOpen ? "border-accent text-accent" : "border-transparent text-link hover:text-ink"
+                }`}
               >
-                More countries
-                <Icon name="chevron" className={`h-4 w-4 shrink-0 transition-transform ${countryOpen ? "rotate-180" : ""}`} />
+                More
+                <span aria-hidden="true" className="text-[10px]">
+                  {countryOpen ? "▴" : "▾"}
+                </span>
               </button>
             )}
           </div>
         )}
-        <Select id="role-type" label="Type" value={f.kind} onChange={(v) => set({ kind: v })}>
-          <option value="">Any type</option>
-          {kinds.map((k) => (
-            <option key={k} value={k}>
-              {k}
-            </option>
-          ))}
-        </Select>
-        <FilterSheet
-          f={f}
-          set={set}
-          count={shownCount}
-          counts={counts}
-          profile={profileText}
-          on={on.length}
-          saved={saved.length}
-          tools={tools}
-          onCalendar={downloadCalendar}
-          onCopyLink={copyLink}
-        />
       </div>
 
       {countryOpen && !scope && (
@@ -1010,19 +1193,19 @@ export default function RoleFinder({
           aria-labelledby="role-countries-title"
           tabIndex={-1}
           onKeyDown={(e) => e.key === "Escape" && closeCountries()}
-          className="mt-2 rounded-md border border-line p-3 focus:outline-none"
+          className="mt-2 rounded-[2px] border border-ink bg-surface p-4 focus:outline-none"
         >
           <div className="flex items-center justify-between gap-3">
-            <p id="role-countries-title" className="text-[13px] font-semibold text-muted">
-              Pick one or more countries
+            <p id="role-countries-title" className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-muted">
+              Select one or more countries
             </p>
             {f.countries.length > 0 && (
-              <button type="button" onClick={() => set({ countries: [] })} className="h-9 text-[14px] text-link underline underline-offset-2">
-                All countries
+              <button type="button" onClick={() => set({ countries: [] })} className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-link hover:underline cursor-pointer">
+                Reset all
               </button>
             )}
           </div>
-          <div className="mt-1 flex flex-wrap gap-1.5">
+          <div className="mt-2.5 flex flex-wrap gap-2">
             {countries.map((k) => {
               const on = f.countries.includes(k.code);
               return (
@@ -1031,98 +1214,94 @@ export default function RoleFinder({
                   type="button"
                   aria-pressed={on}
                   onClick={() => toggleCountry(k.code)}
-                  className={`h-11 rounded-full border px-3.5 text-[15px] whitespace-nowrap ${on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-muted"}`}
+                  className={`min-h-10 rounded-[2px] border px-3 py-1.5 font-sans text-[13.5px] whitespace-nowrap cursor-pointer ${
+                    on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-bg text-ink hover:border-ink"
+                  }`}
                 >
                   {k.name}
-                  {/* the full list first: before that the numbers would only count the first page */}
-                  {ready && <span className={on ? "font-normal" : "text-muted"}> {perCountry.get(k.code) ?? 0}</span>}
+                  {ready && <span className={`mono ml-1.5 text-[11px] ${on ? "text-bg/80" : "text-dim"}`}>{perCountry.get(k.code) ?? 0}</span>}
                 </button>
               );
             })}
           </div>
-          <button type="button" onClick={closeCountries} className="mt-3 h-11 w-full rounded-md bg-ink px-5 text-[16px] font-semibold text-bg md:w-auto">
-            {waiting ? "Show the roles" : `Show ${shownCount} ${shownCount === 1 ? "role" : "roles"}`}
+          <button
+            type="button"
+            onClick={closeCountries}
+            className="mono mt-3.5 h-10 w-full rounded-[2px] bg-ink px-5 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 md:w-auto cursor-pointer"
+          >
+            {waiting ? "Show roles" : `Show ${shownCount} ${shownCount === 1 ? "role" : "roles"} →`}
           </button>
         </div>
       )}
 
-      <div className="mt-3 mb-1 font-sans text-[14px] text-muted">
-        {/* the count, the order and the quick links on one line; the filters that are on get a line of their own below */}
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
-          <p aria-live="polite" className="font-semibold text-ink">
-            {waiting ? (
-              "Loading roles"
-            ) : (
-              <>
-                {shownCount} {shownCount === 1 ? "role" : "roles"}
-                {f.status === "soon" ? " opening soon" : f.status === "new" ? " new" : ""}
-              </>
-            )}
-          </p>
-          {/* on phones too: the order sits with the count, so the filters above take one row */}
-          <label className="flex items-center gap-1.5">
-            <span className="max-md:sr-only">Sort</span>
-            <select
-              value={f.sort}
-              onChange={(e) => set({ sort: e.target.value as Sort })}
-              className="h-9 rounded-md border border-line bg-surface px-1.5 text-[14px] text-ink hover:border-muted max-md:h-11"
-            >
-              <option value="deadline">Closing soonest</option>
-              <option value="pay">Highest pay ({withPay})</option>
-              <option value="new">Newest</option>
-            </select>
-          </label>
-          {f.status === "soon" ? (
-            <button type="button" onClick={() => set({ status: "open" })} className="text-link underline underline-offset-2 max-md:min-h-11">
-              Back to open roles
-            </button>
-          ) : (
-            // phones keep the count line to one row: there it's under More filters, Status
-            counts.soon > 0 && (
-              <button type="button" onClick={() => set({ status: "soon" })} className="text-link underline underline-offset-2 max-md:hidden">
-                Opening soon ({counts.soon})
+      {/* Results meta bar & active filters */}
+      <div className="mt-3 mb-2">
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <p aria-live="polite" className="mono text-[11.5px] font-semibold tracking-[0.06em] uppercase text-ink">
+              {waiting ? (
+                "Loading roles…"
+              ) : (
+                <>
+                  {shownCount} {shownCount === 1 ? "role" : "roles"}
+                  {f.status === "soon" ? " opening soon" : f.status === "new" ? " new" : ""}
+                </>
+              )}
+            </p>
+            {f.status === "soon" ? (
+              <button
+                type="button"
+                onClick={() => set({ status: "open" })}
+                className="mono text-[11px] font-medium tracking-[0.05em] uppercase text-link hover:underline cursor-pointer"
+              >
+                ← Back to open roles
               </button>
-            )
-          )}
-          {(saved.length > 0 || !profileText) && (
-            <span className="ml-auto flex flex-wrap items-center gap-x-4 gap-y-1.5 max-md:hidden">
-              {saved.length > 0 && (
-                <Link href="/mine/" className="font-semibold text-link underline underline-offset-2" data-track="to-mine">
-                  My applications ({saved.length})
-                </Link>
-              )}
-              {!profileText && (
-                <Link href="/profile/" className="text-link underline underline-offset-2" data-track="profile-from-list">
-                  Set your profile
-                </Link>
-              )}
-            </span>
+            ) : (
+              counts.soon > 0 && (
+                <button
+                  type="button"
+                  onClick={() => set({ status: "soon" })}
+                  className="mono text-[11px] font-medium tracking-[0.05em] uppercase text-link hover:underline max-md:hidden cursor-pointer"
+                >
+                  Opening soon · {counts.soon}
+                </button>
+              )
+            )}
+          </div>
+          {saved.length > 0 && (
+            <Link
+              href="/mine/"
+              className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-accent hover:underline max-md:hidden"
+              data-track="to-mine"
+            >
+              My radar · {saved.length} →
+            </Link>
           )}
         </div>
-        {(f.countries.length > 1 || on.length > 0 || filtered) && (
-          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
-            {f.countries.length > 1 &&
-              f.countries.map((code) => (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => set({ countries: f.countries.filter((c) => c !== code) })}
-                  className="flex h-8 items-center gap-1 rounded-full bg-raised px-2.5 text-[13px] font-semibold whitespace-nowrap text-ink max-md:h-11"
-                >
-                  {nameOf(code)}
-                  <Icon name="x" className="h-3.5 w-3.5" />
-                  <span className="sr-only">, remove this country</span>
-                </button>
-              ))}
+
+        {(f.countries.length > 0 || on.length > 0 || filtered) && (
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            {f.countries.map((code) => (
+              <button
+                key={code}
+                type="button"
+                onClick={() => set({ countries: f.countries.filter((c) => c !== code) })}
+                className="mono inline-flex h-8 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-2.5 text-[11px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink hover:bg-raised cursor-pointer"
+              >
+                {nameOf(code)}
+                <Icon name="x" className="h-3 w-3" />
+                <span className="sr-only">, remove this country</span>
+              </button>
+            ))}
             {on.map((x) => (
               <button
                 key={x.label}
                 type="button"
                 onClick={() => set(x.clear)}
-                className="flex h-8 items-center gap-1 rounded-full bg-raised px-2.5 text-[13px] font-semibold whitespace-nowrap text-ink max-md:h-11"
+                className="mono inline-flex h-8 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-2.5 text-[11px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink hover:bg-raised cursor-pointer"
               >
                 {x.label}
-                <Icon name="x" className="h-3.5 w-3.5" />
+                <Icon name="x" className="h-3 w-3" />
                 <span className="sr-only">, remove this filter</span>
               </button>
             ))}
@@ -1133,19 +1312,20 @@ export default function RoleFinder({
                   setF({ ...start, fit: f.fit });
                   setPage(1);
                 }}
-                className="text-link underline underline-offset-2 max-md:min-h-11"
+                className="mono h-8 px-1 text-[11px] font-semibold tracking-[0.06em] uppercase text-accent hover:underline cursor-pointer"
               >
-                Clear filters
+                Clear all
               </button>
             )}
           </div>
         )}
       </div>
-      <div aria-live="polite" className="text-[14px]">
-        {notice && <p className="mb-2 text-ink">{notice}</p>}
+
+      <div aria-live="polite" className="font-sans text-[13.5px]">
+        {notice && <p className="mb-2 border-l-2 border-accent bg-surface px-3 py-2 text-ink">{notice}</p>}
       </div>
       {shareLink && (
-        <p className="mb-3 text-[14px]">
+        <p className="mb-3 font-sans text-[13.5px]">
           <label htmlFor="share-link" className="text-muted">
             Link to your saved list:{" "}
           </label>
@@ -1154,43 +1334,46 @@ export default function RoleFinder({
             readOnly
             value={shareLink}
             onFocus={(e) => e.currentTarget.select()}
-            className="mt-1 h-9 w-full rounded-md border border-line bg-surface px-2 text-[14px] sm:w-[520px]"
+            className="mt-1 h-9 w-full rounded-[2px] border border-ink bg-surface px-2.5 text-[13.5px] sm:w-[520px]"
           />
         </p>
       )}
 
       {waiting ? (
-        <p className="border-t border-line py-6 text-[15px] text-muted">Loading the roles.</p>
+        <p className="border-t border-line py-8 font-serif text-[15px] text-muted">Loading the roles…</p>
       ) : shown.length === 0 ? (
-        <p className="border-t border-line py-6 text-[15px] text-muted">
+        <p className="border-t border-line py-8 font-serif text-[15px] text-muted">
           {scope && !filtered && !f.fit
             ? `Nothing open in ${scope.place} right now.`
             : `No roles match. Try fewer filters${scope ? "" : ", or search for a city instead of a company"}.`}
         </p>
       ) : (
         <>
-          {/* phones: one block per row, the details open on a tap */}
+          {/* Phones: editorial hairline list */}
           <ul className={`md:hidden ${headings ? "" : "border-t border-line"}`}>
             {onPage.map((r, i) => {
               const h = headingOf(r, i);
               return (
                 <Fragment key={r.id}>
                   {h && (
-                    <li className={`flex items-baseline gap-2.5 border-b border-ink pb-1.5 font-display text-[18px] font-bold ${i === 0 ? "pt-2" : "pt-5"}`}>
-                      {h}
-                      <span className="font-sans text-[13px] font-normal text-muted">{headingCount(h)}</span>
+                    <li className={`flex items-baseline justify-between border-b-2 border-ink pb-1.5 ${i === 0 ? "pt-2" : "pt-6"}`}>
+                      <span className="mono text-[11px] font-semibold tracking-[0.09em] uppercase text-ink">{h}</span>
+                      <span className="mono text-[10.5px] text-dim">{headingCount(h)}</span>
                     </li>
                   )}
                   {r.items.length === 1 ? itemCard(r.items[0]) : groupCard(r)}
-                  {/* the home page asks for application stories once a phone has scrolled into the list; wider
-                      screens have the link in the menu bar */}
                   {!scope && cur === 1 && i === SHARE_AFTER - 1 && (
-                    <li className="my-3 rounded-md bg-raised px-3.5 py-3 text-[15px] leading-[1.5]">
-                      <b className="font-semibold">Applied to one of these?</b>{" "}
-                      Tell the next student how it went: the test, the rounds, how long it took. It&apos;s anonymous and
-                      takes a minute.{" "}
-                      <Link href={shareUrl()} className="link font-semibold whitespace-nowrap" data-track="share-from-list">
-                        Share your process
+                    <li className="my-4 rounded-[2px] border border-line bg-surface px-4 py-3.5 text-[14.5px] leading-[1.5]">
+                      <p className="mono text-[10px] font-semibold tracking-[0.1em] uppercase text-accent">Community data</p>
+                      <p className="mt-1 font-serif text-ink">
+                        Applied to one of these? Tell the next student which test you got and how long it took. Anonymous, 60 seconds.
+                      </p>
+                      <Link
+                        href={shareUrl()}
+                        className="mono mt-2 inline-block text-[11px] font-semibold tracking-[0.07em] uppercase text-accent hover:underline"
+                        data-track="share-from-list"
+                      >
+                        Share your process →
                       </Link>
                     </li>
                   )}
@@ -1198,34 +1381,36 @@ export default function RoleFinder({
               );
             })}
           </ul>
+
+          {/* Desktop table */}
           <table className="w-full table-fixed border-collapse text-left text-[15px] max-md:hidden">
             <caption className="sr-only">Roles that match the filters. Open a role for its process and links.</caption>
             <colgroup>
-              <col className="w-11" />
-              <col className="w-[132px]" />
+              <col className="w-10" />
+              <col className="w-[152px]" />
               <col />
-              <col className="w-[124px]" />
-              <col className="w-[100px]" />
-              <col className="w-[68px]" />
+              <col className="w-[138px]" />
+              <col className="w-[104px]" />
+              <col className="w-[84px]" />
             </colgroup>
             <thead>
-              <tr className="border-b border-ink font-sans text-[13px] text-muted">
+              <tr className="border-b-2 border-ink mono text-[10px] font-medium tracking-[0.1em] uppercase text-dim">
                 <th scope="col">
                   <span className="sr-only">Saved</span>
                 </th>
-                <th scope="col" className="py-2 pr-3 font-medium">
+                <th scope="col" className="py-2.5 pr-3 font-medium">
                   Company
                 </th>
-                <th scope="col" className="py-2 pr-3 font-medium">
-                  Role
+                <th scope="col" className="py-2.5 pr-3 font-medium">
+                  Role &amp; process
                 </th>
-                <th scope="col" className="py-2 pr-3 font-medium">
-                  City
+                <th scope="col" className="py-2.5 pr-3 font-medium">
+                  Location
                 </th>
-                <th scope="col" className="py-2 pr-3 font-medium">
+                <th scope="col" className="py-2.5 pr-3 text-right font-medium">
                   Pay
                 </th>
-                <th scope="col" className="py-2 pr-2 font-medium">
+                <th scope="col" className="py-2.5 pr-2 text-right font-medium">
                   Closes
                 </th>
               </tr>
@@ -1237,9 +1422,11 @@ export default function RoleFinder({
                   <Fragment key={r.id}>
                     {h && (
                       <tr className="border-b border-ink">
-                        <th scope="colgroup" colSpan={6} className={`pb-2 text-left font-display text-[19px] font-bold ${i === 0 ? "pt-3" : "pt-6"}`}>
-                          {h}
-                          <span className="ml-2.5 font-sans text-[14px] font-normal text-muted">{headingCount(h)}</span>
+                        <th scope="colgroup" colSpan={6} className={`pb-2 text-left ${i === 0 ? "pt-4" : "pt-7"}`}>
+                          <span className="font-display text-[18px] font-bold text-ink">{h}</span>
+                          <span className="mono ml-2.5 text-[11px] font-normal tracking-[0.06em] uppercase text-dim">
+                            {headingCount(h)}
+                          </span>
                         </th>
                       </tr>
                     )}
@@ -1253,7 +1440,7 @@ export default function RoleFinder({
       )}
 
       {!waiting && shown.length > 0 && (
-        <div className="mt-4 flex flex-col gap-3 text-[15px] sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-5 flex flex-col gap-3 border-t border-line pt-4 sm:flex-row sm:items-center sm:justify-between">
           {pages > 1 ? (
             <nav aria-label="Pages">
               <ul className="flex flex-wrap items-center gap-1">
@@ -1262,15 +1449,15 @@ export default function RoleFinder({
                     type="button"
                     onClick={() => goTo(cur - 1)}
                     disabled={cur === 1}
-                    className="h-11 px-2 text-link underline underline-offset-2 disabled:text-dim disabled:no-underline"
+                    className="mono h-10 rounded-[2px] border border-line bg-surface px-3 text-[11px] font-medium tracking-[0.06em] uppercase text-ink hover:border-ink disabled:opacity-40 cursor-pointer"
                   >
-                    Previous
+                    ← Prev
                   </button>
                 </li>
                 {pageList(cur, pages).map((n, i) =>
                   n === "gap" ? (
-                    <li key={`gap${i}`} aria-hidden="true" className="px-1 text-dim">
-                      ...
+                    <li key={`gap${i}`} aria-hidden="true" className="mono px-1.5 text-[11px] text-dim">
+                      …
                     </li>
                   ) : (
                     <li key={n}>
@@ -1278,8 +1465,10 @@ export default function RoleFinder({
                         type="button"
                         onClick={() => goTo(n)}
                         aria-current={n === cur ? "page" : undefined}
-                        className={`h-11 min-w-11 px-2 ${
-                          n === cur ? "bg-ink font-semibold text-bg" : "text-link underline underline-offset-2"
+                        className={`mono h-10 min-w-10 rounded-[2px] border px-2 text-[12px] cursor-pointer ${
+                          n === cur
+                            ? "border-ink bg-ink font-semibold text-bg"
+                            : "border-line bg-surface text-ink hover:border-ink"
                         }`}
                       >
                         <span className="sr-only">Page </span>
@@ -1293,9 +1482,9 @@ export default function RoleFinder({
                     type="button"
                     onClick={() => goTo(cur + 1)}
                     disabled={cur === pages}
-                    className="h-11 px-2 text-link underline underline-offset-2 disabled:text-dim disabled:no-underline"
+                    className="mono h-10 rounded-[2px] border border-line bg-surface px-3 text-[11px] font-medium tracking-[0.06em] uppercase text-ink hover:border-ink disabled:opacity-40 cursor-pointer"
                   >
-                    Next
+                    Next →
                   </button>
                 </li>
               </ul>
@@ -1303,15 +1492,23 @@ export default function RoleFinder({
           ) : (
             <span />
           )}
-          <span className="flex items-center gap-2 text-muted">
-            <Select id="role-per-page" label="Roles per page" value={String(per)} onChange={(v) => changePer(Number(v))}>
+          <span className="flex items-center gap-2 font-sans text-[13px] text-muted">
+            <Select
+              id="role-per-page"
+              label="Roles per page"
+              value={String(per)}
+              onChange={(v) => changePer(Number(v))}
+              className="h-10 rounded-[2px] border border-line"
+            >
               {PER_PAGE.map((n) => (
                 <option key={n} value={n}>
                   {n}
                 </option>
               ))}
             </Select>
-            <span aria-hidden="true">per page</span>
+            <span aria-hidden="true" className="mono text-[11px] tracking-[0.06em] uppercase text-dim">
+              per page
+            </span>
           </span>
         </div>
       )}

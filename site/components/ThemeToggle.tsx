@@ -1,11 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Icon from "@/components/Icon";
 import { THEME_KEY as KEY } from "@/lib/theme";
 
 type Theme = "light" | "dark";
-const paper: Record<Theme, string> = { light: "#f5f0e6", dark: "#161a17" };
+const paper: Record<Theme, string> = { light: "#f4efe6", dark: "#121513" };
 
 const system = (): Theme => (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 
@@ -14,8 +13,8 @@ function paintBar(t: Theme) {
   document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", paper[t]));
 }
 
-/** Sun and moon. Without a pick the site follows the system; picking the system's own theme goes back to following it. */
-export default function ThemeToggle({ className = "" }: { className?: string }) {
+/** Sharp editorial light/dark switch. Without a pick the site follows the system; picking the system's own theme goes back to following it. */
+export default function ThemeToggle({ className = "", compact = false }: { className?: string; compact?: boolean }) {
   const [theme, setTheme] = useState<Theme | null>(null);
 
   useEffect(() => {
@@ -49,24 +48,39 @@ export default function ThemeToggle({ className = "" }: { className?: string }) 
     setTheme(t);
   };
 
-  const button = (t: Theme, label: string) => (
+  if (compact) {
+    const next: Theme = theme === "dark" ? "light" : "dark";
+    return (
+      <button
+        type="button"
+        onClick={() => pick(next)}
+        aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+        className={`mono flex h-11 items-center px-2 text-[10.5px] font-semibold tracking-[0.09em] uppercase text-ink hover:text-accent cursor-pointer ${className}`}
+      >
+        {theme === "dark" ? "LIGHT" : "DARK"}
+      </button>
+    );
+  }
+
+  const button = (t: Theme, text: string, label: string, borderLeft = false) => (
     <button
       type="button"
       onClick={() => pick(t)}
       aria-pressed={theme === t}
       aria-label={label}
       title={label}
-      // a finger needs 44px; beside the masthead's small type a pointer gets a smaller switch
-      className={`flex h-11 w-11 items-center justify-center rounded-full md:h-8 md:w-8 ${theme === t ? "bg-ink text-bg" : "text-muted hover:text-ink"}`}
+      className={`mono flex h-8 items-center justify-center px-2.5 text-[10.5px] tracking-[0.08em] uppercase cursor-pointer max-md:h-10 max-md:px-3 ${
+        borderLeft ? "border-l border-line" : ""
+      } ${theme === t ? "bg-ink font-semibold text-bg" : "text-muted hover:text-ink"}`}
     >
-      <Icon name={t === "light" ? "sun" : "moon"} className="h-[18px] w-[18px]" />
+      {text}
     </button>
   );
 
   return (
-    <div role="group" aria-label="Theme" className={`inline-flex items-center gap-0.5 rounded-full border border-line bg-surface p-0.5 ${className}`}>
-      {button("light", "Light theme")}
-      {button("dark", "Dark theme")}
+    <div role="group" aria-label="Theme" className={`inline-flex items-center rounded-[2px] border border-ink bg-surface ${className}`}>
+      {button("light", "Light", "Light theme")}
+      {button("dark", "Dark", "Dark theme", true)}
     </div>
   );
 }
