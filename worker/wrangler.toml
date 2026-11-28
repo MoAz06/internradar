@@ -4,7 +4,7 @@ compatibility_date = "2026-10-01"
 
 [vars]
 INBOX_REPO = "MoAz06/internradar-inbox"
-ALLOWED_ORIGINS = "https://internradar.eu,http://localhost:3000"
+ALLOWED_ORIGINS = "https://internradar.eu"
 # suggestions from /feedback/ go here by email; RESEND_KEY is a secret (wrangler secret put RESEND_KEY)
 FEEDBACK_TO = "contact@internradar.eu"
 FEEDBACK_FROM = "internradar <feedback@internradar.eu>"
