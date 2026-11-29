@@ -11,7 +11,7 @@
   --color-line: #d8d0c0;
   --color-ink: #121513;
   --color-muted: #4e544f;
-  --color-dim: #777d78;
+  --color-dim: #5f6560;
   --color-link: #0d4f3c;
   --color-accent: #0d4f3c;
   --color-signal: #0d4f3c;
@@ -32,7 +32,7 @@
     --color-line: #2a322d;
     --color-ink: #efeae0;
     --color-muted: #b0aba0;
-    --color-dim: #7e7a72;
+    --color-dim: #979289;
     --color-link: #6cc3a2;
     --color-accent: #6cc3a2;
     --color-signal: #6cc3a2;
@@ -48,7 +48,7 @@
   --color-line: #2a322d;
   --color-ink: #efeae0;
   --color-muted: #b0aba0;
-  --color-dim: #7e7a72;
+  --color-dim: #979289;
   --color-link: #6cc3a2;
   --color-accent: #6cc3a2;
   --color-signal: #6cc3a2;

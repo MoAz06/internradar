@@ -11,8 +11,9 @@ import NewTab from "@/components/NewTab";
 import AddToCalendar from "@/components/AddToCalendar";
 import CountryLink from "@/components/CountryLink";
 import { readSaved, visitSince, writeSaved } from "@/lib/mine";
-import FilterSheet from "@/components/FilterSheet";
+import FilterSheet, { FILTERS_EVENT } from "@/components/FilterSheet";
 import Icon from "@/components/Icon";
+import ShareButton from "@/components/ShareButton";
 import { CountChip, HowLine } from "@/components/RoleBits";
 import { toast } from "@/lib/toast";
 import { levels, type Level } from "@/lib/eligibility";
@@ -88,8 +89,7 @@ const CHIPS_WIDE = 4;
 /** On phones the home page asks for application stories after this many rows. */
 const SHARE_AFTER = 6;
 
-/** Crisp custom editorial dropdown for toolbar controls (Type & Sort) — vertically centered, single chevron,
- * zero cross-browser native <select> inconsistencies. */
+/** Custom dropdown menu for toolbar controls (Type & Sort) with full keyboard navigation. */
 function ToolbarMenu({
   id,
   label,
@@ -106,36 +106,81 @@ function ToolbarMenu({
   className?: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState(0);
   const box = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+
+  const selectedIndex = Math.max(0, options.findIndex((o) => o.value === value));
+
+  const openMenu = (idx = selectedIndex) => {
+    setActive(idx);
+    setOpen(true);
+  };
 
   useEffect(() => {
     if (!open) return;
+    const raf = requestAnimationFrame(() => {
+      list.current?.querySelectorAll<HTMLButtonElement>("button")[active]?.focus();
+    });
     const onDown = (e: MouseEvent) => {
       if (box.current && !box.current.contains(e.target as Node)) setOpen(false);
     };
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") {
+        setOpen(false);
+        trigger.current?.focus();
+      }
     };
     document.addEventListener("mousedown", onDown);
     document.addEventListener("keydown", onKey);
     return () => {
+      cancelAnimationFrame(raf);
       document.removeEventListener("mousedown", onDown);
       document.removeEventListener("keydown", onKey);
     };
-  }, [open]);
+  }, [open, active]);
+
+  const onTriggerKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      const next = e.key === "ArrowDown" ? (selectedIndex + 1) % options.length : (selectedIndex - 1 + options.length) % options.length;
+      openMenu(next);
+    }
+  };
+
+  const onListKeyDown = (e: React.KeyboardEvent) => {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setActive((i) => (i + 1) % options.length);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setActive((i) => (i - 1 + options.length) % options.length);
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      setActive(0);
+    } else if (e.key === "End") {
+      e.preventDefault();
+      setActive(options.length - 1);
+    } else if (e.key === "Tab") {
+      setOpen(false);
+    }
+  };
 
   const current = options.find((o) => o.value === value)?.label ?? options[0]?.label ?? "";
 
   return (
-    <div ref={box} className={`relative flex items-stretch ${className}`}>
+    <div ref={box} className={`relative flex min-w-0 items-stretch ${className}`}>
       <button
+        ref={trigger}
         id={id}
         type="button"
         aria-label={label}
         aria-haspopup="listbox"
         aria-expanded={open}
-        onClick={() => setOpen((v) => !v)}
-        className="mono flex h-11 w-full items-center justify-between gap-2 bg-surface px-3 text-[10.5px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink transition-colors hover:bg-raised cursor-pointer"
+        onClick={() => (open ? setOpen(false) : openMenu())}
+        onKeyDown={onTriggerKeyDown}
+        className="mono flex h-11 w-full min-w-0 items-center justify-between gap-1.5 bg-surface px-2.5 text-[10.5px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink transition-colors hover:bg-raised sm:px-3 cursor-pointer"
       >
         <span className="truncate">{current}</span>
         <span aria-hidden="true" className="shrink-0 text-[9px] text-muted">
@@ -144,19 +189,23 @@ function ToolbarMenu({
       </button>
       {open && (
         <ul
+          ref={list}
           role="listbox"
           aria-label={label}
+          onKeyDown={onListKeyDown}
           className="absolute top-full left-0 z-40 mt-1 min-w-full rounded-[2px] border border-ink bg-surface py-1 shadow-xl"
         >
-          {options.map((o) => {
+          {options.map((o, idx) => {
             const on = o.value === value;
             return (
               <li key={o.value} role="option" aria-selected={on}>
                 <button
                   type="button"
+                  tabIndex={idx === active ? 0 : -1}
                   onClick={() => {
                     onChange(o.value);
                     setOpen(false);
+                    trigger.current?.focus();
                   }}
                   className={`mono block w-full px-3 py-2 text-left text-[11px] tracking-[0.04em] whitespace-nowrap uppercase cursor-pointer ${
                     on ? "bg-ink font-semibold text-bg" : "text-ink hover:bg-raised"
@@ -305,6 +354,27 @@ export default function RoleFinder({
     });
   const search = useRef<HTMLInputElement>(null);
   const top = useRef<HTMLDivElement>(null);
+  const bar = useRef<HTMLDivElement>(null);
+  // Smart compact bar on phones: slides in under the header when scrolling back up past the filter bar
+  const [floatingBar, setFloatingBar] = useState(false);
+  useEffect(() => {
+    let lastY = window.scrollY;
+    const onScroll = () => {
+      if (window.innerWidth >= 768 || !bar.current) {
+        setFloatingBar(false);
+        return;
+      }
+      const y = window.scrollY;
+      const past = bar.current.getBoundingClientRect().bottom < 56;
+      const up = y < lastY - 6;
+      const down = y > lastY + 10;
+      if (!past || down) setFloatingBar(false);
+      else if (up) setFloatingBar(true);
+      lastY = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   // the countries: a button in the row opens them under it, so the count and the list stay in view while you pick
   const [countryOpen, setCountryOpen] = useState(false);
   const countryButton = useRef<HTMLButtonElement>(null);
@@ -754,17 +824,23 @@ export default function RoleFinder({
           How {x.company} hires →
         </Link>
       </div>
-      <div className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 pt-0.5 font-sans text-[12.5px] text-muted">
-        <Link href={roleHref(x.key)} className="link font-medium">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-0 font-sans text-[12.5px] text-muted">
+        <Link href={roleHref(x.key)} className="link inline-flex min-h-11 items-center font-medium">
           Role sheet
         </Link>
+        <ShareButton
+          compact
+          title={`${x.title} at ${x.company}`}
+          text={`${x.company} — ${x.title} (${x.city}). ${x.when}${x.pay ? ` · ${x.pay.short}` : ""}`}
+          path={roleHref(x.key)}
+        />
         {!scope && x.countryName && !f.countries.includes(x.country) && (
-          <a href={countryHref(x.country)} onClick={(e) => pickCountry(e, x.country)} className="link md:hidden">
+          <a href={countryHref(x.country)} onClick={(e) => pickCountry(e, x.country)} className="link inline-flex min-h-11 items-center md:hidden">
             {x.countryName} only
           </a>
         )}
-        <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} />
-        <a href={reportUrl(x)} target="_blank" rel="noreferrer" className="text-dim underline underline-offset-2 hover:text-ink">
+        <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="inline-flex min-h-11 items-center" />
+        <a href={reportUrl(x)} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-dim underline underline-offset-2 hover:text-ink">
           Report error
           <span className="sr-only"> in {x.title} at {x.company}</span>
           <NewTab />
@@ -1055,8 +1131,47 @@ export default function RoleFinder({
 
   return (
     <div ref={top} id="roles" className="max-md:scroll-mt-16">
-      {/* Architectural Split Search, Type, Sort & Filter Bar + Underline Country Index */}
-      <div className="border-y border-ink">
+      {/* Smart compact bar on phones when scrolling back up past the filter bar */}
+      <div
+        aria-hidden={!floatingBar}
+        inert={!floatingBar}
+        className={`fixed inset-x-0 top-[53px] z-20 flex items-center justify-between gap-2 border-b border-ink bg-surface px-3 py-1.5 shadow-sm transition-transform duration-200 ease-out md:hidden print:hidden ${
+          floatingBar ? "translate-y-0" : "-translate-y-full pointer-events-none"
+        }`}
+      >
+        <button
+          type="button"
+          onClick={() => {
+            top.current?.scrollIntoView({ behavior: "smooth" });
+            setTimeout(() => search.current?.focus(), 250);
+          }}
+          className="mono flex h-9 min-w-0 flex-1 items-center gap-2 rounded-[2px] border border-line bg-bg px-2.5 text-[11px] tracking-[0.04em] text-muted cursor-pointer"
+        >
+          <Icon name="search" className="h-3.5 w-3.5 shrink-0 text-dim" />
+          <span className="truncate">{f.q ? f.q : `Search ${shownCount} roles…`}</span>
+        </button>
+        {profileText && (
+          <button
+            type="button"
+            aria-pressed={f.fit}
+            onClick={() => set({ fit: !f.fit })}
+            className={`mono h-9 shrink-0 rounded-[2px] border px-2.5 text-[10.5px] font-semibold tracking-[0.06em] uppercase cursor-pointer ${
+              f.fit ? "border-accent bg-accent text-bg" : "border-ink text-ink"
+            }`}
+          >
+            Fit
+          </button>
+        )}
+        <button
+          type="button"
+          onClick={() => window.dispatchEvent(new Event(FILTERS_EVENT))}
+          className="mono h-9 shrink-0 rounded-[2px] bg-ink px-3 text-[10.5px] font-semibold tracking-[0.07em] uppercase text-bg cursor-pointer"
+        >
+          Filters{on.length ? ` · ${String(on.length).padStart(2, "0")}` : ""}
+        </button>
+      </div>
+
+      <div ref={bar} className="border-y border-ink">
         <div className="flex flex-col bg-surface md:flex-row md:items-stretch">
           <div className="flex min-w-0 flex-1 items-center gap-2.5 px-3">
             <label htmlFor="role-search" className="sr-only">
@@ -1266,6 +1381,18 @@ export default function RoleFinder({
                   Opening soon · {counts.soon}
                 </button>
               )
+            )}
+            {profileText && (
+              <button
+                type="button"
+                aria-pressed={f.fit}
+                onClick={() => set({ fit: !f.fit })}
+                className={`mono inline-flex h-8 items-center gap-1.5 rounded-[2px] border px-2.5 text-[10.5px] font-semibold tracking-[0.06em] uppercase transition-colors cursor-pointer ${
+                  f.fit ? "border-accent bg-accent text-bg" : "border-line bg-surface text-ink hover:border-ink"
+                }`}
+              >
+                My profile {f.fit ? "· on" : "· off"}
+              </button>
             )}
           </div>
           {saved.length > 0 && (

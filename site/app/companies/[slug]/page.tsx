@@ -24,6 +24,7 @@ import FollowButton from "@/components/FollowButton";
 import FollowEmail from "@/components/FollowEmail";
 import EmailSignup from "@/components/EmailSignup";
 import Icon from "@/components/Icon";
+import ShareButton from "@/components/ShareButton";
 import JsonLd from "@/components/JsonLd";
 import { cityPages, citiesOf } from "@/lib/landing";
 import { breadcrumbs } from "@/lib/schema";
@@ -130,6 +131,11 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                 <h1 className="font-display text-[32px] leading-tight font-bold text-ink sm:text-[42px]">{c.name}</h1>
                 <div className="flex flex-wrap items-center gap-2.5">
                   <FollowButton slug={c.slug} name={c.name} />
+                  <ShareButton
+                    title={`${c.name} — hiring process & open roles`}
+                    text={`${c.name} (${c.city}): ${open.length} open tech roles, hiring steps and re-apply policy on internradar.`}
+                    path={`/companies/${c.slug}/`}
+                  />
                   <a
                     href={c.careersUrl}
                     target="_blank"

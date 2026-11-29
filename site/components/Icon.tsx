@@ -63,6 +63,7 @@ const paths: Record<string, React.ReactNode> = {
     </>
   ),
   ext: <path d="M7 17L17 7M9 7h8v8" />,
+  share: <path d="M12 4v11M8 8l4-4 4 4M5 14v5h14v-5" />,
 };
 
 export default function Icon({

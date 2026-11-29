@@ -53,9 +53,14 @@ export default function MobileNav({
   }, []);
 
   const [installable, setInstallable] = useState(false);
+  const [iosTip, setIosTip] = useState(false);
   useEffect(() => {
     const read = () => setInstallable(canInstall());
     read();
+    const ua = navigator.userAgent;
+    const isIos = /iPad|iPhone|iPod/.test(ua) || (ua.includes("Mac") && "ontouchend" in document);
+    const standalone = window.matchMedia("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true;
+    setIosTip(isIos && !standalone);
     return onInstallChange(read);
   }, []);
 
@@ -273,17 +278,25 @@ export default function MobileNav({
               ))}
             </nav>
 
-            {installable && (
-              <button
-                type="button"
-                onClick={() => install()}
-                className="mono mt-5 flex h-11 w-full items-center justify-center gap-2 rounded-[2px] border border-ink bg-surface text-[11px] font-semibold tracking-[0.08em] uppercase text-ink"
-                data-track="install-app"
-              >
-                <Icon name="install" className="h-4 w-4" />
-                Install app
-              </button>
-            )}
+          {installable ? (
+            <button
+              type="button"
+              onClick={() => install()}
+              className="mono mt-5 flex h-11 w-full items-center justify-center gap-2 rounded-[2px] border border-ink bg-surface text-[11px] font-semibold tracking-[0.08em] uppercase text-ink cursor-pointer"
+              data-track="install-app"
+            >
+              <Icon name="install" className="h-4 w-4" />
+              Install app
+            </button>
+          ) : iosTip ? (
+            <div className="mt-5 rounded-[2px] border border-line bg-surface px-3 py-2.5">
+              <p className="mono text-[10px] font-semibold tracking-[0.08em] uppercase text-accent">Install on iPhone</p>
+              <p className="mt-1 flex items-center gap-1.5 font-sans text-[12.5px] leading-snug text-muted">
+                <Icon name="share" className="h-3.5 w-3.5 shrink-0 text-ink" />
+                <span>Tap Share, then &ldquo;Add to Home Screen&rdquo;.</span>
+              </p>
+            </div>
+          ) : null}
 
           <div className="mt-6 flex items-center justify-between border-t border-line pt-4">
             <span className="mono text-[10px] tracking-[0.08em] uppercase text-dim">Appearance</span>

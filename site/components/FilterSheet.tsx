@@ -5,6 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import { fields } from "@/lib/items";
 import { levels, type Level } from "@/lib/eligibility";
 
+export const FILTERS_EVENT = "internradar:filters";
+
 type Status = "open" | "soon" | "new" | "all";
 export type SheetFilters = {
   status: Status;
@@ -76,14 +78,25 @@ export default function FilterSheet({
   triggerClassName?: string;
 }) {
   const [open, setOpen] = useState(false);
+  const [dragY, setDragY] = useState(0);
+  const [dragging, setDragging] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   const sheet = useRef<HTMLDivElement>(null);
+  const body = useRef<HTMLDivElement>(null);
+  const touch = useRef<{ x: number; y: number; t: number; locked: "v" | "ignore" | null } | null>(null);
+  const dragRef = useRef(0);
+
+  useEffect(() => {
+    const onOpen = () => setOpen(true);
+    window.addEventListener(FILTERS_EVENT, onOpen);
+    return () => window.removeEventListener(FILTERS_EVENT, onOpen);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
     const back = button.current;
     document.body.style.overflow = "hidden";
-    sheet.current?.focus({ preventScroll: true });
+    const raf = requestAnimationFrame(() => sheet.current?.focus({ preventScroll: true }));
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
       if (e.key !== "Tab" || !sheet.current) return;
@@ -100,11 +113,51 @@ export default function FilterSheet({
     };
     document.addEventListener("keydown", onKey);
     return () => {
+      cancelAnimationFrame(raf);
       document.body.style.overflow = "";
       document.removeEventListener("keydown", onKey);
       back?.focus({ preventScroll: true });
     };
   }, [open]);
+
+  const onTouchStart = (e: React.TouchEvent) => {
+    if (!open || window.innerWidth >= 768 || e.touches.length !== 1) return;
+    const inBody = body.current?.contains(e.target as Node);
+    // Allow dragging down from the header anytime, or from the body only when scrolled to the very top
+    if (inBody && (body.current?.scrollTop ?? 0) > 0) return;
+    const t = e.touches[0];
+    touch.current = { x: t.clientX, y: t.clientY, t: Date.now(), locked: null };
+    dragRef.current = 0;
+  };
+
+  const onTouchMove = (e: React.TouchEvent) => {
+    const s = touch.current;
+    if (!s || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    const dx = t.clientX - s.x;
+    const dy = t.clientY - s.y;
+    if (s.locked === null && (Math.abs(dy) > 8 || Math.abs(dx) > 8)) {
+      s.locked = dy > 0 && Math.abs(dy) > Math.abs(dx) * 1.2 ? "v" : "ignore";
+    }
+    if (s.locked === "v") {
+      const next = Math.max(0, dy);
+      dragRef.current = next;
+      setDragging(true);
+      setDragY(next);
+    }
+  };
+
+  const onTouchEnd = () => {
+    const s = touch.current;
+    touch.current = null;
+    if (!s || s.locked !== "v") return;
+    const dist = dragRef.current;
+    const vy = dist / Math.max(1, Date.now() - s.t);
+    setDragging(false);
+    setDragY(0);
+    dragRef.current = 0;
+    if (dist > 84 || (dist > 28 && vy > 0.35)) setOpen(false);
+  };
 
   const countBadge = on > 0 ? ` · ${String(on).padStart(2, "0")}` : "";
 
@@ -122,26 +175,45 @@ export default function FilterSheet({
         Filters{countBadge}
       </button>
 
-      {open && (
-        <div className="fixed inset-0 z-50">
-          <button
-            type="button"
-            tabIndex={-1}
-            aria-hidden="true"
-            onClick={() => setOpen(false)}
-            className="absolute inset-0 h-full w-full bg-black/55"
-          />
-          <div
-            ref={sheet}
-            id="filters"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="filters-title"
-            tabIndex={-1}
-            className="absolute inset-x-0 bottom-0 flex max-h-[88vh] flex-col border-t-2 border-ink bg-bg focus:outline-none md:inset-x-auto md:top-[6vh] md:bottom-auto md:left-1/2 md:max-h-[86vh] md:w-[560px] md:-translate-x-1/2 md:rounded-[2px] md:border md:border-ink md:shadow-2xl"
-          >
-            {/* Sticky Editorial Sheet Header */}
-            <div className="flex shrink-0 items-center justify-between border-b border-ink bg-surface px-5 py-3.5">
+      <div
+        aria-hidden={!open}
+        inert={!open}
+        className={`fixed inset-0 z-50 ${open ? "pointer-events-auto" : "pointer-events-none"}`}
+      >
+        <button
+          type="button"
+          tabIndex={-1}
+          aria-hidden="true"
+          onClick={() => setOpen(false)}
+          style={dragging ? { opacity: Math.max(0, 1 - dragY / 360) } : undefined}
+          className={`absolute inset-0 h-full w-full bg-black/55 ${
+            dragging ? "" : "transition-opacity duration-200 ease-out"
+          } ${open ? "opacity-100" : "opacity-0"}`}
+        />
+        <div
+          ref={sheet}
+          id="filters"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="filters-title"
+          tabIndex={-1}
+          onTouchStart={onTouchStart}
+          onTouchMove={onTouchMove}
+          onTouchEnd={onTouchEnd}
+          onTouchCancel={onTouchEnd}
+          style={dragging ? { transform: `translateY(${dragY}px)` } : undefined}
+          className={`absolute inset-x-0 bottom-0 flex max-h-[88vh] flex-col border-t-2 border-ink bg-bg will-change-transform focus:outline-none md:inset-x-auto md:top-[6vh] md:bottom-auto md:left-1/2 md:max-h-[86vh] md:w-[560px] md:-translate-x-1/2 md:rounded-[2px] md:border md:border-ink md:shadow-2xl ${
+            dragging ? "" : "transition-[transform,opacity] duration-[260ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
+          } ${
+            open
+              ? "translate-y-0 opacity-100"
+              : "translate-y-full opacity-0 md:translate-y-3"
+          }`}
+        >
+          {/* Sticky Header + mobile swipe grab bar */}
+          <div className="shrink-0 border-b border-ink bg-surface px-5 pt-2 pb-3.5 md:pt-3.5">
+            <div className="mx-auto mb-2.5 h-1 w-9 bg-line md:hidden" aria-hidden="true" />
+            <div className="flex items-center justify-between">
               <h2 id="filters-title" className="font-display text-[20px] leading-none font-bold text-ink">
                 Filters
               </h2>
@@ -176,9 +248,10 @@ export default function FilterSheet({
                 </button>
               </div>
             </div>
+          </div>
 
-            {/* Scrollable Body */}
-            <div className="flex-1 space-y-5 overflow-y-auto px-5 py-4">
+          {/* Scrollable Body */}
+          <div ref={body} className="flex-1 space-y-5 overflow-y-auto overscroll-contain px-5 py-4">
               {/* Profile Match Callout */}
               <div className="rounded-[2px] border border-line bg-surface p-3.5">
                 {profile ? (
@@ -344,19 +417,18 @@ export default function FilterSheet({
               </div>
             </div>
 
-            {/* Sticky Full-Width Ink Footer */}
-            <div className="shrink-0 border-t border-ink bg-surface px-5 py-3.5 pb-[calc(0.875rem+env(safe-area-inset-bottom))]">
-              <button
-                type="button"
-                onClick={() => setOpen(false)}
-                className="mono h-11 w-full rounded-[2px] bg-ink text-[11.5px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
-              >
-                Show {count} {count === 1 ? "matching role" : "matching roles"} →
-              </button>
-            </div>
+          {/* Sticky Full-Width Ink Footer */}
+          <div className="shrink-0 border-t border-ink bg-surface px-5 py-3.5 pb-[calc(0.875rem+env(safe-area-inset-bottom))]">
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              className="mono h-11 w-full rounded-[2px] bg-ink text-[11.5px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
+            >
+              Show {count} {count === 1 ? "matching role" : "matching roles"} →
+            </button>
           </div>
         </div>
-      )}
+      </div>
     </>
   );
 }

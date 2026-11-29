@@ -8,6 +8,8 @@ import CountryLink from "@/components/CountryLink";
 import JsonLd from "@/components/JsonLd";
 import { breadcrumbs } from "@/lib/schema";
 import SaveButton from "@/components/SaveButton";
+import ShareButton from "@/components/ShareButton";
+import Icon from "@/components/Icon";
 import { opened } from "@/data/opened";
 import { aboutMonth, type Salary } from "@/data/pay";
 import { eventsFor } from "@/lib/ics";
@@ -168,14 +170,20 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
             href={r.source}
             target="_blank"
             rel="noreferrer"
-            className="flex h-11 items-center rounded-md bg-ink px-4 font-sans text-[15px] font-semibold text-bg hover:bg-muted"
+            className="mono inline-flex h-10 items-center gap-1.5 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90"
             data-track="posting-role-page"
           >
-            {open ? "Apply on the company's site" : "Open the posting"}
+            {open ? "Apply on company site" : "Open posting"}
+            <Icon name="ext" className="h-3.5 w-3.5" />
             <NewTab />
           </a>
           <SaveButton id={x.id} label={`${r.title} at ${c.name}`} />
-          <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="font-sans text-[15px]" />
+          <ShareButton
+            title={`${r.title} at ${c.name}`}
+            text={`${c.name} — ${r.title} (${x.city}). ${x.when}${x.pay ? ` · ${x.pay.short}` : ""}`}
+            path={roleHref(x.key)}
+          />
+          <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="font-sans text-[14px]" />
         </div>
 
         <dl className="mt-7 border-t-2 border-ink">
