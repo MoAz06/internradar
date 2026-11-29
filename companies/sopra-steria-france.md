@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développeur/se Java - BL Région - Montpellier | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, Angular and Spring Boot. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000157766926) | 2026-11-29 |
 | Stage - Développeur/se Java - Biot | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, PHP, Angular, .NET or Spring. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000157769498) | 2026-11-29 |
 | Stage - Développement d’une solution de programmation multi-robots - Nantes | Open, no deadline listed | Not stated | Not stated | Final-year engineering or robotics master's student; robotics and operations research, ROS, Python and Linux; English. Multi-robot assembly of aircraft structures. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156793489) | 2026-11-29 |
 | Stage - Développeur/euse Java - Services Publics - Lyon | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's 2 in computer science, final-year internship of 4 to 6 months; Java, Angular and Spring Boot. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000163911828) | 2026-11-29 |
@@ -101,5 +102,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000163911828 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000156793489 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000157769498 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000157766926 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
