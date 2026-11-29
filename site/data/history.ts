@@ -1000,7 +1000,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy|https://jobs.smartrecruiters.com/SopraSteria1/744000163460113":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur/se java augmenté/e par l'IA - Energy & Telecom - Lyon|https://jobs.smartrecruiters.com/SopraSteria1/744000163463128":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000161764660":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-france|Stage - Développeur/se Java - Défense et Sécurité - Lille|https://jobs.smartrecruiters.com/SopraSteria1/744000162542053":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage - Développeur/se Java - Défense et Sécurité - Lille|https://jobs.smartrecruiters.com/SopraSteria1/744000162542053":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-france|Stage - Ingénieur(e) études et développement Java / Angular - Services Publics - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000163464718":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
