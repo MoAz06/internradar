@@ -777,6 +777,21 @@ export const se: Company[] = [
     careersUrl: "https://careers.abb/sweden/se/early-careers",
     roles: [
       {
+        title: "Thesis Work -Active Vision for AI-based Robot Manipulation with a 2-DOF Movable Camera Head",
+        kind: "Thesis",
+        field: "Data and AI",
+        status: "open",
+        applications: "Rolling review, posting ends 1 Dec 2026",
+        closes: "2026-12-01",
+        start: "January 2027",
+        duration: "January to July 2027, 30 ECTS, one student",
+        eligibility: "Master's student in computer science, electrical engineering, robotics, mechatronics or a related field. Hands-on experience with real robots is a plus, not required. Vision-language-action models for robot manipulation with a movable camera head.",
+        process: "CV, academic transcripts and a cover letter in English. Positions are filled continuously.",
+        reapply: "Not stated",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Thesis-Work--Active-Vision-for-AI-based-Robot-Manipulation-with-a-2-DOF-Movable-Camera-Head_JR00049510",
+        checked: "2026-11-29",
+      },
+      {
         title: "Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models",
         kind: "Thesis",
         field: "Data and AI",
@@ -900,6 +915,7 @@ export const se: Company[] = [
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Sweden/Thesis-Work--Physical-AI-Through-Simulation-Driven-Learning-and-Planning-for-Industrial-Robots_JR00048965", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638", checked: "2026-11-29" },
+      { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Thesis-Work--Active-Vision-for-AI-based-Robot-Manipulation-with-a-2-DOF-Movable-Camera-Head_JR00049510", checked: "2026-11-29" },
     ],
     notes: [
       "The Västerås theses are 30 credits for master's students, mostly January to June 2027, for one or two students each.",
