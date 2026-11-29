@@ -3,9 +3,11 @@ import Link from "next/link";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import Confirmed from "@/components/Confirmed";
+import CopyWeek from "@/components/CopyWeek";
 import EditionCountry, { type CountryOption } from "@/components/EditionCountry";
 import { companies, countries } from "@/data/companies";
 import { edition } from "@/lib/edition";
+import { groupChatText } from "@/lib/groupchat";
 import type { Item } from "@/lib/items";
 import { og } from "@/lib/og";
 
@@ -73,6 +75,13 @@ export default function Edition() {
         .
       </p>
       <EditionCountry options={options} total={roles.length} />
+      <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+        <CopyWeek
+          track="copy-week"
+          text={groupChatText(`Internship deadlines this week and next (week ${e.week}):`, [...e.closingThis, ...e.closingNext], "https://internradar.eu/edition/?ref=groupchat")}
+        />
+        <span className="text-[15px] leading-[1.5] text-muted">Five deadlines and one link, as plain text for WhatsApp or Signal.</span>
+      </div>
 
       <div className="mt-7 grid grid-cols-1 gap-8 border-t-2 border-ink pt-4 lg:grid-cols-2 lg:gap-0">
         <div className="lg:border-r lg:border-line lg:pr-7">

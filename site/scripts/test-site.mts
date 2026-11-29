@@ -34,6 +34,7 @@ import { alertMail, changesFrom, cleanFollow, sign, userId, type Changes } from 
 import { cleanFeedback } from "../lib/feedbackForm.ts";
 import { askAt, returnEvent } from "../lib/mine.ts";
 import { shareUrl } from "../lib/share.ts";
+import { groupChatText } from "../lib/groupchat.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -810,4 +811,22 @@ test("change days: newest first, every day has a change, a role is not both adde
     // closed on that day by the history or by its deadline; it may well be open again today
     assert.ok(d.closed.every((x) => roleHistory[x.id]?.statuses.some(([day, s]) => day === d.day && s === "closed") || x.closes === d.day));
   }
+});
+
+test("group chat message: the soonest deadlines first, five lines at most, one link at the end", () => {
+  const items = buildItems("2026-11-29");
+  const text = groupChatText("Deadlines this week:", items, "https://internradar.eu/edition/?ref=groupchat");
+  const lines = text.split("\n");
+  assert.equal(lines[0], "Deadlines this week:");
+  const numbered = lines.filter((l) => /^\d\. /.test(l));
+  assert.equal(numbered.length, 5);
+  // each line names the company, the place, the title and when it closes
+  assert.ok(numbered.every((l) => /^\d\. .+, .+: .+ \(.+\)$/.test(l)));
+  // the soonest deadline comes first, and a role without a deadline never comes before one with
+  const open = items.filter((x) => x.status === "open" || x.status === "rolling");
+  const soonest = Math.min(...open.filter((x) => x.daysLeft !== null && x.daysLeft >= 0).map((x) => x.daysLeft!));
+  assert.ok(numbered[0].includes(open.find((x) => x.daysLeft === soonest)!.company));
+  assert.ok(lines.at(-1)!.endsWith("https://internradar.eu/edition/?ref=groupchat"));
+  // nothing to show: the heading and the link stay
+  assert.equal(groupChatText("Nothing:", [], "https://x").split("\n").filter((l) => /^\d\. /.test(l)).length, 0);
 });

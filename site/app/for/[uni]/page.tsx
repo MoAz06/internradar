@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
+import CopyWeek from "@/components/CopyWeek";
 import RoleFinder from "@/components/RoleFinder";
 import { countries } from "@/data/companies";
 import { buildItems } from "@/lib/buildItems";
+import { groupChatText } from "@/lib/groupchat";
 import { citiesOf } from "@/lib/landing";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
@@ -86,6 +88,14 @@ export default async function UniversityPage({ params }: { params: Promise<{ uni
             <pre className="mt-2 overflow-x-auto rounded-md border border-line bg-surface p-3 font-mono text-[12px] leading-[1.5] whitespace-pre-wrap break-all">
               <code>{snippet}</code>
             </pre>
+            <p className="mt-4 text-[15px] leading-[1.55]">
+              Or paste this week into your study group: five deadlines and one link, as plain text for WhatsApp or Signal.
+            </p>
+            <CopyWeek
+              className="mt-2"
+              track="copy-week-uni"
+              text={groupChatText(`Tech internships ${wide ? `in ${country.name}` : `near ${u.name}`}, closing first:`, current, `https://internradar.eu/for/${u.slug}/?ref=groupchat`)}
+            />
             <p className="mt-3 text-[15px] leading-[1.55]">
               <a href={`/week/near-${u.slug}.png`} className="link" download>
                 This week as a square image

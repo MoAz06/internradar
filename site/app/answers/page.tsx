@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
-import { radar } from "@/data/companies";
+import { companies, radar } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
+import { companyNoSponsor, relocationLines } from "@/lib/eligibility";
 import { longDate } from "@/lib/format";
 import { roleHref, type Item } from "@/lib/items";
 import { today, upcoming } from "@/lib/live";
@@ -16,7 +17,7 @@ import { toolWords } from "@/lib/tests";
 // then the list behind it. Rebuilt with the rest of the site, so the sentences stay true.
 
 const blurb =
-  "Which tech internships in Europe pay the most, which companies let you apply again after a rejection, which online tests they name, what opens next and what closes this week. Answered from the list, updated every night.";
+  "Which tech internships in Europe pay the most, which companies let you apply again after a rejection, which online tests they name, which help with moving or housing, which ask for Dutch, German or French, which offer thesis and working-student roles, what opens next and what closes this week. Answered from the list, updated every night.";
 
 export const metadata: Metadata = {
   title: "Internship questions, answered from the data",
@@ -83,6 +84,29 @@ export default function AnswersPage() {
   const week = open.filter((x) => x.daysLeft !== null && x.daysLeft >= 0 && x.daysLeft <= 7).sort((a, b) => (a.closes ?? "").localeCompare(b.closes ?? ""));
   const rights = open.filter((x) => x.workRights);
   const rightsBy = [...rights.reduce((m, x) => m.set(x.countryName, (m.get(x.countryName) ?? 0) + 1), new Map<string, number>())].sort((a, b) => b[1] - a[1]);
+  // the companies whose own page says they sponsor no early careers role
+  const lines = (c: (typeof companies)[number]) => [...(c.pay ?? []), ...(c.notes ?? [])];
+  const noSponsor = companies
+    .filter((c) => companyNoSponsor(lines(c), "Internship") || companyNoSponsor(lines(c), "Graduate"))
+    .sort((a, b) => a.name.localeCompare(b.name) || a.city.localeCompare(b.city));
+
+  // help with moving or housing: the company's own line about it
+  const moving = companies
+    .map((c) => ({ c, said: [...new Set([...relocationLines(lines(c), "Internship"), ...relocationLines(lines(c), "Graduate")])] }))
+    .filter((m) => m.said.length > 0)
+    .sort((a, b) => a.c.name.localeCompare(b.c.name) || a.c.city.localeCompare(b.c.city));
+
+  // languages other than English, by how many open roles ask for them
+  const languages = [...open.reduce((m, x) => x.languages.reduce((mm, l) => mm.set(l, (mm.get(l) ?? 0) + 1), m), new Map<string, number>())].sort((a, b) => b[1] - a[1]);
+  const asking = (l: string) => [...new Set(open.filter((x) => x.languages.includes(l)).map((x) => x.company))].sort();
+
+  // thesis and working-student roles, by company
+  const byCompany = (list: Item[]) =>
+    [...list.reduce((m, x) => m.set(x.slug, { company: x.company, city: x.city, n: (m.get(x.slug)?.n ?? 0) + 1 }), new Map<string, { company: string; city: string; n: number }>())].sort(
+      (a, b) => b[1].n - a[1].n || a[1].company.localeCompare(b[1].company),
+    );
+  const thesis = byCompany(open.filter((x) => x.kind === "Thesis"));
+  const studentJobs = byCompany(open.filter((x) => /werkstudent|working student|student worker|student job|extracurricular internship/i.test(x.title)));
 
   return (
     <Section className="pt-8 pb-16 sm:pt-10">
@@ -183,8 +207,85 @@ export default function AnswersPage() {
           <p>
             {rights.length} open roles say on the posting or the company page that you need the right to work there already, or that the company
             doesn&apos;t sponsor visas{rightsBy[0] ? `, most of them in ${list(rightsBy.slice(0, 3).map(([k, n]) => `${k} (${n})`))}` : ""}. The visa filter on the
+            front page leaves them out. {noSponsor.length} companies say it on their own page for every early careers role:
+          </p>
+          <ul className="mt-3">
+            {noSponsor.map((c) => (
+              <li key={c.slug} className="border-t border-line py-2 text-[16px] leading-[1.5] first:border-t-0">
+                <Link href={`/companies/${c.slug}/`} className="link font-semibold">
+                  {c.name}
+                </Link>
+                , {c.city}
+              </li>
+            ))}
+          </ul>
+        </Question>
+
+        <Question id="moving" q="Which companies help with moving or housing?">
+          <p>
+            {moving.length} companies name help with moving or a place to live on their own pages: a relocation budget, a flat for the first weeks or the
+            rent covered. Each line below is what the company says, in its words.
+          </p>
+          <ul className="mt-3">
+            {moving.map(({ c, said }) => (
+              <li key={c.slug} className="border-t border-line py-2 text-[16px] leading-[1.5] first:border-t-0">
+                <Link href={`/companies/${c.slug}/`} className="link font-semibold">
+                  {c.name}
+                </Link>
+                , {c.city}: <span className="text-muted">{said[0]}</span>
+              </li>
+            ))}
+          </ul>
+        </Question>
+
+        <Question id="languages" q="Do you need Dutch, German or French for an internship there?">
+          <p>
+            Most postings on the list are in English and ask for nothing else. {languages.reduce((n, [, k]) => n + k, 0)} open roles do ask for another
+            language on the posting itself{languages[0] ? `, ${languages[0][0]} most often (${languages[0][1]} roles)` : ""}. The English-only filter on the
             front page leaves them out.
           </p>
+          <ul className="mt-3">
+            {languages.map(([l, n]) => (
+              <li key={l} className="border-t border-line py-2 text-[16px] leading-[1.5] first:border-t-0">
+                <span className="font-semibold">{l}</span>, {n} {n === 1 ? "role" : "roles"}, for example at {list(asking(l).slice(0, 6))}
+                {asking(l).length > 6 ? ` and ${asking(l).length - 6} more` : ""}
+              </li>
+            ))}
+          </ul>
+        </Question>
+
+        <Question id="thesis" q="Which companies offer a thesis project?">
+          <p>
+            {thesis.reduce((n, [, v]) => n + v.n, 0)} open roles are thesis projects, a master&apos;s thesis or a final project done inside the company, at{" "}
+            {thesis.length} companies. Most are in Germany, Sweden and the Netherlands. Filter the front page on Thesis to see them all.
+          </p>
+          <ul className="mt-3">
+            {thesis.map(([slug, v]) => (
+              <li key={slug} className="border-t border-line py-2 text-[16px] leading-[1.5] first:border-t-0">
+                <Link href={`/companies/${slug}/`} className="link font-semibold">
+                  {v.company}
+                </Link>
+                , {v.city}: {v.n} {v.n === 1 ? "thesis" : "theses"}
+              </li>
+            ))}
+          </ul>
+        </Question>
+
+        <Question id="working-student" q="Which companies have working-student jobs?">
+          <p>
+            A working student job (Werkstudent in Germany) runs alongside your studies, usually 10 to 20 hours a week during the semester. {studentJobs.reduce((n, [, v]) => n + v.n, 0)}{" "}
+            open roles on the list are one, at {studentJobs.length} companies. They sit under Internship in the filters.
+          </p>
+          <ul className="mt-3">
+            {studentJobs.map(([slug, v]) => (
+              <li key={slug} className="border-t border-line py-2 text-[16px] leading-[1.5] first:border-t-0">
+                <Link href={`/companies/${slug}/`} className="link font-semibold">
+                  {v.company}
+                </Link>
+                , {v.city}: {v.n} {v.n === 1 ? "role" : "roles"}
+              </li>
+            ))}
+          </ul>
         </Question>
       </div>
     </Section>
