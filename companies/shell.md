@@ -21,7 +21,7 @@ Careers page: https://www.shell.com/careers/about-careers-at-shell/early-careers
 
 ## Re-apply rule
 
-After a Graduate Programme application, any further application within 10 months is “auto-progressed, based on the outcome of the first application”. If the first one was unsuccessful, the new one is “automatically regretted”.
+After a Graduate Programme or Assessed Internship application, any further application within 10 months is “auto-progressed, based on the outcome of the first application”. If the first one was unsuccessful, the new one is “automatically regretted”.
 
 ## Pay, relocation, visa
 
@@ -37,6 +37,7 @@ None yet. Went through this process? [Share what it looked like](https://internr
 
 - https://www.shell.com/careers/about-careers-at-shell/early-careers/shell-graduate-programme.html checked 2026-11-17
 - https://www.shell.com/careers/about-careers-at-shell/early-careers/shell-graduate-programme/details-on-the-graduate-programme-and-how-to-apply.html checked 2026-11-17
+- https://www.shell.com/careers/about-careers-at-shell/assessed-internships.html checked 2026-11-29
 - https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam/Shell-Graduate-Programme-2027---Netherlands_R205055 checked 2026-11-17
 - https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Amsterdam/Shell-Assessed-Internship-Programme-2027---Netherlands_R205052 checked 2026-11-17
 

@@ -11,16 +11,20 @@ import { companies, countries } from "../data/companies.ts";
 import { roleHistory } from "../data/history.ts";
 import { payFor, payRules } from "../data/pay.ts";
 import { companyNoSponsor, languagesOf, levelsOf, needsClearance, needsWorkRights, relocationLines } from "../lib/eligibility.ts";
-import { openRoles, toCsv } from "../lib/openRoles.ts";
+import { reapplyRules } from "../data/reapply.ts";
+import { counts, openRoles, toCsv } from "../lib/openRoles.ts";
 import { firstSeen, seasonBefore, seasonOf, summerYear } from "../lib/seasons.ts";
 import { reopenBlock } from "../lib/reopen.ts";
 import { editRoleOf, roleBlockOf } from "../lib/dataFile.ts";
 import { FEW, rolesFor, rolesNear, universities } from "../lib/universities.ts";
 import { weekOf } from "../lib/week.ts";
-import { testsOf, toolTag } from "../lib/tests.ts";
+import { testsOf, testTools, toolTag } from "../lib/tests.ts";
+import { toolLinks, toolPages } from "../lib/testPages.ts";
+import { companyCount, companyOf } from "../lib/companyNames.ts";
+import { totalCompanies } from "../lib/totals.ts";
 import { query, searchable } from "../lib/search.ts";
 import { countryPageHref, postedAgo, postedWords, reminderRow, shortKey, type Item } from "../lib/items.ts";
-import { allPlacePages, countryPages, fieldPlacePages, graduatePlacePages, inCountry, lowerField, placePagesFor, titleName } from "../lib/landing.ts";
+import { allPlacePages, cityPages, countryPages, fieldPages, fieldPlacePages, graduatePlacePages, inCountry, lowerField, placePagesFor, titleName } from "../lib/landing.ts";
 import { changedPages } from "../lib/indexing.ts";
 import { changeDays, countOf } from "../lib/changes.ts";
 import { plan } from "./google-index.mts";
@@ -850,6 +854,78 @@ test("answers: ten questions, each with a whole sentence from the data, the same
   assert.equal(faq.mainEntity.length, 10);
   assert.equal(faq.mainEntity[6].name, "Which companies help with moving or housing?");
   assert.equal(faq.mainEntity[6].acceptedAnswer.text, pairs[6].a);
+  // a company in four countries counts once
+  const d = answers("2026-11-29");
+  const answer = (id: string) => pairs.find((p) => p.id === id)!.a;
+  assert.ok(answer("pay").startsWith(`Of the ${companyCount(d.open.filter((x) => x.pay).map((x) => x.company))} companies`));
+  assert.ok(answer("moving").startsWith(`${companyCount(d.moving.map((m) => m.c.name))} companies`));
+  assert.ok(companyCount(d.moving.map((m) => m.c.name)) < d.moving.length);
+});
+
+test("companies: counted once, however many pages and labels they have", () => {
+  assert.equal(companyCount(["Google", "Google", "Google (Munich)"]), 1);
+  assert.equal(companyCount(["Google", "Google DeepMind", "Microsoft", "Microsoft Research", "Citadel", "Citadel Securities"]), 6);
+  assert.equal(companyOf("Amazon / AWS (Germany)"), companyOf("Amazon / AWS"));
+  assert.equal(companyOf("Optiver"), "Optiver");
+  const all = companyCount(companies.map((c) => c.name));
+  assert.ok(all > 150 && all < companies.length);
+  // the totals and every country, city and field page count companies too, and a page needs two of them
+  assert.equal(totalCompanies, all);
+  assert.equal(counts([]).companies, all);
+  for (const p of [...countryPages(), ...cityPages(), ...fieldPages(), ...allPlacePages()])
+    assert.equal(p.companies, companyCount(p.items.map((x) => x.company)), "path" in p ? p.path : p.slug);
+  for (const p of [...cityPages(), ...allPlacePages()]) assert.ok(p.companies >= 2, "path" in p ? p.path : p.slug);
+});
+
+test("re-apply rules: one per company, each with a page, and a wait from the application has a length", () => {
+  // a rule may use a short name ("Lloyds"), so the page it links to says which company it is
+  const ruled = new Set<string>();
+  for (const r of reapplyRules) {
+    const entry = companies.find((c) => c.slug === r.slug);
+    assert.ok(entry, r.company);
+    assert.ok(!ruled.has(companyOf(entry.name)), r.company);
+    ruled.add(companyOf(entry.name));
+    assert.ok(r.url.startsWith("https://") && /^\d{4}-\d{2}-\d{2}$/.test(r.checked), r.company);
+    if (r.fromApplication) assert.ok(r.group === "wait" && (r.waitMonths || r.waitDays), r.company);
+  }
+  // Shell counts from the first application and says the same for the internship and the graduate programme
+  assert.ok(reapplyRules.find((r) => r.slug === "shell")?.fromApplication);
+});
+
+test("online test pages: a page only for tools two companies name, every line from a company's own steps", () => {
+  const now = "2026-11-29";
+  const pages = toolPages(now);
+  assert.ok(pages.some((p) => p.path === "/tests/hackerrank/"));
+  assert.ok(pages.some((p) => p.path === null));
+  for (const p of pages) {
+    const re = testTools.find((t) => t.name === p.name)!.re;
+    assert.equal(p.path, p.companies.length >= 2 ? `/tests/${p.slug}/` : null, p.name);
+    assert.equal(new Set(p.companies.map((c) => c.name)).size, p.companies.length, p.name);
+    // the open roles on the page are the ones of the companies on it
+    assert.equal(p.companies.reduce((n, c) => n + c.open, 0), p.open.length, p.name);
+    assert.ok(p.open.every((x) => x.status !== "closed" && x.status !== "soon" && x.tests.includes(p.name)), p.name);
+    for (const c of p.companies) {
+      const offices = c.said.flatMap((s) => s.offices.map((o) => o.slug));
+      assert.equal(new Set(offices).size, offices.length, `${p.name} ${c.name}`);
+      for (const s of c.said) {
+        assert.ok(s.lines.length > 0 && s.lines.every((l) => re.test(l)), `${p.name} ${c.name}`);
+        for (const o of s.offices) {
+          const entry = companies.find((x) => x.slug === o.slug)!;
+          assert.equal(companyOf(entry.name), c.name);
+          const own = [...entry.process, ...entry.roles.map((r) => r.process)];
+          assert.ok(s.lines.every((l) => own.includes(l)), `${p.name} ${o.slug}`);
+        }
+      }
+    }
+  }
+  // the same companies as on /answers/
+  const named = new Map(answers(now).tools.map(([t, cos]) => [t, [...cos].sort()]));
+  for (const p of pages) assert.deepEqual(named.get(p.name), p.companies.map((c) => c.name).sort(), p.name);
+  // a link only to a page that exists
+  assert.deepEqual(toolLinks(["HackerRank"]), [{ name: "HackerRank", path: "/tests/hackerrank/" }]);
+  assert.deepEqual(toolLinks(pages.filter((p) => !p.path).map((p) => p.name)), []);
+  const { lists } = changedPages(now);
+  for (const path of ["/tests/", "/tests/hackerrank/", "/stages-france/"]) assert.ok(lists.includes(`https://internradar.eu${path}`), path);
 });
 
 test("company questions: only what the data answers, in whole sentences, for every company", () => {
@@ -864,6 +940,16 @@ test("company questions: only what the data answers, in whole sentences, for eve
       assert.ok(/[.!?][”")]?$/.test(p.a), `${c.slug} ${p.id}: ${p.a}`);
     }
     assert.equal(new Set(pairs.map((p) => p.id)).size, pairs.length, c.slug);
+  }
+  // the pay question is about the role in its answer: interns when an internship names pay, else graduates
+  for (const c of companies) {
+    const mine = items.filter((x) => x.slug === c.slug);
+    const pay = companyFaq(c, mine, now).find((p) => p.id === "pay");
+    if (!pay) continue;
+    const paid = mine.filter((x) => (x.status === "open" || x.status === "rolling") && x.pay);
+    const kind = paid.some((x) => x.kind === "Internship") ? "Internship" : paid.some((x) => x.kind === "Graduate" && pay.a.includes(x.title)) ? "Graduate" : "Thesis";
+    assert.ok(pay.q.endsWith({ Internship: "its interns?", Graduate: "its graduates?", Thesis: "its thesis students?" }[kind]), `${c.slug}: ${pay.q}`);
+    assert.ok(paid.some((x) => x.kind === kind && pay.a.includes(x.title)), `${c.slug}: ${pay.a}`);
   }
   // a company with a strict rule gets the re-apply question with that rule
   const optiver = companies.find((c) => c.slug === "optiver")!;

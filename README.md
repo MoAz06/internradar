@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1035-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1035-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -86,7 +86,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Rabobank](companies/rabobank.md) | Data & Analytics Early Career Program | Utrecht | 🟡 Overview says soon open; no opening date given | 1 April 2027 | Apply, assessment, interview, case day, offer | Not stated | 16 Nov |
 | [Rabobank](companies/rabobank.md) | IT & Engineering Early Career Program | Utrecht | 🔴 | 1 April 2027 | Apply, assessment, interview, case day, security investigation, offer | Not stated | 16 Nov |
 | [Shell](companies/shell.md) | Shell Graduate Programme 2027 - Netherlands | Rotterdam, The Hague, Pernis or Amsterdam | 🟢 | May or November 2027 | Virtual Job Tryout and On-Demand Interview, then a virtual case study and interview with two Shell employees | Repeat applications within 10 months follow the first result | 17 Nov |
-| [Shell](companies/shell.md) | Shell Assessed Internship Programme 2027 - Netherlands | Rotterdam, The Hague, Pernis or Amsterdam | 🟢 | – | Assessments, then a virtual case study with two Shell employees; CV in English plus a motivation letter | Not stated | 17 Nov |
+| [Shell](companies/shell.md) | Shell Assessed Internship Programme 2027 - Netherlands | Rotterdam, The Hague, Pernis or Amsterdam | 🟢 | – | Assessments, then a virtual case study with two Shell employees; CV in English plus a motivation letter | Repeat applications within 10 months follow the first result | 17 Nov |
 | [Nebius](companies/nebius.md) | Software Engineer (Early Talent) | AMS | 🟢 | Winter 2027 | Coding interviews are part of the process | Not stated | 17 Nov |
 | [Nebius](companies/nebius.md) | Site Reliability Engineer (SRE) - Early Talent | AMS | 🟢 | January 2027 | Nebius SRE interview page: three technical interviews, then a final interview | Not stated | 17 Nov |
 | [Mendix](companies/mendix.md) | Junior Front-end Developer | Rotterdam | 🟢 | – | Not stated on the posting; see the general process below | Not stated | 17 Nov |
@@ -400,8 +400,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [NVIDIA](companies/nvidia-uk.md) | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Reading | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer (July 2027 Intake) | Glasgow | 🟢 | July 2027 | Recruiting for this intake starts in February 2027 | Not stated | 20 Nov |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer | Glasgow | 🟢 | January 2027 | See the company page | Not stated | 20 Nov |
-| [Shell](companies/shell-uk.md) | Shell Assessed Internship Programme 2027 – United Kingdom | London | 🟢 until 31 Jan | 15 June 2027 | Virtual Job Tryout and recorded interview, then a virtual case study with two Shell staff | Not stated | 20 Nov |
-| [Shell](companies/shell-uk.md) | Information & Digital Technology (IDT) - Shell Graduate Programme 2027 - United Kingdom | London | 🟢 until 15 Dec | September 2027 | Virtual Job Tryout and recorded interview, then a virtual case study and interview with two Shell staff | Not stated | 20 Nov |
+| [Shell](companies/shell-uk.md) | Shell Assessed Internship Programme 2027 – United Kingdom | London | 🟢 until 31 Jan | 15 June 2027 | Virtual Job Tryout and recorded interview, then a virtual case study with two Shell staff | Repeat applications within 10 months follow the first result | 20 Nov |
+| [Shell](companies/shell-uk.md) | Information & Digital Technology (IDT) - Shell Graduate Programme 2027 - United Kingdom | London | 🟢 until 15 Dec | September 2027 | Virtual Job Tryout and recorded interview, then a virtual case study and interview with two Shell staff | Repeat applications within 10 months follow the first result | 20 Nov |
 | [Stripe](companies/stripe-london.md) | Software Engineer, New Grad | London | 🟢 rolling | – | Not stated | Not stated | 24 Nov |
 | [Stripe](companies/stripe-london.md) | Software Engineer, Intern | London | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Adobe](companies/adobe-london.md) | 2027 Intern - Research Scientist | London | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |

@@ -1,4 +1,5 @@
 import { buildItems } from "@/lib/buildItems";
+import { companyCount } from "@/lib/companyNames";
 import { roleHref } from "@/lib/items";
 import { countryPages, inCountry } from "@/lib/landing";
 import { today } from "@/lib/live";
@@ -15,7 +16,7 @@ export function GET() {
   const lines: string[] = [
     "# internradar: every open tech internship and graduate role in Europe",
     "",
-    `> ${items.length} roles open or opening soon at ${new Set(items.map((x) => x.slug)).size} companies, as of ${now}. Each line: title | city | when it closes | kind, field | pay the company states | how the company hires. Then the posting and the role's page on internradar. Every fact comes from the company's own pages; where a company doesn't say something, it isn't here.`,
+    `> ${items.length} roles open or opening soon at ${companyCount(items.map((x) => x.company))} companies, as of ${now}. Each line: title | city | when it closes | kind, field | pay the company states | how the company hires. Then the posting and the role's page on internradar. Every fact comes from the company's own pages; where a company doesn't say something, it isn't here.`,
     "",
   ];
   for (const k of countryPages()) {

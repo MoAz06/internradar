@@ -3,6 +3,7 @@
 
 import { companies } from "../data/companies.ts";
 import { roleHref, type Item } from "./items.ts";
+import { totalCompanies } from "./totals.ts";
 
 const site = "https://internradar.eu";
 
@@ -80,5 +81,5 @@ export function toCsv(rows: OpenRole[]): string {
 
 /** How many companies, open roles and countries, for the text in /llms.txt. */
 export function counts(rows: OpenRole[]) {
-  return { companies: companies.length, roles: rows.length, countries: new Set(companies.map((c) => c.country)).size };
+  return { companies: totalCompanies, roles: rows.length, countries: new Set(companies.map((c) => c.country)).size };
 }

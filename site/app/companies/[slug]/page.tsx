@@ -30,6 +30,8 @@ import { cityPages, citiesOf } from "@/lib/landing";
 import { breadcrumbs } from "@/lib/schema";
 import { faqSchema } from "@/lib/answers";
 import { companyFaq } from "@/lib/companyFaq";
+import { toolLinks } from "@/lib/testPages";
+import { testsOf } from "@/lib/tests";
 
 type Params = { slug: string };
 
@@ -103,6 +105,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
   const payMentioned = c.pay.some((p) => /\d/.test(p) && /€|£|CHF|EUR|GBP|DKK|SEK|NOK|PLN|salary|pay|allowance|remuneration/i.test(p));
   // the questions people type about this company, answered from the same data as the page
   const faq = companyFaq(c, mine, now);
+  const tools = toolLinks(testsOf([...c.process, ...c.roles.map((r) => r.process ?? "")]));
 
   return (
     <>
@@ -325,7 +328,23 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                   {faq.map((p) => (
                     <div key={p.id} id={`q-${p.id}`} className="py-3.5">
                       <dt className="font-sans text-[15px] font-semibold text-ink">{p.q}</dt>
-                      <dd className="mt-1 font-serif text-[15px] leading-[1.55] text-muted">{p.a}</dd>
+                      <dd className="mt-1 font-serif text-[15px] leading-[1.55] text-muted">
+                        {p.a}
+                        {/* outside the answer, so the FAQ schema keeps the same text */}
+                        {p.id === "test" && tools.length > 0 && (
+                          <span className="mt-1 block font-sans text-[14px]">
+                            Other companies that name it:{" "}
+                            {tools.map((t, i) => (
+                              <span key={t.path}>
+                                {i > 0 && " · "}
+                                <Link href={t.path} className="link">
+                                  {t.name}
+                                </Link>
+                              </span>
+                            ))}
+                          </span>
+                        )}
+                      </dd>
                     </div>
                   ))}
                 </dl>

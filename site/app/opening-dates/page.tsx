@@ -3,6 +3,7 @@ import Link from "next/link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import { companies } from "@/data/companies";
+import { companyCount } from "@/lib/companyNames";
 import { longDate } from "@/lib/format";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
@@ -41,9 +42,7 @@ export default function OpeningDatesPage() {
       <JsonLd data={breadcrumbs([{ name: "internradar", path: "/" }, { name: "Opening dates", path: "/opening-dates/" }])} />
       <h1 className="text-[28px] leading-tight font-bold sm:text-[40px]">When do applications open? Dates per company</h1>
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-        The day each company&apos;s first role for {year} went up: {rows.length} companies so far, {fromBoards} of them dated by their own job board and the
-        rest by the night the role was first seen open. Companies hire at the same time every year, so this is the calendar for next season too.
-        Programmes that have not opened yet are on the{" "}
+        {`The day each company's first role for ${year} went up, country by country: ${rows.length} dates at ${companyCount(rows.map((r) => r.company))} companies so far. ${fromBoards} are from the company's own job board, the rest from the night the role was first seen open. Companies hire at the same time every year, so this is the calendar for next season too. Programmes that have not opened yet are on the `}
         <Link href="/radar/" className="link">
           radar
         </Link>

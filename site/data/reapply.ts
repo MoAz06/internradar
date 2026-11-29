@@ -19,10 +19,12 @@ export type ReapplyRule = {
   /** The waiting time as a number, only when the rule names one plainly. Used on /mine/ to give a date. */
   waitMonths?: number;
   waitDays?: number;
+  /** The wait runs from the day you applied, not from the rejection. */
+  fromApplication?: boolean;
 };
 
 export const reapplyGroups: { id: ReapplyGroup; title: string; blurb: string }[] = [
-  { id: "wait", title: "A waiting time", blurb: "These name how long you wait after a rejection." },
+  { id: "wait", title: "A waiting time", blurb: "These name how long you wait before you apply again." },
   { id: "season", title: "Once per season or year", blurb: "One go per recruitment season or year, then wait for the next one." },
   { id: "test", title: "The test only once", blurb: "Fail the online test and you can't take it again." },
   { id: "welcome", title: "Try again, no waiting time", blurb: "These say you're welcome to apply again and give no waiting time." },
@@ -36,11 +38,12 @@ export const reapplyRules: ReapplyRule[] = [
     company: "Shell",
     slug: "shell",
     group: "wait",
-    rule: "A new application within 10 months of a rejection is turned down automatically.",
+    rule: "After a no for the internship or the graduate programme, any new application within 10 months of the first one is turned down automatically.",
     quote: "if you have an unsuccessful application and re-apply to a different position in a 10-month period, your application will be automatically regretted.",
-    url: "https://www.shell.com/careers/about-careers-at-shell/early-careers/shell-graduate-programme/details-on-the-graduate-programme-and-how-to-apply.html",
-    checked: day,
+    url: "https://www.shell.com/careers/about-careers-at-shell/assessed-internships.html",
+    checked: "2026-11-29",
     waitMonths: 10,
+    fromApplication: true,
   },
   {
     company: "Bending Spoons",
@@ -91,6 +94,7 @@ export const reapplyRules: ReapplyRule[] = [
     url: "https://jobs.picnic.app/en/faq",
     checked: day,
     waitMonths: 12,
+    fromApplication: true,
   },
   {
     company: "Optiver",
@@ -140,6 +144,7 @@ export const reapplyRules: ReapplyRule[] = [
     url: "https://boards-api.greenhouse.io/v1/boards/databricks/jobs/6866534002",
     checked: day,
     waitDays: 30,
+    fromApplication: true,
   },
 
   // once per season or year

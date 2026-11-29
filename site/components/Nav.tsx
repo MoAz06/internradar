@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { companies, lastChecked } from "@/data/companies";
+import { lastChecked } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { longDate, shortDate } from "@/lib/format";
 import { buildItems } from "@/lib/buildItems";
@@ -9,6 +9,7 @@ import ThemeToggle from "@/components/ThemeToggle";
 import Icon from "@/components/Icon";
 import { today } from "@/lib/live";
 import { summerYear } from "@/lib/seasons";
+import { totalCompanies } from "@/lib/totals";
 import { universities } from "@/lib/universities";
 
 /** Site header on desktop; compact bar and index drawer on phones. */
@@ -30,14 +31,14 @@ export default function Nav() {
       <MobileNav
         roles={roles}
         radar={radar}
-        companiesCount={companies.length}
+        companiesCount={totalCompanies}
         reapplyCount={reapplyRules.length}
         checked={shortDate(lastChecked)}
       />
       <header className="mx-auto w-full max-w-[1360px] px-4 pt-5 max-md:hidden sm:px-6 lg:px-10 print:hidden">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center pb-3">
           <span className="mono text-[12px] tracking-[0.06em] uppercase text-muted">
-            Europe edition · Vol. {summerYear(now)} · {companies.length} companies
+            Europe edition · Vol. {summerYear(now)} · {totalCompanies} companies
           </span>
           <Link href="/" className="font-display text-[34px] leading-none font-bold tracking-tight text-ink">
             internradar

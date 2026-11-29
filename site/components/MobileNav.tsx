@@ -155,7 +155,7 @@ export default function MobileNav({
         { href: "/companies/#cities", label: "Cities" },
         { href: "/companies/#fields", label: "Fields" },
         { href: "/pay/", label: "Pay comparison", meta: "Stated €" },
-        { href: "/reapply/", label: "Re-apply rules", meta: `${reapplyCount} strict` },
+        { href: "/reapply/", label: "Re-apply rules", meta: String(reapplyCount) },
         { href: "/opening-dates/", label: "Opening dates" },
         { href: "/stats/", label: "The season in numbers" },
         { href: "/changes/", label: "What changed" },

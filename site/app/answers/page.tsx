@@ -3,11 +3,13 @@ import Link from "next/link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import { answers, faqSchema, list } from "@/lib/answers";
+import { companyCount } from "@/lib/companyNames";
 import { longDate } from "@/lib/format";
 import { roleHref, type Item } from "@/lib/items";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
 import { breadcrumbs } from "@/lib/schema";
+import { toolLinks } from "@/lib/testPages";
 import { toolWords } from "@/lib/tests";
 
 // The questions people ask a search box or a chatbot, each answered in one plain sentence from the night's data,
@@ -75,7 +77,7 @@ export default function AnswersPage() {
       <JsonLd data={faqSchema(d.pairs)} />
       <h1 className="text-[28px] leading-tight font-bold sm:text-[40px]">Internship questions, answered from the data</h1>
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-        Each answer comes from the list as it stood on {longDate(now)}: {d.open.length} roles open at {new Set(d.open.map((x) => x.slug)).size} companies.
+        Each answer comes from the list as it stood on {longDate(now)}: {d.open.length} roles open at {companyCount(d.open.map((x) => x.company))} companies.
         Every figure links to the role or company it came from.
       </p>
 
@@ -93,7 +95,7 @@ export default function AnswersPage() {
 
         <Question id="reapply" q={q.reapply}>
           <p>
-            {a.reapply} Every rule, word for word with its source, is on the{" "}
+            {a.reapply} These rules, word for word with their sources, are on the{" "}
             <Link href="/reapply/" className="link">
               re-apply page
             </Link>
@@ -112,11 +114,24 @@ export default function AnswersPage() {
         </Question>
 
         <Question id="tests" q={q.tests}>
-          <p>{a.tests} The rest, by tool:</p>
+          <p>
+            {a.tests} What each one says about it is on the{" "}
+            <Link href="/tests/" className="link">
+              page about online tests
+            </Link>
+            . By tool:
+          </p>
           <ul className="mt-3">
             {d.tools.map(([tool, cos]) => (
               <li key={tool} className="border-t border-line py-2 text-[16px] leading-[1.5] first:border-t-0">
-                <span className="font-semibold">{toolWords(tool)}</span>, {cos.size} {cos.size === 1 ? "company" : "companies"}: {list([...cos].sort())}
+                {toolLinks([tool]).length > 0 ? (
+                  <Link href={toolLinks([tool])[0].path} className="link font-semibold">
+                    {toolWords(tool)}
+                  </Link>
+                ) : (
+                  <span className="font-semibold">{toolWords(tool)}</span>
+                )}
+                , {cos.size} {cos.size === 1 ? "company" : "companies"}: {list([...cos].sort())}
               </li>
             ))}
           </ul>

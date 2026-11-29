@@ -26,8 +26,8 @@ import {
   type Stage,
 } from "@/lib/mine";
 
-/** Waiting time after a rejection, by company name, where the company names one plainly. */
-export type Waits = Record<string, { months?: number; days?: number }>;
+/** Waiting time by company name, where the company names one plainly: after a rejection, or from the day you applied. */
+export type Waits = Record<string, { months?: number; days?: number; fromApplication?: boolean }>;
 
 const ago = (d: number) => (d === 0 ? "today" : d === 1 ? "yesterday" : `${d} days ago`);
 
@@ -115,7 +115,13 @@ export default function MyRoles({ items, waits }: { items: Item[]; waits: Waits 
     const p = progress[x.id];
     if (w && p) {
       const day = after(p.on, w.months ?? 0, w.days ?? 0);
-      const when = day <= today ? "You can apply again now." : `You can apply again from ${longDate(day)}.`;
+      const span = w.days ? `${w.days} days` : w.months === 12 ? "a year" : `${w.months} months`;
+      // only the day of the last stage is kept, so a wait that runs from the application can't be a date
+      const when = w.fromApplication
+        ? `The wait is ${span} from the day you applied, not from the rejection.`
+        : day <= today
+          ? "You can apply again now."
+          : `You can apply again from ${longDate(day)}.`;
       return x.reapply ? `${when} ${x.company}: ${x.reapply}` : when;
     }
     if (x.reapply) return `${x.company} on applying again: ${x.reapply}`;

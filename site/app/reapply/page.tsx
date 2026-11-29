@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Section from "@/components/Section";
 import NewTab from "@/components/NewTab";
-import { companies, links } from "@/data/companies";
+import { links } from "@/data/companies";
 import { reapplyGroups, reapplyRules } from "@/data/reapply";
 import { longDate } from "@/lib/format";
 import { og } from "@/lib/og";
+import { totalCompanies } from "@/lib/totals";
 
-const blurb = `${reapplyRules.length} companies say when you can apply again after a rejection. Every rule word for word from their own page, with the source.`;
+const blurb = `What ${reapplyRules.length} companies say about applying again after a rejection, word for word from their own page, with the source.`;
 
 export const metadata: Metadata = {
   title: `Can you reapply after a rejection? The rules at ${reapplyRules.length} companies`,
@@ -26,10 +27,7 @@ export default function ReapplyPage() {
       <div className="max-w-[760px]">
         <h1 className="text-[28px] leading-tight font-bold sm:text-[36px]">When can you apply again?</h1>
         <p className="mt-3 text-[17px] leading-[1.6] text-muted">
-          Of the {companies.length} company pages on internradar, most say nothing about what happens after a
-          rejection. These {reapplyRules.length} companies do. Every rule below is word for word from the
-          company&apos;s own page, with a link and the date it was checked. Read it before you start an online test,
-          not after.
+          {`At most of the ${totalCompanies} companies on internradar I found nothing about applying again after a rejection. Here is what ${reapplyRules.length} of them do say, word for word from the company's own page, with a link and the date it was checked. Read it before you start an online test, not after.`}
         </p>
         <p className="mt-2 text-[15px] text-muted">
           A rule missing or changed?{" "}

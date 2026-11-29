@@ -7,6 +7,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies, countries, lastChecked, links, radar } from "../data/companies.ts";
 import type { Company, Role } from "../data/types.ts";
+import { totalCompanies } from "../lib/totals.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const check = process.argv.includes("--check");
@@ -46,7 +47,7 @@ function badges(): string {
   const roles = companies.reduce((n, c) => n + c.roles.length, 0);
   const date = long(lastChecked).replace(/ /g, "%20");
   return [
-    `![companies](https://img.shields.io/badge/companies-${companies.length}-blue)`,
+    `![companies](https://img.shields.io/badge/companies-${totalCompanies}-blue)`,
     `![roles](https://img.shields.io/badge/roles-${roles}-blue)`,
     `![checked](https://img.shields.io/badge/last%20checked-${date}-green)`,
   ].join(" ");

@@ -30,6 +30,9 @@ export default function Footer() {
           <Link href="/answers/" className={item}>
             Questions, answered
           </Link>
+          <Link href="/tests/" className={item}>
+            Online tests
+          </Link>
           <Link href="/changes/" className={item}>
             What changed
           </Link>

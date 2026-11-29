@@ -4,10 +4,12 @@ import Section from "@/components/Section";
 import { companies, countries } from "@/data/companies";
 import type { Pay } from "@/data/pay";
 import { buildItems } from "@/lib/buildItems";
+import { companyCount } from "@/lib/companyNames";
 import { roleHref, type Item } from "@/lib/items";
 import { longDate } from "@/lib/format";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
+import { totalCompanies } from "@/lib/totals";
 
 const blurb = "What tech internships and graduate roles in Europe pay, as the companies state it on their own pages: the best paid first, per country, with a link to each company.";
 
@@ -96,14 +98,14 @@ function List({ rows, id, title }: { rows: Row[]; id: string; title: string }) {
 export default function PayPage() {
   const items = buildItems(today());
   const all = rows(items);
-  const stating = new Set([...all.Internship, ...all.Graduate].map((r) => r.slug)).size;
+  const stating = companyCount([...all.Internship, ...all.Graduate].map((r) => r.company));
   const perCountry = countries
     .map((k) => {
       const intern = all.Internship.filter((r) => r.country === k.code);
       const grad = all.Graduate.filter((r) => r.country === k.code);
       return {
         name: k.name,
-        n: new Set([...intern, ...grad].map((r) => r.slug)).size,
+        n: companyCount([...intern, ...grad].map((r) => r.company)),
         intern: range(intern.flatMap((r) => (r.pay.month ? [r.pay.month] : []))),
         grad: range(grad.flatMap((r) => (r.pay.month ? [r.pay.month] : []))),
       };
@@ -117,7 +119,7 @@ export default function PayPage() {
       <div className="max-w-[980px]">
         <h1 className="max-w-[760px] text-[28px] leading-tight font-bold sm:text-[36px]">What tech internships and graduate roles pay in Europe</h1>
         <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-          {`${stating} of the ${companies.length} companies on the list state a figure on their own pages. These are those figures, gross and in the company's own currency, for the roles they cover. The rest don't say, so they aren't here.`}
+          {`${stating} of the ${totalCompanies} companies on the list state a figure on their own pages. These are those figures, gross and in the company's own currency, for the roles they cover. The rest don't say, so they aren't here.`}
         </p>
         <p className="mt-3 max-w-[720px] font-sans text-[14px] leading-[1.55] text-muted">
           The euros a month column is for comparing only: a yearly figure divided by 12, a weekly one times 52 and

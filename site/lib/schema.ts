@@ -56,7 +56,7 @@ export function dataset(counts: { roles: number; companies: number; countries: n
     "@type": "Dataset",
     "@id": `${site}/open-roles.json#dataset`,
     name: `Tech internships and graduate roles in Europe, ${season} season`,
-    description: `${counts.roles} internships, graduate roles and thesis projects in software, data and AI, quant, and hardware at ${counts.companies} companies in ${counts.countries} European countries, open or opening soon, with the deadline, the posting link, the stated pay, the named online tests and whether the role asks for work rights or a security clearance. Every fact comes from the company's own careers pages. Rebuilt every night.`,
+    description: `${counts.roles} internships, graduate roles and thesis projects in software, data and AI, quant, and hardware, open or opening soon, from a list of ${counts.companies} companies in ${counts.countries} European countries, with the deadline, the posting link, the stated pay, the named online tests and whether the role asks for work rights or a security clearance. Every fact comes from the company's own careers pages. Rebuilt every night.`,
     url: `${site}/stats/`,
     keywords: ["internships", "graduate jobs", "software engineering", "Europe", "hiring process", "deadlines"],
     license: "https://opensource.org/license/mit",

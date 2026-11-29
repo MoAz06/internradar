@@ -1,13 +1,15 @@
 import { companies, radar } from "../data/companies.ts";
 import { reapplyRules } from "../data/reapply.ts";
 import { buildItems } from "./buildItems.ts";
+import { companyCount, companyOf } from "./companyNames.ts";
 import { companyNoSponsor, relocationLines } from "./eligibility.ts";
 import type { Item } from "./items.ts";
 import { today, upcoming } from "./live.ts";
 
 // The questions people ask a search box or a chatbot, each answered in one plain sentence from the night's data.
 // The page /answers/ shows the sentences with the lists behind them, the same sentences go into its FAQ schema
-// and into /llms.txt, so the three never disagree.
+// and into /llms.txt, so the three never disagree. Every "N companies" counts a company once, however many cities
+// it is in; the lists on the page go by city.
 
 export const isOpen = (x: Item) => x.status === "open" || x.status === "rolling";
 export const list = (names: string[]) => (names.length <= 1 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`);
@@ -25,19 +27,20 @@ export function answers(now = today()) {
     .sort((a, b) => (b.pay!.month ?? 0) - (a.pay!.month ?? 0))
     .filter((x) => !seen.has(`${x.slug}|${x.title}`) && seen.add(`${x.slug}|${x.title}`))
     .slice(0, 12);
-  const withPay = new Set(open.filter((x) => x.pay).map((x) => x.slug)).size;
+  const withPay = companyCount(open.filter((x) => x.pay).map((x) => x.company));
 
   // re-apply rules, by what they mean for you
   const wait = reapplyRules.filter((r) => r.group === "wait").sort((a, b) => (b.waitMonths ?? 0) - (a.waitMonths ?? 0));
   const season = reapplyRules.filter((r) => r.group === "season");
   const test = reapplyRules.filter((r) => r.group === "test");
-  const welcome = reapplyRules.filter((r) => r.group === "welcome");
+  // a few there have no rule of their own, or nothing on what happens after a rejection
+  const welcome = reapplyRules.filter((r) => r.group === "welcome" && !/^no rule|nothing on what happens/i.test(r.rule));
 
   // online tests: which companies name which tool
   const byTool = new Map<string, Set<string>>();
-  for (const x of items) for (const t of x.tests) byTool.set(t, (byTool.get(t) ?? new Set()).add(x.company));
+  for (const x of items) for (const t of x.tests) byTool.set(t, (byTool.get(t) ?? new Set()).add(companyOf(x.company)));
   const tools = [...byTool].sort((a, b) => b[1].size - a[1].size);
-  const naming = new Set(items.filter((x) => x.tests.length).map((x) => x.slug)).size;
+  const naming = companyCount(items.filter((x) => x.tests.length).map((x) => x.company));
 
   const next = upcoming(radar, now).slice(0, 10);
   const week = open.filter((x) => x.daysLeft !== null && x.daysLeft >= 0 && x.daysLeft <= 7).sort((a, b) => (a.closes ?? "").localeCompare(b.closes ?? ""));
@@ -76,15 +79,15 @@ export function answers(now = today()) {
       id: "pay",
       q: "Which tech internships in Europe pay the most?",
       a: paid[0]
-        ? `Of the ${withPay} companies that state pay, ${paid[0].company} states the most: ${paid[0].pay!.label.replace(/\.?$/, "")} for its ${paid[0].title} in ${paid[0].city}, about ${paid[0].pay!.short.replace(/^≈ /, "")}.`
+        ? `Of the ${withPay} companies that state pay for a role that is open now, ${paid[0].company} states the most: ${paid[0].pay!.label.replace(/\.?$/, "")} for its ${paid[0].title} in ${paid[0].city}, about ${paid[0].pay!.short.replace(/^≈ /, "")}.`
         : "No open role states its pay right now.",
     },
     {
       id: "reapply",
       q: "Can you apply again after a rejection?",
       a: `Usually, but ${wait.length + season.length + test.length} companies limit it on their own pages: ${wait.length} make you wait a set time${
-        wait[0]?.waitMonths ? ` (the longest is ${wait[0].company}, ${wait[0].waitMonths} months)` : ""
-      }, ${season.length} say next season, ${test.length} ${test.length === 1 ? "allows" : "allow"} one test per cycle. ${welcome.length} say outright that you can apply again.`,
+        wait[0]?.waitMonths ? ` (up to ${wait[0].waitMonths} months)` : ""
+      }, ${season.length} give you one go per season or year, and ${test.length} ${test.length === 1 ? "lets you take its" : "let you take their"} online test only once. ${welcome.length} say outright that you can apply again.`,
     },
     {
       id: "tests",
@@ -106,12 +109,12 @@ export function answers(now = today()) {
       q: "Which companies ask for the right to work already?",
       a: `${rights.length} open roles say on the posting or the company page that you need the right to work there already, or that the company doesn't sponsor visas${
         rightsBy[0] ? `, most of them in ${list(rightsBy.slice(0, 3).map(([k, n]) => `${k} (${n})`))}` : ""
-      }. ${noSponsor.length} companies say it on their own page for every early careers role.`,
+      }. ${companyCount(noSponsor.map((c) => c.name))} companies say it on their own page for every early careers role.`,
     },
     {
       id: "moving",
       q: "Which companies help with moving or housing?",
-      a: `${moving.length} companies name help with moving or a place to live on their own pages: a relocation budget, a flat for the first weeks or the rent covered.`,
+      a: `${companyCount(moving.map((m) => m.c.name))} companies name help with moving or a place to live on their own pages: a relocation budget, a flat for the first weeks or the rent covered.`,
     },
     {
       id: "languages",
@@ -123,12 +126,12 @@ export function answers(now = today()) {
     {
       id: "thesis",
       q: "Which companies offer a thesis project?",
-      a: `${thesisTotal} open roles are thesis projects, a master's thesis or a final project done inside the company, at ${thesis.length} companies.`,
+      a: `${thesisTotal} open roles are thesis projects, a master's thesis or a final project done inside the company, at ${companyCount(thesis.map(([, v]) => v.company))} companies.`,
     },
     {
       id: "working-student",
       q: "Which companies have working-student jobs?",
-      a: `A working student job (Werkstudent in Germany) runs alongside your studies, usually 10 to 20 hours a week during the semester. ${studentTotal} open roles on the list are one, at ${studentJobs.length} companies.`,
+      a: `A working student job (Werkstudent in Germany) runs alongside your studies, usually 10 to 20 hours a week during the semester. ${studentTotal} open roles on the list are one, at ${companyCount(studentJobs.map(([, v]) => v.company))} companies.`,
     },
   ];
 

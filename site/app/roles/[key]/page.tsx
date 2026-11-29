@@ -19,6 +19,7 @@ import { inCountry, placePagesFor, whatWords } from "@/lib/landing";
 import { rolePages } from "@/lib/rolePages";
 import { og } from "@/lib/og";
 import { shareUrl } from "@/lib/share";
+import { toolLinks } from "@/lib/testPages";
 import { toolWords } from "@/lib/tests";
 import { relocationLines } from "@/lib/eligibility";
 
@@ -138,6 +139,7 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
     .filter((o) => o.company.slug === c.slug && o.item.key !== key)
     .sort((a, b) => Number(a.item.status === "closed") - Number(b.item.status === "closed"));
   const facts = factsOf(p);
+  const tools = toolLinks(x.tests);
   // the city page comes before the country page; the graduate pages after the field ones
   const places = placePagesFor(x).sort((a, b) => Number(a.what === "Graduate") - Number(b.what === "Graduate") || Number(a.kind === "country") - Number(b.kind === "country"));
 
@@ -231,6 +233,21 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
                 {i > 0 && " · "}
                 <Link href={pl.path} className="link">
                   {whatWords(pl)} in {pl.kind === "country" ? inCountry(pl.placeName) : pl.placeName}
+                </Link>
+              </span>
+            ))}
+            .
+          </p>
+        )}
+
+        {tools.length > 0 && (
+          <p className="mt-3 text-[17px] leading-[1.6]">
+            Other companies that name the same test:{" "}
+            {tools.map((t, i) => (
+              <span key={t.path}>
+                {i > 0 && " · "}
+                <Link href={t.path} className="link">
+                  {t.name}
                 </Link>
               </span>
             ))}

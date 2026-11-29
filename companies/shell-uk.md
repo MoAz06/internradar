@@ -20,7 +20,7 @@ Careers page: https://www.shell.co.uk/about-us/careers.html
 
 ## Re-apply rule
 
-“Yes, you may re-apply to the programme after 10 months.” A new application within 10 months of a rejection is “automatically regretted”.
+Unsuccessful for the Graduate Programme or the Assessed Internship: “Yes, you may re-apply to the programme after 10 months.” A new application within 10 months of the first one is “automatically regretted”.
 
 ## Pay, relocation, visa
 

@@ -7,6 +7,7 @@ import JsonLd from "@/components/JsonLd";
 import { companies, countries } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
+import { companyCount } from "@/lib/companyNames";
 import { cityPages } from "@/lib/landing";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
@@ -14,12 +15,12 @@ import { breadcrumbs } from "@/lib/schema";
 import { summerYear } from "@/lib/seasons";
 
 // A country's page in its own language, for the people who search in it: "stage software engineering 2027",
-// "Praktikum Softwareentwicklung München". The roles stay as the companies posted them; the page around them is
+// "Praktikum Softwareentwicklung München", "stage développeur Paris". The roles stay as the companies posted them; the page around them is
 // translated. The English page and this one point at each other with hreflang.
 
 export type Local = {
-  lang: "nl" | "de";
-  code: "NL" | "DE";
+  lang: "nl" | "de" | "fr";
+  code: "NL" | "DE" | "FR";
   path: string;
   englishPath: string;
   label: string;
@@ -97,12 +98,41 @@ export const german: Local = {
   and: "und",
 };
 
+// Almost no posting in France names a deadline, and most internships there start early in the year, so this text
+// promises neither a deadline nor a summer.
+export const french: Local = {
+  lang: "fr",
+  code: "FR",
+  path: "/stages-france/",
+  englishPath: "/countries/france/",
+  label: "France",
+  h1: "Stages tech et postes jeunes diplômés en France",
+  title: (year) => `Stages tech en France ${year}\u00a0: offres et étapes de recrutement`,
+  intro: (n, m) =>
+    `${n} stages tech et postes jeunes diplômés en France, ouverts ou bientôt ouverts, dans ${m} entreprises\u00a0: développement logiciel, data et IA, finance quantitative, électronique et systèmes embarqués. Pour chaque entreprise, les étapes de recrutement qu'elle décrit et, quand elle la donne, la règle pour postuler à nouveau après un refus. Les offres sont vérifiées chaque nuit.`,
+  deadlinesFirst: "Les offres avec une date limite passent en premier, mais la plupart n'en donnent pas.",
+  openNow: "Offres ouvertes",
+  soon: "Bientôt ouvertes",
+  nothingOpen: "Aucune offre ouverte en France pour le moment.",
+  nothingSoon: "Aucune offre n'est annoncée pour bientôt.",
+  byCity: "Par ville",
+  afterRejection: "Après un refus",
+  afterRejectionBlurb: "Ce que des entreprises présentes en France disent sur leurs propres pages d'une nouvelle candidature.",
+  welcomeSay: (names) => `${names} disent que l'on peut postuler à nouveau.`,
+  allRules: "Toutes les règles pour postuler à nouveau",
+  mondayH: "Chaque lundi par e-mail",
+  mondayP: "Ce qui ferme dans la semaine et ce qui est nouveau, en un seul e-mail. Ou ajoutez les dates limites en France à votre agenda.",
+  calendar: "Agenda des dates limites en France",
+  english: "This page in English",
+  and: "et",
+};
+
 const here = (code: string) => buildItems().filter((x) => x.country === code && x.status !== "closed");
 
 export function localMetadata(t: Local): Metadata {
   const items = here(t.code);
   const year = summerYear(today());
-  const d = t.intro(items.length, new Set(items.map((x) => x.slug)).size, year);
+  const d = t.intro(items.length, companyCount(items.map((x) => x.company)), year);
   return {
     title: { absolute: `${t.title(year)} - internradar` },
     description: d,
@@ -117,7 +147,7 @@ export default function CountryLocal({ t }: { t: Local }) {
   const name = countries.find((k) => k.code === t.code)!;
   const open = items.filter((x) => x.status !== "soon");
   const soon = items.filter((x) => x.status === "soon");
-  const nCompanies = new Set(items.map((x) => x.slug)).size;
+  const nCompanies = companyCount(items.map((x) => x.company));
   const cities = cityPages().filter((p) => p.countryName === name.name);
   const local = new Set(companies.filter((c) => c.country === t.code).map((c) => c.slug));
   const rules = reapplyRules.filter((r) => local.has(r.slug));

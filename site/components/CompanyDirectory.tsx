@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import Icon from "@/components/Icon";
+import { companyCount } from "@/lib/companyNames";
 
 export type DirectoryCountry = {
   code: string;
@@ -18,12 +19,15 @@ export type DirectoryCountry = {
   }[];
 };
 
+/** How many companies these countries have together: one with a page in three countries counts once. */
+const count = (groups: DirectoryCountry[]) => companyCount(groups.flatMap((g) => g.companies.map((c) => c.name)));
+
 /** Client search and country filter for the companies directory. */
 export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[] }) {
   const [q, setQ] = useState("");
   const [country, setCountry] = useState("");
 
-  const totalAll = useMemo(() => groups.reduce((n, g) => n + g.companies.length, 0), [groups]);
+  const totalAll = useMemo(() => count(groups), [groups]);
 
   const filtered = useMemo(() => {
     const term = q.trim().toLowerCase();
@@ -38,7 +42,8 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
       .filter((g) => g.companies.length > 0);
   }, [groups, q, country]);
 
-  const totalShown = filtered.reduce((n, g) => n + g.companies.length, 0);
+  // the list below has one line per page, so this counts pages
+  const pagesShown = filtered.reduce((n, g) => n + g.companies.length, 0);
 
   return (
     <div>
@@ -58,7 +63,7 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
             className="h-11 min-w-0 flex-1 bg-transparent font-sans text-[16px] text-ink placeholder:text-dim focus:outline-none md:text-[15px]"
           />
           <span className="mono shrink-0 text-[12px] tracking-[0.04em] uppercase text-dim">
-            {totalShown} shown
+            {pagesShown} {pagesShown === 1 ? "page" : "pages"}
           </span>
         </div>
 
@@ -93,7 +98,7 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
                 }`}
               >
                 {g.name}
-                <span className={`text-[12px] font-normal ${on ? "text-accent" : "text-dim"}`}>{g.companies.length}</span>
+                <span className={`text-[12px] font-normal ${on ? "text-accent" : "text-dim"}`}>{count([g])}</span>
               </button>
             );
           })}
@@ -109,7 +114,7 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
               <div className="flex items-baseline justify-between border-b-2 border-ink pb-2">
                 <h2 className="font-display text-[20px] font-bold text-ink">{k.name}</h2>
                 <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
-                  {k.companies.length} {k.companies.length === 1 ? "company" : "companies"}
+                  {count([k])} {count([k]) === 1 ? "company" : "companies"}
                 </span>
               </div>
               <ul className="mt-3 grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">

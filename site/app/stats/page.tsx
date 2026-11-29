@@ -4,11 +4,13 @@ import Section from "@/components/Section";
 import { companies, countries } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
+import { companyOf } from "@/lib/companyNames";
 import { longDate } from "@/lib/format";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
 import { countryHref, type Item } from "@/lib/items";
 import { toolSlug } from "@/lib/tests";
+import { totalCompanies } from "@/lib/totals";
 
 const blurb = "The tech internship season in Europe in numbers: when postings go up, which online tests companies name, who sponsors visas and what they pay. Counted from the list every night.";
 
@@ -109,7 +111,7 @@ export default function StatsPage() {
   for (const x of all) {
     for (const t of x.tests) {
       if (isOpen(x)) toolRoles.set(t, (toolRoles.get(t) ?? 0) + 1);
-      toolCompanies.set(t, (toolCompanies.get(t) ?? new Set()).add(x.company));
+      toolCompanies.set(t, (toolCompanies.get(t) ?? new Set()).add(companyOf(x.company)));
     }
   }
   const tools = [...toolCompanies].map(([t, cs]) => ({ t, companies: cs.size, roles: toolRoles.get(t) ?? 0 })).sort((a, b) => b.companies - a.companies || b.roles - a.roles);
@@ -141,7 +143,7 @@ export default function StatsPage() {
   const tiles: [string, string][] = [
     [String(open.length), "roles open now"],
     [String(soon.length), "opening soon"],
-    [String(companies.length), `companies in ${nCountries} countries`],
+    [String(totalCompanies), `companies in ${nCountries} countries`],
     [pct(withTool, open.length), "of open roles are at a company that names its test tool"],
   ];
 
@@ -150,7 +152,7 @@ export default function StatsPage() {
       <div className="max-w-[980px]">
         <h1 className="max-w-[760px] text-[28px] leading-tight font-bold sm:text-[36px]">The season in numbers</h1>
         <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-          Counted from the list on {longDate(now)}: every tech internship, graduate and thesis role at the {companies.length} companies on internradar. The
+          Counted from the list on {longDate(now)}: every tech internship, graduate and thesis role at the {totalCompanies} companies on internradar. The
           numbers change every night.
         </p>
 

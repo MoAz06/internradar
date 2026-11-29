@@ -6,6 +6,7 @@ import EmailSignup from "@/components/EmailSignup";
 import { companies, countries } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
+import { companyCount } from "@/lib/companyNames";
 import { countryPageHref } from "@/lib/items";
 import { cityPages } from "@/lib/landing";
 import { today } from "@/lib/live";
@@ -23,7 +24,7 @@ const describe = (n: number, m: number) =>
 
 export function generateMetadata(): Metadata {
   const items = here();
-  const d = describe(items.length, new Set(items.map((x) => x.slug)).size);
+  const d = describe(items.length, companyCount(items.map((x) => x.company)));
   const title = `Tech internships in the ${NAME} ${summerYear(today())}`;
   return { title, description: d, alternates: { canonical: "/nl/", languages: { en: "/nl/", nl: "/stages/" } }, ...og(title, d, "nl", "/nl/") };
 }
@@ -52,7 +53,7 @@ export default function NetherlandsPage() {
   const items = here();
   const open = items.filter((x) => x.status !== "soon");
   const soon = items.filter((x) => x.status === "soon");
-  const nCompanies = new Set(items.map((x) => x.slug)).size;
+  const nCompanies = companyCount(items.map((x) => x.company));
   const dutch = new Set(companies.filter((c) => c.country === CODE).map((c) => c.slug));
   const rules = reapplyRules.filter((r) => dutch.has(r.slug));
   const strict = rules.filter((r) => r.group !== "welcome");

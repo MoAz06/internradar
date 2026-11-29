@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function MinePage() {
   const waits: Waits = {};
   for (const r of reapplyRules)
-    if (r.waitMonths || r.waitDays) waits[r.company] = { months: r.waitMonths, days: r.waitDays };
+    if (r.waitMonths || r.waitDays) waits[r.company] = { months: r.waitMonths, days: r.waitDays, fromApplication: r.fromApplication };
   return (
     <Section className="pt-8 pb-16 sm:pt-10">
       <h1 className="text-[28px] leading-tight font-bold sm:text-[36px]">My applications</h1>

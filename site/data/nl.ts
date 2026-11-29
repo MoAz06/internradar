@@ -1143,7 +1143,7 @@ export const nl: Company[] = [
         duration: "3-12 months",
         eligibility: "Studying towards a Master's in the Netherlands (WO level); lawfully authorized to work in the country you apply in",
         process: "Assessments, then a virtual case study with two Shell employees; CV in English plus a motivation letter",
-        reapply: "Not stated",
+        reapply: "Repeat applications within 10 months follow the first result",
         source: "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Amsterdam/Shell-Assessed-Internship-Programme-2027---Netherlands_R205052",
         checked: "2026-11-17",
       },
@@ -1156,7 +1156,7 @@ export const nl: Company[] = [
       "Assessed interns are assessed during the internship and could get a full-time offer “without the need for a further interview”.",
       "For the internship, your CV must be in English and you include a motivation letter.",
     ],
-    reapply: "After a Graduate Programme application, any further application within 10 months is “auto-progressed, based on the outcome of the first application”. If the first one was unsuccessful, the new one is “automatically regretted”.",
+    reapply: "After a Graduate Programme or Assessed Internship application, any further application within 10 months is “auto-progressed, based on the outcome of the first application”. If the first one was unsuccessful, the new one is “automatically regretted”.",
     pay: [
       "Graduates: “a competitive starting salary and annual performance-related salary increases”, no figure given.",
       "Not stated for the Assessed Internship.",
@@ -1166,6 +1166,7 @@ export const nl: Company[] = [
     sources: [
       { url: "https://www.shell.com/careers/about-careers-at-shell/early-careers/shell-graduate-programme.html", checked: "2026-11-17" },
       { url: "https://www.shell.com/careers/about-careers-at-shell/early-careers/shell-graduate-programme/details-on-the-graduate-programme-and-how-to-apply.html", checked: "2026-11-17" },
+      { url: "https://www.shell.com/careers/about-careers-at-shell/assessed-internships.html", checked: "2026-11-29" },
       { url: "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam/Shell-Graduate-Programme-2027---Netherlands_R205055", checked: "2026-11-17" },
       { url: "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Amsterdam/Shell-Assessed-Internship-Programme-2027---Netherlands_R205052", checked: "2026-11-17" },
     ],

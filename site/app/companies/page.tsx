@@ -5,6 +5,7 @@ import CompanyDirectory, { type DirectoryCountry } from "@/components/CompanyDir
 import { companies, countries } from "@/data/companies";
 import { live } from "@/lib/live";
 import { og } from "@/lib/og";
+import { totalCompanies } from "@/lib/totals";
 import { cityPages, fieldPages, fieldTitle } from "@/lib/landing";
 
 export const metadata: Metadata = {
@@ -38,7 +39,7 @@ export default function Companies() {
       <Section className="pt-8 pb-6 sm:pt-10">
         <h1 className="font-display text-[28px] leading-tight font-bold sm:text-[38px]">All companies</h1>
         <p className="mt-2 max-w-[760px] font-serif text-[16.5px] leading-[1.55] text-muted">
-          {companies.length} companies across {groups.length} countries. Each page lists open roles, hiring steps, stated pay, re-apply rules and sources.
+          {`${totalCompanies} companies across ${groups.length} countries. A company that hires in more than one country has a page for each, ${companies.length} in all. Each page lists open roles, hiring steps, stated pay, re-apply rules and sources.`}
         </p>
       </Section>
 

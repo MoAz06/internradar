@@ -113,7 +113,7 @@ function dataFor(code: string, name: string, slug: string, items: Item[]): Poste
     fill,
     soon,
     names,
-    hook: shellHere ? "Rejected by Shell? Apply again within 10 months and it's turned down automatically." : "",
+    hook: shellHere ? "Rejected by Shell? Apply again within 10 months of your first application and it's turned down automatically." : "",
   };
 }
 

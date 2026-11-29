@@ -1,7 +1,8 @@
-import { answers } from "@/lib/answers";
+import { answers, list } from "@/lib/answers";
 import { buildItems } from "@/lib/buildItems";
 import { today } from "@/lib/live";
 import { counts, openRoles } from "@/lib/openRoles";
+import { toolPages } from "@/lib/testPages";
 
 export const dynamic = "force-static";
 
@@ -15,6 +16,7 @@ export function GET() {
   const faq = answers(now)
     .pairs.map((p) => `- ${p.q} ${p.a} More on ${site}/answers/#${p.id}`)
     .join("\n");
+  const tools = list(toolPages(now).map((p) => p.name));
   const text = `# internradar
 
 > Tech internships and new grad roles in Europe, with the hiring process at each company.
@@ -36,7 +38,7 @@ The list is rebuilt every night. New postings on the companies' job boards are a
 ## Pages
 
 - [The list](${site}/): every role, by deadline, with filters for country, type, field, study level, visa and test tool
-- [Companies](${site}/companies/): one page per company and city with its hiring process
+- [Companies](${site}/companies/): one page per company and country with its hiring process
 - [By country](${site}/countries/): one page per country, with its cities and what its companies say about applying again
 - [By city](${site}/cities/london/): one page per city, London, Amsterdam, Munich, Dublin, Zurich and more
 - [By field](${site}/fields/software/): software, data and AI, quant, hardware and embedded
@@ -44,7 +46,8 @@ The list is rebuilt every night. New postings on the companies' job boards are a
 - Graduate jobs in a place, like [graduate jobs in the United Kingdom](${site}/countries/united-kingdom/graduate/)
 - [When do applications open?](${site}/opening-dates/): the day each company's first role of the season went up
 - [What changed, day by day](${site}/changes/): what the nightly check added, opened and closed, one page per day
-- [Stages in Nederland](${site}/stages/) in Dutch and [Praktika in Deutschland](${site}/praktika/) in German
+- [Stages in Nederland](${site}/stages/) in Dutch, [Praktika in Deutschland](${site}/praktika/) in German and [Stages en France](${site}/stages-france/) in French
+- [Online tests](${site}/tests/): the companies that name ${tools} in their hiring steps, each in its own words
 - [Questions, answered](${site}/answers/): which internships pay the most, who lets you reapply, which online tests companies name, what opens next, what closes this week, each answered from the data
 - [Near your university](${site}/for/): the roles within reach of each university
 - [Pay](${site}/pay/): the pay companies state, side by side

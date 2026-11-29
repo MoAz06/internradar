@@ -6,7 +6,7 @@ import NewTab from "@/components/NewTab";
 import EmailSignup from "@/components/EmailSignup";
 import RoleFinder from "@/components/RoleFinder";
 import JsonLd from "@/components/JsonLd";
-import { companies, countries, links, radar } from "@/data/companies";
+import { countries, links, radar } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { longDate } from "@/lib/format";
 import { today, upcoming } from "@/lib/live";
@@ -14,6 +14,7 @@ import { buildItems } from "@/lib/buildItems";
 import { allPlacePages, fieldTitle, inCountry } from "@/lib/landing";
 import { startView } from "@/lib/rows";
 import { dataset, siteGraph } from "@/lib/schema";
+import { totalCompanies } from "@/lib/totals";
 
 /** What people type into Google is "tech internships" and "tech internships london", so the home page says that
  * in its title. The count comes from the night's build, like the headline. */
@@ -92,12 +93,12 @@ function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof u
         {story ? (
           <>
             <p className="font-display mt-2.5 text-[19px] leading-[1.32] font-bold text-balance text-ink">
-              Rejected by Shell? Apply again within 10 months and it&apos;s turned down automatically.
+              Rejected by Shell? Apply again within 10 months of your first application and it&apos;s turned down automatically.
             </p>
             <p className="mt-1.5 font-serif text-[14px] leading-[1.45] italic text-muted">
-              From the{" "}
+              From{" "}
               <a href={shell.url} target="_blank" rel="noreferrer" className="link not-italic">
-                Shell graduate programme page
+                Shell&apos;s internship page
                 <NewTab />
               </a>
               . Checked {longDate(shell.checked)}.
@@ -193,7 +194,7 @@ export default function Home() {
   return (
     <>
       <JsonLd data={siteGraph("Tech internships and graduate roles in Europe, with each company's hiring process, its rule on applying again and the pay it states.")} />
-      <JsonLd data={dataset({ roles: items.filter((x) => x.status !== "closed").length, companies: companies.length, countries: options.length }, now)} />
+      <JsonLd data={dataset({ roles: items.filter((x) => x.status !== "closed").length, companies: totalCompanies, countries: options.length }, now)} />
       <Section className="pt-6 pb-10 max-md:pt-3 max-md:pb-6">
         <div className="mb-5 max-md:mb-3">
           <h1 className="font-display leading-[1.18] text-ink">
@@ -204,7 +205,7 @@ export default function Home() {
           </h1>
           <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
             <p className="mono text-[12px] tracking-[0.04em] uppercase text-muted">
-              <b className="font-semibold text-ink">{companies.length}</b> companies ·{" "}
+              <b className="font-semibold text-ink">{totalCompanies}</b> companies ·{" "}
               <b className="font-semibold text-ink">{fresh}</b> new this week ·{" "}
               <Link href="/countries/" className="text-link hover:underline">
                 {options.length} countries
@@ -248,7 +249,7 @@ export default function Home() {
         )}
         <p className="mb-5 border-t-2 border-ink pt-3 text-[15.5px] leading-[1.5] md:hidden">
           {story
-            ? "Rejected by Shell? Apply again within 10 months and it's turned down automatically. "
+            ? "Rejected by Shell? Apply again within 10 months of your first application and it's turned down automatically. "
             : "When can you apply again after a rejection? "}
           <Link href="/reapply/" className="link font-semibold">
             All {reapplyRules.length} re-apply rules

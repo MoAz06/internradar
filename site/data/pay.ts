@@ -29,7 +29,7 @@ const lloyds: Rule[] = [{ kind: "Graduate", pay: { label: "£48,500 (graduate sc
 export const payRules: Record<string, Rule[]> = {
   "da-vinci-trading": [{ kind: "Graduate", pay: { label: "€100,000 a year base salary, a €20,000 sign-on bonus and variable pay", short: "€100k/yr", ...paid("YEAR", "EUR", 100000) } }],
   asml: [{ kind: "Internship", pay: { label: "€600 a month for EU students on a bachelor's or master's (full time)", short: "€600/mo", ...paid("MONTH", "EUR", 600) } }],
-  bol: [{ pay: { label: "€550 a month", short: "€550/mo", ...paid("MONTH", "EUR", 550) } }],
+  bol: [{ kind: "Internship", pay: { label: "€550 a month", short: "€550/mo", ...paid("MONTH", "EUR", 550) } }],
   philips: [{ pay: { label: "€500 to €700 a month gross (full time), depending on education level", short: "€500–700/mo", ...paid("MONTH", "EUR", 500, 700) } }],
   "google-amsterdam": [
     { title: /Student Researcher/, pay: { label: "€68,500 (Bachelor's), €71,000 (Master's), €86,500 (PhD); the posting doesn't say if this is a year", short: "€68,500+" } },

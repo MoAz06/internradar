@@ -25,6 +25,12 @@ export function generateStaticParams() {
     .map((p) => ({ country: p.slug }));
 }
 
+/** The same page in the country's own language, where there is one. */
+const ownLanguage: Record<string, { lang: string; path: string; label: string } | undefined> = {
+  DE: { lang: "de", path: "/praktika/", label: "Diese Seite auf Deutsch" },
+  FR: { lang: "fr", path: "/stages-france/", label: "Cette page en français" },
+};
+
 const find = (slug: string) => countryPages().find((p) => p.slug === slug && p.code !== "NL");
 
 const describe = (p: CountryPage, year: number) =>
@@ -37,7 +43,8 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
   const year = summerYear(today());
   const title = `Tech internships in ${titleName(p)} ${year}`;
   const d = describe(p, year);
-  const languages = p.code === "DE" ? { en: `/countries/${p.slug}/`, de: "/praktika/" } : undefined;
+  const own = ownLanguage[p.code];
+  const languages = own ? { en: `/countries/${p.slug}/`, [own.lang]: own.path } : undefined;
   return { title, description: d, alternates: { canonical: `/countries/${p.slug}/`, ...(languages ? { languages } : {}) }, ...og(title, d, "companies", `/countries/${p.slug}/`) };
 }
 
@@ -75,6 +82,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
     .map((r) => r.company)
     .sort((a, b) => a.localeCompare(b));
   const others = countryPages().filter((k) => k.code !== p.code);
+  const own = ownLanguage[p.code];
 
   return (
     <Section className="pt-8 pb-16 sm:pt-10">
@@ -90,11 +98,11 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
       <h1 className="mt-1 text-[28px] leading-tight font-bold sm:text-[40px]">Tech internships and graduate roles in {inCountry(p.name)}</h1>
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
         {describe(p, year)} Deadlines first. The company pages have the interview steps and the re-apply rule.
-        {p.code === "DE" && (
+        {own && (
           <>
             {" "}
-            <Link href="/praktika/" className="link" lang="de">
-              Diese Seite auf Deutsch
+            <Link href={own.path} className="link" lang={own.lang}>
+              {own.label}
             </Link>
             .
           </>

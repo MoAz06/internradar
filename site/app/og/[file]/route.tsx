@@ -4,10 +4,12 @@ import { ImageResponse } from "next/og";
 import { companies, countries, lastChecked, radar } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
+import { companyCount } from "@/lib/companyNames";
 import { edition } from "@/lib/edition";
 import { longDate, shortDate } from "@/lib/format";
 import { live, upcoming } from "@/lib/live";
 import type { Item } from "@/lib/items";
+import { totalCompanies } from "@/lib/totals";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -50,7 +52,7 @@ function closingFirst(items: Item[], n: number): Item[] {
 
 /** The Shell rule, while Shell states it: the strongest re-apply example on the list. */
 const shellLine = () =>
-  reapplyRules.some((r) => r.slug === "shell" && r.group === "wait") ? "Rejected by Shell? Apply again within 10 months and it's turned down automatically." : "";
+  reapplyRules.some((r) => r.slug === "shell" && r.group === "wait") ? "Rejected by Shell? Apply again within 10 months of your first application and it's turned down automatically." : "";
 
 /** What each preview says: a small label, a headline and one line under it, or a few roles for the list pages. */
 function text(page: string): Preview {
@@ -64,7 +66,7 @@ function text(page: string): Preview {
       kicker: `Updated ${longDate(lastChecked)} · ${open} roles open in ${nCountries} countries`,
       head: "Tech internships in Europe, and how each company hires",
       rows: closingFirst(items, 3),
-      foot: shell && `${shell} Every company's re-apply rule is on the list.`,
+      foot: shell && `${shell} The rules of ${reapplyRules.length} companies are on the site.`,
     };
   }
   if (page === "nl") {
@@ -73,7 +75,7 @@ function text(page: string): Preview {
     const picnic = reapplyRules.some((r) => r.slug === "picnic" && r.group === "wait");
     return {
       label: "Netherlands",
-      kicker: `Updated ${longDate(lastChecked)} · ${new Set(here.map((x) => x.slug)).size} companies`,
+      kicker: `Updated ${longDate(lastChecked)} · ${companyCount(here.map((x) => x.company))} companies`,
       head: `${here.length} tech internships and graduate roles in the Netherlands`,
       rows: closingFirst(here, 3),
       foot: shell && `${shell}${picnic ? " Picnic recommends a year." : ""}`,
@@ -95,7 +97,7 @@ function text(page: string): Preview {
     return {
       kicker: "Re-apply rules",
       head: "When can you apply again after a rejection?",
-      sub: `${reapplyRules.length} companies say it on their own pages. Shell turns a second try within 10 months down automatically.`,
+      sub: `What ${reapplyRules.length} companies say on their own pages. Shell turns a second try within 10 months down automatically.`,
     };
   if (page === "share")
     return { kicker: "Share your process", head: "How did your application go?", sub: "The steps, how long each took, and the outcome. It helps the next person. No questions, no names." };
@@ -104,7 +106,7 @@ function text(page: string): Preview {
   if (page === "calendar")
     return { kicker: "Deadlines", head: "Every deadline in your own calendar", sub: "Google Calendar, Apple Calendar or Outlook. Subscribe once, it updates itself." };
   if (page === "pay") {
-    const n = new Set(buildItems().filter((x) => x.pay).map((x) => x.slug)).size;
+    const n = companyCount(buildItems().filter((x) => x.pay).map((x) => x.company));
     return { kicker: "Pay", head: "What tech internships in Europe pay", sub: `The figures ${n} companies state on their own pages, per country, in their own currency.` };
   }
   if (page === "stats") {
@@ -115,7 +117,7 @@ function text(page: string): Preview {
   if (page === "about")
     return { kicker: "About", head: "How to read the list", sub: "Where the data comes from, and how to add to it." };
   if (page === "companies")
-    return { kicker: "Companies", head: `${companies.length} companies, ${nCountries} countries`, sub: "Roles, process, re-apply rule and pay, from each company's own pages." };
+    return { kicker: "Companies", head: `${totalCompanies} companies, ${nCountries} countries`, sub: "Roles, process, re-apply rule and pay, from each company's own pages." };
   const c = companies.find((x) => x.slug === page)!;
   const k = countries.find((x) => x.code === c.country)?.name ?? c.country;
   const openHere = c.roles.filter((r) => ["open", "rolling"].includes(live(r).status)).length;

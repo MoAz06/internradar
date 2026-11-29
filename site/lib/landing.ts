@@ -5,6 +5,7 @@
 import type { Field } from "../data/types.ts";
 import { countries } from "../data/companies.ts";
 import { buildItems } from "./buildItems.ts";
+import { companyCount } from "./companyNames.ts";
 import { countryPageHref, fields, fold, type Item } from "./items.ts";
 
 const MIN = 3;
@@ -15,6 +16,7 @@ export const slugOf = (s: string) =>
     .replace(/^-|-$/g, "");
 
 const current = (items: Item[]) => items.filter((x) => x.status !== "closed");
+const companiesIn = (items: Item[]) => companyCount(items.map((x) => x.company));
 
 export type CityPage = { slug: string; city: string; countryName: string; items: Item[]; companies: number };
 
@@ -45,8 +47,8 @@ export function cityPages(): CityPage[] {
     }
   }
   return [...byCity.entries()]
-    .filter(([, p]) => p.items.length >= MIN && new Set(p.items.map((x) => x.slug)).size >= 2)
-    .map(([slug, p]) => ({ slug, city: p.city, countryName: p.items[0].countryName, items: p.items, companies: new Set(p.items.map((x) => x.slug)).size }))
+    .filter(([, p]) => p.items.length >= MIN && companiesIn(p.items) >= 2)
+    .map(([slug, p]) => ({ slug, city: p.city, countryName: p.items[0].countryName, items: p.items, companies: companiesIn(p.items) }))
     .sort((a, b) => b.items.length - a.items.length || a.city.localeCompare(b.city));
 }
 
@@ -66,7 +68,7 @@ export function countryPages(): CountryPage[] {
   return countries
     .map((k) => {
       const here = items.filter((x) => x.country === k.code);
-      return { code: k.code, name: k.name, slug: k.slug, items: here, companies: new Set(here.map((x) => x.slug)).size, cities: cities.filter((c) => c.countryName === k.name) };
+      return { code: k.code, name: k.name, slug: k.slug, items: here, companies: companiesIn(here), cities: cities.filter((c) => c.countryName === k.name) };
     })
     .filter((p) => p.items.length > 0)
     .sort((a, b) => b.items.length - a.items.length || a.name.localeCompare(b.name));
@@ -87,7 +89,7 @@ export function fieldPages(): FieldPage[] {
   const items = current(buildItems());
   return fields.map((field) => {
     const here = items.filter((x) => x.field === field);
-    return { slug: slugOf(field), field, items: here, companies: new Set(here.map((x) => x.slug)).size };
+    return { slug: slugOf(field), field, items: here, companies: companiesIn(here) };
   });
 }
 
@@ -124,7 +126,7 @@ export function allPlacePages(): PlacePage[] {
   const add = (kind: "country" | "city", place: string, placeName: string, placeHref: string, code: string | undefined, items: Item[]) => {
     for (const what of whats) {
       const here = what === "Graduate" ? items.filter((x) => x.kind === "Graduate") : items.filter((x) => x.field === what);
-      const companies = new Set(here.map((x) => x.slug)).size;
+      const companies = companiesIn(here);
       if (here.length < MIN || companies < 2) continue;
       const whatSlug = what === "Graduate" ? "graduate" : slugOf(what);
       const path = kind === "city" ? `/cities/${place}/${whatSlug}/` : code === "NL" ? `/nl/${whatSlug}/` : `/countries/${place}/${whatSlug}/`;

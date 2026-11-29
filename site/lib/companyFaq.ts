@@ -70,13 +70,14 @@ export function companyFaq(c: Company, mine: Item[], now: string): Pair[] {
     });
   }
 
-  // pay
+  // pay: an internship's when there is one, and the question is about the role in the answer
   const paid = open.filter((x) => x.pay).sort((a, b) => (b.pay!.month ?? 0) - (a.pay!.month ?? 0));
   if (paid.length) {
-    const best = paid[0];
+    const best = paid.find((x) => x.kind === "Internship") ?? paid[0];
+    const who = { Internship: "interns", Graduate: "graduates", Thesis: "thesis students" }[best.kind];
     out.push({
       id: "pay",
-      q: `What does ${c.name} pay its interns?`,
+      q: `What does ${c.name} pay its ${who}?`,
       a: `${c.name} states ${best.pay!.label.replace(/\.?$/, "")} for its ${best.title}${paid.length > 1 ? `, and names pay for ${paid.length} open roles in all` : ""}.`,
     });
   }
