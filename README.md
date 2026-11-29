@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-299-blue) ![roles](https://img.shields.io/badge/roles-966-blue) ![checked](https://img.shields.io/badge/last%20checked-28%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-299-blue) ![roles](https://img.shields.io/badge/roles-966-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -139,7 +139,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ESA ESTEC](companies/esa-estec.md) | Intern in the Systems Department - FDIR System Engineering | Noordwijk | 🟢 until 30 Nov | From February 2027, on the first working day of a month | CV and motivation letter, shortlist from December to February, interview, maybe tests | Not stated | 20 Nov |
 | [ESA ESTEC](companies/esa-estec.md) | Intern in the Systems Department - Navigation Systems Implementation and Validation Section | Noordwijk | 🟢 until 30 Nov | From February 2027, on the first working day of a month | CV and motivation letter, shortlist from December to February, interview, maybe tests | Not stated | 20 Nov |
 | [ESA ESTEC](companies/esa-estec.md) | ESA Graduate Trainee programme 2027 | Noordwijk | 🟡 Positions go online every February | – | Up to three applications, CV and motivation letter, interviews on Microsoft Teams | Not stated | 20 Nov |
-| [De Nederlandsche Bank](companies/dnb.md) | Junior Python Engineer | AMS | 🟢 until 26 Nov | – | Motivation letter and CV, maybe an online assessment, two interviews, screening after the offer | Not stated | 20 Nov |
+| [De Nederlandsche Bank](companies/dnb.md) | Junior Python Engineer | AMS | 🔴 | – | Motivation letter and CV, maybe an online assessment, two interviews, screening after the offer | Not stated | 29 Nov |
 | [KLM](companies/klm.md) | Internship Computer Science | Schiphol | 🟢 until 23 Nov | From 1 February 2027 | No cover letter, questions in the form, an answer within two weeks after closing | Not stated | 20 Nov |
 | [Achmea](companies/achmea.md) | IT Management Trainee | Apeldoorn | 🟢 | March 2027 | Motivation questions, intelligence and learning test, interview, business case, second interview | Not stated | 20 Nov |
 | [Achmea](companies/achmea.md) | Hbo Meewerkstagiair Software Testing & Quality Assurance | Tilburg | 🟢 | February 2027, earlier by agreement | Reply within 5 working days, a first meeting, then the assignment is agreed | Not stated | 20 Nov |
@@ -169,7 +169,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Vanderlande](companies/vanderlande.md) | Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande | Veghel | 🔴 | – | See the company page | Not stated. | 26 Nov |
 | [Vanderlande](companies/vanderlande.md) | Internship/Graduation: Agentic AI Systems for Software Re-engineering | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation: Operational Digital Twin Automation | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 28 Nov |
-| [Vanderlande](companies/vanderlande.md) | Graduation: Supply chain risk assessment through an analytical digital twin | Veghel | 🟢 | January or February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 20 Nov |
+| [Vanderlande](companies/vanderlande.md) | Graduation: Supply chain risk assessment through an analytical digital twin | Veghel | 🔴 | January or February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 29 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation/Internship: AI Process Optimization in Engineering | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Nov |
 | [TomTom](companies/tomtom-amsterdam.md) | Software Engineering Internship - API Management | AMS | 🟢 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 25 Nov |
 | [TomTom](companies/tomtom-amsterdam.md) | Platform Engineering Internship - Observability | AMS | 🟢 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 25 Nov |
@@ -662,7 +662,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Software Developer Graduate: September 2027 Dublin | Dublin | 🟢 | September 2027 | Technical screen, recruiter interview, technical interview, final interview | Not stated | 16 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Site Reliability Engineer Graduate: 2027 | Dublin | 🟢 rolling | – | Technical screen, recruiter interview, technical interview(s), final interview | Not stated | 16 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Quantitative Strategy Developer Internship: Summer 2027 (Dublin) | Dublin | 🟢 rolling | Late June 2027 | Interviews: coding, maths, system design, behavioural | Not stated | 16 Nov |
-| [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Site Reliability Engineering University Co - Op Placement 2027 | Dublin | 🟢 rolling | – | Technical assessment, recruiter interview, technical interview | Not stated | 16 Nov |
+| [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Site Reliability Engineering University Co - Op Placement 2027 | Dublin | 🔴 | – | Technical assessment, recruiter interview, technical interview | Not stated | 29 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Quantitative Research Internship: Summer 2027 | Dublin | 🟢 rolling | Late June 2027 | Not stated | Not stated | 16 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Quantitative Systematic Trading Internship: Summer 2027 | Dublin | 🟢 rolling | Late June 2027 | Not stated | Not stated | 16 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-dublin.md) | Quantitative Researcher - Graduate: 2027 | Dublin | 🟢 rolling | Unclear: title says 2027, text says June 2026 | Not stated | Not stated | 16 Nov |
@@ -801,7 +801,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Chargé(e) de recrutement - Cybersécurité - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 27 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Chargé(e) de recrutement - Cybersécurité - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se - Fullstack - Services Publics - Rouen | Rouen | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) DevOps - Toulon | Six-Fours-les-Plages | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Data - Aéroline - Aix-en-Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -948,7 +948,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-valencia.md) | FY27 Engineering Intern – Hardware, Software & Systems | Valencia | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-valencia.md) | Software QA Intern | Valencia | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-valencia.md) | Digital Design Engineering​ Intern | Valencia | 🟢 | – | See the company page | Not stated | 19 Nov |
-| [Back Market](companies/back-market-barcelona.md) | Data Analyst Intern | Barcelona | 🟢 | January 2027 | Skill-fit interview with a live case, a call with Talent Acquisition, then a culture-fit interview with the manager | Not stated | 20 Nov |
+| [Back Market](companies/back-market-barcelona.md) | Data Analyst Intern | Barcelona | 🔴 | January 2027 | Skill-fit interview with a live case, a call with Talent Acquisition, then a culture-fit interview with the manager | Not stated | 29 Nov |
 | [Bitpanda](companies/bitpanda-barcelona.md) | Intern, Data Engineering | Barcelona | 🟢 | 1 February 2027 | Hiring starts in October 2026; the steps for interns are not stated | Not stated | 20 Nov |
 | [Ericsson](companies/ericsson-malaga.md) | AI Adoption Developer Internship | Madrid | 🟢 | – | See the company page | Not stated | 26 Nov |
 | [Ericsson](companies/ericsson-malaga.md) | Ericsson Málaga Tech Internships - A Place for Impact | Málaga | 🟢 | – | Recruiter call, then one to three interviews | Not stated | 20 Nov |
@@ -974,7 +974,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | DevOps Engineer - Internship (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI & Automation Development (f/m/div.) | Aveiro | 🔴 | – | See the company page | Not stated | 27 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: C# Developer (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
-| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.) | Ovar | 🔴 | – | See the company page | Not stated | 29 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI Software Engineer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: iOS Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -1043,7 +1043,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Bitpanda](companies/bitpanda-vienna.md) | Intern, Java Engineer | Vienna | 🔴 | 1 February 2027 | Not stated | Not stated | 25 Nov |
-| [Bitpanda](companies/bitpanda-vienna.md) | Intern, Business Intelligence | Vienna | 🟢 | 1 February 2027 | Not stated | Not stated | 17 Nov |
+| [Bitpanda](companies/bitpanda-vienna.md) | Intern, Business Intelligence | Vienna | 🔴 | 1 February 2027 | Not stated | Not stated | 29 Nov |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Upper Austria | Linz and Vienna | 🟢 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Nov |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Vienna | Linz and Vienna | 🟢 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Nov |
 | [Infineon](companies/infineon-villach.md) | Internship - AMS System-Level Simulation and AI Automation (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 25 Nov |

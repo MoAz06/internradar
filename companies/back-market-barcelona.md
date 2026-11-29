@@ -7,7 +7,7 @@ Careers page: https://www.backmarket.com/en-us/careers/home/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Data Analyst Intern | Open, no deadline listed | January 2027 | 5 to 6 months, full time | Bachelor's or Master's student in business, management or engineering with a data focus; SQL; fluent English; your Spanish university must sign an internship agreement | [link](https://jobs.ashbyhq.com/backmarket/fb5d65f8-3619-46fa-8397-43d9ec1450f6) | 2026-11-20 |
+| Data Analyst Intern | The posting was taken down by 28 Nov 2026 | January 2027 | 5 to 6 months, full time | Bachelor's or Master's student in business, management or engineering with a data focus; SQL; fluent English; your Spanish university must sign an internship agreement | [link](https://jobs.ashbyhq.com/backmarket/fb5d65f8-3619-46fa-8397-43d9ec1450f6) | 2026-11-29 |
 
 ## Process, as the company describes it
 

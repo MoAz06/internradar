@@ -7,7 +7,7 @@ Careers page: https://www.werkenbijdnb.nl/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Junior Python Engineer | Closes 26 Nov 2026 | Not stated | One-year contract, with the prospect of staying | HBO or WO level in computer science, software engineering, data science or similar; starters and almost-graduates are invited | [link](https://www.werkenbijdnb.nl/nl/banen/amsterdam/junior-python-engineer/3875/46957437248) | 2026-11-20 |
+| Junior Python Engineer | The posting was taken down by 28 Nov 2026 | Not stated | One-year contract, with the prospect of staying | HBO or WO level in computer science, software engineering, data science or similar; starters and almost-graduates are invited | [link](https://www.werkenbijdnb.nl/nl/banen/amsterdam/junior-python-engineer/3875/46957437248) | 2026-11-29 |
 
 ## Process, as the company describes it
 
