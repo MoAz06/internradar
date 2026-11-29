@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "By agreement",
+        duration: "6 months, mandatory internship",
+        eligibility: "Studies in simulation engineering, informatics, industrial, mechanical or electrical engineering; strong Tecnomatix Plant Simulation and SimTalk 2.0, Python a plus; on site; English or German.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000163872029",
+        checked: "2026-11-29",
+        city: "Bühl",
+      },
+      {
         title: "Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.)",
         kind: "Internship",
         field: "Data and AI",
@@ -862,6 +877,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000153500999-internship-agentic-ai-for-automated-code-generation-in-safety-critical-embedded-software", checked: "2026-11-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000160859365-pflichtpraktikum-im-bereich-agile-softwareentwicklung-automatisierung-ki", checked: "2026-11-16" },
       { url: "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=Praktikum%20Software&country=de", checked: "2026-11-16" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163872029", checked: "2026-11-29" },
     ],
   },
   {

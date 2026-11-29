@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Open, no deadline listed | By agreement | 6 months, mandatory internship | Studies in simulation engineering, informatics, industrial, mechanical or electrical engineering; strong Tecnomatix Plant Simulation and SimTalk 2.0, Python a plus; on site; English or German. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163872029) | 2026-11-29 |
 | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) | 2026-11-24 |
 | Master Thesis AI-based Sensorless Edrive Control | The posting was taken down by 27 Nov 2026 |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000147155080) | 2026-11-28 |
 | Praktikum Softwareentwicklung und Datenanalyse | Open, no deadline listed |  | 20 weeks |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000147895909) | 2026-11-20 |
@@ -66,5 +67,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000153500999-internship-agentic-ai-for-automated-code-generation-in-safety-critical-embedded-software checked 2026-11-16
 - https://jobs.smartrecruiters.com/BoschGroup/744000160859365-pflichtpraktikum-im-bereich-agile-softwareentwicklung-automatisierung-ki checked 2026-11-16
 - https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=Praktikum%20Software&country=de checked 2026-11-16
+- https://jobs.smartrecruiters.com/BoschGroup/744000163872029 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

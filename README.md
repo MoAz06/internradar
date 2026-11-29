@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1025-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1026-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -470,6 +470,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🟢 | – | CV screening, initial interview, assessment centre | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Bühl | 🟢 | By agreement | Not stated | Not stated | 29 Nov |
 | [Bosch](companies/bosch.md) | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Waltenhofen | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Bosch](companies/bosch.md) | Master Thesis AI-based Sensorless Edrive Control | Renningen | 🔴 | – | See the company page | Not stated | 28 Nov |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung und Datenanalyse | Ansbach | 🟢 | – | See the company page | Not stated | 20 Nov |
