@@ -28,7 +28,7 @@ export default function AlertsPage() {
       <div className="max-w-[720px]">
         <h1 className="text-[28px] leading-tight font-bold sm:text-[36px]">Alerts</h1>
         <p className="mt-3 text-[17px] leading-[1.6] text-muted">
-          {links.newsletter ? "Three" : "Two"} ways to hear about new roles without checking the site. Pick the one you already use.
+          {links.newsletter ? "Four" : "Three"} ways to hear about new roles without checking the site. Pick the one you already use.
         </p>
 
         {links.newsletter && (
@@ -102,6 +102,26 @@ export default function AlertsPage() {
           </Link>{" "}
           has a feed and a calendar under Follow.
         </p>
+
+        <h2 className="mt-8 border-t-2 border-ink pt-3 text-[20px] font-bold">In your study Discord</h2>
+        <p className="mt-1 text-[16px] leading-[1.55] text-muted">
+          Most study associations have a Discord with a channel for internships. A free bot can post every new role there,
+          so nobody has to check the site. It takes a minute, and anyone who may add a bot to the server can do it.
+        </p>
+        <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-[16px] leading-[1.55]">
+          <li>
+            Add{" "}
+            <a href="https://monitorss.xyz/" className="link" data-track="discord-monitorss">
+              MonitoRSS
+            </a>{" "}
+            to the server. It only needs to post in one channel.
+          </li>
+          <li>
+            In its control panel, add a feed: the link of your country above, or{" "}
+            <code className="text-[15px]">https://internradar.eu/feeds/new.xml</code> for every country.
+          </li>
+          <li>Pick the channel. From then on each new role shows up there, with the deadline and the link to the posting.</li>
+        </ol>
       </div>
     </Section>
   );

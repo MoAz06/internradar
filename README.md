@@ -8,6 +8,10 @@ Tech internships and new grad roles in Europe, with the part nobody writes down:
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
 
+![The list: company, role and how they hire, place, pay and closing date](docs/screenshot.png)
+
+The same list as data: [open-roles.json](https://internradar.eu/open-roles.json) and [open-roles.csv](https://internradar.eu/open-roles.csv), rebuilt every night. MIT.
+
 <!-- gen:list -->
 **Jump to:** [🇳🇱 Netherlands](#netherlands) · [🇬🇧 United Kingdom](#united-kingdom) · [🇩🇪 Germany](#germany) · [🇨🇭 Switzerland](#switzerland) · [🇮🇪 Ireland](#ireland) · [🇫🇷 France](#france) · [🇸🇪 Sweden](#sweden) · [🇩🇰 Denmark](#denmark) · [🇫🇮 Finland](#finland) · [🇳🇴 Norway](#norway) · [🇪🇸 Spain](#spain) · [🇵🇹 Portugal](#portugal) · [🇵🇱 Poland](#poland) · [🇦🇹 Austria](#austria) · [🇧🇪 Belgium](#belgium) · [🇮🇹 Italy](#italy) · [On the radar](#on-the-radar) · [How to read this](#how-to-read-this)
 
