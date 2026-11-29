@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/it-it/careers/life-at-accenture/internsh
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Junior Data Engineer – Internship | Open, no deadline listed | Not stated | Not stated | Not stated in what the job board shows; open the posting for the requirements. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206) | 2026-11-29 |
 | Cloud Transformation Internship | Open, no deadline listed |  |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Assago-Via-del-Mulino-11a/Cloud-Transformation-Internship_R00355331) | 2026-11-25 |
 
 ## Process, as the company describes it
@@ -42,5 +43,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.accenture.com/it-it/careers/life-at-accenture/internships-students checked 2026-11-25
 - https://www.accenture.com/it-it/careers/explore-careers/area-of-interest/journey-to-accenture checked 2026-11-25
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers checked 2026-11-25
+- https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

@@ -841,6 +841,21 @@ export const it: Company[] = [
     careersUrl: "https://www.accenture.com/it-it/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "Junior Data Engineer – Internship",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Not stated in what the job board shows; open the posting for the requirements.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206",
+        checked: "2026-11-29",
+        city: "Naples",
+      },
+      {
         title: "Cloud Transformation Internship",
         kind: "Internship",
         field: "Software",
@@ -872,6 +887,7 @@ export const it: Company[] = [
       { url: "https://www.accenture.com/it-it/careers/life-at-accenture/internships-students", checked: "2026-11-25" },
       { url: "https://www.accenture.com/it-it/careers/explore-careers/area-of-interest/journey-to-accenture", checked: "2026-11-25" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers", checked: "2026-11-25" },
+      { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206", checked: "2026-11-29" },
     ],
     notes: [
       "The posting is the Cloud Transformation Internship, based in Assago (Via del Mulino 11a, near Milan), also listed for Rome and Turin.",

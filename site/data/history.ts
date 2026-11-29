@@ -1030,7 +1030,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "abb-vasteras|Thesis Work -Active Vision for AI-based Robot Manipulation with a 2-DOF Movable Camera Head|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Thesis-Work--Active-Vision-for-AI-based-Robot-Manipulation-with-a-2-DOF-Movable-Camera-Head_JR00049510":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-01"]]},
   "abb-krakow|Student Internship - Cloud & Hosting Technology Operations Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Cloud---Hosting-Technology-Operations-Intern_JR00054005":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-11"]]},
   "accenture-poland|Data & AI Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "accenture-portugal|Technology Graduate Programme - French Speaker|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra-IPN/Technology-Graduate-Programme---French-Speaker_R00341607":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "accenture-portugal|Technology Graduate Programme - French Speaker|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra-IPN/Technology-Graduate-Programme---French-Speaker_R00341607":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "accenture-italy|Junior Data Engineer – Internship|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
