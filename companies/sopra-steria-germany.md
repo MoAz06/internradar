@@ -7,6 +7,7 @@ Careers page: https://www.soprasteria.de/karriere
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent Frontend- & Backend-Entwicklung (m/w/d) | Open, no deadline listed | Not stated | 10 to 20 hours a week during the semester | Enrolled in computer science, business informatics or a similar programme. Ideally first knowledge of Angular, React, C#, Java, SQL or Git. German at B2 or better, plus English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000103505110) | 2026-11-29 |
 
 ## Process, as the company describes it
 
@@ -33,5 +34,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 
 - https://jobs.smartrecruiters.com/SopraSteria1 checked 2026-11-29
 - https://www.soprasteria.de/karriere checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000103505110 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

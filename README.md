@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-970-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-971-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -586,6 +586,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-mannheim.md) | MSc or BSc Thesis / Internship (m/f/d) AI for Intent-Based Networking | Mannheim | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Taktile](companies/taktile-berlin.md) | Software Engineer Intern | Berlin | 🟢 | – | See the company page | Taktile encourages you to “reapply in six months”. If you have recently been through its interviews, it usually recommends waiting “a few months” until you have new experience to share. | 25 Nov |
 | [Taktile](companies/taktile-berlin.md) | Software Engineer Internship for HPI Students | Berlin | 🟢 | – | See the company page | Taktile encourages you to “reapply in six months”. If you have recently been through its interviews, it usually recommends waiting “a few months” until you have new experience to share. | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Frontend- & Backend-Entwicklung (m/w/d) | Hamburg | 🟢 | – | Not stated | Not stated | 29 Nov |
 
 32 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 

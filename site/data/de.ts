@@ -2888,7 +2888,23 @@ export const de: Company[] = [
     country: "DE",
     city: "Several cities in Germany",
     careersUrl: "https://www.soprasteria.de/karriere",
-    roles: [],
+    roles: [
+      {
+        title: "Werkstudent Frontend- & Backend-Entwicklung (m/w/d)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "10 to 20 hours a week during the semester",
+        eligibility: "Enrolled in computer science, business informatics or a similar programme. Ideally first knowledge of Angular, React, C#, Java, SQL or Git. German at B2 or better, plus English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505110",
+        checked: "2026-11-29",
+        city: "Hamburg",
+      },
+    ],
     process: [],
     reapply: "Not stated",
     pay: [],
@@ -2896,6 +2912,7 @@ export const de: Company[] = [
     sources: [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1", checked: "2026-11-29" },
       { url: "https://www.soprasteria.de/karriere", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505110", checked: "2026-11-29" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",
