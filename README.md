@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1021-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1022-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1003,6 +1003,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Datadog](companies/datadog-madrid.md) | Software Engineering Intern | Madrid | 🟢 | February 2027 | Not stated | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-madrid.md) | AI and Data Intern | Las Rozas, Madrid | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [HP](companies/hp-barcelona.md) | Data Science Intern | Sant Cugat del Vallès | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 - Digital Transformation & Data Strategy Internship | Getafe | 🟢 | Early March 2027 | Selection is run with Randstad between October 2026 and January 2027. | Not stated | 29 Nov |
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 Generation and Management of AC ICDs using AI Technology Intern | Getafe | 🟢 | Early March 2027 | Selection is run with Randstad between October 2026 and January 2027. | Not stated | 29 Nov |
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 AI Repair Solutions Internship | Sevilla | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-spain.md) | #Xplorer 2027 AI deployment to support production Intern | Getafe | 🟢 | February 2027 | See the company page | Not stated | 25 Nov |
