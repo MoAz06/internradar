@@ -1,3 +1,4 @@
+import { answers } from "@/lib/answers";
 import { buildItems } from "@/lib/buildItems";
 import { today } from "@/lib/live";
 import { counts, openRoles } from "@/lib/openRoles";
@@ -10,6 +11,10 @@ const site = "https://internradar.eu";
 export function GET() {
   const now = today();
   const n = counts(openRoles(buildItems(now)));
+  // the same ten sentences as /answers/ and its FAQ schema
+  const faq = answers(now)
+    .pairs.map((p) => `- ${p.q} ${p.a} More on ${site}/answers/#${p.id}`)
+    .join("\n");
   const text = `# internradar
 
 > Tech internships and new grad roles in Europe, with the hiring process at each company.
@@ -46,6 +51,10 @@ The list is rebuilt every night. New postings on the companies' job boards are a
 - [Re-apply rules](${site}/reapply/): companies with a waiting time after a rejection
 - [Opening soon](${site}/radar/): programmes that open later in the season
 - [About](${site}/about/): where the data comes from and how to add to it
+
+## Questions, answered from the data as of ${now}
+
+${faq}
 `;
   return new Response(text, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

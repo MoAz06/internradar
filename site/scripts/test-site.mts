@@ -35,6 +35,7 @@ import { cleanFeedback } from "../lib/feedbackForm.ts";
 import { askAt, returnEvent } from "../lib/mine.ts";
 import { shareUrl } from "../lib/share.ts";
 import { groupChatText } from "../lib/groupchat.ts";
+import { answers, faqSchema } from "../lib/answers.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -829,4 +830,23 @@ test("group chat message: the soonest deadlines first, five lines at most, one l
   assert.ok(lines.at(-1)!.endsWith("https://internradar.eu/edition/?ref=groupchat"));
   // nothing to show: the heading and the link stay
   assert.equal(groupChatText("Nothing:", [], "https://x").split("\n").filter((l) => /^\d\. /.test(l)).length, 0);
+});
+
+test("answers: ten questions, each with a whole sentence from the data, the same ones in the FAQ schema", () => {
+  const { pairs } = answers("2026-11-29");
+  assert.equal(pairs.length, 10);
+  assert.deepEqual(
+    pairs.map((p) => p.id),
+    ["pay", "reapply", "tests", "opening", "closing", "visa", "moving", "languages", "thesis", "working-student"],
+  );
+  for (const p of pairs) {
+    assert.ok(p.q.endsWith("?"), p.id);
+    assert.ok(p.a.length > 30 && /[.]$/.test(p.a), p.id);
+    assert.ok(!/undefined|NaN|\[object/.test(p.a), p.id);
+  }
+  const faq = faqSchema(pairs) as { "@type": string; mainEntity: { name: string; acceptedAnswer: { text: string } }[] };
+  assert.equal(faq["@type"], "FAQPage");
+  assert.equal(faq.mainEntity.length, 10);
+  assert.equal(faq.mainEntity[6].name, "Which companies help with moving or housing?");
+  assert.equal(faq.mainEntity[6].acceptedAnswer.text, pairs[6].a);
 });
