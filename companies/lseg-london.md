@@ -7,6 +7,7 @@ Careers page: https://www.lseg.com/en/careers/graduate-internship-programmes
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Engineering Graduate Programme (Nottingham) | Rolling review. The page says applications closed 16 November 2026, but the posting is still open. | September 2027 | 12 months, then a permanent role | Final-year bachelor's or master's student in computer science, engineering, IT or similar, finishing before August or September 2027, or a 2026 graduate. A strong interest in technology and in financial markets. | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-Nottingham-1-Chapel-Qtr/Engineering-Graduate-Programme_R0123391) | 2026-11-29 |
 | Intern - Software Engineer | Closes 30 Nov 2026 |  | 12 weeks |  | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Software-Engineer_R0124267) | 2026-11-25 |
 | Intern - Quantitative Services | Closes 30 Nov 2026 |  | 12 weeks |  | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Quantitative-Services_R0124311-2) | 2026-11-25 |
 
