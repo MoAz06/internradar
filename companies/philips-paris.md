@@ -7,6 +7,7 @@ Careers page: https://www.careers.philips.com/student/fr/en
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage AI Scientist – Medical Synthetic Data Generation | Open, no deadline listed | By April 2027, ideally March or earlier | 6 months | Final-year engineering school or university student in deep learning, computer vision or data science; some deep learning or computer vision experience; Python and PyTorch; professional English. In the office at least three days a week. | [link](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Paris-FR/Stage-AI-Scientist---Medical-Synthetic-Data-Generation_593162-1) | 2026-11-29 |
 
 ## Process, as the company describes it
 
