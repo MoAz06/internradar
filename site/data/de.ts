@@ -2890,6 +2890,21 @@ export const de: Company[] = [
     careersUrl: "https://www.soprasteria.de/karriere",
     roles: [
       {
+        title: "Werkstudent Integration & Service – Schwerpunkt IT (m/w/d)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "10 to 20 hours a week during the semester",
+        eligibility: "Enrolled in engineering, computer science, electrical engineering or similar, at least in the third bachelor's semester or in a master's. Ideally first experience with Linux, networks, virtualisation, clusters or cloud. German at B2 or better, plus English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000138324560",
+        checked: "2026-11-29",
+        city: "Berlin or Frankfurt",
+      },
+      {
         title: "Werkstudent Cybersecurity (m/w/d)",
         kind: "Internship",
         field: "Software",
@@ -2975,6 +2990,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000125041029", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505695", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000138324560", checked: "2026-11-29" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",
