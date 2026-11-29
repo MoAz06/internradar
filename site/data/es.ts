@@ -746,6 +746,20 @@ export const es: Company[] = [
     careersUrl: "https://jobs.hp.com/",
     roles: [
       {
+        title: "Data & AI Intern - Intelligent Operations",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "4 to 12 months, part time (4 hours a day) or full time",
+        eligibility: "Enrolled at a university in Spain for the whole internship and able to sign an internship agreement; student in data engineering, AI, computer engineering or data science. Paid, and a route into the HP Graduate Program.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1",
+        checked: "2026-11-29",
+      },
+      {
         title: "Data Science Intern",
         kind: "Internship",
         field: "Data and AI",
@@ -777,6 +791,7 @@ export const es: Company[] = [
       { url: "https://apply.hp.com/careers/job/43321122", checked: "2026-11-24" },
       { url: "https://www.hp.com/us-en/jobs/barcelona.html", checked: "2026-11-24" },
       { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite", checked: "2026-11-24" },
+      { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1", checked: "2026-11-29" },
     ],
     notes: [
       "The Sant Cugat internships start in February 2027 and last 4 to 12 months.",
