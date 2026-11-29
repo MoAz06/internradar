@@ -27,7 +27,13 @@ export default function Nav() {
   ];
   return (
     <>
-      <MobileNav roles={roles} radar={radar} reapplyCount={reapplyRules.length} checked={shortDate(lastChecked)} />
+      <MobileNav
+        roles={roles}
+        radar={radar}
+        companiesCount={companies.length}
+        reapplyCount={reapplyRules.length}
+        checked={shortDate(lastChecked)}
+      />
       <header className="mx-auto w-full max-w-[1360px] px-4 pt-5 max-md:hidden sm:px-6 lg:px-10 print:hidden">
         <div className="grid grid-cols-[1fr_auto_1fr] items-center pb-3">
           <span className="mono text-[12px] tracking-[0.06em] uppercase text-muted">

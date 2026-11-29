@@ -38,7 +38,7 @@ export default function Companies() {
       <Section className="pt-8 pb-6 sm:pt-10">
         <h1 className="font-display text-[28px] leading-tight font-bold sm:text-[38px]">All companies</h1>
         <p className="mt-2 max-w-[760px] font-serif text-[16.5px] leading-[1.55] text-muted">
-          {companies.length} companies across {groups.length} countries. Each dossier lists open roles, hiring steps, stated pay, re-apply cooldowns and verified sources.
+          {companies.length} companies across {groups.length} countries. Each page lists open roles, hiring steps, stated pay, re-apply rules and sources.
         </p>
       </Section>
 

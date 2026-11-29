@@ -17,11 +17,13 @@ type Entry = { href: string; label: string; meta?: string; track?: string };
 export default function MobileNav({
   roles,
   radar,
+  companiesCount,
   reapplyCount,
   checked,
 }: {
   roles: number;
   radar: number;
+  companiesCount: number;
   reapplyCount: number;
   checked: string;
 }) {
@@ -147,9 +149,9 @@ export default function MobileNav({
     },
     {
       num: "02",
-      title: "Research & Data",
+      title: "Companies & rules",
       entries: [
-        { href: "/companies/", label: "Companies", meta: "Dossiers" },
+        { href: "/companies/", label: "Companies", meta: String(companiesCount) },
         { href: "/companies/#cities", label: "Cities" },
         { href: "/companies/#fields", label: "Fields" },
         { href: "/pay/", label: "Pay comparison", meta: "Stated €" },
