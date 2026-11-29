@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "4 to 6 months",
+        eligibility: "Engineering school or master's in computer science, for a 4 to 6 month internship in Java, Angular and Spring Boot development. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000163460113",
+        checked: "2026-11-29",
+        city: "Annecy",
+      },
+      {
         title: "Stage - Chargé(e) de recrutement - Cybersécurité - Toulouse",
         kind: "Internship",
         field: "Software",
@@ -2480,6 +2495,7 @@ export const fr: Company[] = [
       { url: "https://careers.soprasteria.fr/tst-blog/2026-10/recherche-stage-2026", checked: "2026-11-25" },
       { url: "https://careers.soprasteria.fr/", checked: "2026-11-25" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1", checked: "2026-11-25" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163460113", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship in Java, Angular and Spring Boot development. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000163460113) | 2026-11-29 |
 | Stage - Chargé(e) de recrutement - Cybersécurité - Toulouse | The posting was taken down by 28 Nov 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000163847868) | 2026-11-29 |
 | Stage - Développeur/se - Fullstack - Services Publics - Rouen | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000149328834) | 2026-11-25 |
 | Stage - Ingénieur(e) DevOps - Toulon | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156338996) | 2026-11-25 |
@@ -63,5 +64,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.soprasteria.fr/tst-blog/2026-10/recherche-stage-2026 checked 2026-11-25
 - https://careers.soprasteria.fr/ checked 2026-11-25
 - https://jobs.smartrecruiters.com/SopraSteria1 checked 2026-11-25
+- https://jobs.smartrecruiters.com/SopraSteria1/744000163460113 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
