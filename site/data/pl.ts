@@ -807,6 +807,21 @@ export const pl: Company[] = [
     careersUrl: "https://careers.abb/poland/pl/",
     roles: [
       {
+        title: "Student Internship - Cloud & Hosting Technology Operations Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Closes 11 Dec 2026",
+        closes: "2026-12-11",
+        start: "Not stated",
+        duration: "Not stated; at least 30 hours a week",
+        eligibility: "Student status, good written and spoken English, and at least 30 hours a week available. Cloud and hosting technology operations.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Cloud---Hosting-Technology-Operations-Intern_JR00054005",
+        checked: "2026-11-29",
+      },
+      {
         title: "Student Internship - Front-End Software Development",
         kind: "Internship",
         field: "Software",
@@ -851,6 +866,7 @@ export const pl: Company[] = [
       { url: "https://careers.abb/global/en/how-to-apply", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/ABB-Krakw-Student-Internship-Talent-Pool---Leave-Your-CV_JR00042570", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page", checked: "2026-11-24" },
+      { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Cloud---Hosting-Technology-Operations-Intern_JR00054005", checked: "2026-11-29" },
     ],
     notes: [
       "You need to stay a student for the whole internship, work at least 20 hours a week and speak English at B2 level or above.",
