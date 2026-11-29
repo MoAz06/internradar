@@ -926,6 +926,20 @@ export const pl: Company[] = [
     careersUrl: "https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "Data & AI Internship Program (She/He/They)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 3 months, 4 to 5 days a week",
+        eligibility: "Interest in big data, data analytics or AI development and in cloud tools; able to work independently in a team. Paid, with flexible hours.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786",
+        checked: "2026-11-29",
+      },
+      {
         title: "Software Testing Internship Program (She/He/They)",
         kind: "Internship",
         field: "Software",
@@ -988,6 +1002,7 @@ export const pl: Company[] = [
       { url: "https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students", checked: "2026-11-25" },
       { url: "https://www.accenture.com/pl-en/careers/explore-careers/area-of-interest/journey-to-accenture", checked: "2026-11-25" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers", checked: "2026-11-25" },
+      { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786", checked: "2026-11-29" },
     ],
     notes: [
       "Three open intern roles: AI/MLOps Internship Program (Warsaw, also Kraków), LLM Engineer Internship Program (Warsaw) and Software Testing Internship Program (Łódź, also Katowice).",

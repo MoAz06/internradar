@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/pl-en/careers/life-at-accenture/internsh
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Data & AI Internship Program (She/He/They) | Open, no deadline listed | Not stated | At least 3 months, 4 to 5 days a week | Interest in big data, data analytics or AI development and in cloud tools; able to work independently in a team. Paid, with flexible hours. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786) | 2026-11-29 |
 | Software Testing Internship Program (She/He/They) | Open, no deadline listed |  |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931) | 2026-11-25 |
 | LLM Engineer Internship Program (She/He/They) | Open, no deadline listed |  |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/LLM-Engineer-Internship-Program--She-He-They-_R00373683) | 2026-11-25 |
 | AI/MLOps Internship Program (She/He/They) | Open, no deadline listed |  |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/AI-MLOps-Internship-Program--She-He-They-_R00352434) | 2026-11-25 |
@@ -46,5 +47,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students checked 2026-11-25
 - https://www.accenture.com/pl-en/careers/explore-careers/area-of-interest/journey-to-accenture checked 2026-11-25
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers checked 2026-11-25
+- https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
