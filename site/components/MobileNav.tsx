@@ -12,7 +12,7 @@ export const INDEX_EVENT = "internradar:index";
 
 type Entry = { href: string; label: string; meta?: string; track?: string };
 
-/** Mobile editorial masthead + full Index drawer (also reachable from the bottom dock's INDEX tab). */
+/** Mobile header and slide-out index drawer. */
 export default function MobileNav({
   roles,
   radar,
@@ -27,8 +27,12 @@ export default function MobileNav({
   const path = usePathname();
   const [open, setOpen] = useState(false);
   const [saved, setSaved] = useState(0);
+  const [dragX, setDragX] = useState(0);
+  const [dragging, setDragging] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
+  const touch = useRef<{ x: number; y: number; t: number; locked: "h" | "v" | null } | null>(null);
+  const dragRef = useRef(0);
 
   useEffect(() => {
     const read = () => setSaved(readSaved().length);
@@ -61,7 +65,9 @@ export default function MobileNav({
     if (!open) return;
     const back = button.current;
     document.body.style.overflow = "hidden";
-    panel.current?.querySelector<HTMLElement>("a, button")?.focus({ preventScroll: true });
+    const raf = requestAnimationFrame(() => {
+      panel.current?.querySelector<HTMLElement>("a, button")?.focus({ preventScroll: true });
+    });
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
       if (e.key !== "Tab" || !panel.current) return;
@@ -78,11 +84,48 @@ export default function MobileNav({
     };
     document.addEventListener("keydown", onKey);
     return () => {
+      cancelAnimationFrame(raf);
       document.body.style.overflow = "";
       document.removeEventListener("keydown", onKey);
       back?.focus({ preventScroll: true });
     };
   }, [open]);
+
+  const onTouchStart = (e: React.TouchEvent) => {
+    if (!open || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    touch.current = { x: t.clientX, y: t.clientY, t: Date.now(), locked: null };
+    dragRef.current = 0;
+  };
+
+  const onTouchMove = (e: React.TouchEvent) => {
+    const s = touch.current;
+    if (!s || e.touches.length !== 1) return;
+    const t = e.touches[0];
+    const dx = t.clientX - s.x;
+    const dy = t.clientY - s.y;
+    if (s.locked === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) {
+      s.locked = dx < 0 && Math.abs(dx) > Math.abs(dy) * 1.2 ? "h" : "v";
+    }
+    if (s.locked === "h") {
+      const next = Math.min(0, dx);
+      dragRef.current = next;
+      setDragging(true);
+      setDragX(next);
+    }
+  };
+
+  const onTouchEnd = () => {
+    const s = touch.current;
+    touch.current = null;
+    if (!s || s.locked !== "h") return;
+    const dist = dragRef.current;
+    const vx = Math.abs(dist) / Math.max(1, Date.now() - s.t);
+    setDragging(false);
+    setDragX(0);
+    dragRef.current = 0;
+    if (dist < -72 || (dist < -24 && vx > 0.35)) setOpen(false);
+  };
 
   const sections: { num: string; title: string; entries: Entry[] }[] = [
     {
@@ -154,23 +197,36 @@ export default function MobileNav({
         <div className="double-rule mx-3" />
       </header>
 
-      {open && (
-        <div className="fixed inset-0 z-50 md:hidden print:hidden">
-          <button
-            type="button"
-            tabIndex={-1}
-            aria-hidden="true"
-            onClick={() => setOpen(false)}
-            className="absolute inset-0 h-full w-full bg-black/50"
-          />
-          <div
-            ref={panel}
-            id="menu"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Site index"
-            className="absolute inset-y-0 left-0 flex w-[300px] max-w-[86vw] flex-col overflow-y-auto border-r border-ink bg-bg px-4 pt-[calc(0.75rem+env(safe-area-inset-top))] pb-[calc(1.5rem+env(safe-area-inset-bottom))]"
-          >
+      <div
+        aria-hidden={!open}
+        inert={!open}
+        onTouchStart={onTouchStart}
+        onTouchMove={onTouchMove}
+        onTouchEnd={onTouchEnd}
+        onTouchCancel={onTouchEnd}
+        className={`fixed inset-0 z-50 md:hidden print:hidden ${open ? "pointer-events-auto" : "pointer-events-none"}`}
+      >
+        <button
+          type="button"
+          tabIndex={-1}
+          aria-hidden="true"
+          onClick={() => setOpen(false)}
+          style={dragging ? { opacity: Math.max(0, 1 + dragX / 300) } : undefined}
+          className={`absolute inset-0 h-full w-full bg-black/50 ${
+            dragging ? "" : "transition-opacity duration-200 ease-out"
+          } ${open ? "opacity-100" : "opacity-0"}`}
+        />
+        <div
+          ref={panel}
+          id="menu"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Site index"
+          style={dragging ? { transform: `translateX(${dragX}px)` } : undefined}
+          className={`absolute inset-y-0 left-0 flex w-[300px] max-w-[86vw] flex-col overflow-y-auto overscroll-contain border-r border-ink bg-bg px-4 pt-[calc(0.75rem+env(safe-area-inset-top))] pb-[calc(1.5rem+env(safe-area-inset-bottom))] will-change-transform ${
+            dragging ? "" : "transition-transform duration-[260ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
+          } ${open ? "translate-x-0" : "-translate-x-full"}`}
+        >
             <div className="flex items-center justify-between border-b border-ink pb-2.5">
               <div>
                 <span className="font-display text-[20px] font-bold leading-none text-ink">Index</span>
@@ -229,13 +285,12 @@ export default function MobileNav({
               </button>
             )}
 
-            <div className="mt-6 flex items-center justify-between border-t border-line pt-4">
-              <span className="mono text-[10px] tracking-[0.08em] uppercase text-dim">Appearance</span>
-              <ThemeToggle />
-            </div>
+          <div className="mt-6 flex items-center justify-between border-t border-line pt-4">
+            <span className="mono text-[10px] tracking-[0.08em] uppercase text-dim">Appearance</span>
+            <ThemeToggle />
           </div>
         </div>
-      )}
+      </div>
     </>
   );
 }
