@@ -7,6 +7,7 @@ Careers page: https://www.soprasteria.de/karriere
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent Cybersecurity (m/w/d) | Open, no deadline listed | Not stated | 10 to 20 hours a week during the semester | Enrolled in computer science, business informatics, mathematics, industrial engineering or similar. Familiar with standards such as ISO 27001 and the BSI IT-Grundschutz; ideally first cybersecurity experience. German at B2 or better, plus English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000103505695) | 2026-11-29 |
 | Werkstudent Java Entwicklung (m/w/d) | Open, no deadline listed | Not stated | 10 to 20 hours a week during the semester | Enrolled in computer science, business informatics, mathematics, economics or similar. Good Java and SQL, basics of Spring Boot, Spring Data, REST and unit testing, used to AI-assisted development. Berlin or Leipzig office. German and English at B2 or better. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000125041029) | 2026-11-29 |
 | Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg | Open, no deadline listed | Not stated | Not stated | Only for students of the Software-System-Entwicklung programme at Universität Hamburg. First experience with common languages and frameworks. German at B2 or better, plus English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000103502740) | 2026-11-29 |
 | Werkstudent SAP Data & Analytics (m/w/d) | Open, no deadline listed | Not stated | 10 to 20 hours a week during the semester | Enrolled in computer science, business informatics or similar. Good SQL and Excel, programming in an object-oriented language, basic data warehouse knowledge. German at B2 or better, plus English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000125105059) | 2026-11-29 |
@@ -41,5 +42,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000125105059 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000103502740 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000125041029 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000103505695 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

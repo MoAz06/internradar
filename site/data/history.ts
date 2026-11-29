@@ -991,7 +991,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-germany|Werkstudent Frontend- & Backend-Entwicklung (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000103505110":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-germany|Werkstudent SAP Data & Analytics (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000125105059":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-germany|Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg|https://jobs.smartrecruiters.com/SopraSteria1/744000103502740":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-germany|Werkstudent Java Entwicklung (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000125041029":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-germany|Werkstudent Java Entwicklung (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000125041029":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-germany|Werkstudent Cybersecurity (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000103505695":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */

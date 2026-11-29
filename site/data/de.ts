@@ -2890,6 +2890,20 @@ export const de: Company[] = [
     careersUrl: "https://www.soprasteria.de/karriere",
     roles: [
       {
+        title: "Werkstudent Cybersecurity (m/w/d)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "10 to 20 hours a week during the semester",
+        eligibility: "Enrolled in computer science, business informatics, mathematics, industrial engineering or similar. Familiar with standards such as ISO 27001 and the BSI IT-Grundschutz; ideally first cybersecurity experience. German at B2 or better, plus English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505695",
+        checked: "2026-11-29",
+      },
+      {
         title: "Werkstudent Java Entwicklung (m/w/d)",
         kind: "Internship",
         field: "Software",
@@ -2960,6 +2974,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000125105059", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000125041029", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505695", checked: "2026-11-29" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",
