@@ -7,6 +7,7 @@ Careers page: https://www.bosch.pl/kariera/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Paid Internship – Java Development (f/m) | Open, no deadline listed | Not stated | About 30 hours a week | Second to fourth year student in computer science, software engineering or another IT field; practical Java with Spring Boot, Hibernate and REST; unit testing with JUnit and Mockito; Git; Scrum or Kanban basics. Paid. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163227029) | 2026-11-29 |
 
 ## Process, as the company describes it
 
