@@ -1019,7 +1019,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur/se Java - BL Région - Montpellier|https://jobs.smartrecruiters.com/SopraSteria1/744000157766926":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développement d’un outil de gestion de programmation bord satellites - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000155180309":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage – Modélisation et Simulation des Systèmes Aéronautique - Aeroline - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000150637480":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-france|Stage - Développeur(se) Java / Cobol - Services Financiers - Ile de France|https://jobs.smartrecruiters.com/SopraSteria1/744000149851049":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage - Développeur(se) Java / Cobol - Services Financiers - Ile de France|https://jobs.smartrecruiters.com/SopraSteria1/744000149851049":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-france|Stage - Développeur(se) Java R&D pour un Centre de Mission - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000152407215":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
