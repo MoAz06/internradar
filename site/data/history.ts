@@ -1007,7 +1007,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur(se) Java/J2EE - Justice & Réinsertion - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000160230475":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur(se) de moyens de simulation numériques pour la Défense - Défense & Sécurité - Chartres-de-Bretagne|https://jobs.smartrecruiters.com/SopraSteria1/744000160220751":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur(se) JAVA - Transport - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000160228689":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-france|Stage - Ingénieur(e) de Développement - Java - Défense & Sécurité - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000160220169":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage - Ingénieur(e) de Développement - Java - Défense & Sécurité - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000160220169":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-france|Stage - Développeur/euse Java - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000157768239":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
