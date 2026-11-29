@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage – Modélisation et Simulation des Systèmes Aéronautique - Aeroline - Toulouse | Open, no deadline listed | Not stated | Not stated | Engineering school or master's in computer science with an aeronautical systems option; Matlab, Simulink and Stateflow; good English. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000150637480) | 2026-11-29 |
 | Stage - Développement d’un outil de gestion de programmation bord satellites - Spatial - Toulouse | Open, no deadline listed | Not stated | 6 months | Final-year computer science engineering student or equivalent, for a 6-month final-year internship; full-stack web in TypeScript, JavaScript and React with Java back ends, an eye for UI and UX. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000155180309) | 2026-11-29 |
 | Stage - Développeur/se Java - BL Région - Montpellier | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, Angular and Spring Boot. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000157766926) | 2026-11-29 |
 | Stage - Développeur/se Java - Biot | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, PHP, Angular, .NET or Spring. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000157769498) | 2026-11-29 |
@@ -105,5 +106,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000157769498 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000157766926 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000155180309 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000150637480 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

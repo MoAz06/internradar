@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage – Modélisation et Simulation des Systèmes Aéronautique - Aeroline - Toulouse",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Engineering school or master's in computer science with an aeronautical systems option; Matlab, Simulink and Stateflow; good English. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000150637480",
+        checked: "2026-11-29",
+        city: "Colomiers",
+      },
+      {
         title: "Stage - Développement d’un outil de gestion de programmation bord satellites - Spatial - Toulouse",
         kind: "Internship",
         field: "Software",
@@ -2816,6 +2831,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000157769498", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000157766926", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000155180309", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000150637480", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",
