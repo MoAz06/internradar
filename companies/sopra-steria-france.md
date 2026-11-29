@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java and React; banking client, Java and Cobol. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160213790) | 2026-11-29 |
 | Stage Développeur/se - Java - Energie & Telecom - Ile-de-France | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or university student, for a final-year internship; Java, on a personal-data application in the energy sector. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000158522778) | 2026-11-29 |
 | Stage - Développeur(se) Java / Angular - Services Financiers - Toulouse | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java, JEE, Spring and Angular; banking client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000158470573) | 2026-11-29 |
 | Stage - Développeur/euse Java - Aix-en-Provence | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, PHP, Angular, .NET or Spring. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000157768239) | 2026-11-29 |
@@ -91,5 +92,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000157768239 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000158470573 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000158522778 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000160213790 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
