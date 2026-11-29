@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F) | Open, no deadline listed | Not stated | 6 months | Final-year engineering school or master's 2 in microelectronics; the chip design flow; Python and AI tools for development; test and scan techniques a plus; good English. Posting in French and English. | [link](https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454) | 2026-11-29 |
 | Stage Ingénieur : Application de l'Intelligence Artificielle à l'intégration de blocs RTL (ASIC/FPGA) (H/F) | Open, no deadline listed |  |  |  | [link](https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-Ingnieur---Application-de-l-Intelligence-Artificielle--l-intgration-de-blocs-RTL--ASIC-FPGA---H-F-_R-10064620-1) | 2026-11-25 |
 | Stage ingénieur : Simulation CEM de cartes électroniques (H/F) | Open, no deadline listed |  | 6 months | Bac+5: Master's or final-year engineering student in electronics, microelectronics or physical measurement | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Simulation-CEM-de-cartes-lectroniques--H-F-_R-10065565) | 2026-11-20 |
 | Stage Ingénieur : Ingénieur d’application – Hardware-in-the-Loop et technologie GaN 48 V F/M | Open, no deadline listed |  | 6 months |  | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Internship-Offer---Application-Engineer-Hardware-in-the-Loop-and-48-V-GaN_R-10067893) | 2026-11-19 |
@@ -40,5 +41,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT checked 2026-11-19
 - https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Ingnierie-produit---IA--F-H-_R-10064676 checked 2026-11-19
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465 checked 2026-11-19
+- https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

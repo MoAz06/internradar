@@ -1049,7 +1049,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "aumovio-toulouse|Ingénieur(e) Informatique(H/F) - Stage|https://jobs.smartrecruiters.com/Aumovio/744000163873274":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "visa-stockholm|Data Science Graduate|https://visa.wd5.myworkdayjobs.com/Visa/job/SE---Stockholm-Sweden/Data-Science-Graduate_REF086080W-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "bosch-warsaw|Paid Internship in AI Application Team (f/m)|https://jobs.smartrecruiters.com/BoschGroup/744000163631520":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "philips-paris|Stage AI Scientist – Medical Synthetic Data Generation|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Paris-FR/Stage-AI-Scientist---Medical-Synthetic-Data-Generation_593162-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "philips-paris|Stage AI Scientist – Medical Synthetic Data Generation|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Paris-FR/Stage-AI-Scientist---Medical-Synthetic-Data-Generation_593162-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "nxp-sophia-antipolis|Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F)|https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */

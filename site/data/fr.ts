@@ -1389,6 +1389,20 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Final-year engineering school or master's 2 in microelectronics; the chip design flow; Python and AI tools for development; test and scan techniques a plus; good English. Posting in French and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454",
+        checked: "2026-11-29",
+      },
+      {
         title: "Stage Ingénieur : Application de l'Intelligence Artificielle à l'intégration de blocs RTL (ASIC/FPGA) (H/F)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1456,6 +1470,7 @@ export const fr: Company[] = [
       { url: "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Ingnierie-produit---IA--F-H-_R-10064676", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465", checked: "2026-11-19" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454", checked: "2026-11-29" },
     ],
   },
   {
