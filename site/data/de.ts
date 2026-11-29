@@ -2890,6 +2890,20 @@ export const de: Company[] = [
     careersUrl: "https://www.soprasteria.de/karriere",
     roles: [
       {
+        title: "Graduate Program Cloud Computing",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "12 months",
+        eligibility: "A completed degree in computer science, business informatics, mathematics or economics. Ideally first work or programming experience and cloud certificates. German and English at B2 or better.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000158566241",
+        checked: "2026-11-29",
+      },
+      {
         title: "Werkstudent Integration & Service – Schwerpunkt IT (m/w/d)",
         kind: "Internship",
         field: "Software",
@@ -2991,6 +3005,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000125041029", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505695", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000138324560", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158566241", checked: "2026-11-29" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",
