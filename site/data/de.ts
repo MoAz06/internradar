@@ -2906,6 +2906,21 @@ export const de: Company[] = [
     careersUrl: "https://www.soprasteria.de/karriere",
     roles: [
       {
+        title: "Werkstudent GenAI & Agentic AI (m/w/d)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "10 to 20 hours a week during the semester",
+        eligibility: "End of a bachelor's or in a master's in computer science, data science, mathematics, engineering or similar. Solid Python and first software development experience; ideally theory of GenAI, RAG or agent systems; graph and vector databases, LangGraph, AutoGen, cloud or containers are a plus. Posting in German.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000161287429",
+        checked: "2026-11-29",
+        city: "Cologne or Frankfurt",
+      },
+      {
         title: "Graduate Program Cloud Computing",
         kind: "Graduate",
         field: "Software",
@@ -3022,6 +3037,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505695", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000138324560", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158566241", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161287429", checked: "2026-11-29" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",
