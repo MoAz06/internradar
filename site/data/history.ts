@@ -1041,7 +1041,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "accenture-portugal|Technology Graduate Programme - All engineering degrees (Lisboa)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Technology-Graduate-Programme---All-engineering-degrees--Lisboa-_R00337270":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "airbus-spain|#Discover I 2027-2028 - Digital Transformation & Data Strategy Internship|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028---Digital-Transformation---Data-Strategy_JR10455853":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "hp-barcelona|Data & AI Intern - Intelligent Operations|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "airbus-germany|Working Student (d/f/m) – Data Analytics in Master Data Governance|https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-10"]]}
+  "airbus-germany|Working Student (d/f/m) – Data Analytics in Master Data Governance|https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-10"]]},
+  "hpe-italy|Intern Master Tech|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */

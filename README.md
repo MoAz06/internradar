@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1024-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1025-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1182,6 +1182,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-milan.md) | AMS Design Verification Intern | Assago | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-milan.md) | Digital Verification Engineer Intern | Assago | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Bosch](companies/bosch-nonantola.md) | AI Manufacturing Engineer  – CURRICULAR INTERNSHIP (m/f/d) | Nonantola | 🟢 | – | Phone interview, then a second, deeper interview | Not stated | 20 Nov |
+| [Hewlett Packard Enterprise](companies/hpe-italy.md) | Intern Master Tech | Bolzano Vicentino | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | Data Analytics Intern – Channel Team | Milan | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | DevOps Intern (Undergraduate) | Bolzano Vicentino | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Marvell Technology](companies/marvell-pavia.md) | Firmware Engineering Intern | Pavia | 🟢 | – | See the company page | Not stated | 24 Nov |

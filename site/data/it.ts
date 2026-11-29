@@ -735,6 +735,20 @@ export const it: Company[] = [
     careersUrl: "https://careers.hpe.com/us/en/students",
     roles: [
       {
+        title: "Intern Master Tech",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's student in telecommunications engineering, computer science or related; networking fundamentals (TCP/IP, HTTP/2, DNS), basic 4G and 5G architecture, Linux, Git and containers; Elixir, Erlang, Python or C; fluent English. Hybrid, about two days a week in the office.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977",
+        checked: "2026-11-29",
+      },
+      {
         title: "Data Analytics Intern – Channel Team",
         kind: "Internship",
         field: "Data and AI",
@@ -782,6 +796,7 @@ export const it: Company[] = [
       { url: "https://careers.hpe.com/us/en/job/1213976", checked: "2026-11-24" },
       { url: "https://careers.hpe.com/us/en/job/1214496", checked: "2026-11-24" },
       { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe", checked: "2026-11-24" },
+      { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977", checked: "2026-11-29" },
     ],
     notes: [
       "The Bolzano Vicentino internships last 6 months and are for students enrolled at a university.",
