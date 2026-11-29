@@ -7,6 +7,7 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Ingénieur(e) Informatique(H/F) - Stage | Open, no deadline listed | Not stated | Not stated | Bac+4 or Bac+5 in computer engineering, AI or embedded systems; solid Python and scripting; some NLP, LLM or generative AI applied to code; understanding of hardware test benches and I/O signals. Posting in French. | [link](https://jobs.smartrecruiters.com/Aumovio/744000163873274) | 2026-11-29 |
 
 ## Process, as the company describes it
 
