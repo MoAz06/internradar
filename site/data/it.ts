@@ -880,4 +880,24 @@ export const it: Company[] = [
       "The Italian students page is for students enrolled in a bachelor's or master's degree, or a master.",
     ],
   },
+  {
+    slug: "sopra-steria-italy",
+    name: "Sopra Steria",
+    country: "IT",
+    city: "Several cities in Italy",
+    careersUrl: "https://www.soprasteria.it/carriere",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1", checked: "2026-11-29" },
+      { url: "https://www.soprasteria.it/carriere", checked: "2026-11-29" },
+    ],
+    notes: [
+      "Six offices in Italy: Milan, Rome, Parma, Padua, Ariano Irpino and Naples, about 1,200 people.",
+      "The Italian postings are in Italian. The Rome testing internship is paid and meant to lead to a permanent hire.",
+    ],
+  },
 ];

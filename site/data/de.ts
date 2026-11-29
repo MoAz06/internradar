@@ -2882,4 +2882,26 @@ export const de: Company[] = [
       "Taktile recommends applying to at most three roles and telling the recruiter your top choice.",
     ],
   },
+  {
+    slug: "sopra-steria-germany",
+    name: "Sopra Steria",
+    country: "DE",
+    city: "Several cities in Germany",
+    careersUrl: "https://www.soprasteria.de/karriere",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1", checked: "2026-11-29" },
+      { url: "https://www.soprasteria.de/karriere", checked: "2026-11-29" },
+    ],
+    notes: [
+      "The German postings are in German and ask for German at B2 level or better, plus English.",
+      "Working-student roles are 10 to 20 hours a week during the semester, more in the semester break, hybrid in agreement with the manager.",
+      "The postings name a thesis and a permanent job after the studies as the usual next step.",
+      "Offices named in the postings: Hamburg, Berlin, Frankfurt and Leipzig; some roles are nationwide.",
+    ],
+  },
 ];
