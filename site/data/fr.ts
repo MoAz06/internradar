@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's or engineering school student with algorithms and data structures, Java and React; banking client, Java and Cobol. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000145927008",
+        checked: "2026-11-29",
+        city: "Rodez",
+      },
+      {
         title: "Stage - Développeur(se) portail Web full stack Java / Angular - Energie & Telecom – Toulouse",
         kind: "Internship",
         field: "Software",
@@ -2880,6 +2895,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000149851049", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000152407215", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000151561118", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000145927008", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

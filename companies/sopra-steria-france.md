@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java and React; banking client, Java and Cobol. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000145927008) | 2026-11-29 |
 | Stage - Développeur(se) portail Web full stack Java / Angular - Energie & Telecom – Toulouse | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or master's 2 in computer science; Java required, Angular and microservices a plus. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000151561118) | 2026-11-29 |
 | Stage - Développeur(se) Java R&D pour un Centre de Mission - Spatial - Toulouse | Open, no deadline listed | Not stated | 6 months | Final-year engineering school student or equivalent, for a 6-month final-year internship; good Java basics and some knowledge of the space sector. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000152407215) | 2026-11-29 |
 | Stage - Développeur(se) Java / Cobol - Services Financiers - Ile de France | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java, JEE, Spring and Cobol; banking client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000149851049) | 2026-11-29 |
@@ -113,5 +114,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000149851049 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000152407215 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000151561118 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000145927008 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
