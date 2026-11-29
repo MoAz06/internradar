@@ -7,6 +7,7 @@ Careers page: https://www.airbus.com/en/careers/students-and-graduates/graduates
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| #Discover I 2027-2028 Generation and Management of AC ICDs using AI Technology Intern | Selection runs from October 2026 to January 2027 | Early March 2027 | 11 months, full time, combined with a master's course and a study grant | Recent graduate in aerospace, industrial or telecommunications engineering, with programming for AI such as Python; translates engineering needs for interface control documents into AI-based solutions. | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Generation-and-Management-of-AC-ICDs-using-AI-Technology-Intern_JR10457169) | 2026-11-29 |
 | #Discover I 2027-2028 AI Repair Solutions Internship | Open, no deadline listed |  |  |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Sevilla---Tablada/XMLNAME--Discover-I-2027-2028-AI-Repair-Solutions_JR10455556) | 2026-11-25 |
 | #Xplorer 2027 AI deployment to support production Intern | Open, no deadline listed | February 2027 | February to July 2027 |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Xplorer-2027-AI-deployment-to-support-production--Intern_JR10458012) | 2026-11-25 |
 | #Discover I 2027-2028 Software Engineering DevOps, Test Automation & AI Agents Intern | Open, no deadline listed |  | 11 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Software-Engineering-DevOps--Test-Automation---AI-Agents-Intern_JR10457634) | 2026-11-25 |
@@ -58,5 +59,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--XPLORER-2027-INTERNSHIP-PROGRAMME_JR10409263 checked 2026-11-25
 - https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-II-2026-2027-Internship-in--Service-Data-Integration_JR10455954 checked 2026-11-25
 - https://ag.wd3.myworkdayjobs.com/Airbus checked 2026-11-25
+- https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Generation-and-Management-of-AC-ICDs-using-AI-Technology-Intern_JR10457169 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

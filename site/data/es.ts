@@ -791,6 +791,20 @@ export const es: Company[] = [
     careersUrl: "https://www.airbus.com/en/careers/students-and-graduates/graduates/graduates-programmes-in-spain",
     roles: [
       {
+        title: "#Discover I 2027-2028 Generation and Management of AC ICDs using AI Technology Intern",
+        kind: "Graduate",
+        field: "Data and AI",
+        status: "open",
+        applications: "Selection runs from October 2026 to January 2027",
+        start: "Early March 2027",
+        duration: "11 months, full time, combined with a master's course and a study grant",
+        eligibility: "Recent graduate in aerospace, industrial or telecommunications engineering, with programming for AI such as Python; translates engineering needs for interface control documents into AI-based solutions.",
+        process: "Selection is run with Randstad between October 2026 and January 2027.",
+        reapply: "Not stated",
+        source: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Generation-and-Management-of-AC-ICDs-using-AI-Technology-Intern_JR10457169",
+        checked: "2026-11-29",
+      },
+      {
         title: "#Discover I 2027-2028 AI Repair Solutions Internship",
         kind: "Internship",
         field: "Data and AI",
@@ -889,6 +903,7 @@ export const es: Company[] = [
       { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--XPLORER-2027-INTERNSHIP-PROGRAMME_JR10409263", checked: "2026-11-25" },
       { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-II-2026-2027-Internship-in--Service-Data-Integration_JR10455954", checked: "2026-11-25" },
       { url: "https://ag.wd3.myworkdayjobs.com/Airbus", checked: "2026-11-25" },
+      { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Generation-and-Management-of-AC-ICDs-using-AI-Technology-Intern_JR10457169", checked: "2026-11-29" },
     ],
     notes: [
       "Discover: an 11-month full-time internship combined with a Master in three training blocks, built with Camilo José Cela University. Airbus Spain says it is for people who have finished their degree: “the only requirement is to have finished their degree.” You can apply in your final year “as long as you graduate before the internship start date.”",
