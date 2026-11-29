@@ -5296,6 +5296,20 @@ export const gb: Company[] = [
     careersUrl: "https://www.lseg.com/en/careers/graduate-internship-programmes",
     roles: [
       {
+        title: "Engineering Graduate Programme (Fullstack)",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Rolling review. The page says applications closed 16 November 2026, but the posting is still open.",
+        start: "September 2027",
+        duration: "12 months, then a permanent role",
+        eligibility: "Final-year bachelor's or master's student in computer science, engineering, IT or similar, finishing before August or September 2027, or a 2026 graduate. A strong interest in technology and in financial markets.",
+        process: "Application with CV, technical and coding assessment, immersive online assessment, strength-based video interview, then a half-day virtual assessment centre.",
+        reapply: "One application per recruitment cycle of 12 months.",
+        source: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Fullstack-_R0123395",
+        checked: "2026-11-29",
+      },
+      {
         title: "Engineering Graduate Programme (Cloud, Devops)",
         kind: "Graduate",
         field: "Software",
@@ -5382,6 +5396,7 @@ export const gb: Company[] = [
       { url: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Nottingham-United-Kingdom/Engineering-Summer-Internship-Programme_R0124221", checked: "2026-11-25" },
       { url: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers", checked: "2026-11-25" },
       { url: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Cloud--Devops-_R0123402", checked: "2026-11-29" },
+      { url: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Fullstack-_R0123395", checked: "2026-11-29" },
     ],
     notes: [
       "Intern, Software Engineer (London, Post Trade Solutions): starts June 2027, 12 weeks, Python work in AWS. For students in the penultimate year of an undergraduate degree, or the final year if you go on to a Masters in 2027/28. Applications close 30 November.",
