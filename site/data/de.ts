@@ -2607,6 +2607,21 @@ export const de: Company[] = [
     careersUrl: "https://www.nvidia.com/de-de/about-nvidia/careers/university-recruiting/",
     roles: [
       {
+        title: "Developer Technology Intern - Video",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "About 20 hours a week, part time",
+        eligibility: "An active student looking for first experience, for the Developer Technology team in Würselen near Aachen; modern GPU APIs and video; English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859",
+        checked: "2026-11-29",
+        city: "Würselen",
+      },
+      {
         title: "Software Engineering Intern",
         kind: "Internship",
         field: "Software",
@@ -2668,6 +2683,7 @@ export const de: Company[] = [
       { url: "https://www.nvidia.com/en-us/about-nvidia/careers/how-we-hire/", checked: "2026-11-20" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829", checked: "2026-11-20" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2028210", checked: "2026-11-20" },
+      { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859", checked: "2026-11-29" },
     ],
   },
   {

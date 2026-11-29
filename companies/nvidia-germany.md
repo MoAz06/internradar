@@ -7,6 +7,7 @@ Careers page: https://www.nvidia.com/de-de/about-nvidia/careers/university-recru
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Developer Technology Intern - Video | Open, no deadline listed | Not stated | About 20 hours a week, part time | An active student looking for first experience, for the Developer Technology team in Würselen near Aachen; modern GPU APIs and video; English. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) | 2026-11-29 |
 | Software Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967) | 2026-11-23 |
 | Developer Technology Engineering Intern - Compute Performance | Open, no deadline listed |  | Not stated | MSc or preferably PhD student in engineering or computer science; C/C++ and/or Fortran, parallel programming (ideally CUDA, OpenACC); also open in Courbevoie and Würselen | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2028210) | 2026-11-20 |
 | Relational Foundation Model Intern, Modern Data Stack – 2027 | Open, no deadline listed |  | Not stated | MS or PhD student in machine learning, computer science or similar; Python and PyTorch; remote in Germany or France | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829) | 2026-11-20 |
@@ -40,5 +41,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.nvidia.com/en-us/about-nvidia/careers/how-we-hire/ checked 2026-11-20
 - https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829 checked 2026-11-20
 - https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2028210 checked 2026-11-20
+- https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
