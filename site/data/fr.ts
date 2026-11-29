@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Ingénieur(e) de Développement - Java - Défense & Sécurité - Rennes",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year internship for engineering school or master's 2 students in computer science; Java across the whole build chain, database to front end, defence client. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000160220169",
+        checked: "2026-11-29",
+        city: "Cesson-Sévigné",
+      },
+      {
         title: "Stage - Développeur(se) JAVA - Transport - Nantes",
         kind: "Internship",
         field: "Software",
@@ -2640,6 +2655,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160230475", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160220751", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160228689", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160220169", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",
