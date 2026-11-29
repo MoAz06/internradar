@@ -3,6 +3,7 @@
 /** Posting link to the day its job board says it was first published (YYYY-MM-DD). */
 export const opened: Record<string, string> = {
   "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304": "2026-11-27",
+  "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Internship---FrontEnd-Software-Engineer_JR00034867": "2026-11-28",
   "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Master-Data-Cross-Domain-Service_JR00054282": "2026-11-21",
   "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Malmo-Skane-County-Sweden/Master-Thesis-Work---Industrializing-e-SBOM-Traceability-across-DevOps--Windchill-and-Product-Lifecycle-Systems_JR00053120": "2026-11-12",
   "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaasa-Ostrobothnia-Finland/Intern_JR00021419-1": "2026-11-21",
@@ -253,6 +254,7 @@ export const opened: Record<string, string> = {
   "https://jobs.eu.lever.co/tomtom/46ed6838-5243-403b-ac44-9f4120faeda5": "2026-11-24",
   "https://jobs.eu.lever.co/tomtom/972cc1dd-d8c1-46d1-83c6-fd92b0da60a7": "2026-11-16",
   "https://jobs.eu.lever.co/tomtom/c2a190e4-8bed-431f-9e35-387271c96ded": "2026-11-24",
+  "https://jobs.eu.lever.co/tomtom/d99c29a1-1a18-491c-857e-5c79a005c6fb": "2026-11-27",
   "https://jobs.infineon.com/careers/job/563808971620732": "2026-07-16",
   "https://jobs.infineon.com/careers/job/563808971620935": "2026-10-26",
   "https://jobs.infineon.com/careers/job/563808971922173": "2026-11-11",
@@ -439,6 +441,7 @@ export const opened: Record<string, string> = {
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Full-Stack-Developer-in-Finance-Domain_592556": "2026-11-09",
   "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Synthetic-Data-Generation-for-Dental-AI--Master-_593359": "2026-11-24",
   "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI---Automation-Intern--Data-Access-and-Sharing--Basel--6-months-_202610-127145": "2026-11-25",
+  "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Research-Internship---Retrospective-Safety-Prediction-and-Evidence-Based-Validation--for-6-months-in-Basel-_202611-130530": "2026-11-28",
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1": "2026-11-20",
   "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam/Shell-Graduate-Programme-2027---Netherlands_R205055": "2026-11-06",
   "https://stripe.com/jobs/search?gh_jid=8097801": "2026-08-17",
