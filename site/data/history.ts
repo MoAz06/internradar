@@ -1003,7 +1003,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur/se Java - Défense et Sécurité - Lille|https://jobs.smartrecruiters.com/SopraSteria1/744000162542053":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Ingénieur(e) études et développement Java / Angular - Services Publics - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000163464718":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de reconnaissance vocale des communications radio (Aéronautique)|https://jobs.smartrecruiters.com/SopraSteria1/744000161315400":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-france|Stage - Développeur(se) Java/Angular - Services Publics - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000160611110":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage - Développeur(se) Java/Angular - Services Publics - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000160611110":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-france|Stage - Développeur(se) Java/J2EE - Justice & Réinsertion - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000160230475":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
