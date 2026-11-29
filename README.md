@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1026-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1027-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -919,6 +919,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-vasteras.md) | Thesis Work: Physical AI Through Simulation-Driven Learning and Planning for Industrial Robots | Vaesteras | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [ABB](companies/abb-vasteras.md) | Thesis Work -Depth-Aware Physical AI Models for Robot Manipulation | Vaesteras | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [ABB](companies/abb-vasteras.md) | Thesis work - Learning Robot-Individual Physics-Models from Calibration Data and Test Measurements | Vaesteras | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Accenture](companies/accenture-sweden.md) | Graduate & Junior AI & Data Professionals | Stockholm | 🟢 | Early autumn 2027 | Screening on an ongoing basis, then assessments of analytical and problem-solving skills. | Not stated | 29 Nov |
 
 11 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 

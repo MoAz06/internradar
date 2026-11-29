@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/se-en/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate & Junior AI & Data Professionals | Open, no deadline listed | Early autumn 2027 | Not stated | Graduates with an analytical mind who like solving complex client problems with data; the work includes analyses, interviews and workshops with clients. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Graduate---Junior-AI---Data-Professionals_R00358899) | 2026-11-29 |
 
 ## Process, as the company describes it
 
