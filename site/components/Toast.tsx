@@ -30,12 +30,12 @@ export default function Toast() {
     <div
       role="status"
       aria-live="polite"
-      className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex justify-center px-4 app:bottom-[calc(4.25rem+env(safe-area-inset-bottom))]"
+      className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex justify-center px-4 max-md:bottom-[calc(4.25rem+env(safe-area-inset-bottom))]"
     >
       {msg && (
         <div
           key={msg.n}
-          className="pointer-events-auto flex min-h-11 items-center gap-4 rounded-lg bg-ink py-1 pr-1.5 pl-4 font-sans text-[14px] text-bg shadow-lg"
+          className="pointer-events-auto flex min-h-11 items-center gap-4 rounded-[2px] bg-ink py-1 pr-1.5 pl-4 font-sans text-[14px] text-bg shadow-lg"
         >
           <span>{msg.text}</span>
           {msg.undo && (
@@ -45,7 +45,7 @@ export default function Toast() {
                 msg.undo?.();
                 setMsg(null);
               }}
-              className="h-10 rounded-md px-3 font-semibold text-bg underline underline-offset-2 hover:bg-bg/10"
+              className="h-11 rounded-[2px] px-3 font-semibold text-bg underline underline-offset-2 hover:bg-bg/10 cursor-pointer"
             >
               Undo
             </button>

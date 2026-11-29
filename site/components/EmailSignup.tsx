@@ -29,14 +29,14 @@ export default function EmailSignup({
     >
       {links.mailEditions && (
         <>
-          <label htmlFor={`${id}-edition`} className="mono block text-[10.5px] font-medium tracking-[0.08em] uppercase text-muted">
+          <label htmlFor={`${id}-edition`} className="mono block text-[12px] font-medium tracking-[0.06em] uppercase text-muted">
             Edition
           </label>
           <select
             id={`${id}-edition`}
             name="tag"
             defaultValue={edition}
-            className="mt-1 mb-2 block h-10 w-full rounded-[2px] border border-ink bg-bg px-3 text-[14px] text-ink"
+            className="mt-1 mb-2 block h-11 w-full rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink"
           >
             {editions.map((e) => (
               <option key={e.code} value={e.tag}>
@@ -56,11 +56,11 @@ export default function EmailSignup({
           name="email"
           required
           placeholder="you@university.edu"
-          className="h-10 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[14px] text-ink placeholder:text-dim"
+          className="h-11 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink placeholder:text-dim"
         />
         <button
           type="submit"
-          className="mono h-10 shrink-0 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.09em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
+          className="mono h-11 shrink-0 rounded-[2px] bg-ink px-4 text-[12px] font-semibold tracking-[0.07em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
         >
           Subscribe
         </button>

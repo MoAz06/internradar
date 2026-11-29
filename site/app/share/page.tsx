@@ -31,7 +31,7 @@ export default function SharePage() {
   return (
     <Section className="pt-8 pb-16 sm:pt-10">
       <div className="max-w-[680px]">
-        <p className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-accent">
+        <p className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">
           Anonymous · Takes 60 seconds
         </p>
         <h1 className="mt-1.5 font-display text-[28px] leading-tight font-bold sm:text-[38px]">Share your process</h1>
@@ -55,7 +55,7 @@ export default function SharePage() {
                   href={links.shareProcess}
                   target="_blank"
                   rel="noreferrer"
-                  className="mono inline-flex h-11 items-center rounded-[2px] bg-ink px-5 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90"
+                  className="mono inline-flex h-11 items-center rounded-[2px] bg-ink px-5 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg hover:opacity-90"
                   data-track="share-form"
                 >
                   Open the form on GitHub
@@ -70,7 +70,7 @@ export default function SharePage() {
         </div>
 
         <section className="mt-10 rounded-[2px] border border-line bg-surface p-4.5">
-          <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-muted">Editorial guidelines</h2>
+          <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-muted">What not to include</h2>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 font-sans text-[13.5px] leading-[1.5] text-muted">
             <li>Describe the format and timing — please don&apos;t share exact test or interview questions.</li>
             <li>Leave out names of recruiters or interviewers.</li>

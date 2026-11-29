@@ -21,7 +21,7 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`min-h-10 rounded-[2px] border px-3.5 py-1.5 font-sans text-[14px] transition-colors cursor-pointer ${
+      className={`min-h-11 rounded-[2px] border px-3.5 py-1.5 font-sans text-[14.5px] transition-colors cursor-pointer ${
         on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"
       }`}
     >
@@ -128,7 +128,7 @@ export default function ProfileForm({ countries, roles }: { countries: Country[]
         <button
           type="button"
           onClick={save}
-          className="mono flex h-10 items-center rounded-[2px] bg-ink px-5 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 cursor-pointer"
+          className="mono flex h-11 items-center rounded-[2px] bg-ink px-5 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg hover:opacity-90 cursor-pointer"
           data-track="profile-save"
         >
           Save profile

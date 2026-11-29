@@ -49,20 +49,20 @@ export default function Companies() {
       <Section className="pb-16">
         <div className="space-y-6 border-t-2 border-ink pt-5">
           <div id="fields" className="scroll-mt-16">
-            <h2 className="mono text-[11px] font-semibold tracking-[0.1em] uppercase text-accent">Browse by field</h2>
+            <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">Browse by field</h2>
             <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 font-sans text-[14.5px]">
               {fieldPages().map((p) => (
-                <Link key={p.slug} href={`/fields/${p.slug}/`} className="link">
+                <Link key={p.slug} href={`/fields/${p.slug}/`} className="link inline-flex min-h-11 items-center">
                   {fieldTitle[p.field]}
                 </Link>
               ))}
             </p>
           </div>
           <div id="cities" className="scroll-mt-16 border-t border-line pt-4">
-            <h2 className="mono text-[11px] font-semibold tracking-[0.1em] uppercase text-accent">Browse by city</h2>
-            <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 font-sans text-[14px]">
+            <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">Browse by city</h2>
+            <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-sans text-[14px]">
               {cityPages().map((p) => (
-                <Link key={p.slug} href={`/cities/${p.slug}/`} className="link">
+                <Link key={p.slug} href={`/cities/${p.slug}/`} className="link inline-flex min-h-11 items-center">
                   {p.city}
                 </Link>
               ))}

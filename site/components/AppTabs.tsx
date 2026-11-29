@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { readSaved, SAVED_EVENT, SAVED_KEY } from "@/lib/mine";
-import { INDEX_EVENT } from "@/components/MobileNav";
+import { INDEX_EVENT, INDEX_STATE_EVENT } from "@/components/MobileNav";
 
 const TABS = [
   { dest: "/", label: "Roles" },
@@ -33,17 +33,21 @@ export default function AppTabs() {
   const path = usePathname();
   const router = useRouter();
   const [saved, setSaved] = useState(0);
+  const [indexOpen, setIndexOpen] = useState(false);
   const [swipeHint, setSwipeHint] = useState<{ side: "left" | "right"; label: string; ready: boolean } | null>(null);
 
   useEffect(() => {
     const read = () => setSaved(readSaved().length);
     read();
     const onStorage = (e: StorageEvent) => e.key === SAVED_KEY && read();
+    const onIndexState = (e: Event) => setIndexOpen(Boolean((e as CustomEvent<boolean>).detail));
     window.addEventListener(SAVED_EVENT, read);
     window.addEventListener("storage", onStorage);
+    window.addEventListener(INDEX_STATE_EVENT, onIndexState);
     return () => {
       window.removeEventListener(SAVED_EVENT, read);
       window.removeEventListener("storage", onStorage);
+      window.removeEventListener(INDEX_STATE_EVENT, onIndexState);
     };
   }, []);
 
@@ -155,7 +159,7 @@ export default function AppTabs() {
   };
 
   const cell = (on: boolean) =>
-    `mono flex min-h-12 items-center justify-center border-t-2 px-0.5 py-1 text-center text-[10px] leading-tight tracking-[0.05em] uppercase transition-colors ${
+    `mono flex min-h-12 items-center justify-center border-t-2 px-0.5 py-1 text-center text-[12px] leading-tight tracking-[0.02em] transition-colors ${
       on ? "border-accent font-semibold text-accent" : "border-transparent font-medium text-muted hover:text-ink"
     }`;
 
@@ -164,7 +168,7 @@ export default function AppTabs() {
       {swipeHint && (
         <div
           aria-hidden="true"
-          className={`mono pointer-events-none fixed top-1/2 z-40 -translate-y-1/2 rounded-[2px] border px-2.5 py-1.5 text-[10.5px] font-semibold tracking-[0.08em] uppercase shadow-md md:hidden ${
+          className={`mono pointer-events-none fixed top-1/2 z-40 -translate-y-1/2 rounded-[2px] border px-2.5 py-1.5 text-[12px] font-semibold tracking-[0.06em] uppercase shadow-md md:hidden ${
             swipeHint.side === "right" ? "right-2" : "left-2"
           } ${
             swipeHint.ready
@@ -197,19 +201,22 @@ export default function AppTabs() {
         </Link>
         <button
           type="button"
+          aria-expanded={indexOpen}
+          aria-controls="menu"
           onClick={() => window.dispatchEvent(new Event(INDEX_EVENT))}
-          className={`${cell(isExplore)} cursor-pointer`}
+          className={`${cell(isExplore || indexOpen)} cursor-pointer`}
         >
           Explore
         </button>
         <Link
           href="/mine/"
           aria-current={isSaved ? "page" : undefined}
+          aria-label={saved > 0 ? `My applications, ${saved} saved` : "My applications"}
           onClick={(e) => onActiveTap(e, isSaved)}
           data-track="to-mine"
           className={cell(isSaved)}
         >
-          {saved > 0 ? `Saved · ${saved}` : "Saved"}
+          {saved > 0 ? `Saved ${saved}` : "Saved"}
         </Link>
         <Link
           href="/profile/"

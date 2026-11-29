@@ -65,20 +65,20 @@ function MondayMail({ week, id }: { week: Week; id: string }) {
   );
 }
 
-/** Desktop's right editorial column: Re-apply Dossier, The Monday Dispatch, Opening Next, and Colophon. */
+/** Desktop side column: re-apply rules, Monday email, upcoming roles, and about note. */
 function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof upcoming>; week: Week }) {
   const shell = reapplyRules.find((r) => r.slug === "shell")!;
   const head = (title: string, more?: { href: string; label: string }, accent: "pine" | "vermilion" | "ink" = "ink") => (
     <h2 className="flex items-baseline justify-between border-t-2 border-ink pt-3">
       <span
-        className={`mono text-[10.5px] font-semibold tracking-[0.1em] uppercase ${
+        className={`mono text-[12px] font-semibold tracking-[0.06em] uppercase ${
           accent === "vermilion" ? "text-soon" : accent === "pine" ? "text-accent" : "text-ink"
         }`}
       >
         {title}
       </span>
       {more && (
-        <Link href={more.href} className="mono text-[10.5px] font-medium tracking-[0.06em] uppercase text-link hover:underline">
+        <Link href={more.href} className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-link hover:underline">
           {more.label} →
         </Link>
       )}
@@ -88,13 +88,13 @@ function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof u
     // a labelled section, not an aside: it sits inside main, and an aside there confuses screen reader landmarks
     <section aria-label="More on internradar" className="grid gap-x-8 gap-y-7 max-md:hidden md:mt-10 md:grid-cols-2 xl:mt-0 xl:grid-cols-1 xl:content-start">
       <section>
-        {head("Re-apply dossier", { href: "/reapply/", label: `All ${reapplyRules.length}` }, "vermilion")}
+        {head("Re-apply rules", { href: "/reapply/", label: `All ${reapplyRules.length}` }, "vermilion")}
         {story ? (
           <>
             <p className="font-display mt-2.5 text-[19px] leading-[1.32] font-bold text-balance text-ink">
               Rejected by Shell? Apply again within 10 months and it&apos;s turned down automatically.
             </p>
-            <p className="mt-1.5 font-serif text-[13.5px] leading-[1.45] italic text-muted">
+            <p className="mt-1.5 font-serif text-[14px] leading-[1.45] italic text-muted">
               From the{" "}
               <a href={shell.url} target="_blank" rel="noreferrer" className="link not-italic">
                 Shell graduate programme page
@@ -113,10 +113,10 @@ function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof u
             const r = reapplyRules.find((x) => x.slug === slug)!;
             return (
               <li key={slug} className="flex items-baseline justify-between gap-3 border-b border-line py-2">
-                <Link href={`/companies/${r.slug}/`} className="font-sans text-[13px] font-semibold text-ink hover:underline">
+                <Link href={`/companies/${r.slug}/`} className="font-sans text-[13.5px] font-semibold text-ink hover:underline">
                   {r.company}
                 </Link>
-                <span className="mono text-right text-[11px] font-medium text-soon">{short}</span>
+                <span className="mono text-right text-[12px] font-medium text-soon">{short}</span>
               </li>
             );
           })}
@@ -125,8 +125,8 @@ function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof u
 
       {links.newsletter && (
         <section className="rounded-[2px] border border-line bg-surface p-4">
-          <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-accent">
-            The Monday dispatch
+          <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">
+            The Monday email
           </h2>
           <MondayMail week={week} id="home-email" />
         </section>
@@ -141,7 +141,7 @@ function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof u
             {next.slice(0, RADAR_HOME).map((r) => (
               <li key={r.sortKey + r.role} className="border-b border-line py-2.5">
                 <Link href={`/companies/${r.slug}/`} className="block group">
-                  <span className="mono block text-[10.5px] font-semibold tracking-[0.08em] uppercase text-accent">
+                  <span className="mono block text-[12px] font-semibold tracking-[0.04em] uppercase text-accent">
                     {r.opens}
                   </span>
                   <span className="mt-0.5 block font-serif text-[14.5px] leading-snug text-ink group-hover:underline">
@@ -153,7 +153,7 @@ function Rail({ story, next, week }: { story: boolean; next: ReturnType<typeof u
           </ul>
         )}
         <p className="mt-2.5">
-          <Link href="/calendar/" className="mono text-[11px] font-medium tracking-[0.06em] uppercase text-link hover:underline">
+          <Link href="/calendar/" className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-link hover:underline">
             Every date in your calendar →
           </Link>
         </p>
@@ -194,7 +194,6 @@ export default function Home() {
     <>
       <JsonLd data={siteGraph("Tech internships and graduate roles in Europe, with each company's hiring process, its rule on applying again and the pay it states.")} />
       <JsonLd data={dataset({ roles: items.filter((x) => x.status !== "closed").length, companies: companies.length, countries: options.length }, now)} />
-      {/* Broadsheet lead: compact 2-line hero on mobile so 2-3 roles sit above the fold; full editorial masthead + 1px column rule on xl */}
       <Section className="pt-6 pb-10 max-md:pt-3 max-md:pb-6">
         <div className="mb-5 max-md:mb-3">
           <h1 className="font-display leading-[1.18] text-ink">
@@ -204,7 +203,7 @@ export default function Home() {
             </span>
           </h1>
           <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-            <p className="mono text-[11px] tracking-[0.06em] uppercase text-muted max-md:text-[10px]">
+            <p className="mono text-[12px] tracking-[0.04em] uppercase text-muted">
               <b className="font-semibold text-ink">{companies.length}</b> companies ·{" "}
               <b className="font-semibold text-ink">{fresh}</b> new this week ·{" "}
               <Link href="/countries/" className="text-link hover:underline">
@@ -222,7 +221,8 @@ export default function Home() {
             </p>
             <Link
               href="/profile/"
-              className="mono text-[11px] font-semibold tracking-[0.07em] uppercase text-accent hover:underline max-md:hidden"
+              data-track="profile-from-list"
+              className="mono text-[12px] font-semibold tracking-[0.05em] uppercase text-accent hover:underline max-md:hidden"
             >
               Set your profile →
             </Link>
@@ -238,11 +238,10 @@ export default function Home() {
       </Section>
 
       <Section className="pb-14">
-        {/* phones have no side column: the dispatch, re-apply story and radar follow the list */}
         {links.newsletter && (
           <section id="monday-email" className="mb-6 scroll-mt-16 rounded-[2px] border border-line bg-surface p-4 md:hidden">
-            <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-accent">
-              The Monday dispatch
+            <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">
+              The Monday email
             </h2>
             <MondayMail week={week} id="home-email-phone" />
           </section>
@@ -263,19 +262,18 @@ export default function Home() {
             </Link>
           </p>
         )}
-        {/* the pages people search for word by word, so they are one click from the front page */}
         <section className="mb-5 border-t-2 border-ink pt-3">
-          <h2 className="mono text-[11px] font-semibold tracking-[0.1em] uppercase text-accent">By place and field</h2>
+          <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">By place and field</h2>
           <p className="mt-1.5 flex flex-wrap gap-x-4 gap-y-0.5 text-[15px]">
             {[...allPlacePages()]
               .sort((a, b) => b.items.length - a.items.length)
               .slice(0, 14)
               .map((p) => (
-                <Link key={p.path} href={p.path} className="link inline-flex min-h-10 items-center">
+                <Link key={p.path} href={p.path} className="link inline-flex min-h-11 items-center">
                   {p.what === "Graduate" ? "Graduate jobs" : fieldTitle[p.what]} in {p.kind === "country" ? inCountry(p.placeName) : p.placeName}
                 </Link>
               ))}
-            <Link href="/countries/" className="link inline-flex min-h-10 items-center font-semibold">
+            <Link href="/countries/" className="link inline-flex min-h-11 items-center font-semibold">
               Every country →
             </Link>
           </p>

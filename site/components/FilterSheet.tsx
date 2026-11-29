@@ -30,7 +30,7 @@ function Cell({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`min-h-10 rounded-[2px] border px-3 py-1.5 font-sans text-[13.5px] whitespace-nowrap transition-colors cursor-pointer ${
+      className={`min-h-11 rounded-[2px] border px-3 py-1.5 font-sans text-[14px] whitespace-nowrap transition-colors cursor-pointer ${
         on
           ? "border-ink bg-ink font-semibold text-bg"
           : "border-line bg-surface text-ink hover:border-ink"
@@ -43,15 +43,14 @@ function Cell({ on, onClick, children }: { on: boolean; onClick: () => void; chi
 
 function GroupHead({ num, title }: { num: string; title: string }) {
   return (
-    <p className="mono mb-2 flex items-center gap-2 text-[10.5px] tracking-[0.1em] uppercase">
+    <p className="mono mb-2 flex items-center gap-2 text-[12px] tracking-[0.06em] uppercase">
       <span className="text-dim">{num}</span>
       <span className="font-semibold text-ink">{title}</span>
     </p>
   );
 }
 
-/** Editorial Filter Sheet: sticky header with Reset + × close, numbered sections with sharp 2px toggle cells,
- * and sticky full-width ink footer bar. */
+/** Filter drawer: bottom sheet on phones with swipe-down to close, modal on wider screens. */
 export default function FilterSheet({
   f,
   set,
@@ -169,7 +168,7 @@ export default function FilterSheet({
         onClick={() => setOpen(true)}
         aria-expanded={open}
         aria-controls="filters"
-        className={`mono flex h-11 shrink-0 items-center justify-center gap-1.5 bg-ink px-4 text-[11px] font-semibold tracking-[0.07em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer ${triggerClassName}`}
+        className={`mono flex h-11 shrink-0 items-center justify-center gap-1.5 bg-ink px-4 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer ${triggerClassName}`}
         data-track="filters-open"
       >
         Filters{countBadge}
@@ -210,14 +209,13 @@ export default function FilterSheet({
               : "translate-y-full opacity-0 md:translate-y-3"
           }`}
         >
-          {/* Sticky Header + mobile swipe grab bar */}
-          <div className="shrink-0 border-b border-ink bg-surface px-5 pt-2 pb-3.5 md:pt-3.5">
-            <div className="mx-auto mb-2.5 h-1 w-9 bg-line md:hidden" aria-hidden="true" />
+          <div className="shrink-0 border-b border-ink bg-surface px-5 pt-2 pb-3 md:pt-3.5">
+            <div className="mx-auto mb-2 h-1 w-9 bg-line md:hidden" aria-hidden="true" />
             <div className="flex items-center justify-between">
               <h2 id="filters-title" className="font-display text-[20px] leading-none font-bold text-ink">
                 Filters
               </h2>
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-3">
                 <button
                   type="button"
                   onClick={() =>
@@ -234,7 +232,7 @@ export default function FilterSheet({
                       saved: false,
                     })
                   }
-                  className="mono h-9 px-1 text-[11px] font-semibold tracking-[0.08em] uppercase text-accent hover:underline cursor-pointer"
+                  className="mono h-11 px-2 text-[12px] font-semibold tracking-[0.06em] uppercase text-accent hover:underline cursor-pointer"
                 >
                   Reset
                 </button>
@@ -242,7 +240,7 @@ export default function FilterSheet({
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Close filters"
-                  className="mono flex h-9 w-9 items-center justify-center rounded-[2px] border border-line text-[16px] text-ink hover:border-ink cursor-pointer"
+                  className="mono flex h-11 w-11 items-center justify-center rounded-[2px] border border-line text-[18px] text-ink hover:border-ink cursor-pointer"
                 >
                   ×
                 </button>
@@ -250,47 +248,45 @@ export default function FilterSheet({
             </div>
           </div>
 
-          {/* Scrollable Body */}
           <div ref={body} className="flex-1 space-y-5 overflow-y-auto overscroll-contain px-5 py-4">
-              {/* Profile Match Callout */}
-              <div className="rounded-[2px] border border-line bg-surface p-3.5">
-                {profile ? (
-                  <div className="flex items-start justify-between gap-3">
-                    <div className="min-w-0">
-                      <p className="mono text-[10px] font-semibold tracking-[0.1em] uppercase text-accent">
-                        Match to profile
-                      </p>
-                      <p className="mt-1 font-sans text-[13.5px] font-medium text-ink">{profile}</p>
-                      <Link href="/profile/" className="mono mt-1.5 inline-block text-[10.5px] tracking-[0.06em] uppercase text-link underline underline-offset-2">
-                        Edit profile →
-                      </Link>
-                    </div>
-                    <button
-                      type="button"
-                      aria-pressed={f.fit}
-                      onClick={() => set({ fit: !f.fit })}
-                      className={`mono h-9 shrink-0 rounded-[2px] px-3 text-[10.5px] font-semibold tracking-[0.08em] uppercase cursor-pointer ${
-                        f.fit ? "bg-accent text-bg" : "border border-ink text-ink hover:bg-raised"
-                      }`}
-                    >
-                      {f.fit ? "On" : "Off"}
-                    </button>
-                  </div>
-                ) : (
-                  <div className="flex items-center justify-between gap-3">
-                    <p className="font-sans text-[13.5px] leading-[1.45] text-muted">
-                      Set your study level, countries and visa once — the list starts with roles that fit you.
+            <div className="rounded-[2px] border border-line bg-surface p-3.5">
+              {profile ? (
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0">
+                    <p className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">
+                      Match to profile
                     </p>
-                    <Link
-                      href="/profile/"
-                      className="mono shrink-0 rounded-[2px] border border-ink px-3 py-2 text-[10.5px] font-semibold tracking-[0.07em] uppercase text-ink hover:bg-ink hover:text-bg"
-                      data-track="profile-from-sheet"
-                    >
-                      Set profile
+                    <p className="mt-1 font-sans text-[14px] font-medium text-ink">{profile}</p>
+                    <Link href="/profile/" className="mono mt-1 inline-flex min-h-11 items-center text-[12px] tracking-[0.04em] uppercase text-link underline underline-offset-2">
+                      Edit profile →
                     </Link>
                   </div>
-                )}
-              </div>
+                  <button
+                    type="button"
+                    aria-pressed={f.fit}
+                    onClick={() => set({ fit: !f.fit })}
+                    className={`mono h-11 shrink-0 rounded-[2px] px-3.5 text-[12px] font-semibold tracking-[0.06em] uppercase cursor-pointer ${
+                      f.fit ? "bg-accent text-bg" : "border border-ink text-ink hover:bg-raised"
+                    }`}
+                  >
+                    {f.fit ? "On" : "Off"}
+                  </button>
+                </div>
+              ) : (
+                <div className="flex items-center justify-between gap-3">
+                  <p className="font-sans text-[14px] leading-[1.45] text-muted">
+                    Set your study level, countries and visa once — the list starts with roles that fit you.
+                  </p>
+                  <Link
+                    href="/profile/"
+                    className="mono inline-flex h-11 shrink-0 items-center rounded-[2px] border border-ink px-3 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink hover:bg-ink hover:text-bg"
+                    data-track="profile-from-sheet"
+                  >
+                    Set profile
+                  </Link>
+                </div>
+              )}
+            </div>
 
               <div>
                 <GroupHead num="01" title="Status" />
@@ -417,12 +413,11 @@ export default function FilterSheet({
               </div>
             </div>
 
-          {/* Sticky Full-Width Ink Footer */}
           <div className="shrink-0 border-t border-ink bg-surface px-5 py-3.5 pb-[calc(0.875rem+env(safe-area-inset-bottom))]">
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="mono h-11 w-full rounded-[2px] bg-ink text-[11.5px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
+              className="mono h-11 w-full rounded-[2px] bg-ink text-[12.5px] font-semibold tracking-[0.06em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
             >
               Show {count} {count === 1 ? "matching role" : "matching roles"} →
             </button>

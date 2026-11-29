@@ -9,6 +9,7 @@ import { readSaved, SAVED_EVENT, SAVED_KEY } from "@/lib/mine";
 import { canInstall, install, onInstallChange } from "@/lib/install";
 
 export const INDEX_EVENT = "internradar:index";
+export const INDEX_STATE_EVENT = "internradar:index-state";
 
 type Entry = { href: string; label: string; meta?: string; track?: string };
 
@@ -67,6 +68,7 @@ export default function MobileNav({
   useEffect(() => setOpen(false), [path]);
 
   useEffect(() => {
+    window.dispatchEvent(new CustomEvent(INDEX_STATE_EVENT, { detail: open }));
     if (!open) return;
     const back = button.current;
     document.body.style.overflow = "hidden";
@@ -148,6 +150,8 @@ export default function MobileNav({
       title: "Research & Data",
       entries: [
         { href: "/companies/", label: "Companies", meta: "Dossiers" },
+        { href: "/companies/#cities", label: "Cities" },
+        { href: "/companies/#fields", label: "Fields" },
         { href: "/pay/", label: "Pay comparison", meta: "Stated €" },
         { href: "/reapply/", label: "Re-apply rules", meta: `${reapplyCount} strict` },
         { href: "/opening-dates/", label: "Opening dates" },
@@ -158,9 +162,9 @@ export default function MobileNav({
     },
     {
       num: "03",
-      title: "Your Radar & Campus",
+      title: "Your applications & campus",
       entries: [
-        { href: "/mine/", label: "My saved roles", meta: saved ? String(saved) : undefined },
+        { href: "/mine/", label: "My applications", meta: saved ? String(saved) : undefined },
         { href: "/profile/", label: "My profile" },
         { href: "/alerts/", label: "Alerts & calendars" },
         { href: "/for/", label: "Near your university" },
@@ -177,7 +181,10 @@ export default function MobileNav({
     },
   ];
 
-  const current = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+  const current = (href: string) => {
+    if (href.includes("#")) return href === "/companies/#cities" ? path.startsWith("/cities/") : path.startsWith("/fields/");
+    return href === "/" ? path === "/" : path.startsWith(href);
+  };
 
   return (
     <>
@@ -189,7 +196,7 @@ export default function MobileNav({
             onClick={() => setOpen(true)}
             aria-expanded={open}
             aria-controls="menu"
-            className="mono flex h-11 items-center gap-1.5 pr-2 text-[10.5px] font-semibold tracking-[0.09em] uppercase text-ink cursor-pointer"
+            className="mono flex h-11 items-center gap-1.5 pr-2 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink cursor-pointer"
           >
             <Icon name="menu" className="h-4 w-4" />
             Index
@@ -232,57 +239,57 @@ export default function MobileNav({
             dragging ? "" : "transition-transform duration-[260ms] ease-[cubic-bezier(0.22,1,0.36,1)]"
           } ${open ? "translate-x-0" : "-translate-x-full"}`}
         >
-            <div className="flex items-center justify-between border-b border-ink pb-2.5">
-              <div>
-                <span className="font-display text-[20px] font-bold leading-none text-ink">Index</span>
-                <span className="mono ml-2 text-[10px] tracking-[0.08em] uppercase text-dim">Checked {checked}</span>
-              </div>
-              <button
-                type="button"
-                onClick={() => setOpen(false)}
-                className="mono flex h-10 items-center px-2 text-[10.5px] font-semibold tracking-[0.08em] uppercase text-ink cursor-pointer"
-              >
-                Close ×
-              </button>
+          <div className="flex items-center justify-between border-b border-ink pb-2.5">
+            <div>
+              <span className="font-display text-[20px] font-bold leading-none text-ink">Index</span>
+              <span className="mono ml-2 text-[12px] tracking-[0.04em] uppercase text-dim">Checked {checked}</span>
             </div>
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              className="mono flex h-11 items-center px-2 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink cursor-pointer"
+            >
+              Close ×
+            </button>
+          </div>
 
-            <nav aria-label="Main" className="mt-4 space-y-5">
-              {sections.map((sec) => (
-                <div key={sec.num}>
-                  <p className="mono mb-1.5 flex items-center gap-2 text-[10px] font-semibold tracking-[0.1em] uppercase text-dim">
-                    <span>{sec.num}</span>
-                    <span className="text-muted">{sec.title}</span>
-                  </p>
-                  <ul className="divide-y divide-line border-t border-line">
-                    {sec.entries.map((e) => {
-                      const on = current(e.href);
-                      return (
-                        <li key={e.href}>
-                          <Link
-                            href={e.href}
-                            onClick={() => setOpen(false)}
-                            aria-current={on ? "page" : undefined}
-                            data-track={e.track}
-                            className={`flex min-h-11 items-baseline justify-between gap-2 py-2 text-[15.5px] ${
-                              on ? "font-semibold text-accent" : "font-serif text-ink hover:text-accent"
-                            }`}
-                          >
-                            <span>{e.label}</span>
-                            {e.meta && <span className="mono shrink-0 text-[10.5px] text-accent">{e.meta}</span>}
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </div>
-              ))}
-            </nav>
+          <nav aria-label="Main" className="mt-4 space-y-5">
+            {sections.map((sec) => (
+              <div key={sec.num}>
+                <p className="mono mb-1.5 flex items-center gap-2 text-[12px] font-semibold tracking-[0.06em] uppercase text-dim">
+                  <span>{sec.num}</span>
+                  <span className="text-muted">{sec.title}</span>
+                </p>
+                <ul className="divide-y divide-line border-t border-line">
+                  {sec.entries.map((e) => {
+                    const on = current(e.href);
+                    return (
+                      <li key={e.href}>
+                        <Link
+                          href={e.href}
+                          onClick={() => setOpen(false)}
+                          aria-current={on ? "page" : undefined}
+                          data-track={e.track}
+                          className={`flex min-h-11 items-baseline justify-between gap-2 py-2 text-[15.5px] ${
+                            on ? "font-semibold text-accent" : "font-serif text-ink hover:text-accent"
+                          }`}
+                        >
+                          <span>{e.label}</span>
+                          {e.meta && <span className="mono shrink-0 text-[12px] text-accent">{e.meta}</span>}
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </nav>
 
           {installable ? (
             <button
               type="button"
               onClick={() => install()}
-              className="mono mt-5 flex h-11 w-full items-center justify-center gap-2 rounded-[2px] border border-ink bg-surface text-[11px] font-semibold tracking-[0.08em] uppercase text-ink cursor-pointer"
+              className="mono mt-5 flex h-11 w-full items-center justify-center gap-2 rounded-[2px] border border-ink bg-surface text-[12px] font-semibold tracking-[0.06em] uppercase text-ink cursor-pointer"
               data-track="install-app"
             >
               <Icon name="install" className="h-4 w-4" />
@@ -290,8 +297,8 @@ export default function MobileNav({
             </button>
           ) : iosTip ? (
             <div className="mt-5 rounded-[2px] border border-line bg-surface px-3 py-2.5">
-              <p className="mono text-[10px] font-semibold tracking-[0.08em] uppercase text-accent">Install on iPhone</p>
-              <p className="mt-1 flex items-center gap-1.5 font-sans text-[12.5px] leading-snug text-muted">
+              <p className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">Install on iPhone</p>
+              <p className="mt-1 flex items-center gap-1.5 font-sans text-[13px] leading-snug text-muted">
                 <Icon name="share" className="h-3.5 w-3.5 shrink-0 text-ink" />
                 <span>Tap Share, then &ldquo;Add to Home Screen&rdquo;.</span>
               </p>
@@ -299,7 +306,7 @@ export default function MobileNav({
           ) : null}
 
           <div className="mt-6 flex items-center justify-between border-t border-line pt-4">
-            <span className="mono text-[10px] tracking-[0.08em] uppercase text-dim">Appearance</span>
+            <span className="mono text-[12px] tracking-[0.06em] uppercase text-dim">Appearance</span>
             <ThemeToggle />
           </div>
         </div>

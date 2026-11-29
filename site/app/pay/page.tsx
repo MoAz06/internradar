@@ -129,23 +129,22 @@ export default function PayPage() {
           <h2 id="countries" className="border-t-2 border-ink pt-3 text-[22px] font-bold">
             Per country
           </h2>
-          {/* Phones: stacked editorial rows so nothing clips horizontally on 390px */}
           <ul className="mt-2 divide-y divide-line border-t border-ink md:hidden">
             {perCountry.map((k) => (
               <li key={k.name} className="py-3">
                 <div className="flex items-baseline justify-between gap-2">
                   <span className="font-sans text-[15px] font-semibold text-ink">{k.name}</span>
-                  <span className="mono text-[11px] uppercase tracking-[0.06em] text-dim">
+                  <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
                     {k.n} {k.n === 1 ? "company" : "companies"}
                   </span>
                 </div>
-                <dl className="mt-1.5 grid grid-cols-2 gap-3 text-[13px]">
+                <dl className="mt-1.5 grid grid-cols-2 gap-3 text-[13.5px]">
                   <div>
-                    <dt className="mono text-[10px] uppercase tracking-[0.08em] text-dim">Internships / mo</dt>
+                    <dt className="mono text-[12px] tracking-[0.04em] uppercase text-dim">Internships / mo</dt>
                     <dd className="mono mt-0.5 font-semibold text-ink">{k.intern || <span className="font-normal text-dim">—</span>}</dd>
                   </div>
                   <div>
-                    <dt className="mono text-[10px] uppercase tracking-[0.08em] text-dim">Graduate / mo</dt>
+                    <dt className="mono text-[12px] tracking-[0.04em] uppercase text-dim">Graduate / mo</dt>
                     <dd className="mono mt-0.5 font-semibold text-ink">{k.grad || <span className="font-normal text-dim">—</span>}</dd>
                   </div>
                 </dl>
@@ -157,7 +156,7 @@ export default function PayPage() {
           <div className="mt-2 hidden md:block">
             <table className="w-full font-sans text-[15px]">
               <thead>
-                <tr className="mono border-b-2 border-ink text-left text-[10.5px] uppercase tracking-[0.09em] text-dim">
+                <tr className="mono border-b-2 border-ink text-left text-[12px] tracking-[0.06em] uppercase text-dim">
                   <th className="py-2 pr-4 font-medium">Country</th>
                   <th className="py-2 pr-4 font-medium">Companies</th>
                   <th className="py-2 pr-4 font-medium">Internships · €/month</th>

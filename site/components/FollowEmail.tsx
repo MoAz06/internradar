@@ -46,7 +46,7 @@ export default function FollowEmail({ slug, name, endpoint, siteKey }: { slug: s
         type="button"
         onClick={() => setOpen(true)}
         data-track="follow-email-open"
-        className="mono flex h-10 items-center gap-2 rounded-[2px] border border-line bg-surface px-4 text-[11px] font-semibold tracking-[0.07em] uppercase text-ink hover:border-ink cursor-pointer"
+        className="mono flex h-11 items-center gap-2 rounded-[2px] border border-line bg-surface px-4 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink hover:border-ink cursor-pointer"
       >
         <Icon name="mail" className="h-4 w-4" />
         Email alerts
@@ -81,12 +81,12 @@ export default function FollowEmail({ slug, name, endpoint, siteKey }: { slug: s
           autoFocus
           maxLength={200}
           placeholder="you@university.edu"
-          className="h-10 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[14px] text-ink placeholder:text-dim"
+          className="h-11 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink placeholder:text-dim"
         />
         <button
           type="submit"
           disabled={state === "sending"}
-          className="mono h-10 shrink-0 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 disabled:opacity-60 cursor-pointer"
+          className="mono h-11 shrink-0 rounded-[2px] bg-ink px-4 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg hover:opacity-90 disabled:opacity-60 cursor-pointer"
         >
           {state === "sending" ? "Sending…" : "Email me"}
         </button>

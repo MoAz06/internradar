@@ -55,9 +55,9 @@ export default function ThemeToggle({ className = "", compact = false }: { class
         type="button"
         onClick={() => pick(next)}
         aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
-        className={`mono flex h-11 items-center px-2 text-[10.5px] font-semibold tracking-[0.09em] uppercase text-ink hover:text-accent cursor-pointer ${className}`}
+        className={`mono flex h-11 items-center px-2 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink hover:text-accent cursor-pointer ${className}`}
       >
-        {theme === "dark" ? "LIGHT" : "DARK"}
+        {theme === "dark" ? "Light" : "Dark"}
       </button>
     );
   }
@@ -69,7 +69,7 @@ export default function ThemeToggle({ className = "", compact = false }: { class
       aria-pressed={theme === t}
       aria-label={label}
       title={label}
-      className={`mono flex h-8 items-center justify-center px-2.5 text-[10.5px] tracking-[0.08em] uppercase cursor-pointer max-md:h-10 max-md:px-3 ${
+      className={`mono flex h-9 items-center justify-center px-3 text-[12px] tracking-[0.06em] uppercase cursor-pointer max-md:h-11 max-md:px-3.5 ${
         borderLeft ? "border-l border-line" : ""
       } ${theme === t ? "bg-ink font-semibold text-bg" : "text-muted hover:text-ink"}`}
     >

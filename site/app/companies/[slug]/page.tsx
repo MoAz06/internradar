@@ -98,6 +98,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
   const nextDeadline = open.map((s) => s.r.closes).filter((d): d is string => !!d && d >= now).sort()[0];
   const daysTo = (d: string) => Math.round((Date.parse(d) - Date.parse(now)) / 86_400_000);
   const hasRule = !/^not stated/i.test(c.reapply);
+  const payMentioned = c.pay.some((p) => /\d/.test(p) && /€|£|CHF|EUR|GBP|DKK|SEK|NOK|PLN|salary|pay|allowance|remuneration/i.test(p));
 
   return (
     <>
@@ -110,11 +111,9 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
       />
       <Section className="pt-7 pb-16 sm:pt-9">
         <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_1px_340px] xl:gap-9">
-          {/* Left Main Dossier Column */}
           <div className="min-w-0 space-y-9">
-            {/* Company Masthead */}
             <div>
-              <p className="mono flex flex-wrap items-center gap-x-2 gap-y-1 text-[10.5px] font-medium tracking-[0.08em] uppercase text-dim">
+              <p className="mono flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium tracking-[0.04em] uppercase text-dim">
                 <Link href="/companies/" className="text-link hover:underline">
                   Companies
                 </Link>
@@ -140,7 +139,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                     href={c.careersUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="mono inline-flex h-10 items-center gap-1.5 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90"
+                    className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] bg-ink px-4 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg transition-opacity hover:opacity-90"
                   >
                     Careers page
                     <Icon name="ext" className="h-3.5 w-3.5" />
@@ -149,20 +148,19 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                 </div>
               </div>
 
-              {/* 4-Cell Editorial Facts Strip */}
-              <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 border-y border-line py-3.5 sm:grid-cols-4">
+              <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 border-y border-line py-3.5 sm:grid-cols-5">
                 <div>
-                  <dt className="mono text-[10px] font-medium tracking-[0.1em] uppercase text-dim">Office</dt>
+                  <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Office</dt>
                   <dd className="mt-0.5 font-sans text-[14px] font-semibold text-ink">{c.city}</dd>
                 </div>
                 <div>
-                  <dt className="mono text-[10px] font-medium tracking-[0.1em] uppercase text-dim">Open roles</dt>
+                  <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Open roles</dt>
                   <dd className="mt-0.5 font-sans text-[14px] font-semibold text-accent">
                     {open.length} of {c.roles.length} open
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono text-[10px] font-medium tracking-[0.1em] uppercase text-dim">Next deadline</dt>
+                  <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Next deadline</dt>
                   <dd className="mt-0.5 font-sans text-[14px] font-semibold text-ink">
                     {nextDeadline
                       ? `${fuzzyDate(nextDeadline)}${
@@ -178,15 +176,33 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                   </dd>
                 </div>
                 <div>
-                  <dt className="mono text-[10px] font-medium tracking-[0.1em] uppercase text-dim">Re-apply policy</dt>
+                  <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Pay mentioned</dt>
+                  <dd className="mt-0.5 font-sans text-[14px] font-semibold text-ink">
+                    {payMentioned ? (
+                      <a href="#pay-heading" className="link">
+                        Yes, see below
+                      </a>
+                    ) : (
+                      "No"
+                    )}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Re-apply</dt>
                   <dd className={`mt-0.5 font-sans text-[14px] font-semibold ${hasRule ? "text-soon" : "text-muted"}`}>
-                    {hasRule ? "Strict rule — see sidebar" : "Not stated"}
+                    {hasRule ? (
+                      <a href="#reapply-policy" className="underline underline-offset-2">
+                        Strict rule
+                      </a>
+                    ) : (
+                      "Not stated"
+                    )}
                   </dd>
                 </div>
               </dl>
 
               {(soonRoles.length > 0 || seasonFacts(c).length > 0) && (
-                <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 font-sans text-[13px] text-muted">
+                <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 font-sans text-[13.5px] text-muted">
                   {soonRoles.length > 0 && (
                     <span>
                       <b className="font-semibold text-soon">Opening soon:</b> {soonRoles.length} {soonRoles.length === 1 ? "role" : "roles"}
@@ -201,13 +217,12 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
               )}
             </div>
 
-            {/* Roles Section — cleanly separated Title vs POSTING button */}
             <section aria-labelledby="roles-heading">
               <div className="flex items-baseline justify-between border-b-2 border-ink pb-2.5">
                 <h2 id="roles-heading" className="font-display text-[22px] font-bold text-ink">
                   Roles at {c.name}
                 </h2>
-                <span className="mono text-[10.5px] tracking-[0.08em] uppercase text-dim">
+                <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
                   {String(c.roles.length).padStart(2, "0")} {c.roles.length === 1 ? "position" : "positions"}
                 </span>
               </div>
@@ -228,25 +243,24 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                           )}
                           <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
                             <StatusLabel status={st.status} text={st.long} />
-                            {r.city && <span className="font-sans text-[12.5px] text-muted">{r.city}</span>}
-                            {(r.start || r.duration) && (
-                              <span className="mono text-[11px] tracking-[0.04em] uppercase text-dim">
-                                {[r.start, r.duration].filter(Boolean).join(" · ")}
-                              </span>
-                            )}
+                            {r.city && <span className="font-sans text-[13px] text-muted">{r.city}</span>}
+                            <span className="mono text-[12px] text-dim">
+                              Start: {r.start || "On the posting"}
+                              {r.duration ? ` · ${r.duration}` : ""}
+                            </span>
                           </div>
-                          {r.eligibility && (
-                            <p className="mt-1.5 font-sans text-[13.5px] leading-[1.45] text-muted">{r.eligibility}</p>
-                          )}
-                          <div className="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1 font-sans text-[12.5px] text-dim">
-                            {opened[r.source] && <span>Posted {longDate(opened[r.source])}</span>}
-                            {x && x.added > historyStart && <span>Listed since {longDate(x.added)}</span>}
-                            {x && <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} />}
+                          <p className="mt-1.5 font-sans text-[13.5px] leading-[1.45] text-muted">
+                            <span className="font-medium text-ink">Who can apply:</span> {r.eligibility || "On the posting"}
+                          </p>
+                          <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-0 font-sans text-[13px] text-dim">
+                            {opened[r.source] && <span className="py-1">Posted {longDate(opened[r.source])}</span>}
+                            {x && x.added > historyStart && <span className="py-1">Listed since {longDate(x.added)}</span>}
+                            {x && <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="inline-flex min-h-11 items-center" />}
                             <a
                               href={reportUrl({ company: c.name, title: r.title, source: r.source })}
                               target="_blank"
                               rel="noreferrer"
-                              className="underline underline-offset-2 hover:text-ink"
+                              className="inline-flex min-h-11 items-center underline underline-offset-2 hover:text-ink"
                             >
                               Report error
                               <span className="sr-only"> in {r.title}</span>
@@ -259,10 +273,10 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                             href={r.source}
                             target="_blank"
                             rel="noreferrer"
-                            className="mono inline-flex h-9 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-3 text-[10.5px] font-semibold tracking-[0.07em] uppercase text-ink transition-colors hover:bg-ink hover:text-bg"
+                            className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-3.5 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink transition-colors hover:bg-ink hover:text-bg"
                           >
                             Posting
-                            <Icon name="ext" className="h-3 w-3" />
+                            <Icon name="ext" className="h-3.5 w-3.5" />
                             <NewTab />
                           </a>
                         </div>
@@ -273,13 +287,12 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
               </ul>
             </section>
 
-            {/* Vertical Numbered Editorial Hiring Timeline */}
             <section aria-labelledby="hiring-heading">
               <div className="flex items-baseline justify-between gap-3 border-b-2 border-ink pb-2.5">
                 <h2 id="hiring-heading" className="font-display text-[22px] font-bold text-ink">
                   How {c.name} hires
                 </h2>
-                <span className="mono text-[10.5px] tracking-[0.08em] uppercase text-dim">
+                <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
                   From company pages
                 </span>
               </div>
@@ -295,8 +308,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
               </ol>
             </section>
 
-            {/* Pay, Visas & Moving */}
-            <section aria-labelledby="pay-heading">
+            <section aria-labelledby="pay-heading" className="scroll-mt-16">
               <div className="border-b-2 border-ink pb-2.5">
                 <h2 id="pay-heading" className="font-display text-[22px] font-bold text-ink">
                   Pay, visas &amp; relocation
@@ -314,7 +326,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
             {c.notes && c.notes.length > 0 && (
               <section aria-labelledby="notes-heading">
                 <div className="border-b border-ink pb-2">
-                  <h2 id="notes-heading" className="mono text-[11px] font-semibold tracking-[0.1em] uppercase text-ink">
+                  <h2 id="notes-heading" className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-ink">
                     Additional notes
                   </h2>
                 </div>
@@ -328,11 +340,11 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
 
             <section aria-labelledby="sources-heading">
               <div className="border-b border-ink pb-2">
-                <h2 id="sources-heading" className="mono text-[11px] font-semibold tracking-[0.1em] uppercase text-ink">
-                  Verified sources
+                <h2 id="sources-heading" className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-ink">
+                  Sources
                 </h2>
               </div>
-              <ul className="mt-2.5 space-y-1.5 font-sans text-[13.5px]">
+              <ul className="mt-2.5 space-y-1.5 font-sans text-[14px]">
                 {c.sources.map((s) => (
                   <li key={s.url}>
                     <a href={s.url} target="_blank" rel="noreferrer" className="link break-all">
@@ -347,31 +359,29 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
 
           <div className="hidden xl:block self-stretch bg-line" aria-hidden="true" />
 
-          {/* Right Dossier Sidebar */}
           <aside className="mt-10 space-y-6 xl:mt-0">
-            {/* Re-apply Cooldown Box */}
             <section
-              className={`rounded-[2px] border bg-surface p-5 ${
+              id="reapply-policy"
+              className={`scroll-mt-16 rounded-[2px] border bg-surface p-5 ${
                 hasRule ? "border-soon border-t-[3px]" : "border-line"
               }`}
             >
-              <p className={`mono text-[10.5px] font-semibold tracking-[0.1em] uppercase ${hasRule ? "text-soon" : "text-dim"}`}>
-                {hasRule ? "Re-apply cooldown · Strict" : "Re-apply policy"}
+              <p className={`mono text-[12px] font-semibold tracking-[0.06em] uppercase ${hasRule ? "text-soon" : "text-dim"}`}>
+                {hasRule ? "Re-apply rule · Strict" : "Re-apply rule"}
               </p>
-              <p className="mt-2 font-serif text-[14.5px] leading-[1.5] text-ink">
+              <p className="mt-2 font-serif text-[15px] leading-[1.5] text-ink">
                 {hasRule ? c.reapply : `${c.name} doesn't state a re-apply wait period on its careers pages.`}
               </p>
-              <Link href="/reapply/" className="mono mt-3 inline-block text-[10.5px] font-semibold tracking-[0.06em] uppercase text-link hover:underline">
+              <Link href="/reapply/" className="mono mt-3 inline-flex min-h-11 items-center text-[12px] font-semibold tracking-[0.04em] uppercase text-link hover:underline">
                 All re-apply rules →
               </Link>
             </section>
 
-            {/* Email & RSS Alerts */}
             <section className="border-t-2 border-ink pt-3.5">
-              <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-ink">
+              <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-ink">
                 Role alerts · {c.name}
               </h2>
-              <p className="mt-2 font-serif text-[14px] leading-[1.45] text-muted">
+              <p className="mt-2 font-serif text-[14.5px] leading-[1.45] text-muted">
                 Get notified on mornings {c.name} opens a new role, or subscribe to its calendar and RSS feed.
               </p>
               {links.shareEndpoint && links.turnstileSiteKey && (
@@ -379,43 +389,42 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                   <FollowEmail slug={c.slug} name={c.name} endpoint={links.shareEndpoint} siteKey={links.turnstileSiteKey} />
                 </div>
               )}
-              <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 font-sans text-[12.5px] text-muted">
-                <a href={`/feeds/companies/${c.slug}.xml`} className="link" data-track="follow-rss">
+              <p className="mt-2 flex flex-wrap gap-x-4 gap-y-0 font-sans text-[13.5px] text-muted">
+                <a href={`/feeds/companies/${c.slug}.xml`} className="link inline-flex min-h-11 items-center" data-track="follow-rss">
                   RSS feed
                 </a>
-                <a href={follow.google} className="link" data-track="follow-google">
+                <a href={follow.google} className="link inline-flex min-h-11 items-center" data-track="follow-google">
                   Google Cal
                 </a>
-                <a href={follow.apple} className="link" data-track="follow-apple">
+                <a href={follow.apple} className="link inline-flex min-h-11 items-center" data-track="follow-apple">
                   Apple Cal
                 </a>
-                <a href={follow.outlook} className="link" data-track="follow-outlook">
+                <a href={follow.outlook} className="link inline-flex min-h-11 items-center" data-track="follow-outlook">
                   Outlook
                 </a>
-                <Link href="/alerts/" className="link">
+                <Link href="/alerts/" className="link inline-flex min-h-11 items-center">
                   More alerts
                 </Link>
               </p>
             </section>
 
-            {/* Candidate Reports */}
             <section className="border-t-2 border-ink pt-3.5">
-              <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-ink">
+              <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-ink">
                 Candidate reports · {String(c.reports.length).padStart(2, "0")}
               </h2>
-              {summary && <p className="mt-2 font-sans text-[13.5px] font-semibold leading-[1.5] text-ink">{summary}</p>}
+              {summary && <p className="mt-2 font-sans text-[14px] font-semibold leading-[1.5] text-ink">{summary}</p>}
               {c.reports.length === 0 ? (
-                <p className="mt-2 font-serif text-[14px] leading-[1.48] text-muted">
+                <p className="mt-2 font-serif text-[14.5px] leading-[1.48] text-muted">
                   Applied at {c.name}? Share which online test you got and how many weeks it took. Anonymous, 60 seconds.
                 </p>
               ) : (
                 <ul className="mt-3 divide-y divide-line">
                   {c.reports.map((rep, i) => (
-                    <li key={i} className="py-3 text-[13.5px] leading-[1.5]">
+                    <li key={i} className="py-3 text-[14px] leading-[1.5]">
                       <p className="font-sans font-semibold text-ink">
                         {rep.role}, applied {rep.applied}
                       </p>
-                      <p className="mono mt-1 text-[11.5px] text-accent">{rep.timeline.join(" → ")}</p>
+                      <p className="mono mt-1 text-[12px] text-accent">{rep.timeline.join(" → ")}</p>
                       {rep.test && <p className="mt-1 font-sans text-muted">Online test: {rep.test}</p>}
                       <p className="mt-1 font-sans text-muted">
                         Outcome: {rep.outcome}
@@ -428,7 +437,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
               )}
               <Link
                 href={share}
-                className="mono mt-3.5 flex h-10 w-full items-center justify-center rounded-[2px] border-[1.5px] border-accent text-[11px] font-semibold tracking-[0.07em] uppercase text-accent transition-colors hover:bg-accent hover:text-bg"
+                className="mono mt-3.5 flex h-11 w-full items-center justify-center rounded-[2px] border-[1.5px] border-accent text-[12px] font-semibold tracking-[0.06em] uppercase text-accent transition-colors hover:bg-accent hover:text-bg"
                 data-track="share-from-company"
               >
                 Share your 1-min timeline →
@@ -437,10 +446,10 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
 
             {links.newsletter && (
               <Card className="rounded-[2px] p-4">
-                <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-accent">
-                  The Monday dispatch
+                <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">
+                  The Monday email
                 </h2>
-                <p className="mt-1.5 font-serif text-[14px] leading-[1.45] text-muted">
+                <p className="mt-1.5 font-serif text-[14.5px] leading-[1.45] text-muted">
                   One email on Monday with what closes, what is new and what opens soon{links.mailEditions ? ", for the country you pick" : ""}.
                 </p>
                 <EmailSignup id="company-email" track="company-email" edition={countries.find((k) => k.code === c.country)?.name} className="mt-3" />
@@ -449,8 +458,8 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
 
             {cities.length > 0 && (
               <section className="border-t border-line pt-3.5">
-                <h2 className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-dim">More roles nearby</h2>
-                <ul className="mt-2 space-y-1.5 font-sans text-[13.5px]">
+                <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-dim">More roles nearby</h2>
+                <ul className="mt-2 space-y-1.5 font-sans text-[14px]">
                   {cities.map((p) => (
                     <li key={p.slug}>
                       <Link href={`/cities/${p.slug}/`} className="link">

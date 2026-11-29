@@ -18,10 +18,12 @@ export type DirectoryCountry = {
   }[];
 };
 
-/** Interactive editorial company directory: instant search + underline country jump strip. */
+/** Client search and country filter for the companies directory. */
 export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[] }) {
   const [q, setQ] = useState("");
   const [country, setCountry] = useState("");
+
+  const totalAll = useMemo(() => groups.reduce((n, g) => n + g.companies.length, 0), [groups]);
 
   const filtered = useMemo(() => {
     const term = q.trim().toLowerCase();
@@ -40,7 +42,6 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
 
   return (
     <div>
-      {/* Architectural Search + Country Underline Strip */}
       <div className="border-y border-ink">
         <div className="flex items-center gap-2.5 bg-surface px-3">
           <label htmlFor="company-search" className="sr-only">
@@ -52,11 +53,11 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
             type="search"
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search 299 companies or cities…"
+            placeholder={`Search ${totalAll} companies or cities…`}
             autoComplete="off"
-            className="h-11 min-w-0 flex-1 bg-transparent font-sans text-[15px] text-ink placeholder:text-dim focus:outline-none max-md:text-[16px]"
+            className="h-11 min-w-0 flex-1 bg-transparent font-sans text-[16px] text-ink placeholder:text-dim focus:outline-none md:text-[15px]"
           />
-          <span className="mono shrink-0 text-[11px] uppercase tracking-[0.06em] text-dim">
+          <span className="mono shrink-0 text-[12px] tracking-[0.04em] uppercase text-dim">
             {totalShown} shown
           </span>
         </div>
@@ -70,13 +71,13 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
             type="button"
             aria-pressed={!country}
             onClick={() => setCountry("")}
-            className={`mono flex h-10 shrink-0 items-baseline gap-1.5 border-b-2 text-[11px] tracking-[0.06em] whitespace-nowrap uppercase cursor-pointer ${
+            className={`mono flex h-11 shrink-0 items-baseline gap-1.5 border-b-2 text-[12px] tracking-[0.04em] whitespace-nowrap uppercase cursor-pointer ${
               !country ? "border-ink font-semibold text-ink" : "border-transparent font-medium text-muted hover:text-ink"
             }`}
           >
             All
-            <span className={`text-[10px] font-normal ${!country ? "text-accent" : "text-dim"}`}>
-              {groups.reduce((n, g) => n + g.companies.length, 0)}
+            <span className={`text-[12px] font-normal ${!country ? "text-accent" : "text-dim"}`}>
+              {totalAll}
             </span>
           </button>
           {groups.map((g) => {
@@ -87,12 +88,12 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
                 type="button"
                 aria-pressed={on}
                 onClick={() => setCountry(on ? "" : g.code)}
-                className={`mono flex h-10 shrink-0 items-baseline gap-1.5 border-b-2 text-[11px] tracking-[0.06em] whitespace-nowrap uppercase cursor-pointer ${
+                className={`mono flex h-11 shrink-0 items-baseline gap-1.5 border-b-2 text-[12px] tracking-[0.04em] whitespace-nowrap uppercase cursor-pointer ${
                   on ? "border-ink font-semibold text-ink" : "border-transparent font-medium text-muted hover:text-ink"
                 }`}
               >
                 {g.name}
-                <span className={`text-[10px] font-normal ${on ? "text-accent" : "text-dim"}`}>{g.companies.length}</span>
+                <span className={`text-[12px] font-normal ${on ? "text-accent" : "text-dim"}`}>{g.companies.length}</span>
               </button>
             );
           })}
@@ -107,7 +108,7 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
             <section key={k.code} id={k.slug} className="scroll-mt-16">
               <div className="flex items-baseline justify-between border-b-2 border-ink pb-2">
                 <h2 className="font-display text-[20px] font-bold text-ink">{k.name}</h2>
-                <span className="mono text-[10.5px] tracking-[0.08em] uppercase text-dim">
+                <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
                   {k.companies.length} {k.companies.length === 1 ? "company" : "companies"}
                 </span>
               </div>
@@ -117,7 +118,7 @@ export default function CompanyDirectory({ groups }: { groups: DirectoryCountry[
                     <Link href={`/companies/${c.slug}/`} className="font-serif text-[16px] font-semibold text-ink hover:text-accent hover:underline">
                       {c.name}
                     </Link>
-                    <p className="mono mt-0.5 text-[11.5px] text-muted">
+                    <p className="mono mt-0.5 text-[12px] text-muted">
                       {c.city} · {c.total} {c.total === 1 ? "role" : "roles"}
                       {c.open > 0 && <span className="font-semibold text-accent"> · {c.open} open</span>}
                       {c.soon > 0 && <span className="font-semibold text-soon"> · {c.soon} soon</span>}

@@ -171,7 +171,7 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
               type="button"
               aria-pressed={end === x.id}
               onClick={() => setEnd(x.id)}
-              className={`min-h-10 rounded-[2px] border px-3.5 py-2 text-left font-sans text-[14px] cursor-pointer ${end === x.id ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"}`}
+              className={`min-h-11 rounded-[2px] border px-3.5 py-2 text-left font-sans text-[14.5px] cursor-pointer ${end === x.id ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"}`}
             >
               {x.label}
             </button>
@@ -188,7 +188,7 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
               type="button"
               aria-pressed={test === t}
               onClick={() => setTest(test === t ? "" : t)}
-              className={`h-10 rounded-[2px] border px-3.5 font-sans text-[14px] cursor-pointer ${test === t ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"}`}
+              className={`h-11 rounded-[2px] border px-3.5 font-sans text-[14.5px] cursor-pointer ${test === t ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-surface text-ink hover:border-ink"}`}
             >
               {t}
             </button>
@@ -248,7 +248,7 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
       <button
         type="submit"
         disabled={state === "sending"}
-        className="mono h-11 rounded-[2px] bg-ink px-6 text-[11.5px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 disabled:opacity-60 cursor-pointer"
+        className="mono h-11 rounded-[2px] bg-ink px-6 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg hover:opacity-90 disabled:opacity-60 cursor-pointer"
         data-track="share-quick-send"
       >
         {state === "sending" ? "Sending…" : "Submit report →"}

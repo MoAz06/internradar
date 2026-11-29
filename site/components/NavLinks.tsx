@@ -5,25 +5,36 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { readSaved, SAVED_EVENT, SAVED_KEY } from "@/lib/mine";
 
-const insightLinks = [
-  { href: "/radar/", label: "On the radar", desc: "Roles opening soon" },
-  { href: "/opening-dates/", label: "Opening dates", desc: "When companies open each season" },
-  { href: "/stats/", label: "Season in numbers", desc: "Posting waves & test tools" },
-  { href: "/for/", label: "Near your university", desc: "35 university pages & embeds" },
-  { href: "/changes/", label: "What changed", desc: "Daily openings & closings log" },
-  { href: "/answers/", label: "Questions, answered", desc: "Straight answers on visas, tests & timing" },
-  { href: "/alerts/", label: "Alerts & calendars", desc: "RSS, email & ICS feeds" },
-  { href: "/poster/", label: "Printable poster", desc: "A4 deadline sheet with QR code" },
-  { href: "/profile/", label: "My profile", desc: "Level, countries & visa preset" },
-  { href: "/about/", label: "About", desc: "How internradar works" },
-];
+function insightsOf(uniCount: number) {
+  return [
+    { href: "/radar/", label: "On the radar", desc: "Roles opening soon" },
+    { href: "/opening-dates/", label: "Opening dates", desc: "When companies open each season" },
+    { href: "/stats/", label: "Season in numbers", desc: "Posting waves & test tools" },
+    { href: "/for/", label: "Near your university", desc: `${uniCount} university pages & embeds` },
+    { href: "/changes/", label: "What changed", desc: "Daily openings & closings log" },
+    { href: "/answers/", label: "Questions, answered", desc: "Straight answers on visas, tests & timing" },
+    { href: "/alerts/", label: "Alerts & calendars", desc: "RSS, email & ICS feeds" },
+    { href: "/poster/", label: "Printable poster", desc: "A4 deadline sheet with QR code" },
+    { href: "/profile/", label: "My profile", desc: "Level, countries & visa preset" },
+    { href: "/about/", label: "About", desc: "How internradar works" },
+  ];
+}
 
-/** The links on the masthead's menu bar: current page underlined in Pine, Insights dropdown for all secondary pages, and My Radar with saved count. */
-export default function NavLinks({ items, radarCount }: { items: { href: string; label: string }[]; radarCount: number }) {
+/** Desktop menu links: current page underlined, Insights dropdown for secondary pages, and My applications with saved count. */
+export default function NavLinks({
+  items,
+  radarCount,
+  uniCount,
+}: {
+  items: { href: string; label: string }[];
+  radarCount: number;
+  uniCount: number;
+}) {
   const path = usePathname();
   const [saved, setSaved] = useState(0);
   const [insightsOpen, setInsightsOpen] = useState(false);
   const menuRef = useRef<HTMLLIElement>(null);
+  const insightLinks = insightsOf(uniCount);
 
   useEffect(() => {
     const read = () => setSaved(readSaved().length);
@@ -58,7 +69,6 @@ export default function NavLinks({ items, radarCount }: { items: { href: string;
   const current = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
   const onInsights = insightLinks.some((l) => path.startsWith(l.href));
   const onMine = path.startsWith("/mine/");
-  const savedStr = String(saved).padStart(2, "0");
 
   return (
     <>
@@ -69,7 +79,7 @@ export default function NavLinks({ items, radarCount }: { items: { href: string;
             <Link
               href={i.href}
               aria-current={on ? "page" : undefined}
-              className={`mono inline-block pb-1 text-[11.5px] tracking-[0.08em] uppercase transition-colors ${
+              className={`mono inline-block pb-1 text-[12px] tracking-[0.06em] uppercase transition-colors ${
                 on ? "border-b-2 border-accent font-semibold text-accent" : "border-b-2 border-transparent font-medium text-ink hover:text-accent"
               }`}
             >
@@ -85,14 +95,14 @@ export default function NavLinks({ items, radarCount }: { items: { href: string;
           onClick={() => setInsightsOpen((v) => !v)}
           aria-expanded={insightsOpen}
           aria-controls="masthead-insights"
-          className={`mono inline-flex items-center gap-1 pb-1 text-[11.5px] tracking-[0.08em] uppercase cursor-pointer transition-colors ${
+          className={`mono inline-flex items-center gap-1 pb-1 text-[12px] tracking-[0.06em] uppercase cursor-pointer transition-colors ${
             onInsights || insightsOpen
               ? "border-b-2 border-accent font-semibold text-accent"
               : "border-b-2 border-transparent font-medium text-ink hover:text-accent"
           }`}
         >
           Insights
-          <span aria-hidden="true" className="text-[10px]">
+          <span aria-hidden="true" className="text-[12px]">
             {insightsOpen ? "▴" : "▾"}
           </span>
         </button>
@@ -100,7 +110,7 @@ export default function NavLinks({ items, radarCount }: { items: { href: string;
         {insightsOpen && (
           <div
             id="masthead-insights"
-            className="absolute top-full left-0 z-40 mt-2.5 w-[310px] rounded-[2px] border border-ink bg-surface p-2 shadow-xl"
+            className="absolute top-full left-0 z-40 mt-2.5 w-[320px] rounded-[2px] border border-ink bg-surface p-2 shadow-xl"
           >
             <ul className="divide-y divide-line">
               {insightLinks.map((l, idx) => {
@@ -117,13 +127,13 @@ export default function NavLinks({ items, radarCount }: { items: { href: string;
                       }`}
                     >
                       <div className="min-w-0">
-                        <span className="block font-sans text-[13.5px] font-semibold text-ink">
+                        <span className="block font-sans text-[14px] font-semibold text-ink">
                           {l.label}
                           {count && <span className="mono font-normal text-accent">{count}</span>}
                         </span>
-                        <span className="block font-sans text-[11.5px] text-muted">{l.desc}</span>
+                        <span className="block font-sans text-[12px] text-muted">{l.desc}</span>
                       </div>
-                      <span className="mono shrink-0 text-[10px] text-dim">{String(idx + 1).padStart(2, "0")}</span>
+                      <span className="mono shrink-0 text-[12px] text-dim">{String(idx + 1).padStart(2, "0")}</span>
                     </Link>
                   </li>
                 );
@@ -138,11 +148,11 @@ export default function NavLinks({ items, radarCount }: { items: { href: string;
           href="/mine/"
           aria-current={onMine ? "page" : undefined}
           data-track="to-mine"
-          className={`mono inline-block pb-1 text-[11.5px] tracking-[0.08em] uppercase transition-colors ${
+          className={`mono inline-block pb-1 text-[12px] tracking-[0.06em] uppercase transition-colors ${
             onMine ? "border-b-2 border-accent font-semibold text-accent" : "border-b-2 border-transparent font-medium text-ink hover:text-accent"
           }`}
         >
-          My radar{saved > 0 ? ` · ${savedStr}` : ""}
+          My applications{saved > 0 ? ` · ${saved}` : ""}
           {saved > 0 && <span className="sr-only"> ({saved} saved)</span>}
         </Link>
       </li>

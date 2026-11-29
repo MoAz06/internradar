@@ -170,7 +170,7 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
             href={r.source}
             target="_blank"
             rel="noreferrer"
-            className="mono inline-flex h-10 items-center gap-1.5 rounded-[2px] bg-ink px-4 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90"
+            className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] bg-ink px-4 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg hover:opacity-90"
             data-track="posting-role-page"
           >
             {open ? "Apply on company site" : "Open posting"}

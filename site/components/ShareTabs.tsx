@@ -20,7 +20,7 @@ export default function ShareTabs(props: Props) {
     top.current?.scrollIntoView();
   };
   const tabClass = (on: boolean) =>
-    `mono h-10 flex-1 px-4 text-[11px] tracking-[0.07em] uppercase transition-colors sm:flex-none cursor-pointer ${
+    `mono h-11 flex-1 px-4 text-[12px] tracking-[0.05em] uppercase transition-colors sm:flex-none cursor-pointer ${
       on ? "bg-ink font-semibold text-bg" : "text-ink hover:bg-raised"
     }`;
 

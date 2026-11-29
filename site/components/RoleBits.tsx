@@ -2,7 +2,7 @@ import Icon from "@/components/Icon";
 import type { Item } from "@/lib/items";
 import { toolTag } from "@/lib/tests";
 
-/** One line under a title: a strict re-apply rule first in Vermilion mono, then the test tools, then how they hire. */
+/** One line under a title: a strict re-apply rule first, then the test tools, then how they hire. */
 export function HowLine({
   x,
   className = "",
@@ -17,7 +17,7 @@ export function HowLine({
   return (
     <span className={`block ${full ? "" : "truncate"} font-sans text-muted ${className}`}>
       {x.reapplyTag && (
-        <span className="mono text-[11px] font-medium tracking-[0.03em] text-soon uppercase" title={x.reapplyRule}>
+        <span className="mono text-[12px] font-medium tracking-[0.02em] text-soon uppercase" title={x.reapplyRule}>
           Re-apply: {x.reapplyTag}
         </span>
       )}
@@ -29,8 +29,7 @@ export function HowLine({
   );
 }
 
-/** Sharp editorial count/expand indicator ("4 CITIES ▾" or bare chevron). Uses scoped Tailwind group names
- * so nested mobile <details> rows never flip sub-row chevrons upside down. */
+/** Count/expand indicator ("4 cities ▾" or bare chevron). Uses scoped group names so nested <details> rows don't collide. */
 export function CountChip({
   text,
   open = false,
@@ -54,7 +53,7 @@ export function CountChip({
   );
   if (!text) return <span className="ml-1 inline-flex align-[-1px] text-dim">{arrow}</span>;
   return (
-    <span className="mono ml-1.5 inline-flex items-center gap-0.5 align-[1px] text-[10.5px] font-medium tracking-[0.05em] whitespace-nowrap uppercase text-accent">
+    <span className="mono ml-1.5 inline-flex items-center gap-0.5 align-[1px] text-[12px] font-medium tracking-[0.03em] whitespace-nowrap uppercase text-accent">
       {text}
       {arrow}
     </span>

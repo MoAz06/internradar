@@ -175,15 +175,15 @@ function ToolbarMenu({
         ref={trigger}
         id={id}
         type="button"
-        aria-label={label}
+        aria-label={`${label}: ${current}`}
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => (open ? setOpen(false) : openMenu())}
         onKeyDown={onTriggerKeyDown}
-        className="mono flex h-11 w-full min-w-0 items-center justify-between gap-1.5 bg-surface px-2.5 text-[10.5px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink transition-colors hover:bg-raised sm:px-3 cursor-pointer"
+        className="mono flex h-11 w-full min-w-0 items-center justify-between gap-1.5 bg-surface px-2.5 text-[12px] font-medium tracking-[0.02em] whitespace-nowrap uppercase text-ink transition-colors hover:bg-raised sm:px-3 cursor-pointer"
       >
         <span className="truncate">{current}</span>
-        <span aria-hidden="true" className="shrink-0 text-[9px] text-muted">
+        <span aria-hidden="true" className="shrink-0 text-[12px] text-muted">
           {open ? "▴" : "▾"}
         </span>
       </button>
@@ -207,7 +207,7 @@ function ToolbarMenu({
                     setOpen(false);
                     trigger.current?.focus();
                   }}
-                  className={`mono block w-full px-3 py-2 text-left text-[11px] tracking-[0.04em] whitespace-nowrap uppercase cursor-pointer ${
+                  className={`mono block min-h-11 w-full px-3 py-2 text-left text-[12px] tracking-[0.03em] whitespace-nowrap uppercase cursor-pointer ${
                     on ? "bg-ink font-semibold text-bg" : "text-ink hover:bg-raised"
                   }`}
                 >
@@ -767,41 +767,41 @@ export default function RoleFinder({
   ];
   const day = (x: Item) => closesShort(x, headings) ?? shortWhen(x);
   const newBadge = (
-    <span className="mono mr-1.5 inline-block rounded-[2px] bg-ink px-1.5 py-px align-[1px] text-[9.5px] font-semibold tracking-[0.06em] text-bg uppercase">
+    <span className="mono mr-1.5 inline-block rounded-[2px] bg-ink px-1.5 py-px align-[1px] text-[12px] font-semibold tracking-[0.04em] text-bg uppercase">
       New
     </span>
   );
 
-  /** What opens under a role: its dates, process, pay, rules and clean 2-button editorial action bar. */
+  /** Details under an expanded role: dates, process, pay, rules and actions. */
   const details = (x: Item) => (
     <div className="space-y-2">
-      <p className={`mono text-[11px] tracking-[0.04em] ${x.old ? "text-soon" : "text-dim"}`}>
+      <p className={`mono text-[12px] tracking-[0.02em] ${x.old ? "text-soon" : "text-dim"}`}>
         {x.when} · {x.kind} · {x.field}
         {!x.start || /^not stated/i.test(x.start) ? "" : ` · Starts ${x.start}`}
         {x.posted && postedWords(x.posted, now) ? ` · ${postedWords(x.posted, now)}` : ""} · Checked {shortDate(x.checked)}
         {x.old ? " (over 3 months ago)" : ""}
       </p>
-      <p className="font-serif text-[14.5px] leading-[1.5] text-ink">
+      <p className="font-serif text-[15px] leading-[1.5] text-ink">
         <Process x={x} />
       </p>
       {x.pay && (
-        <p className="font-sans text-[13.5px] text-ink">
-          <span className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-muted">Pay · </span>
+        <p className="font-sans text-[14px] text-ink">
+          <span className="mono text-[12px] font-semibold tracking-[0.04em] uppercase text-muted">Pay · </span>
           {x.pay.label}
         </p>
       )}
       {x.tests.length > 0 && (
-        <p className="font-sans text-[13.5px] text-muted">
-          <span className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-ink">Online rounds · </span>
+        <p className="font-sans text-[14px] text-muted">
+          <span className="mono text-[12px] font-semibold tracking-[0.04em] uppercase text-ink">Online rounds · </span>
           {x.tests.map(toolWords).join(", ")}, as {x.company} names them in its hiring steps.
         </p>
       )}
-      {x.languages.length > 0 && <p className="font-sans text-[13px] text-muted">Asks for {x.languages.join(" and ")}.</p>}
-      {x.clearance && <p className="font-sans text-[13px] text-muted">Needs a security clearance, or the right to get one.</p>}
-      {x.relocation && <p className="font-sans text-[13px] text-muted">{x.company} names help with moving or housing. The role page quotes it.</p>}
+      {x.languages.length > 0 && <p className="font-sans text-[13.5px] text-muted">Asks for {x.languages.join(" and ")}.</p>}
+      {x.clearance && <p className="font-sans text-[13.5px] text-muted">Needs a security clearance, or the right to get one.</p>}
+      {x.relocation && <p className="font-sans text-[13.5px] text-muted">{x.company} names help with moving or housing. The role page quotes it.</p>}
       {x.reapply && (
-        <p className="font-sans text-[13.5px] text-soon">
-          <span className="mono text-[11px] font-semibold tracking-[0.06em] uppercase">Re-apply rule · </span>
+        <p className="font-sans text-[14px] text-soon">
+          <span className="mono text-[12px] font-semibold tracking-[0.04em] uppercase">Re-apply rule · </span>
           {x.reapply}
         </p>
       )}
@@ -810,21 +810,21 @@ export default function RoleFinder({
           href={x.source}
           target="_blank"
           rel="noreferrer"
-          className="mono inline-flex h-9 items-center gap-1.5 rounded-[2px] bg-ink px-3.5 text-[10.5px] font-semibold tracking-[0.08em] uppercase text-bg transition-opacity hover:opacity-90"
+          className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] bg-ink px-3.5 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg transition-opacity hover:opacity-90"
           data-track="posting"
         >
           Apply on site
-          <Icon name="ext" className="h-3 w-3" />
+          <Icon name="ext" className="h-3.5 w-3.5" />
           <NewTab />
         </a>
         <Link
           href={`/companies/${x.slug}/`}
-          className="mono inline-flex h-9 items-center rounded-[2px] border border-ink px-3 text-[10.5px] font-semibold tracking-[0.06em] uppercase text-ink transition-colors hover:bg-raised"
+          className="mono inline-flex h-11 items-center rounded-[2px] border border-ink px-3.5 text-[12px] font-semibold tracking-[0.04em] uppercase text-ink transition-colors hover:bg-raised"
         >
           How {x.company} hires →
         </Link>
       </div>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-0 font-sans text-[12.5px] text-muted">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-0 font-sans text-[13.5px] text-muted">
         <Link href={roleHref(x.key)} className="link inline-flex min-h-11 items-center font-medium">
           Role sheet
         </Link>
@@ -981,7 +981,7 @@ export default function RoleFinder({
           <td className="mono py-3 pr-3 text-right align-top text-[12.5px] font-semibold leading-snug text-ink">
             {x.pay ? payCell(x.pay.short) : notStated}
           </td>
-          <td className={`mono py-3 pr-2 text-right align-top text-[11.5px] font-semibold tracking-[0.04em] leading-snug whitespace-nowrap uppercase ${statusColor(x)}`}>
+          <td className={`mono py-3 pr-2 text-right align-top text-[12px] font-semibold tracking-[0.03em] leading-snug whitespace-nowrap uppercase ${statusColor(x)}`}>
             {day(x)}
           </td>
         </tr>
@@ -1014,7 +1014,7 @@ export default function RoleFinder({
               <button
                 type="button"
                 onClick={() => flipRow(`group:${r.id}`)}
-                className="mono mt-0.5 block text-[10px] font-medium tracking-[0.05em] uppercase text-accent cursor-pointer hover:underline"
+                className="mono mt-0.5 block text-[12px] font-medium tracking-[0.03em] uppercase text-accent cursor-pointer hover:underline"
               >
                 {r.chip} {open ? "▴" : "▾"}
               </button>
@@ -1032,16 +1032,16 @@ export default function RoleFinder({
                 <span className="hover:underline">{r.title}</span>
               </span>
             </button>
-            {howLine(x, "-mt-1 mb-1.5 text-[12.5px]")}
+            {howLine(x, "-mt-1 mb-1.5 text-[13px]")}
           </td>
-          <td className="py-3 pr-3 align-top font-sans text-[12.5px] leading-snug text-muted">
+          <td className="py-3 pr-3 align-top font-sans text-[13px] leading-snug text-muted">
             {placeOfCell(r)}
-            {newestAge(r) && <span className="mono block text-[10.5px] text-dim">Newest {newestAge(r)}</span>}
+            {newestAge(r) && <span className="mono block text-[12px] text-dim">Newest {newestAge(r)}</span>}
           </td>
-          <td className="mono py-3 pr-3 text-right align-top text-[12.5px] font-semibold leading-snug text-ink">
+          <td className="mono py-3 pr-3 text-right align-top text-[13px] font-semibold leading-snug text-ink">
             {pay ? payCell(pay) : r.items.every((y) => !y.pay) ? notStated : ""}
           </td>
-          <td className={`mono py-3 pr-2 text-right align-top text-[11.5px] font-semibold tracking-[0.04em] leading-snug whitespace-nowrap uppercase ${statusColor(x)}`}>
+          <td className={`mono py-3 pr-2 text-right align-top text-[12px] font-semibold tracking-[0.03em] leading-snug whitespace-nowrap uppercase ${statusColor(x)}`}>
             {day(x)}
           </td>
         </tr>
@@ -1050,7 +1050,7 @@ export default function RoleFinder({
     );
   };
 
-  /** Phones: one editorial role row; details open in press-white panel on tap without duplicating text. */
+  /** Phones: one role row; details open on tap. */
   const itemCard = (x: Item, inner = false) => {
     const hot = x.status === "soon" || x.urgent ? "font-semibold text-soon" : "text-dim";
     return (
@@ -1061,34 +1061,34 @@ export default function RoleFinder({
               <span className="flex items-baseline gap-2">
                 <span className="min-w-0 flex-1 truncate">
                   {isNew(x) && newBadge}
-                  <b className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-ink">{x.company}</b>
+                  <b className="mono text-[12.5px] font-semibold tracking-[0.04em] uppercase text-ink">{x.company}</b>
                 </span>
-                <span className={`mono shrink-0 text-[10.5px] tracking-[0.06em] whitespace-nowrap uppercase ${hot}`}>{day(x)}</span>
+                <span className={`mono shrink-0 text-[12px] tracking-[0.04em] whitespace-nowrap uppercase ${hot}`}>{day(x)}</span>
               </span>
             )}
-            <span className={`block font-serif font-semibold leading-snug text-ink ${inner ? "text-[15px]" : "mt-1 text-[16.5px]"}`}>
+            <span className={`block font-serif font-semibold leading-snug text-ink ${inner ? "text-[15.5px]" : "mt-1 text-[16.5px]"}`}>
               {inner && isNew(x) && newBadge}
               {x.title}
               <CountChip text="" scope="inner" />
             </span>
-            {!inner && <span className="group-open/inner:hidden">{howLine(x, "mt-1 text-[12.5px]")}</span>}
+            {!inner && <span className="group-open/inner:hidden">{howLine(x, "mt-1 text-[13px]")}</span>}
             {inner ? (
-              <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[12.5px] text-muted">
+              <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[13px] text-muted">
                 <span className="min-w-0 truncate">{place(x)}</span>
                 <span className="flex shrink-0 items-baseline gap-2.5">
-                  {x.pay?.short && <span className="mono text-[12px] font-semibold text-ink">{x.pay.short}</span>}
-                  <span className={`mono text-[10.5px] uppercase ${hot}`}>{day(x)}</span>
+                  {x.pay?.short && <span className="mono text-[12.5px] font-semibold text-ink">{x.pay.short}</span>}
+                  <span className={`mono text-[12px] uppercase ${hot}`}>{day(x)}</span>
                 </span>
               </span>
             ) : (
-              <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[12.5px] text-muted">
+              <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[13px] text-muted">
                 <span className="min-w-0 truncate">{[place(x), x.posted && postedAgo(x.posted, now)].filter(Boolean).join(" · ")}</span>
-                {x.pay?.short && <span className="mono shrink-0 text-[12px] font-semibold text-ink">{x.pay.short}</span>}
+                {x.pay?.short && <span className="mono shrink-0 text-[12.5px] font-semibold text-ink">{x.pay.short}</span>}
               </span>
             )}
           </summary>
           {seen.has(x.id) && (
-            <div className="-mx-3 border-t border-line bg-surface px-3 py-3.5 text-[14px] leading-[1.5]">
+            <div className="-mx-3 border-t border-line bg-surface px-3 py-3.5 text-[14.5px] leading-[1.5]">
               {details(x)}
             </div>
           )}
@@ -1110,16 +1110,16 @@ export default function RoleFinder({
             <span className="flex items-baseline gap-2">
               <span className="min-w-0 flex-1 truncate">
                 {r.items.some(isNew) && newBadge}
-                <b className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-ink">{x.company}</b>
+                <b className="mono text-[12.5px] font-semibold tracking-[0.04em] uppercase text-ink">{x.company}</b>
                 {chip(r, false, "outer")}
               </span>
-              <span className={`mono shrink-0 text-[10.5px] tracking-[0.06em] whitespace-nowrap uppercase ${hot}`}>{day(x)}</span>
+              <span className={`mono shrink-0 text-[12px] tracking-[0.04em] whitespace-nowrap uppercase ${hot}`}>{day(x)}</span>
             </span>
             <span className="mt-1 block font-serif text-[16.5px] font-semibold leading-snug text-ink">{r.title}</span>
-            {howLine(x, "mt-1 text-[12.5px]")}
-            <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[12.5px] text-muted">
+            {howLine(x, "mt-1 text-[13px]")}
+            <span className="mt-1 flex items-baseline justify-between gap-2 font-sans text-[13px] text-muted">
               <span className="min-w-0 truncate">{[placeOf(r), newestAge(r) && `newest ${newestAge(r)}`].filter(Boolean).join(" · ")}</span>
-              {pay && <span className="mono shrink-0 text-[12px] font-semibold text-ink">{pay}</span>}
+              {pay && <span className="mono shrink-0 text-[12.5px] font-semibold text-ink">{pay}</span>}
             </span>
           </summary>
           {seen.has(`group:${r.id}`) && <ul className="mb-2 border-l-2 border-ink/20 pl-1">{r.items.map((y) => itemCard(y, true))}</ul>}
@@ -1145,7 +1145,7 @@ export default function RoleFinder({
             top.current?.scrollIntoView({ behavior: "smooth" });
             setTimeout(() => search.current?.focus(), 250);
           }}
-          className="mono flex h-9 min-w-0 flex-1 items-center gap-2 rounded-[2px] border border-line bg-bg px-2.5 text-[11px] tracking-[0.04em] text-muted cursor-pointer"
+          className="mono flex h-11 min-w-0 flex-1 items-center gap-2 rounded-[2px] border border-line bg-bg px-2.5 text-[12px] tracking-[0.02em] text-muted cursor-pointer"
         >
           <Icon name="search" className="h-3.5 w-3.5 shrink-0 text-dim" />
           <span className="truncate">{f.q ? f.q : `Search ${shownCount} roles…`}</span>
@@ -1155,7 +1155,7 @@ export default function RoleFinder({
             type="button"
             aria-pressed={f.fit}
             onClick={() => set({ fit: !f.fit })}
-            className={`mono h-9 shrink-0 rounded-[2px] border px-2.5 text-[10.5px] font-semibold tracking-[0.06em] uppercase cursor-pointer ${
+            className={`mono h-11 shrink-0 rounded-[2px] border px-3 text-[12px] font-semibold tracking-[0.04em] uppercase cursor-pointer ${
               f.fit ? "border-accent bg-accent text-bg" : "border-ink text-ink"
             }`}
           >
@@ -1165,7 +1165,7 @@ export default function RoleFinder({
         <button
           type="button"
           onClick={() => window.dispatchEvent(new Event(FILTERS_EVENT))}
-          className="mono h-9 shrink-0 rounded-[2px] bg-ink px-3 text-[10.5px] font-semibold tracking-[0.07em] uppercase text-bg cursor-pointer"
+          className="mono h-11 shrink-0 rounded-[2px] bg-ink px-3.5 text-[12px] font-semibold tracking-[0.05em] uppercase text-bg cursor-pointer"
         >
           Filters{on.length ? ` · ${String(on.length).padStart(2, "0")}` : ""}
         </button>
@@ -1186,7 +1186,7 @@ export default function RoleFinder({
               onChange={(e) => set({ q: e.target.value })}
               placeholder="Search companies, roles, or cities…"
               autoComplete="off"
-              className="h-11 min-w-0 flex-1 bg-transparent font-sans text-[14.5px] text-ink placeholder:text-dim focus:outline-none max-md:text-[16px]"
+              className="h-11 min-w-0 flex-1 bg-transparent font-sans text-[16px] text-ink placeholder:text-dim focus:outline-none md:text-[15px]"
             />
           </div>
 
@@ -1242,14 +1242,14 @@ export default function RoleFinder({
               type="button"
               aria-pressed={f.countries.length === 0}
               onClick={() => set({ countries: [] })}
-              className={`mono flex h-10 shrink-0 items-baseline gap-1.5 border-b-2 text-[11px] tracking-[0.06em] whitespace-nowrap uppercase transition-colors cursor-pointer ${
+              className={`mono flex h-11 shrink-0 items-center gap-1.5 border-b-2 text-[12px] tracking-[0.04em] whitespace-nowrap uppercase transition-colors cursor-pointer ${
                 f.countries.length === 0
                   ? "border-ink font-semibold text-ink"
                   : "border-transparent font-medium text-muted hover:text-ink"
               }`}
             >
               <span>All</span>
-              <span className={`text-[10px] font-normal ${f.countries.length === 0 ? "text-accent" : "text-dim"}`}>
+              <span className={`text-[12px] font-normal ${f.countries.length === 0 ? "text-accent" : "text-dim"}`}>
                 {pre ? view.shown : anyCountry.filter(statusOk).length}
               </span>
             </button>
@@ -1264,7 +1264,7 @@ export default function RoleFinder({
                   aria-pressed={on}
                   onClick={() => toggleCountry(k.code)}
                   data-track="country-chip"
-                  className={`mono flex h-10 shrink-0 items-baseline gap-1.5 border-b-2 text-[11px] tracking-[0.06em] whitespace-nowrap uppercase transition-colors cursor-pointer ${
+                  className={`mono flex h-11 shrink-0 items-center gap-1.5 border-b-2 text-[12px] tracking-[0.04em] whitespace-nowrap uppercase transition-colors cursor-pointer ${
                     on
                       ? "border-ink font-semibold text-ink"
                       : "border-transparent font-medium text-muted hover:text-ink"
@@ -1272,7 +1272,7 @@ export default function RoleFinder({
                 >
                   <span>{k.name}</span>
                   {n !== null && (
-                    <span className={`text-[10px] font-normal ${on ? "text-accent" : "text-dim"}`}>{n}</span>
+                    <span className={`text-[12px] font-normal ${on ? "text-accent" : "text-dim"}`}>{n}</span>
                   )}
                 </button>
               );
@@ -1286,12 +1286,12 @@ export default function RoleFinder({
                 aria-expanded={countryOpen}
                 aria-controls="role-countries"
                 data-track="countries-open"
-                className={`mono ml-auto flex h-10 shrink-0 items-center gap-1 border-b-2 text-[11px] font-medium tracking-[0.06em] whitespace-nowrap uppercase transition-colors cursor-pointer max-md:hidden ${
+                className={`mono ml-auto flex h-11 shrink-0 items-center gap-1 border-b-2 text-[12px] font-medium tracking-[0.04em] whitespace-nowrap uppercase transition-colors cursor-pointer max-md:hidden ${
                   countryOpen ? "border-accent text-accent" : "border-transparent text-link hover:text-ink"
                 }`}
               >
                 More
-                <span aria-hidden="true" className="text-[10px]">
+                <span aria-hidden="true" className="text-[12px]">
                   {countryOpen ? "▴" : "▾"}
                 </span>
               </button>
@@ -1311,11 +1311,11 @@ export default function RoleFinder({
           className="mt-2 rounded-[2px] border border-ink bg-surface p-4 focus:outline-none"
         >
           <div className="flex items-center justify-between gap-3">
-            <p id="role-countries-title" className="mono text-[10.5px] font-semibold tracking-[0.1em] uppercase text-muted">
+            <p id="role-countries-title" className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-muted">
               Select one or more countries
             </p>
             {f.countries.length > 0 && (
-              <button type="button" onClick={() => set({ countries: [] })} className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-link hover:underline cursor-pointer">
+              <button type="button" onClick={() => set({ countries: [] })} className="mono h-11 px-1 text-[12px] font-semibold tracking-[0.04em] uppercase text-link hover:underline cursor-pointer">
                 Reset all
               </button>
             )}
@@ -1329,12 +1329,12 @@ export default function RoleFinder({
                   type="button"
                   aria-pressed={on}
                   onClick={() => toggleCountry(k.code)}
-                  className={`min-h-10 rounded-[2px] border px-3 py-1.5 font-sans text-[13.5px] whitespace-nowrap cursor-pointer ${
+                  className={`min-h-11 rounded-[2px] border px-3 py-1.5 font-sans text-[14px] whitespace-nowrap cursor-pointer ${
                     on ? "border-ink bg-ink font-semibold text-bg" : "border-line bg-bg text-ink hover:border-ink"
                   }`}
                 >
                   {k.name}
-                  {ready && <span className={`mono ml-1.5 text-[11px] ${on ? "text-bg/80" : "text-dim"}`}>{perCountry.get(k.code) ?? 0}</span>}
+                  {ready && <span className={`mono ml-1.5 text-[12px] ${on ? "text-bg/80" : "text-dim"}`}>{perCountry.get(k.code) ?? 0}</span>}
                 </button>
               );
             })}
@@ -1342,18 +1342,18 @@ export default function RoleFinder({
           <button
             type="button"
             onClick={closeCountries}
-            className="mono mt-3.5 h-10 w-full rounded-[2px] bg-ink px-5 text-[11px] font-semibold tracking-[0.08em] uppercase text-bg hover:opacity-90 md:w-auto cursor-pointer"
+            className="mono mt-3.5 h-11 w-full rounded-[2px] bg-ink px-5 text-[12px] font-semibold tracking-[0.06em] uppercase text-bg hover:opacity-90 md:w-auto cursor-pointer"
           >
             {waiting ? "Show roles" : `Show ${shownCount} ${shownCount === 1 ? "role" : "roles"} →`}
           </button>
         </div>
       )}
 
-      {/* Results meta bar & active filters */}
+      {/* Results summary & active filters */}
       <div className="mt-3 mb-2">
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <p aria-live="polite" className="mono text-[11.5px] font-semibold tracking-[0.06em] uppercase text-ink">
+            <p aria-live="polite" className="mono text-[12px] font-semibold tracking-[0.05em] uppercase text-ink">
               {waiting ? (
                 "Loading roles…"
               ) : (
@@ -1367,7 +1367,7 @@ export default function RoleFinder({
               <button
                 type="button"
                 onClick={() => set({ status: "open" })}
-                className="mono text-[11px] font-medium tracking-[0.05em] uppercase text-link hover:underline cursor-pointer"
+                className="mono inline-flex min-h-11 items-center text-[12px] font-medium tracking-[0.04em] uppercase text-link hover:underline cursor-pointer"
               >
                 ← Back to open roles
               </button>
@@ -1376,7 +1376,7 @@ export default function RoleFinder({
                 <button
                   type="button"
                   onClick={() => set({ status: "soon" })}
-                  className="mono text-[11px] font-medium tracking-[0.05em] uppercase text-link hover:underline max-md:hidden cursor-pointer"
+                  className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-link hover:underline max-md:hidden cursor-pointer"
                 >
                   Opening soon · {counts.soon}
                 </button>
@@ -1387,7 +1387,7 @@ export default function RoleFinder({
                 type="button"
                 aria-pressed={f.fit}
                 onClick={() => set({ fit: !f.fit })}
-                className={`mono inline-flex h-8 items-center gap-1.5 rounded-[2px] border px-2.5 text-[10.5px] font-semibold tracking-[0.06em] uppercase transition-colors cursor-pointer ${
+                className={`mono inline-flex h-11 items-center gap-1.5 rounded-[2px] border px-3 text-[12px] font-semibold tracking-[0.04em] uppercase transition-colors md:h-9 cursor-pointer ${
                   f.fit ? "border-accent bg-accent text-bg" : "border-line bg-surface text-ink hover:border-ink"
                 }`}
               >
@@ -1398,10 +1398,10 @@ export default function RoleFinder({
           {saved.length > 0 && (
             <Link
               href="/mine/"
-              className="mono text-[11px] font-semibold tracking-[0.06em] uppercase text-accent hover:underline max-md:hidden"
+              className="mono text-[12px] font-semibold tracking-[0.04em] uppercase text-accent hover:underline max-md:hidden"
               data-track="to-mine"
             >
-              My radar · {saved.length} →
+              My applications · {saved.length} →
             </Link>
           )}
         </div>
@@ -1413,10 +1413,10 @@ export default function RoleFinder({
                 key={code}
                 type="button"
                 onClick={() => set({ countries: f.countries.filter((c) => c !== code) })}
-                className="mono inline-flex h-8 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-2.5 text-[11px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink hover:bg-raised cursor-pointer"
+                className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-3 text-[12px] font-medium tracking-[0.03em] whitespace-nowrap uppercase text-ink hover:bg-raised md:h-9 cursor-pointer"
               >
                 {nameOf(code)}
-                <Icon name="x" className="h-3 w-3" />
+                <Icon name="x" className="h-3.5 w-3.5" />
                 <span className="sr-only">, remove this country</span>
               </button>
             ))}
@@ -1425,10 +1425,10 @@ export default function RoleFinder({
                 key={x.label}
                 type="button"
                 onClick={() => set(x.clear)}
-                className="mono inline-flex h-8 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-2.5 text-[11px] font-medium tracking-[0.04em] whitespace-nowrap uppercase text-ink hover:bg-raised cursor-pointer"
+                className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-3 text-[12px] font-medium tracking-[0.03em] whitespace-nowrap uppercase text-ink hover:bg-raised md:h-9 cursor-pointer"
               >
                 {x.label}
-                <Icon name="x" className="h-3 w-3" />
+                <Icon name="x" className="h-3.5 w-3.5" />
                 <span className="sr-only">, remove this filter</span>
               </button>
             ))}
@@ -1439,7 +1439,7 @@ export default function RoleFinder({
                   setF({ ...start, fit: f.fit });
                   setPage(1);
                 }}
-                className="mono h-8 px-1 text-[11px] font-semibold tracking-[0.06em] uppercase text-accent hover:underline cursor-pointer"
+                className="mono h-11 px-2 text-[12px] font-semibold tracking-[0.04em] uppercase text-accent hover:underline md:h-9 cursor-pointer"
               >
                 Clear all
               </button>
@@ -1476,7 +1476,6 @@ export default function RoleFinder({
         </p>
       ) : (
         <>
-          {/* Phones: editorial hairline list */}
           <ul className={`md:hidden ${headings ? "" : "border-t border-line"}`}>
             {onPage.map((r, i) => {
               const h = headingOf(r, i);
@@ -1484,20 +1483,20 @@ export default function RoleFinder({
                 <Fragment key={r.id}>
                   {h && (
                     <li className={`flex items-baseline justify-between border-b-2 border-ink pb-1.5 ${i === 0 ? "pt-2" : "pt-6"}`}>
-                      <span className="mono text-[11px] font-semibold tracking-[0.09em] uppercase text-ink">{h}</span>
-                      <span className="mono text-[10.5px] text-dim">{headingCount(h)}</span>
+                      <span className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-ink">{h}</span>
+                      <span className="mono text-[12px] text-dim">{headingCount(h)}</span>
                     </li>
                   )}
                   {r.items.length === 1 ? itemCard(r.items[0]) : groupCard(r)}
                   {!scope && cur === 1 && i === SHARE_AFTER - 1 && (
                     <li className="my-4 rounded-[2px] border border-line bg-surface px-4 py-3.5 text-[14.5px] leading-[1.5]">
-                      <p className="mono text-[10px] font-semibold tracking-[0.1em] uppercase text-accent">Community data</p>
+                      <p className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">Candidate reports</p>
                       <p className="mt-1 font-serif text-ink">
                         Applied to one of these? Tell the next student which test you got and how long it took. Anonymous, 60 seconds.
                       </p>
                       <Link
                         href={shareUrl()}
-                        className="mono mt-2 inline-block text-[11px] font-semibold tracking-[0.07em] uppercase text-accent hover:underline"
+                        className="mono mt-1 inline-flex min-h-11 items-center text-[12px] font-semibold tracking-[0.05em] uppercase text-accent hover:underline"
                         data-track="share-from-list"
                       >
                         Share your process →
@@ -1521,7 +1520,7 @@ export default function RoleFinder({
               <col className="w-[84px]" />
             </colgroup>
             <thead>
-              <tr className="border-b-2 border-ink mono text-[10px] font-medium tracking-[0.1em] uppercase text-dim">
+              <tr className="border-b-2 border-ink mono text-[12px] font-medium tracking-[0.06em] uppercase text-dim">
                 <th scope="col">
                   <span className="sr-only">Saved</span>
                 </th>
@@ -1551,7 +1550,7 @@ export default function RoleFinder({
                       <tr className="border-b border-ink">
                         <th scope="colgroup" colSpan={6} className={`pb-2 text-left ${i === 0 ? "pt-4" : "pt-7"}`}>
                           <span className="font-display text-[18px] font-bold text-ink">{h}</span>
-                          <span className="mono ml-2.5 text-[11px] font-normal tracking-[0.06em] uppercase text-dim">
+                          <span className="mono ml-2.5 text-[12px] font-normal tracking-[0.04em] uppercase text-dim">
                             {headingCount(h)}
                           </span>
                         </th>
@@ -1576,14 +1575,14 @@ export default function RoleFinder({
                     type="button"
                     onClick={() => goTo(cur - 1)}
                     disabled={cur === 1}
-                    className="mono h-10 rounded-[2px] border border-line bg-surface px-3 text-[11px] font-medium tracking-[0.06em] uppercase text-ink hover:border-ink disabled:opacity-40 cursor-pointer"
+                    className="mono h-11 rounded-[2px] border border-line bg-surface px-3 text-[12px] font-medium tracking-[0.04em] uppercase text-ink hover:border-ink disabled:opacity-40 cursor-pointer"
                   >
                     ← Prev
                   </button>
                 </li>
                 {pageList(cur, pages).map((n, i) =>
                   n === "gap" ? (
-                    <li key={`gap${i}`} aria-hidden="true" className="mono px-1.5 text-[11px] text-dim">
+                    <li key={`gap${i}`} aria-hidden="true" className="mono px-1.5 text-[12px] text-dim">
                       …
                     </li>
                   ) : (
@@ -1592,7 +1591,7 @@ export default function RoleFinder({
                         type="button"
                         onClick={() => goTo(n)}
                         aria-current={n === cur ? "page" : undefined}
-                        className={`mono h-10 min-w-10 rounded-[2px] border px-2 text-[12px] cursor-pointer ${
+                        className={`mono h-11 min-w-11 rounded-[2px] border px-2 text-[12.5px] cursor-pointer ${
                           n === cur
                             ? "border-ink bg-ink font-semibold text-bg"
                             : "border-line bg-surface text-ink hover:border-ink"
@@ -1609,7 +1608,7 @@ export default function RoleFinder({
                     type="button"
                     onClick={() => goTo(cur + 1)}
                     disabled={cur === pages}
-                    className="mono h-10 rounded-[2px] border border-line bg-surface px-3 text-[11px] font-medium tracking-[0.06em] uppercase text-ink hover:border-ink disabled:opacity-40 cursor-pointer"
+                    className="mono h-11 rounded-[2px] border border-line bg-surface px-3 text-[12px] font-medium tracking-[0.04em] uppercase text-ink hover:border-ink disabled:opacity-40 cursor-pointer"
                   >
                     Next →
                   </button>
@@ -1619,13 +1618,13 @@ export default function RoleFinder({
           ) : (
             <span />
           )}
-          <span className="flex items-center gap-2 font-sans text-[13px] text-muted">
+          <span className="flex items-center gap-2 font-sans text-[13.5px] text-muted">
             <Select
               id="role-per-page"
               label="Roles per page"
               value={String(per)}
               onChange={(v) => changePer(Number(v))}
-              className="h-10 rounded-[2px] border border-line"
+              className="h-11 rounded-[2px] border border-line text-[16px] md:text-[14px]"
             >
               {PER_PAGE.map((n) => (
                 <option key={n} value={n}>
@@ -1633,7 +1632,7 @@ export default function RoleFinder({
                 </option>
               ))}
             </Select>
-            <span aria-hidden="true" className="mono text-[11px] tracking-[0.06em] uppercase text-dim">
+            <span aria-hidden="true" className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
               per page
             </span>
           </span>
