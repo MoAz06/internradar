@@ -5296,6 +5296,21 @@ export const gb: Company[] = [
     careersUrl: "https://www.lseg.com/en/careers/graduate-internship-programmes",
     roles: [
       {
+        title: "Engineering Summer Internship Programme",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Summer 2027",
+        duration: "9 weeks",
+        eligibility: "Penultimate-year undergraduate in a STEM subject, finishing the degree in summer 2028. Roles range from development and programming to business analysis and tech project management.",
+        process: "Application with CV, an untimed immersive online assessment, then a strength-based video interview.",
+        reapply: "One application per recruitment cycle of 12 months.",
+        source: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Nottingham-United-Kingdom/Engineering-Summer-Internship-Programme_R0124221",
+        checked: "2026-11-29",
+        city: "Nottingham",
+      },
+      {
         title: "Engineering Graduate Programme (Backend)",
         kind: "Graduate",
         field: "Software",

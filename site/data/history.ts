@@ -1023,7 +1023,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur(se) Java R&D pour un Centre de Mission - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000152407215":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur(se) portail Web full stack Java / Angular - Energie & Telecom – Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000151561118":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez|https://jobs.smartrecruiters.com/SopraSteria1/744000145927008":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-france|Stage - Développeur(se) Java  - Services Financiers - Orléans|https://jobs.smartrecruiters.com/SopraSteria1/744000148785984":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage - Développeur(se) Java  - Services Financiers - Orléans|https://jobs.smartrecruiters.com/SopraSteria1/744000148785984":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "lseg-london|Engineering Summer Internship Programme|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Nottingham-United-Kingdom/Engineering-Summer-Internship-Programme_R0124221":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
