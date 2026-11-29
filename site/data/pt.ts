@@ -361,6 +361,21 @@ export const pt: Company[] = [
     careersUrl: "https://www.accenture.com/pt-pt/careers/life-at-accenture/entry-level",
     roles: [
       {
+        title: "Technology Graduate Programme - All engineering degrees (Coimbra)",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "8 weeks of training, then on-the-job training in projects, with a full-time contract possible after",
+        eligibility: "Degree in computer science, computer engineering, information systems, electronics, biomedical or telecommunications engineering, mathematics or similar; software development in Java, C, C++, web technologies, Python or SQL; English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---All-engineering-degrees--Coimbra-_R00337282",
+        checked: "2026-11-29",
+        city: "Coimbra",
+      },
+      {
         title: "Technology Graduate Programme - All engineering degrees (Braga)",
         kind: "Graduate",
         field: "Software",
@@ -424,6 +439,7 @@ export const pt: Company[] = [
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers", checked: "2026-11-25" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra-IPN/Technology-Graduate-Programme---French-Speaker_R00341607", checked: "2026-11-29" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---All-engineering-degrees--Braga-_R00337277", checked: "2026-11-29" },
+      { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---All-engineering-degrees--Coimbra-_R00337282", checked: "2026-11-29" },
     ],
     notes: [
       "This is not an internship. The open role is the Data & AI Graduate Programme '27, an entry-level Data & AI Analyst job in Lisbon.",

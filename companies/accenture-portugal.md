@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/pt-pt/careers/life-at-accenture/entry-le
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Technology Graduate Programme - All engineering degrees (Coimbra) | Open, no deadline listed | Not stated | 8 weeks of training, then on-the-job training in projects, with a full-time contract possible after | Degree in computer science, computer engineering, information systems, electronics, biomedical or telecommunications engineering, mathematics or similar; software development in Java, C, C++, web technologies, Python or SQL; English. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---All-engineering-degrees--Coimbra-_R00337282) | 2026-11-29 |
 | Technology Graduate Programme - All engineering degrees (Braga) | Open, no deadline listed | Not stated | 8 weeks of training, then on-the-job training in projects, with a full-time contract possible after | Any science, technology, engineering, mathematics or management background; English; strong analytical skills and a quick learner. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---All-engineering-degrees--Braga-_R00337277) | 2026-11-29 |
 | Technology Graduate Programme - French Speaker | Open, no deadline listed | Not stated | 8 weeks of training, then on-the-job training in projects, with a full-time contract possible after | Degree in computer science, computer engineering, information systems, electronics, biomedical or telecommunications engineering, mathematics or similar; software development in Java, C, C++, web technologies, Python or SQL; French at B2 or better and good English. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra-IPN/Technology-Graduate-Programme---French-Speaker_R00341607) | 2026-11-29 |
 | Data & AI Graduate Programme '27 | Open, no deadline listed |  |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Data---AI-Graduate-Programme--27_R00369211) | 2026-11-25 |
@@ -45,5 +46,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers checked 2026-11-25
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra-IPN/Technology-Graduate-Programme---French-Speaker_R00341607 checked 2026-11-29
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---All-engineering-degrees--Braga-_R00337277 checked 2026-11-29
+- https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---All-engineering-degrees--Coimbra-_R00337282 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

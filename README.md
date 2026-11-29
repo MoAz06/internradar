@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1015-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1016-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1032,6 +1032,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Porto and Lisbon | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
 | [BNP Paribas](companies/bnp-paribas-lisbon.md) | Risk Quantitative Analyst Trainee | Lisbon | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Santander](companies/santander-lisbon.md) | Estágios Profissionais Tecnologia | Lisbon | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - All engineering degrees (Coimbra) | Coimbra | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - All engineering degrees (Braga) | Braga | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - French Speaker | Coimbra | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Data & AI Graduate Programme '27 | Lisbon | 🟢 | – | See the company page | Yes. Accenture Portugal’s hiring page says “Sim, podes voltar a candidatar-te” (yes, you can apply again), and each role needs a new application. | 25 Nov |

@@ -1032,7 +1032,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "accenture-poland|Data & AI Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "accenture-portugal|Technology Graduate Programme - French Speaker|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra-IPN/Technology-Graduate-Programme---French-Speaker_R00341607":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "accenture-italy|Junior Data Engineer – Internship|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Napoli/Junior-Data-Engineer---Internship_R00372206":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "accenture-portugal|Technology Graduate Programme - All engineering degrees (Braga)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---All-engineering-degrees--Braga-_R00337277":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "accenture-portugal|Technology Graduate Programme - All engineering degrees (Braga)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---All-engineering-degrees--Braga-_R00337277":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "accenture-portugal|Technology Graduate Programme - All engineering degrees (Coimbra)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---All-engineering-degrees--Coimbra-_R00337282":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
