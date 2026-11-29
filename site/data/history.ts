@@ -1051,7 +1051,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch-warsaw|Paid Internship in AI Application Team (f/m)|https://jobs.smartrecruiters.com/BoschGroup/744000163631520":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "philips-paris|Stage AI Scientist – Medical Synthetic Data Generation|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Paris-FR/Stage-AI-Scientist---Medical-Synthetic-Data-Generation_593162-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "nxp-sophia-antipolis|Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F)|https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "celonis-madrid|Intern AI Solutions & Value Engineering (Agentic Customer Journey)|https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "celonis-madrid|Intern AI Solutions & Value Engineering (Agentic Customer Journey)|https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "td-securities-dublin|2027 Technology Graduate Programme - AI-Native Data Platform Engineering|https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dublin-Ireland/XMLNAME-2027-Technology-Graduate-Programme---AI-Native-Data-Platform-Engineering_R_1513789":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-13"]]}
 };
 
 /** Per company slug: the day it was added. */
