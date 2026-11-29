@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développeur/se Java - Défense et Sécurité - Lille",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year internship for engineering school or master's students in computer science; Java EE and Angular. Up to two days a week remote. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000162542053",
+        checked: "2026-11-29",
+        city: "Villeneuve-d'Ascq",
+      },
+      {
         title: "Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse",
         kind: "Internship",
         field: "Software",
@@ -2528,6 +2543,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163460113", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163463128", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161764660", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000162542053", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

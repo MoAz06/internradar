@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développeur/se Java - Défense et Sécurité - Lille | Open, no deadline listed | Not stated | Not stated | Final-year internship for engineering school or master's students in computer science; Java EE and Angular. Up to two days a week remote. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000162542053) | 2026-11-29 |
 | Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student in computer science with Java, Angular or React. Aeronautics client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000161764660) | 2026-11-29 |
 | Stage - Développeur/se java augmenté/e par l'IA - Energy & Telecom - Lyon | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, Angular and Spring Boot. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000163463128) | 2026-11-29 |
 | Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship in Java, Angular and Spring Boot development. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000163460113) | 2026-11-29 |
@@ -69,5 +70,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000163460113 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000163463128 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000161764660 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000162542053 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
