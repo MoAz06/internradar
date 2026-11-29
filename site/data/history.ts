@@ -1035,7 +1035,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "accenture-portugal|Technology Graduate Programme - All engineering degrees (Braga)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---All-engineering-degrees--Braga-_R00337277":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "accenture-portugal|Technology Graduate Programme - All engineering degrees (Coimbra)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---All-engineering-degrees--Coimbra-_R00337282":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "accenture-portugal|Technology Graduate Programme - Braga|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Braga/Technology-Graduate-Programme---Braga_R00337269":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "accenture-portugal|Technology Graduate Programme - Lisbon|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Technology-Graduate-Programme---Lisbon_R00337268":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "accenture-portugal|Technology Graduate Programme - Lisbon|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Technology-Graduate-Programme---Lisbon_R00337268":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "accenture-portugal|Technology Graduate Programme - Coimbra|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Coimbra/Technology-Graduate-Programme---Coimbra_R00337274":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
