@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-976-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-977-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1140,6 +1140,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | DevOps Intern (Undergraduate) | Bolzano Vicentino | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Marvell Technology](companies/marvell-pavia.md) | Firmware Engineering Intern | Pavia | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Accenture](companies/accenture-italy.md) | Cloud Transformation Internship | Milan | 🟢 | – | See the company page | Yes. Accenture Italy’s hiring page says “Certo, puoi presentare nuovamente la tua candidatura” (yes, you can apply again), and each role needs a new application. | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-italy.md) | Stage ambito Testing del Software | Rome | 🟢 | – | Not stated | Not stated | 29 Nov |
 
 16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->

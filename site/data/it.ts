@@ -886,7 +886,23 @@ export const it: Company[] = [
     country: "IT",
     city: "Several cities in Italy",
     careersUrl: "https://www.soprasteria.it/carriere",
-    roles: [],
+    roles: [
+      {
+        title: "Stage ambito Testing del Software",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bachelor's or master's degree in a STEM subject. Object-oriented programming principles, basic SQL and Linux, good English. Based in Rome, with travel in Italy and abroad. Paid, and meant to lead to a permanent hire.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000158804049",
+        checked: "2026-11-29",
+        city: "Rome",
+      },
+    ],
     process: [],
     reapply: "Not stated",
     pay: [],
@@ -894,6 +910,7 @@ export const it: Company[] = [
     sources: [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1", checked: "2026-11-29" },
       { url: "https://www.soprasteria.it/carriere", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158804049", checked: "2026-11-29" },
     ],
     notes: [
       "Six offices in Italy: Milan, Rome, Parma, Padua, Ariano Irpino and Naples, about 1,200 people.",
