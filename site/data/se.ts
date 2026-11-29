@@ -921,4 +921,41 @@ export const se: Company[] = [
       "The Västerås theses are 30 credits for master's students, mostly January to June 2027, for one or two students each.",
     ],
   },
+  {
+    slug: "accenture-sweden",
+    name: "Accenture",
+    country: "SE",
+    city: "Stockholm",
+    careersUrl: "https://www.accenture.com/se-en/careers",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Graduate---Junior-AI---Data-Professionals_R00358899", checked: "2026-11-29" },
+      { url: "https://www.accenture.com/se-en/careers", checked: "2026-11-29" },
+    ],
+    notes: [
+      "The Stockholm graduate posting for AI and data starts in early autumn 2027; screening runs on an ongoing basis, with assessments of analytical and problem-solving skills for those who go through.",
+    ],
+  },
+  {
+    slug: "visa-stockholm",
+    name: "Visa",
+    country: "SE",
+    city: "Stockholm",
+    careersUrl: "https://www.visa.co.uk/careers/next-gen-careers/application-process-grads-and-interns.html",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://visa.wd5.myworkdayjobs.com/Visa/job/SE---Stockholm-Sweden/Data-Science-Graduate_REF086080W-1", checked: "2026-11-29" },
+    ],
+    notes: [
+      "The Stockholm graduate role sits in Visa Consulting and Analytics, which builds analytics for Visa's clients across Europe.",
+    ],
+  },
 ];

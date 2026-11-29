@@ -996,4 +996,25 @@ export const pl: Company[] = [
       "Each posting says there is “a high probability” of a full-time job offer at the end.",
     ],
   },
+  {
+    slug: "bosch-warsaw",
+    name: "Bosch",
+    country: "PL",
+    city: "Warsaw",
+    careersUrl: "https://www.bosch.pl/kariera/",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163227029", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163631520", checked: "2026-11-29" },
+      { url: "https://www.bosch.pl/kariera/", checked: "2026-11-29" },
+    ],
+    notes: [
+      "Paid internships in Warsaw run on a civil-law contract of at least six months, about 30 hours a week, with five extra paid days off after six months.",
+      "Postings are in English.",
+    ],
+  },
 ];

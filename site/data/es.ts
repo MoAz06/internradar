@@ -900,4 +900,25 @@ export const es: Company[] = [
       "Illescas: Airbus Spain names it as a site. The open Illescas postings for these programmes are in industrial robotics, automation and quality, not software.",
     ],
   },
+  {
+    slug: "celonis-madrid",
+    name: "Celonis",
+    country: "ES",
+    city: "Madrid",
+    careersUrl: "https://careers.celonis.com/early-careers",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://job-boards.greenhouse.io/celonis/jobs/8213877003", checked: "2026-11-29" },
+      { url: "https://job-boards.greenhouse.io/celonis/jobs/8208057003", checked: "2026-11-29" },
+      { url: "https://careers.celonis.com/early-careers", checked: "2026-11-29" },
+    ],
+    notes: [
+      "The Madrid internships are full time for at least five months, from January 2027, in English.",
+      "Celonis says it uses an AI tool to match resumes to job descriptions; final decisions are made by hiring managers.",
+    ],
+  },
 ];

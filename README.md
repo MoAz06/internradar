@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-1011-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1011-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -718,7 +718,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Development in Test | Dublin | 🟢 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 25 Nov |
 | [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Engineer | Dublin | 🟢 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 25 Nov |
 
-14 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+15 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="france"></a>
 ## 🇫🇷 France
@@ -865,7 +865,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Dataiku](companies/dataiku-paris.md) | Software Engineer Intern - France, Paris | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Bigblue](companies/bigblue-paris.md) | Software Engineer Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 
-34 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+36 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden
@@ -918,7 +918,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-vasteras.md) | Thesis Work -Depth-Aware Physical AI Models for Robot Manipulation | Vaesteras | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [ABB](companies/abb-vasteras.md) | Thesis work - Learning Robot-Individual Physics-Models from Calibration Data and Test Measurements | Vaesteras | 🟢 | – | See the company page | Not stated | 24 Nov |
 
-9 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+11 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="denmark"></a>
 ## 🇩🇰 Denmark
@@ -1009,7 +1009,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 Network and Storage Systems Intern – Mission-Critical Data Integration | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-spain.md) | #Discover II 2026-2027 Internship in Service Data Integration | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
 
-15 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
@@ -1083,7 +1083,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-poland.md) | LLM Engineer Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Accenture](companies/accenture-poland.md) | AI/MLOps Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 
-15 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="austria"></a>
 ## 🇦🇹 Austria

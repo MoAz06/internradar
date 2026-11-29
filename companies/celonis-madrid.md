@@ -1,0 +1,36 @@
+# Celonis
+
+Location: Madrid, Spain
+Careers page: https://careers.celonis.com/early-careers
+
+## Roles
+
+| Role | Applications | Start | Duration | Who can apply | Source | Checked |
+| --- | --- | --- | --- | --- | --- | --- |
+
+## Process, as the company describes it
+
+
+## Re-apply rule
+
+Not stated
+
+## Pay, relocation, visa
+
+
+## Notes
+
+- The Madrid internships are full time for at least five months, from January 2027, in English.
+- Celonis says it uses an AI tool to match resumes to job descriptions; final decisions are made by hiring managers.
+
+## Candidate reports
+
+None yet. Went through this process? [Share what it looked like](https://internradar.eu/share/?company=celonis-madrid#form).
+
+## Sources
+
+- https://job-boards.greenhouse.io/celonis/jobs/8213877003 checked 2026-11-29
+- https://job-boards.greenhouse.io/celonis/jobs/8208057003 checked 2026-11-29
+- https://careers.celonis.com/early-careers checked 2026-11-29
+
+<!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

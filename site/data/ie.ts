@@ -1006,4 +1006,24 @@ export const ie: Company[] = [
       "The early careers page describes these roles as for recent graduates “typically 0-2 years post-graduation” and mentions a software engineering bootcamp for early career hires.",
     ],
   },
+  {
+    slug: "td-securities-dublin",
+    name: "TD Securities",
+    country: "IE",
+    city: "Dublin",
+    careersUrl: "https://careers.td.com/student-new-grads/early-talent-programs/",
+    roles: [],
+    process: [],
+    reapply: "Not stated",
+    pay: [],
+    reports: [],
+    sources: [
+      { url: "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Dublin-Ireland/XMLNAME-2027-Technology-Graduate-Programme---AI-Native-Data-Platform-Engineering_R_1513789", checked: "2026-11-29" },
+      { url: "https://careers.td.com/student-new-grads/early-talent-programs/", checked: "2026-11-29" },
+    ],
+    notes: [
+      "The Dublin technology graduate programme runs 12 months, with a 6-month intern variant, and needs an unrestricted right to work in Ireland for the whole period.",
+      "TD says to ask the recruiter about pay.",
+    ],
+  },
 ];
