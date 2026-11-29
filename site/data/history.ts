@@ -997,7 +997,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-italy|Stage ambito Testing del Software|https://jobs.smartrecruiters.com/SopraSteria1/744000158804049":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-germany|Graduate Program Cloud Computing|https://jobs.smartrecruiters.com/SopraSteria1/744000158566241":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "abb-vasteras|Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-31"]]},
-  "sopra-steria-france|Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy|https://jobs.smartrecruiters.com/SopraSteria1/744000163460113":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy|https://jobs.smartrecruiters.com/SopraSteria1/744000163460113":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-france|Stage - Développeur/se java augmenté/e par l'IA - Energy & Telecom - Lyon|https://jobs.smartrecruiters.com/SopraSteria1/744000163463128":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
