@@ -443,6 +443,8 @@ test("a place from the link or the title when the board's location says nothing"
   assert.equal(workdayPathPlace("/job/Assago-Via-del-Mulino-11a/Cloud-Transformation-Internship_R00355331"), "Assago, Italy");
   assert.equal(workdayPathPlace("/job/Multiple-Locations/Intern_R1"), "");
   assert.equal(workdayPathPlace("/job/Remote/Intern_R1"), "");
+  assert.equal(workdayPathPlace(""), "");
+  assert.equal(workdayPathPlace(undefined), "");
   assert.equal(titlePlace("Software Engineer Intern (2027) - London, UK"), "London, UK");
   assert.equal(titlePlace("Software Engineer Intern (2027)"), "");
   assert.equal(titlePlace("Graduate Consultant - Software Engineering - 2027"), "");

@@ -157,7 +157,7 @@ export async function readBoard(b: Board): Promise<Listed[] | null> {
     // Workday gives the total on the first page only
     let total = 0;
     for (let offset = 0; offset < 200; offset += 20) {
-      const d = await json<{ total: number; jobPostings: { title: string; externalPath: string; locationsText?: string; postedOn?: string }[] }>(api, {
+      const d = await json<{ total: number; jobPostings?: { title?: string; externalPath?: string; locationsText?: string; postedOn?: string }[] }>(api, {
         appliedFacets: {},
         limit: 20,
         offset,
@@ -165,9 +165,13 @@ export async function readBoard(b: Board): Promise<Listed[] | null> {
       });
       if (!d) return out.length ? out : null;
       if (offset === 0) total = d.total;
-      for (const j of d.jobPostings)
+      const postings = d.jobPostings ?? [];
+      for (const j of postings) {
+        // Workday occasionally returns a stub posting with no externalPath or title
+        if (!j.title || !j.externalPath) continue;
         out.push({ title: j.title, url: `${b.origin}/${b.site}${j.externalPath}`, location: j.locationsText || workdayPathPlace(j.externalPath), ref: j.externalPath, posted: workdayPosted(j.postedOn) });
-      if (offset + 20 >= total || d.jobPostings.length === 0) break;
+      }
+      if (offset + 20 >= total || postings.length === 0) break;
     }
   }
   return out;
@@ -176,7 +180,8 @@ export async function readBoard(b: Board): Promise<Listed[] | null> {
 /** Some Workday boards list a posting with no place at all, but put it in the link: "/job/Warsaw/…",
  * "/job/Assago-Via-del-Mulino-11a/…". The longest start of that part that is a known place, with its country
  * ("Lodz, Poland"), or "" when none is. */
-export function workdayPathPlace(path: string): string {
+export function workdayPathPlace(path: string | undefined): string {
+  if (!path) return "";
   const words = (path.match(/\/job\/([^/]+)\//)?.[1] ?? "").split("-").filter(Boolean);
   for (let n = Math.min(words.length, 4); n > 0; n--) {
     const name = words.slice(0, n).join(" ");

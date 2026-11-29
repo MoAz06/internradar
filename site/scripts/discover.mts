@@ -117,22 +117,33 @@ async function take(key: string, e: (typeof all)[number][1], jobs: Listed[]) {
   }
 }
 
+const readOne = (key: string, board: Board) =>
+  readBoard(board).catch((err) => {
+    console.error(`${key}: ${err instanceof Error ? err.message : err}`);
+    return null;
+  });
+
 const again: (typeof all)[number][] = [];
 await Promise.all(
   lanes.map(async (list) => {
-    for (const [key, e] of list) {
-      const jobs = await readBoard(e.board).catch(() => null);
+    for (let i = 0; i < list.length; i++) {
+      const [key, e] = list[i];
+      const jobs = await readOne(key, e.board);
       if (jobs) await take(key, e, jobs);
       else again.push([key, e]);
+      // Workday boards share Cloudflare rate limits across tenants, so leave a breather between boards
+      if (i + 1 < list.length && e.board.ats === "workday") await sleep(jobs ? 5_000 : 15_000);
     }
   }),
 );
 // a board that didn't answer gets one more try at the end, after a minute: one bad moment shouldn't cost a night
 if (again.length) await sleep(60_000);
-for (const [key, e] of again) {
-  const jobs = await readBoard(e.board).catch(() => null);
+for (let i = 0; i < again.length; i++) {
+  const [key, e] = again[i];
+  const jobs = await readOne(key, e.board);
   if (jobs) await take(key, e, jobs);
   else failed.push(key);
+  if (i + 1 < again.length && e.board.ats === "workday") await sleep(5_000);
 }
 
 found.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
