@@ -986,7 +986,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "abb-krakow|Student Internship - Front-End Software Development|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Internship---FrontEnd-Software-Engineer_JR00034867":{"added":"2026-11-28","statuses":[["2026-11-28","open"]]},
   "lseg-london|Engineering Graduate Programme (Nottingham)|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-Nottingham-1-Chapel-Qtr/Engineering-Graduate-Programme_R0123391":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "lseg-london|Engineering Graduate Programme (Cloud, Devops)|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Cloud--Devops-_R0123402":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "lseg-london|Engineering Graduate Programme (Fullstack)|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Fullstack-_R0123395":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "lseg-london|Engineering Graduate Programme (Fullstack)|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Fullstack-_R0123395":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "lseg-london|Engineering Graduate Programme (Backend)|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Backend-_R0123403":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
