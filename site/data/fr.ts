@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développeur(se) Java/Angular - Services Publics - Toulouse",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's or engineering school student in computer science with Java, JEE, Node.js, Angular or Spring Boot. Public-sector client. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000160611110",
+        checked: "2026-11-29",
+        city: "Colomiers",
+      },
+      {
         title: "Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de reconnaissance vocale des communications radio (Aéronautique)",
         kind: "Internship",
         field: "Data and AI",
@@ -2576,6 +2591,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000162542053", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163464718", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161315400", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160611110", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",
