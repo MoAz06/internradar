@@ -1019,6 +1019,20 @@ export const pl: Company[] = [
     careersUrl: "https://www.bosch.pl/kariera/",
     roles: [
       {
+        title: "Paid Internship in AI Application Team (f/m)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 6 months on a civil-law contract",
+        eligibility: "Student in computer science, software engineering, AI or data science; solid Python; basics of HTML, CSS, JavaScript and React; Git. Paid.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000163631520",
+        checked: "2026-11-29",
+      },
+      {
         title: "Paid Internship – Java Development (f/m)",
         kind: "Internship",
         field: "Software",
