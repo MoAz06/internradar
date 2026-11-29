@@ -36,6 +36,7 @@ import { askAt, returnEvent } from "../lib/mine.ts";
 import { shareUrl } from "../lib/share.ts";
 import { groupChatText } from "../lib/groupchat.ts";
 import { answers, faqSchema } from "../lib/answers.ts";
+import { companyFaq } from "../lib/companyFaq.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -849,4 +850,24 @@ test("answers: ten questions, each with a whole sentence from the data, the same
   assert.equal(faq.mainEntity.length, 10);
   assert.equal(faq.mainEntity[6].name, "Which companies help with moving or housing?");
   assert.equal(faq.mainEntity[6].acceptedAnswer.text, pairs[6].a);
+});
+
+test("company questions: only what the data answers, in whole sentences, for every company", () => {
+  const now = "2026-11-29";
+  const items = buildItems(now);
+  for (const c of companies) {
+    const pairs = companyFaq(c, items.filter((x) => x.slug === c.slug), now);
+    assert.ok(pairs.length <= 7, c.slug);
+    for (const p of pairs) {
+      assert.ok(p.q.includes(c.name) && p.q.endsWith("?"), `${c.slug} ${p.id}`);
+      assert.ok(p.a.length > 20 && !/undefined|\bNaN\b|\[object/i.test(p.a) && !/^not stated/i.test(p.a), `${c.slug} ${p.id}: ${p.a}`);
+      assert.ok(/[.!?][”")]?$/.test(p.a), `${c.slug} ${p.id}: ${p.a}`);
+    }
+    assert.equal(new Set(pairs.map((p) => p.id)).size, pairs.length, c.slug);
+  }
+  // a company with a strict rule gets the re-apply question with that rule
+  const optiver = companies.find((c) => c.slug === "optiver")!;
+  const faq = companyFaq(optiver, items.filter((x) => x.slug === "optiver"), now);
+  assert.ok(faq.some((p) => p.id === "reapply" && /eight months/.test(p.a)));
+  assert.ok(faq.some((p) => p.id === "open"));
 });

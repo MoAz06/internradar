@@ -28,6 +28,8 @@ import ShareButton from "@/components/ShareButton";
 import JsonLd from "@/components/JsonLd";
 import { cityPages, citiesOf } from "@/lib/landing";
 import { breadcrumbs } from "@/lib/schema";
+import { faqSchema } from "@/lib/answers";
+import { companyFaq } from "@/lib/companyFaq";
 
 type Params = { slug: string };
 
@@ -99,6 +101,8 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
   const daysTo = (d: string) => Math.round((Date.parse(d) - Date.parse(now)) / 86_400_000);
   const hasRule = !/^not stated/i.test(c.reapply);
   const payMentioned = c.pay.some((p) => /\d/.test(p) && /€|£|CHF|EUR|GBP|DKK|SEK|NOK|PLN|salary|pay|allowance|remuneration/i.test(p));
+  // the questions people type about this company, answered from the same data as the page
+  const faq = companyFaq(c, mine, now);
 
   return (
     <>
@@ -109,6 +113,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
           { name: c.name, path: `/companies/${c.slug}/` },
         ])}
       />
+      {faq.length >= 2 && <JsonLd data={faqSchema(faq)} />}
       <Section className="pt-7 pb-16 sm:pt-9">
         <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_1px_340px] xl:gap-9">
           <div className="min-w-0 space-y-9">
@@ -307,6 +312,25 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                 ))}
               </ol>
             </section>
+
+            {faq.length >= 2 && (
+              <section aria-labelledby="faq-heading">
+                <div className="flex items-baseline justify-between gap-3 border-b-2 border-ink pb-2.5">
+                  <h2 id="faq-heading" className="font-display text-[22px] font-bold text-ink">
+                    Questions about {c.name}
+                  </h2>
+                  <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">From the data above</span>
+                </div>
+                <dl className="divide-y divide-line">
+                  {faq.map((p) => (
+                    <div key={p.id} id={`q-${p.id}`} className="py-3.5">
+                      <dt className="font-sans text-[15px] font-semibold text-ink">{p.q}</dt>
+                      <dd className="mt-1 font-serif text-[15px] leading-[1.55] text-muted">{p.a}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
+            )}
 
             <section aria-labelledby="pay-heading" className="scroll-mt-16">
               <div className="border-b-2 border-ink pb-2.5">
