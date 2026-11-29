@@ -1799,6 +1799,22 @@ export const de: Company[] = [
     careersUrl: "https://www.airbus.com/en/careers/students-and-graduates/interns/internships-and-working-students-in-germany",
     roles: [
       {
+        title: "Working Student (d/f/m) – Data Analytics in Master Data Governance",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Posting ends 10 Dec 2026",
+        closes: "2026-12-10",
+        start: "Not stated",
+        duration: "18 hours a week with flexitime, at most 20 in term time",
+        eligibility: "Full-time student with strong analytical skills, for data analytics and KPI tracking on master data quality at Satair, an Airbus subsidiary. Paid at least EUR 18.53 an hour.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846",
+        checked: "2026-11-29",
+        city: "Hamburg",
+      },
+      {
         title: "Praktikum \"AI Softwareentwicklung\" (d/m/w)",
         kind: "Internship",
         field: "Data and AI",
@@ -1923,6 +1939,7 @@ export const de: Company[] = [
       { url: "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/Praktikum--d-m-w--im-Bereich-KI-Erweiterung-fr-technische-Datenanalyse_JR10456725", checked: "2026-11-17" },
       { url: "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/Praktikum--d-m-w--im-Bereich-IT-Security---FOSS---Evaluierung-von-Schwachstellenscannern_JR10456724", checked: "2026-11-17" },
       { url: "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/Praktikum-Abschlussarbeit--Softwareentwicklung-in-einer-3D-Simulationsengine_JR10434041", checked: "2026-11-17" },
+      { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846", checked: "2026-11-29" },
     ],
   },
   {

@@ -1040,7 +1040,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "airbus-spain|#Discover I 2027-2028 Generation and Management of AC ICDs using AI Technology Intern|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Generation-and-Management-of-AC-ICDs-using-AI-Technology-Intern_JR10457169":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "accenture-portugal|Technology Graduate Programme - All engineering degrees (Lisboa)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Technology-Graduate-Programme---All-engineering-degrees--Lisboa-_R00337270":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "airbus-spain|#Discover I 2027-2028 - Digital Transformation & Data Strategy Internship|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028---Digital-Transformation---Data-Strategy_JR10455853":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "hp-barcelona|Data & AI Intern - Intelligent Operations|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "hp-barcelona|Data & AI Intern - Intelligent Operations|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "airbus-germany|Working Student (d/f/m) – Data Analytics in Master Data Governance|https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846":{"added":"2026-11-29","statuses":[["2026-11-29","open"]],"closes":[["2026-11-29","2026-12-10"]]}
 };
 
 /** Per company slug: the day it was added. */

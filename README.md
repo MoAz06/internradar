@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1023-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-308-blue) ![roles](https://img.shields.io/badge/roles-1024-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -543,6 +543,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ZEISS](companies/zeiss-germany.md) | Praktikum im Bereich FPGA-Entwicklung (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Praktikum Softwareentwicklung eingebettete Systeme (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [Allianz Technology](companies/allianz-technology-munich.md) | Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | Unterföhring (Munich) | 🟢 | Immediately | Resume review, then interview or assessment centre | Not stated | 17 Nov |
+| [Airbus](companies/airbus-germany.md) | Working Student (d/f/m) – Data Analytics in Master Data Governance | Hamburg | 🟢 until 10 Dec | – | Not stated | Not stated | 29 Nov |
 | [Airbus](companies/airbus-germany.md) | Praktikum "AI Softwareentwicklung" (d/m/w) | Stuttgart area and Backnang | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-germany.md) | Werkstudent (w/m/d) A320 Family FCO AI Implementation & Process Automation | Hamburg | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Airbus](companies/airbus-germany.md) | Internship (d/f/m) within the mission software department | Donauwörth and Immenstaad am Bodensee | 🟢 | February 2027 | Video or on-site interview with the future manager | Not stated | 17 Nov |

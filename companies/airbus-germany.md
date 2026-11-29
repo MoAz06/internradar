@@ -7,6 +7,7 @@ Careers page: https://www.airbus.com/en/careers/students-and-graduates/interns/i
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student (d/f/m) – Data Analytics in Master Data Governance | Posting ends 10 Dec 2026 | Not stated | 18 hours a week with flexitime, at most 20 in term time | Full-time student with strong analytical skills, for data analytics and KPI tracking on master data quality at Satair, an Airbus subsidiary. Paid at least EUR 18.53 an hour. | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846) | 2026-11-29 |
 | Praktikum "AI Softwareentwicklung" (d/m/w) | Open, no deadline listed |  |  |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum--AI-Softwareentwicklung---d-m-w-_JR10460095) | 2026-11-25 |
 | Werkstudent (w/m/d) A320 Family FCO AI Implementation & Process Automation | Open, no deadline listed |  | 12 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Werkstudent---w-m-d--A320-Family-FCO-AI-Implementation---Process-Automation_JR10454297-1) | 2026-11-19 |
 | Internship (d/f/m) within the mission software department | Open, no deadline listed | February 2027 | 6 months | Full-time student in IT, computer science or similar; fluent English | [link](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Donauwrth/Internship--d-f-m--within-the-mission-software-department_JR10434978) | 2026-11-17 |
@@ -46,5 +47,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/Praktikum--d-m-w--im-Bereich-KI-Erweiterung-fr-technische-Datenanalyse_JR10456725 checked 2026-11-17
 - https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/Praktikum--d-m-w--im-Bereich-IT-Security---FOSS---Evaluierung-von-Schwachstellenscannern_JR10456724 checked 2026-11-17
 - https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Immenstaad-am-Bodensee/Praktikum-Abschlussarbeit--Softwareentwicklung-in-einer-3D-Simulationsengine_JR10434041 checked 2026-11-17
+- https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
