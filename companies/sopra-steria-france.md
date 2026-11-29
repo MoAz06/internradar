@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développeur(se) Java / Angular - Services Financiers - Toulouse | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java, JEE, Spring and Angular; banking client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000158470573) | 2026-11-29 |
 | Stage - Développeur/euse Java - Aix-en-Provence | Open, no deadline listed | Not stated | 4 to 6 months | Engineering school or master's in computer science, for a 4 to 6 month internship; Java, PHP, Angular, .NET or Spring. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000157768239) | 2026-11-29 |
 | Stage - Ingénieur(e) de Développement - Java - Défense & Sécurité - Rennes | Open, no deadline listed | Not stated | Not stated | Final-year internship for engineering school or master's 2 students in computer science; Java across the whole build chain, database to front end, defence client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160220169) | 2026-11-29 |
 | Stage - Développeur(se) JAVA - Transport - Nantes | Open, no deadline listed | Not stated | Not stated | Final-year internship for engineering school or master's 2 students in computer science; Java in an agile team with unit tests, transport client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160228689) | 2026-11-29 |
@@ -87,5 +88,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160228689 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160220169 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000157768239 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000158470573 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
