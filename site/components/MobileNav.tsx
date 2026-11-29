@@ -132,8 +132,8 @@ export default function MobileNav({
   const current = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
 
   return (
-    <div className="sticky top-0 z-30 md:hidden print:hidden">
-      <header className="bg-bg">
+    <>
+      <header className="sticky top-0 z-30 bg-bg md:hidden print:hidden">
         <div className="flex h-12 items-center justify-between px-3">
           <button
             ref={button}
@@ -155,7 +155,7 @@ export default function MobileNav({
       </header>
 
       {open && (
-        <div className="fixed inset-0 z-50">
+        <div className="fixed inset-0 z-50 md:hidden print:hidden">
           <button
             type="button"
             tabIndex={-1}
@@ -169,7 +169,7 @@ export default function MobileNav({
             role="dialog"
             aria-modal="true"
             aria-label="Site index"
-            className="absolute inset-y-0 left-0 flex w-[300px] max-w-[86vw] flex-col overflow-y-auto border-r border-ink bg-bg px-4 pt-3 pb-6"
+            className="absolute inset-y-0 left-0 flex w-[300px] max-w-[86vw] flex-col overflow-y-auto border-r border-ink bg-bg px-4 pt-[calc(0.75rem+env(safe-area-inset-top))] pb-[calc(1.5rem+env(safe-area-inset-bottom))]"
           >
             <div className="flex items-center justify-between border-b border-ink pb-2.5">
               <div>
@@ -236,6 +236,6 @@ export default function MobileNav({
           </div>
         </div>
       )}
-    </div>
+    </>
   );
 }
