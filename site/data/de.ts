@@ -2890,6 +2890,21 @@ export const de: Company[] = [
     careersUrl: "https://www.soprasteria.de/karriere",
     roles: [
       {
+        title: "Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Only for students of the Software-System-Entwicklung programme at Universität Hamburg. First experience with common languages and frameworks. German at B2 or better, plus English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740",
+        checked: "2026-11-29",
+        city: "Hamburg",
+      },
+      {
         title: "Werkstudent SAP Data & Analytics (m/w/d)",
         kind: "Internship",
         field: "Data and AI",
@@ -2928,6 +2943,7 @@ export const de: Company[] = [
       { url: "https://www.soprasteria.de/karriere", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103505110", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000125105059", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000103502740", checked: "2026-11-29" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",
