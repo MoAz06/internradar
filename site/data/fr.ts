@@ -2196,6 +2196,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développeur/se d'applications de simulation C++/Qt - Défense & Sécurité - Toulon",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Between January and March 2027",
+        duration: "4 to 6 months",
+        eligibility: "Engineering school or master's in computer science, for a 4 to 6 month internship; C++ and Qt simulation software for a defence client. Posting in French.",
+        process: "The posting names no steps. The company page describes a five-step process for every candidate.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000157769738",
+        checked: "2026-11-29",
+        city: "Six-Fours-les-Plages",
+      },
+      {
         title: "Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes",
         kind: "Internship",
         field: "Software",
@@ -2720,6 +2735,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158470573", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158522778", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160213790", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000157769738", checked: "2026-11-29" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

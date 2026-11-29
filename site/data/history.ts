@@ -1011,7 +1011,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur/euse Java - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000157768239":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage - Développeur(se) Java / Angular - Services Financiers - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000158470573":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
   "sopra-steria-france|Stage Développeur/se - Java - Energie & Telecom - Ile-de-France|https://jobs.smartrecruiters.com/SopraSteria1/744000158522778":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
-  "sopra-steria-france|Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000160213790":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
+  "sopra-steria-france|Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000160213790":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]},
+  "sopra-steria-france|Stage - Développeur/se d'applications de simulation C++/Qt - Défense & Sécurité - Toulon|https://jobs.smartrecruiters.com/SopraSteria1/744000157769738":{"added":"2026-11-29","statuses":[["2026-11-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
