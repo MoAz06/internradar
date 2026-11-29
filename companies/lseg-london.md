@@ -7,6 +7,7 @@ Careers page: https://www.lseg.com/en/careers/graduate-internship-programmes
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Engineering Graduate Programme (Cloud, Devops) | Rolling review. The page says applications closed 16 November 2026, but the posting is still open. | September 2027 | 12 months, then a permanent role | Final-year bachelor's or master's student in computer science, engineering, IT or similar, finishing before August or September 2027, or a 2026 graduate. A strong interest in technology and in financial markets. | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Cloud--Devops-_R0123402) | 2026-11-29 |
 | Engineering Graduate Programme (Nottingham) | Rolling review. The page says applications closed 16 November 2026, but the posting is still open. | September 2027 | 12 months, then a permanent role | Final-year bachelor's or master's student in computer science, engineering, IT or similar, finishing before August or September 2027, or a 2026 graduate. A strong interest in technology and in financial markets. | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-Nottingham-1-Chapel-Qtr/Engineering-Graduate-Programme_R0123391) | 2026-11-29 |
 | Intern - Software Engineer | Closes 30 Nov 2026 |  | 12 weeks |  | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Software-Engineer_R0124267) | 2026-11-25 |
 | Intern - Quantitative Services | Closes 30 Nov 2026 |  | 12 weeks |  | [link](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Quantitative-Services_R0124311-2) | 2026-11-25 |
@@ -51,5 +52,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-Nottingham-1-Chapel-Qtr/Engineering-Graduate-Programme_R0123391 checked 2026-11-25
 - https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/Nottingham-United-Kingdom/Engineering-Summer-Internship-Programme_R0124221 checked 2026-11-25
 - https://lseg.wd3.myworkdayjobs.com/Graduate_Careers checked 2026-11-25
+- https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-London-5-Canada-Square/Engineering-Graduate-Programme--Cloud--Devops-_R0123402 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
