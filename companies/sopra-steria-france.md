@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développeur(se) JAVA - Transport - Nantes | Open, no deadline listed | Not stated | Not stated | Final-year internship for engineering school or master's 2 students in computer science; Java in an agile team with unit tests, transport client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160228689) | 2026-11-29 |
 | Stage - Développeur(se) de moyens de simulation numériques pour la Défense - Défense & Sécurité - Chartres-de-Bretagne | Open, no deadline listed | Not stated | Not stated | Final-year internship for engineering school or master's 2 students in computer science; simulation systems and scientific computing for the French Ministry of Armed Forces. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160220751) | 2026-11-29 |
 | Stage - Développeur(se) Java/J2EE - Justice & Réinsertion - Nantes | Open, no deadline listed | Not stated | Not stated | Final-year internship for engineering school or master's 2 students in computer science; Java and J2EE on a justice-sector project. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160230475) | 2026-11-29 |
 | Stage - Développeur(se) Java/Angular - Services Publics - Toulouse | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student in computer science with Java, JEE, Node.js, Angular or Spring Boot. Public-sector client. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160611110) | 2026-11-29 |
@@ -81,5 +82,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160611110 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160230475 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160220751 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000160228689 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
