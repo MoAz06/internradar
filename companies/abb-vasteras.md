@@ -7,6 +7,7 @@ Careers page: https://careers.abb/sweden/se/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models | Rolling review, posting ends 31 Dec 2026 | January 2027 | January to June 2027, 30 ECTS, two students | Master's student in computer science, robotics, AI, mechatronics, electrical engineering, engineering physics or similar. Strong C# and .NET; understanding of large language models and computer vision; running models locally is a plus. Partly on site at ABB Robotics in Gothenburg. | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638) | 2026-11-29 |
 | Master's Thesis: Secure IT/OT Convergence in Network-Centric Control Architectures | Open, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Master-s-Thesis--Secure-IT-OT-Convergence-in-Network-Centric-Control-Architectures_JR00050895) | 2026-11-24 |
 | THESIS WORK: VERIFICATION, MAINTENANCE AND UPGRADE OF THE STRESSOMETER SYSTEM TEST ENVIRONMENT | Rolling, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/THESIS-WORK--VERIFICATION--MAINTENANCE-AND-UPGRADE-OF-THE-STRESSOMETER-SYSTEM-TEST-ENVIRONMENT_JR00053006) | 2026-11-24 |
 | Master Thesis Work - Industrializing e-SBOM Traceability across DevOps, Windchill and Product Lifecycle Systems | Open, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Malmo-Skane-County-Sweden/Master-Thesis-Work---Industrializing-e-SBOM-Traceability-across-DevOps--Windchill-and-Product-Lifecycle-Systems_JR00053120) | 2026-11-24 |
@@ -43,5 +44,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.abb/global/en/how-to-apply checked 2026-11-24
 - https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Sweden/Thesis-Work--Physical-AI-Through-Simulation-Driven-Learning-and-Planning-for-Industrial-Robots_JR00048965 checked 2026-11-24
 - https://abb.wd3.myworkdayjobs.com/External_Career_Page checked 2026-11-24
+- https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638 checked 2026-11-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

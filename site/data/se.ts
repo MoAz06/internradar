@@ -777,6 +777,22 @@ export const se: Company[] = [
     careersUrl: "https://careers.abb/sweden/se/early-careers",
     roles: [
       {
+        title: "Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models",
+        kind: "Thesis",
+        field: "Data and AI",
+        status: "open",
+        applications: "Rolling review, posting ends 31 Dec 2026",
+        closes: "2026-12-31",
+        start: "January 2027",
+        duration: "January to June 2027, 30 ECTS, two students",
+        eligibility: "Master's student in computer science, robotics, AI, mechatronics, electrical engineering, engineering physics or similar. Strong C# and .NET; understanding of large language models and computer vision; running models locally is a plus. Partly on site at ABB Robotics in Gothenburg.",
+        process: "CV, academic transcripts and a cover letter in English. Positions are filled continuously.",
+        reapply: "Not stated",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638",
+        checked: "2026-11-29",
+        city: "Gothenburg",
+      },
+      {
         title: "Master's Thesis: Secure IT/OT Convergence in Network-Centric Control Architectures",
         kind: "Thesis",
         field: "Software",
@@ -883,6 +899,7 @@ export const se: Company[] = [
       { url: "https://careers.abb/global/en/how-to-apply", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Sweden/Thesis-Work--Physical-AI-Through-Simulation-Driven-Learning-and-Planning-for-Industrial-Robots_JR00048965", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page", checked: "2026-11-24" },
+      { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Thesis-Work-for-Seeing-Is-Verifying--Simulation-in-the-Loop-Development-of-AI-Generated-Robot-Programs-with-Local-Vision-Language-Models_JR00052638", checked: "2026-11-29" },
     ],
     notes: [
       "The Västerås theses are 30 credits for master's students, mostly January to June 2027, for one or two students each.",

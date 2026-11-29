@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-978-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
+![companies](https://img.shields.io/badge/companies-301-blue) ![roles](https://img.shields.io/badge/roles-979-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Nov%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -879,6 +879,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden | Linkoping | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden | Linkoping | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden | Stockholm | 🟢 | – | Talent team contacts you for an interview if you match | Not stated | 20 Nov |
+| [ABB](companies/abb-vasteras.md) | Thesis Work for Seeing Is Verifying: Simulation-in-the-Loop Development of AI-Generated Robot Programs with Local Vision-Language Models | Gothenburg | 🟢 until 31 Dec | January 2027 | CV, academic transcripts and a cover letter in English. Positions are filled continuously. | Not stated | 29 Nov |
 | [ABB](companies/abb-vasteras.md) | Master's Thesis: Secure IT/OT Convergence in Network-Centric Control Architectures | Vaesteras | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [ABB](companies/abb-vasteras.md) | THESIS WORK: VERIFICATION, MAINTENANCE AND UPGRADE OF THE STRESSOMETER SYSTEM TEST ENVIRONMENT | Vaesteras | 🟢 rolling | – | See the company page | Not stated | 24 Nov |
 | [ABB](companies/abb-vasteras.md) | Master Thesis Work - Industrializing e-SBOM Traceability across DevOps, Windchill and Product Lifecycle Systems | Malmo | 🟢 | – | See the company page | Not stated | 24 Nov |
