@@ -1855,7 +1855,7 @@ export const nl: Company[] = [
       "You can apply to more than one role at a time with the same candidate profile.",
       "Interns must be “registered as a student during the entire period”. Internships are full time (about 40 hours a week) and usually last 3 to 12 months; a thesis takes about 6 months.",
     ],
-    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.”",
+    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy.",
     pay: [
       "Pay: no figure given in the Dutch postings.",
       "Housing and travel: NXP doesn't provide housing, relocation or transport during the internship. “If you have to relocate, there might be a small support (depending on the job location).”",
@@ -1864,7 +1864,7 @@ export const nl: Company[] = [
     reports: [],
     sources: [
       { url: "https://www.nxp.com/company/about-nxp/careers/getting-hired:GETTING-HIRED", checked: "2026-11-19" },
-      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-19" },
+      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-30" },
       { url: "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Eindhoven/Internship-Thesis---Signal-Processing-and-AI-for-autonomous-driving-_R-10064090", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Eindhoven/Master-Thesis-Internship---AI-Driven-Transistor-Design-Exploration_R-10067224", checked: "2026-11-19" },

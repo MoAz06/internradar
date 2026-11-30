@@ -2491,7 +2491,7 @@ export const de: Company[] = [
       "Internships in Germany are mandatory internships only: “Aufgrund von internen Richtlinien können wir nur Pflichtpraktika anbieten.”",
       "Working students work 8 to 20 hours a week for 6 months or longer; the Hamburg and Munich postings say up to 18 hours.",
     ],
-    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.”",
+    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy.",
     pay: [
       "Pay: working students in Hamburg and Munich get €19.40 an hour, in Hamburg €20.00 from the 7th month.",
       "A Hamburg internship posting gives “2,120.00€” without naming the period.",
@@ -2501,7 +2501,7 @@ export const de: Company[] = [
     reports: [],
     sources: [
       { url: "https://www.nxp.com/company/about-nxp/careers/getting-hired:GETTING-HIRED", checked: "2026-11-19" },
-      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-19" },
+      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-30" },
       { url: "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--Embedded-Software-Development_R-10064616-1", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Munich/Working-Student--f-m-d--for-Edge-AI-Technology-Scouting-and-Evaluation_R-10065447", checked: "2026-11-19" },

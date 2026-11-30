@@ -22,7 +22,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 ## Re-apply rule
 
-No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.”
+No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy.
 
 ## Pay, relocation, visa
 
@@ -37,7 +37,7 @@ None yet. Went through this process? [Share what it looked like](https://internr
 ## Sources
 
 - https://www.nxp.com/company/about-nxp/careers/getting-hired:GETTING-HIRED checked 2026-11-19
-- https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ checked 2026-11-19
+- https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ checked 2026-11-30
 - https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT checked 2026-11-19
 - https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Ingnierie-produit---IA--F-H-_R-10064676 checked 2026-11-19
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465 checked 2026-11-19

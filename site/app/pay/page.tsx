@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
 import Section from "@/components/Section";
-import { companies, countries } from "@/data/companies";
+import { countries } from "@/data/companies";
 import type { Pay } from "@/data/pay";
 import { buildItems } from "@/lib/buildItems";
 import { companyCount } from "@/lib/companyNames";
@@ -111,7 +111,8 @@ export default function PayPage() {
     })
     .filter((k) => k.n > 0)
     .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
-  const checked = companies.flatMap((c) => c.sources.map((s) => s.checked)).sort().at(-1)!;
+  // only the roles with a figure: a check of another page says nothing about pay
+  const checked = items.filter((x) => x.pay).map((x) => x.checked).sort().at(-1)!;
 
   return (
     <Section className="pt-8 pb-16 sm:pt-10">

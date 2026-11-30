@@ -3200,7 +3200,7 @@ export const gb: Company[] = [
       "Interview steps: not described.",
       "Applications “will be reviewed on a rolling basis” and a vacancy may close before its closing date.",
     ],
-    reapply: "HSBC accepts “one application per recruitment cycle” and may not be able to move your application to another vacancy.",
+    reapply: "HSBC accepts “one application per recruitment cycle” and may not be able to move your application to another vacancy. Its student FAQ says you can apply again if you applied “in a previous recruitment cycle and year”.",
     pay: [
       "Pay: no figure given.",
       "Visa (Engineering Graduate): the programme “does not satisfy the Home Office eligibility criteria for visa sponsorship”; graduate visa holders cannot be progressed.",
@@ -3208,6 +3208,7 @@ export const gb: Company[] = [
     ],
     reports: [],
     sources: [
+      { url: "https://www.hsbc.com/careers/students-and-graduates/faqs", checked: "2026-11-30" },
       { url: "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Engineering-Graduate-S1-4NB/1373794457/", checked: "2026-11-17" },
       { url: "https://apply.careers.hsbc.com/emergingtalent/job/London-Data-Analyst-Quantitative-Finance-Internship-E14-5HQ/1373585957/", checked: "2026-11-17" },
     ],

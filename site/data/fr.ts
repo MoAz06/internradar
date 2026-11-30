@@ -1457,7 +1457,7 @@ export const fr: Company[] = [
       "French engineering internships are end-of-study internships of 6 months, for final-year master's or engineering school students (Bac+5). Postings ask for good English.",
       "France also takes open applications for its talent pools in Toulouse, Caen, Sophia-Antipolis, Grenoble and Paris, through a “Candidature Spontanée” posting.",
     ],
-    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.”",
+    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy.",
     pay: [
       "Pay: no figure given in the French postings.",
       "Housing and travel: NXP doesn't provide housing, relocation or transport during the internship. “If you have to relocate, there might be a small support (depending on the job location).”",
@@ -1466,7 +1466,7 @@ export const fr: Company[] = [
     reports: [],
     sources: [
       { url: "https://www.nxp.com/company/about-nxp/careers/getting-hired:GETTING-HIRED", checked: "2026-11-19" },
-      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-19" },
+      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-30" },
       { url: "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Ingnierie-produit---IA--F-H-_R-10064676", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465", checked: "2026-11-19" },
