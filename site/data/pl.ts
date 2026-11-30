@@ -926,6 +926,21 @@ export const pl: Company[] = [
     careersUrl: "https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "Python Developer Internship Program (She/He/They)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "3 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Python-Developer-Internship-Program--She-He-They-_R00360653",
+        checked: "2026-11-30",
+        auto: true,
+      },
+      {
         title: "Data & AI Internship Program (She/He/They)",
         kind: "Internship",
         field: "Data and AI",
