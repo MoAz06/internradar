@@ -25,8 +25,10 @@ function keep(key, res) {
   return res;
 }
 
-/** When the site was built. GitHub Pages gives every file of a build the same time. */
+/** When the site was built. On GitHub Pages the files of one build are a few seconds apart, so only a page that's more
+ * than a minute newer is from a newer build. */
 const built = (res) => Date.parse(res.headers.get("last-modified"));
+const newer = (a, b) => built(a) - built(b) > 60000;
 
 /** Saves the tabs, each with the scripts, styles and fonts it names: without those a page doesn't work. A new copy
  * only replaces the old one when all its files are here. `opened` is the page someone opens: what's saved from the
@@ -38,7 +40,7 @@ async function saveTabs(opened) {
   await Promise.allSettled(
     [...TABS, LIST].map(async (path) => {
       const old = await cache.match(path);
-      if (old && !(opened && built(opened) > built(old))) return;
+      if (old && !(opened && newer(opened, old))) return;
       // no-cache asks the server whether the browser's own copy is still current; low, so the opened page goes first
       const res = await fetch(path, { cache: "no-cache", priority: "low" });
       if (!res.ok) return;

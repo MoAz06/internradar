@@ -1109,8 +1109,10 @@ test("offline: the tabs and the list work with everything they need, and a newer
   const { net, saved, send, ask } = browser();
   const shared = ["/_next/static/chunks/0bzw-.snup2tl.css", "/_next/static/media/99e6_b-s.p.0hia~1.woff2"];
   const own = (page: string, n: number) => `/_next/static/chunks/0d2~${page.replaceAll("/", "") || "home"}_${n}.js`;
+  // two builds are at least a few minutes apart, the files of one build a few seconds
+  const time = (n: number, late = 0) => new Date(Date.UTC(2026, 10, 30, 12, 3 * n, late)).toUTCString();
   const build = (n: number) => {
-    net.built = new Date(Date.UTC(2026, 10, n)).toUTCString();
+    net.built = time(n);
     net.files = { ...Object.fromEntries(shared.map((f) => [f, f])), "/roles.json": `list ${n}` };
     for (const page of [...tabs, "/pay/", "/stats/"]) {
       const files = [...shared, own(page, n)];
@@ -1152,6 +1154,9 @@ test("offline: the tabs and the list work with everything they need, and a newer
   assert.deepEqual(net.asked, ["/pay/", own("/pay/", 1)]);
   await offline(1);
   await opens("/pay/", 1);
+  net.built = time(1, 10);
+  await online("/stats/", 1);
+  assert.deepEqual(net.asked, ["/stats/", own("/stats/", 1)], "a file of the same build that's a few seconds newer");
 
   // a newer build replaces the tabs, also from another page
   build(2);
