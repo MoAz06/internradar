@@ -10,6 +10,7 @@ export default function EmailSignup({
   edition = "All of Europe",
   className = "",
   note = true,
+  narrow = false,
 }: {
   id: string;
   track: string;
@@ -17,6 +18,8 @@ export default function EmailSignup({
   className?: string;
   /** false where the text around the form already says where the address goes */
   note?: boolean;
+  /** true in a column too narrow for the button next to the field: it goes below, as on a phone */
+  narrow?: boolean;
 }) {
   if (!links.newsletter) return null;
   return (
@@ -46,7 +49,8 @@ export default function EmailSignup({
           </select>
         </>
       )}
-      <div className="flex flex-col gap-2 sm:flex-row">
+      {/* flex-1 on the field only next to the button: above it, flex-1 sets the height and the field ends up 21px high */}
+      <div className={`flex flex-col gap-2 ${narrow ? "" : "sm:flex-row"}`}>
         <label htmlFor={id} className="sr-only">
           Your email
         </label>
@@ -56,7 +60,7 @@ export default function EmailSignup({
           name="email"
           required
           placeholder="you@university.edu"
-          className="h-11 min-w-0 flex-1 rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink placeholder:text-dim"
+          className={`h-11 min-w-0 rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink placeholder:text-dim ${narrow ? "" : "sm:flex-1"}`}
         />
         <button
           type="submit"

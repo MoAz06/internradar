@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "@/components/Link";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
-import Confirmed from "@/components/Confirmed";
+import Confirmed, { UnlessConfirmed } from "@/components/Confirmed";
 import CopyWeek from "@/components/CopyWeek";
 import EditionCountry, { type CountryOption } from "@/components/EditionCountry";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import { companies, countries } from "@/data/companies";
 import { edition } from "@/lib/edition";
 import { groupChatText } from "@/lib/groupchat";
@@ -57,29 +58,39 @@ export default function Edition() {
   return (
     <Section id="edition" className="pt-8 pb-16 sm:pt-10">
       <Confirmed />
-      <p className="text-[14px] font-bold text-accent">
-        Week {e.week}, {e.year}
-      </p>
-      <h1 className="mt-1 text-[28px] leading-tight font-bold sm:text-[40px]">{e.title}</h1>
-      <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-        What closes this week and next, what opens soon, and what&apos;s on the radar. This page changes every night.
-        Follow it with the{" "}
-        <a href="/feed.xml" className="link">
-          RSS feed
-        </a>
-        , or put the dates in{" "}
-        <Link href="/calendar/" className="link">
-          your calendar
-        </Link>
-        .
-      </p>
-      <EditionCountry options={options} total={roles.length} />
-      <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <CopyWeek
-          track="copy-week"
-          text={groupChatText(`Internship deadlines this week and next (week ${e.week}):`, [...e.closingThis, ...e.closingNext], "https://internradar.eu/edition/?ref=groupchat")}
-        />
-        <span className="text-[15px] leading-[1.5] text-muted">Five deadlines and one link, as plain text for WhatsApp or Signal.</span>
+      <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_340px] xl:items-start xl:gap-10">
+        <div>
+          <p className="text-[14px] font-bold text-accent">
+            Week {e.week}, {e.year}
+          </p>
+          <h1 className="mt-1 text-[28px] leading-tight font-bold sm:text-[40px]">{e.title}</h1>
+          <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
+            What closes this week and next, what opens soon, and what&apos;s on the radar. This page changes every night.
+            Follow it with the{" "}
+            <a href="/feed.xml" className="link">
+              RSS feed
+            </a>
+            , or put the dates in{" "}
+            <Link href="/calendar/" className="link">
+              your calendar
+            </Link>
+            .
+          </p>
+          <UnlessConfirmed>
+            <MondayLink className="xl:hidden" />
+          </UnlessConfirmed>
+          <EditionCountry options={options} total={roles.length} />
+          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <CopyWeek
+              track="copy-week"
+              text={groupChatText(`Internship deadlines this week and next (week ${e.week}):`, [...e.closingThis, ...e.closingNext], "https://internradar.eu/edition/?ref=groupchat")}
+            />
+            <span className="text-[15px] leading-[1.5] text-muted">Five deadlines and one link, as plain text for WhatsApp or Signal.</span>
+          </div>
+        </div>
+        <UnlessConfirmed>
+          <MondayBox id="edition-email" className="max-xl:hidden" />
+        </UnlessConfirmed>
       </div>
 
       <div className="mt-7 grid grid-cols-1 gap-8 border-t-2 border-ink pt-4 lg:grid-cols-2 lg:gap-0">
@@ -89,6 +100,9 @@ export default function Edition() {
             <ByDay list={e.closingThis} empty="Nothing with a deadline in the next seven days." />
             <None />
           </section>
+          <UnlessConfirmed>
+            <MondayBox id="edition-email-phone" anchor className="mt-7 xl:hidden" />
+          </UnlessConfirmed>
           <section data-sec>
             <h2 className="mt-7 border-t border-ink pt-3 text-[20px] font-bold">Closing next week</h2>
             <ByDay list={e.closingNext} empty="Nothing with a deadline the week after." />

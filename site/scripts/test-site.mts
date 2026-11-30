@@ -1101,6 +1101,30 @@ test("links: one Link for the whole site, and what a link passes on stands behin
   assert.equal(fromLink("company", at("/share/#form")), null);
 });
 
+test("Monday email: a form on every page a post links to, each counted on its own", () => {
+  const code = (file: string) => sources.find((s) => s.file === file)!.text;
+  const boxes = (text: string) => [...text.matchAll(/<MondayBox id="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(boxes(code("app/reapply/page.tsx")), ["reapply-email-phone", "reapply-email"]);
+  assert.deepEqual(boxes(code("app/for/[uni]/page.tsx")), ["for-email"]);
+  assert.deepEqual(boxes(code("app/edition/page.tsx")), ["edition-email", "edition-email-phone"]);
+  // on a small screen the box is further down, so a link at the top goes to one of them
+  for (const file of ["app/reapply/page.tsx", "app/for/[uni]/page.tsx", "app/edition/page.tsx"]) {
+    assert.equal(code(file).match(/<MondayLink /g)?.length, 1, file);
+    assert.equal(code(file).match(/<MondayBox id="[^"]+" anchor /g)?.length, 1, file);
+  }
+  // whoever confirms the email comes back to the edition, and doesn't need any of it there
+  assert.equal(code("app/edition/page.tsx").match(/<UnlessConfirmed>\s*<Monday(?:Box|Link) /g)?.length, 3);
+
+  const names = sources.flatMap(({ text }) => [
+    ...boxes(text),
+    ...[...text.matchAll(/<EmailSignup [^>]*track="([^"]+)"/g)].map((m) => m[1]),
+    ...[...text.matchAll(/<MondayMail [^>]*id="([^"]+)"/g)].map((m) => m[1]),
+  ]);
+  assert.ok(names.length > 8 && new Set(names).size === names.length, names.join(", "));
+  // with the button below it, flex-1 would make the field 21px high
+  assert.ok(!/(?<!sm:)flex-1\b/.test(code("components/EmailSignup.tsx").replace(/\/\*[\s\S]*?\*\//g, "")));
+});
+
 test("offline: the tabs and the list work with everything they need, and a newer build replaces them", async () => {
   const tabs = ["/", "/today/", "/mine/", "/profile/"];
   const bar = sources.find((s) => s.file === "components/AppTabs.tsx")!.text;

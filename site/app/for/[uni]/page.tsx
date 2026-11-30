@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import CopyWeek from "@/components/CopyWeek";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import RoleFinder from "@/components/RoleFinder";
 import { countries } from "@/data/companies";
 import { buildItems } from "@/lib/buildItems";
@@ -80,11 +81,13 @@ export default async function UniversityPage({ params }: { params: Promise<{ uni
           </>
         )}
       </p>
+      <MondayLink className="lg:hidden" />
       <div className="mt-7 lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-10">
         <div className="min-w-0">
           <RoleFinder view={startView(items, now)} countries={options} now={now} scope={{ place: `near ${u.name}`, keys: items.map((x) => x.key) }} />
         </div>
         <aside className="max-lg:mt-10">
+          <MondayBox id="for-email" anchor edition={country.name} narrow className="mb-8" />
           <section aria-labelledby="for-associations">
             <h2 id="for-associations" className="border-t-2 border-ink pt-2.5 font-sans text-[13px] font-bold text-accent">
               For study associations
