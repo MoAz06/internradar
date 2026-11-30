@@ -25,7 +25,10 @@ import { companyCount, companyOf } from "../lib/companyNames.ts";
 import { totalCompanies } from "../lib/totals.ts";
 import { query, searchable } from "../lib/search.ts";
 import { countryPageHref, postedAgo, postedWords, reminderRow, roleHref, shortKey, type Item } from "../lib/items.ts";
-import { allPlacePages, cityPages, countryPages, fieldPages, fieldPlacePages, graduatePlacePages, inCountry, lowerField, placePagesFor, titleName } from "../lib/landing.ts";
+import {
+  allPlacePages, citiesOf as citiesIn, cityPages, countryPages, fieldPages, fieldPlacePages, footerCities, graduatePlacePages, inCountry, lowerField,
+  placePagesFor, titleName,
+} from "../lib/landing.ts";
 import { changedPages } from "../lib/indexing.ts";
 import { changeDays, countOf } from "../lib/changes.ts";
 import { plan } from "./google-index.mts";
@@ -1099,6 +1102,28 @@ test("links: one Link for the whole site, and what a link passes on stands behin
   assert.equal(fromLink("from", at("/feedback/?from=/edition/")), "/edition/");
   assert.equal(fromLink("company", at("/share/?company=drw#company=imc")), "imc");
   assert.equal(fromLink("company", at("/share/#form")), null);
+});
+
+test("footer: on every page the fields, six cities and the pages in other languages", () => {
+  const code = (file: string) => sources.find((s) => s.file === file)!.text;
+  const footer = code("components/Footer.tsx");
+  assert.ok(code("app/layout.tsx").includes("<Footer />"));
+  // it's made with the page: as code for the browser, it would bring the roles of every company along
+  assert.ok(!footer.includes("use client"));
+  for (const part of ["fields = fieldPages()", "cities = footerCities()", "href={`/fields/${p.slug}/`}", "href={`/cities/${p.slug}/`}"])
+    assert.ok(footer.includes(part), part);
+  const local = [...code("components/CountryLocal.tsx").matchAll(/lang: "(..)",\s+code: "..",\s+path: "([^"]+)"/g)];
+  assert.ok(local.length > 2);
+  for (const [, lang, path] of local) assert.ok(footer.includes(`<Link href="${path}" lang="${lang}" `), path);
+  // each link is 44px high on a phone
+  assert.match(footer, /const item = "[^"]*\bmax-md:min-h-11\b/);
+  for (const tag of footer.match(/<(?:Link|FeedbackLink|a) [^>]+>/g)!) assert.ok(tag.includes("className={item}"), tag);
+
+  // a city without a page is left out, and all six are spelled the way the roles have them
+  const page = (slug: string) => ({ ...cityPages()[0], slug });
+  assert.deepEqual(footerCities(["berlin", "lyon", "zurich"].map(page)).map((p) => p.slug), ["zurich", "berlin"]);
+  const known = new Set(buildItems().flatMap((x) => citiesIn(x.city).map((c) => c.slug)));
+  assert.equal(footerCities([...known].map(page)).length, 6);
 });
 
 test("Monday email: a form on every page a post links to, each counted on its own", () => {

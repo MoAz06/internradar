@@ -52,6 +52,12 @@ export function cityPages(): CityPage[] {
     .sort((a, b) => b.items.length - a.items.length || a.city.localeCompare(b.city));
 }
 
+/** The cities in the footer of every page, in this order. One that has no page now is left out, so no page links to
+ * one that isn't there. */
+export function footerCities(pages = cityPages()): CityPage[] {
+  return ["london", "paris", "zurich", "amsterdam", "munich", "berlin"].flatMap((slug) => pages.filter((p) => p.slug === slug));
+}
+
 export type CountryPage = { code: string; name: string; slug: string; items: Item[]; companies: number; cities: CityPage[] };
 
 /** "the Netherlands", "the United Kingdom", "Germany": a country in the middle of a sentence. */
