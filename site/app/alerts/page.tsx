@@ -118,7 +118,13 @@ export default function AlertsPage() {
           </li>
           <li>
             In its control panel, add a feed: the link of your country above, or{" "}
-            <code className="text-[15px]">https://internradar.eu/feeds/new.xml</code> for every country.
+            {/* on a phone the link is wider than the page, so it may break after the domain */}
+            <code className="text-[15px]">
+              https://internradar.eu/
+              <wbr className="sm:hidden" />
+              feeds/new.xml
+            </code>{" "}
+            for every country.
           </li>
           <li>Pick the channel. From then on each new role shows up there, with the deadline and the link to the posting.</li>
         </ol>

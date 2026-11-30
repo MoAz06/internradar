@@ -81,12 +81,13 @@ export default async function UniversityPage({ params }: { params: Promise<{ uni
           </>
         )}
       </p>
-      <MondayLink className="lg:hidden" />
-      <div className="mt-7 lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-10">
+      <MondayLink className="xl:hidden" />
+      {/* the side column only from xl, as on the front page: below that the list needs the room for the roles */}
+      <div className="mt-7 xl:grid xl:grid-cols-[minmax(0,1fr)_300px] xl:gap-10">
         <div className="min-w-0">
           <RoleFinder view={startView(items, now)} countries={options} now={now} scope={{ place: `near ${u.name}`, keys: items.map((x) => x.key) }} />
         </div>
-        <aside className="max-lg:mt-10">
+        <aside className="max-xl:mt-10 max-xl:max-w-[720px]">
           <MondayBox id="for-email" anchor edition={country.name} className="mb-8" />
           <section aria-labelledby="for-associations">
             <h2 id="for-associations" className="border-t-2 border-ink pt-2.5 font-sans text-[13px] font-bold text-accent">

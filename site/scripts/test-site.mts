@@ -1109,7 +1109,7 @@ test("Monday email: a form on every page a post links to, each counted on its ow
   assert.deepEqual(boxes(code("app/edition/page.tsx")), ["edition-email", "edition-email-phone"]);
   // on a small screen the box is further down, so a link at the top goes to one of them
   for (const file of ["app/reapply/page.tsx", "app/for/[uni]/page.tsx", "app/edition/page.tsx"]) {
-    assert.equal(code(file).match(/<MondayLink /g)?.length, 1, file);
+    assert.deepEqual(code(file).match(/<MondayLink [^>]*>/g), ['<MondayLink className="xl:hidden" />'], file);
     assert.equal(code(file).match(/<MondayBox id="[^"]+" anchor /g)?.length, 1, file);
   }
   // whoever confirms the email comes back to the edition, and doesn't need any of it there
@@ -1129,7 +1129,24 @@ test("Monday email: a form on every page a post links to, each counted on its ow
   assert.match(form, /\bsm:flex-\[999_1_11\.5rem\]/);
 
   // the email is about one country only when there's an edition for each
-  assert.match(code("app/countries/[country]/page.tsx"), /what is new in \$\{links\.mailEditions \? inCountry\(p\.name\) : "all of Europe"\}, in one email/);
+  for (const [file, one, all] of [
+    ["app/countries/[country]/page.tsx", "inCountry(p.name)", '"all of Europe"'],
+    ["app/nl/page.tsx", "`the ${NAME}`", '"all of Europe"'],
+    ["components/CountryLocal.tsx", '"Nederland"', '"heel Europa"'],
+    ["components/CountryLocal.tsx", '"Deutschland"', '"ganz Europa"'],
+    ["components/CountryLocal.tsx", '"en France"', '"dans toute l\'Europe"'],
+  ])
+    assert.ok(code(file).includes(`\${links.mailEditions ? ${one} : ${all}}`), `${file}: ${all}`);
+});
+
+test("width: room for the roles in the list, and no link wider than a phone", () => {
+  // with a side column next to it below 1280px, the role column has room for one word on a line
+  const lists = sources.filter(({ text }) => text.includes("<RoleFinder "));
+  assert.ok(lists.length > 2, `${lists.length}`);
+  for (const { file, text } of lists) assert.ok(!/\b(?:sm|md|lg):grid-cols-\[/.test(text), file);
+  // a link in the text doesn't break by itself, and at 320px a list has room for 29 characters of it
+  for (const { file, text } of sources)
+    for (const [, link] of text.matchAll(/<code[^>]*>([^<{]+)<\/code>/g)) assert.ok(link.trim().length < 30, `${file}: ${link.trim()}`);
 });
 
 test("offline: the tabs and the list work with everything they need, and a newer build replaces them", async () => {

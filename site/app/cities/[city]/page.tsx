@@ -63,11 +63,12 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
         {describe(p, summerYear(now))} {order(p.items)}
       </p>
-      <div className="mt-7 lg:grid lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-10">
+      {/* the side column only from xl, as on the front page: below that the list needs the room for the roles */}
+      <div className="mt-7 xl:grid xl:grid-cols-[minmax(0,1fr)_280px] xl:gap-10">
         <div className="min-w-0">
           <RoleFinder view={startView(items, now)} countries={options} now={now} scope={{ place: p.city, keys: items.map((x) => x.key) }} />
         </div>
-        <section aria-labelledby="other-cities" className="max-lg:mt-10">
+        <section aria-labelledby="other-cities" className="max-xl:mt-10">
           <h2 id="other-cities" className="border-t-2 border-ink pt-2.5 font-sans text-[13px] font-bold text-accent">
             Other cities
           </h2>

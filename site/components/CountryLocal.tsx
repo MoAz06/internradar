@@ -4,7 +4,7 @@ import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import EmailSignup from "@/components/EmailSignup";
 import JsonLd from "@/components/JsonLd";
-import { companies, countries } from "@/data/companies";
+import { companies, countries, links } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
 import { companyCount } from "@/lib/companyNames";
@@ -65,7 +65,7 @@ export const dutch: Local = {
   welcomeSay: (names, n) => `${names} ${n === 1 ? "zegt" : "zeggen"} dat je opnieuw mag solliciteren.`,
   allRules: "Alle regels voor opnieuw solliciteren",
   mondayH: "Elke maandag in je mail",
-  mondayP: "Wat die week sluit en wat nieuw is, in één mail. Of zet elke Nederlandse deadline in je agenda.",
+  mondayP: `Wat die week sluit en wat nieuw is in ${links.mailEditions ? "Nederland" : "heel Europa"}, in één mail. Of zet elke Nederlandse deadline in je agenda.`,
   calendar: "Agendafeed voor Nederland",
   english: "This page in English",
   and: "en",
@@ -92,7 +92,7 @@ export const german: Local = {
   welcomeSay: (names, n) => `${names} ${n === 1 ? "sagt" : "sagen"}, dass man sich erneut bewerben kann.`,
   allRules: "Alle Regeln für erneute Bewerbungen",
   mondayH: "Jeden Montag per E-Mail",
-  mondayP: "Was in der Woche schließt und was neu ist, in einer E-Mail. Oder alle deutschen Fristen im Kalender.",
+  mondayP: `Was in der Woche in ${links.mailEditions ? "Deutschland" : "ganz Europa"} schließt und was neu ist, in einer E-Mail. Oder alle deutschen Fristen im Kalender.`,
   calendar: "Kalenderfeed für Deutschland",
   english: "This page in English",
   and: "und",
@@ -121,7 +121,7 @@ export const french: Local = {
   welcomeSay: (names, n) => `${names} ${n === 1 ? "dit" : "disent"} que l'on peut postuler à nouveau.`,
   allRules: "Toutes les règles pour postuler à nouveau",
   mondayH: "Chaque lundi par e-mail",
-  mondayP: "Ce qui ferme dans la semaine et ce qui est nouveau, en un seul e-mail. Ou ajoutez les dates limites en France à votre agenda.",
+  mondayP: `Ce qui ferme dans la semaine et ce qui est nouveau ${links.mailEditions ? "en France" : "dans toute l'Europe"}, en un seul e-mail. Ou ajoutez les dates limites en France à votre agenda.`,
   calendar: "Agenda des dates limites en France",
   english: "This page in English",
   and: "et",
