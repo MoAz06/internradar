@@ -1,4 +1,4 @@
-// Which pages to tell search engines about after a build (scripts/google-index.mts and scripts/indexnow.mts).
+// Which pages to tell search engines about after a build (scripts/indexnow.mts).
 
 import { roleHistory } from "../data/history.ts";
 import { roleHref } from "./items.ts";
@@ -15,23 +15,19 @@ const daysBetween = (a: string, b: string) => Math.round((Date.parse(b) - Date.p
 export type Changed = {
   /** Role pages that came on the list or opened in the last `days` days. */
   updated: string[];
-  /** Role pages that closed in that time: the page stays for old links, but its job markup is gone. */
+  /** Role pages that closed in that time: the page stays for old links, but search engines shouldn't list it. */
   deleted: string[];
   /** The pages that change every night: the list, the edition, the country, city and field pages. */
   lists: string[];
-  /** Every role page you can apply to now. */
-  open: string[];
 };
 
 export function changedPages(now = today(), days = 2): Changed {
   const updated: string[] = [];
   const deleted: string[] = [];
-  const open: string[] = [];
   for (const { item: x } of rolePages(now)) {
     const url = `${site}${roleHref(x.key)}`;
     const last = roleHistory[x.id]?.statuses.at(-1);
     if (x.status === "open" || x.status === "rolling") {
-      open.push(url);
       const openedOn = last && (last[1] === "open" || last[1] === "rolling") ? last[0] : x.added;
       if (daysBetween(x.added, now) <= days || daysBetween(openedOn, now) <= days) updated.push(url);
     } else if (x.status === "closed") {
@@ -67,5 +63,5 @@ export function changedPages(now = today(), days = 2): Changed {
       .slice(0, 2)
       .map((d) => `/changes/${d.day}/`),
   ].map((p) => `${site}${p}`);
-  return { updated, deleted, lists, open };
+  return { updated, deleted, lists };
 }

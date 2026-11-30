@@ -31,7 +31,6 @@ import {
 } from "../lib/landing.ts";
 import { changedPages } from "../lib/indexing.ts";
 import { changeDays, countOf } from "../lib/changes.ts";
-import { plan } from "./google-index.mts";
 import { citiesOf, closesGroup, closesShort, payParts, toRows } from "../lib/rows.ts";
 import { buildItems } from "../lib/buildItems.ts";
 import { fits, isEmpty, type Profile } from "../lib/profile.ts";
@@ -839,23 +838,19 @@ test("country pages: one per country with a role, slugs as in the data, the Neth
   assert.equal(summerYear("2027-06-01"), 2028);
 });
 
-test("search engine pings: role pages only in the plan, closed roles first, within the day's quota, no page twice", () => {
+test("search engine pings: new and opened roles are open, closed ones aren't, and the lists are there", () => {
   const now = "2026-11-28";
-  const c = changedPages(now);
-  assert.ok(c.open.length > 500);
-  assert.ok(c.open.every((u) => u.startsWith("https://internradar.eu/roles/")));
-  assert.ok(c.updated.every((u) => c.open.includes(u)));
-  assert.ok(c.deleted.every((u) => !c.open.includes(u)));
-  assert.ok(c.lists.includes("https://internradar.eu/"));
-  assert.ok(c.lists.includes("https://internradar.eu/countries/united-kingdom/"));
-  const p = plan(now, 50);
-  assert.equal(p.length, 50);
-  assert.equal(new Set(p.map((n) => n.url)).size, 50);
-  const firstOpen = p.findIndex((n) => n.type === "URL_UPDATED");
-  assert.ok(p.slice(0, Math.max(firstOpen, 0)).every((n) => n.type === "URL_DELETED"));
-  assert.ok(p.every((n) => n.url.startsWith("https://internradar.eu/roles/")));
-  const all = plan(now, 5000);
-  assert.ok(all.length >= c.open.length);
+  const { updated, deleted, lists } = changedPages(now);
+  const open = new Set(
+    rolePages(now)
+      .filter(({ item: x }) => x.status === "open" || x.status === "rolling")
+      .map(({ item: x }) => `https://internradar.eu${roleHref(x.key)}`),
+  );
+  assert.ok(open.size > 0);
+  assert.ok(updated.every((u) => open.has(u)));
+  assert.ok(deleted.every((u) => u.startsWith("https://internradar.eu/roles/") && !open.has(u)));
+  assert.ok(lists.includes("https://internradar.eu/"));
+  assert.ok(lists.includes("https://internradar.eu/countries/united-kingdom/"));
 });
 
 test("field pages per place: only pairs with enough roles, unique paths, the Netherlands under /nl/", () => {
@@ -1073,12 +1068,28 @@ test("company questions: only what the data answers, in whole sentences, for eve
   assert.ok(faq.some((p) => p.id === "open"));
 });
 
+/** The code in these folders. */
+const codeIn = (...dirs: string[]) =>
+  dirs.flatMap((dir) =>
+    readdirSync(join(here, "..", dir), { recursive: true, encoding: "utf8" })
+      .filter((f) => /\.(?:tsx?|mts)$/.test(f))
+      .map((f) => ({ file: `${dir}/${f.split(sep).join("/")}`, text: readFileSync(join(here, "..", dir, f), "utf8") })),
+  );
+
 /** The code of every page and component. */
-const sources = ["app", "components"].flatMap((dir) =>
-  readdirSync(join(here, "..", dir), { recursive: true, encoding: "utf8" })
-    .filter((f) => /\.tsx?$/.test(f))
-    .map((f) => ({ file: `${dir}/${f.split(sep).join("/")}`, text: readFileSync(join(here, "..", dir, f), "utf8") })),
-);
+const sources = codeIn("app", "components");
+
+test("job data: no JobPosting on a page and no notifications to Google", () => {
+  // Google wants the whole posting and the company's permission for JobPosting, and a role page only sums a posting
+  // up; only a comment may name it
+  for (const { file, text } of [...sources, ...codeIn("lib")])
+    assert.ok(!text.replace(/^\s*(?:\/\/|\/?\*).*$/gm, "").includes("JobPosting"), file);
+  // its Indexing API is for pages with that data, so nothing calls it
+  for (const { file, text } of codeIn("lib", "scripts"))
+    if (file !== "scripts/test-site.mts") assert.ok(!/indexing\.googleapis|auth\/indexing/.test(text), file);
+  for (const file of ["../package.json", "../../.github/workflows/deploy.yml"])
+    assert.ok(!/google-index|GOOGLE_INDEXING/.test(readFileSync(join(here, file), "utf8")), file);
+});
 
 test("links: one Link for the whole site, and what a link passes on stands behind a #", () => {
   assert.ok(sources.filter((s) => s.text.includes('import Link from "@/components/Link";')).length > 40);

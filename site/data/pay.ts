@@ -8,7 +8,7 @@ import type { RoleKind } from "./types.ts";
  * page doesn't name the period. Other currencies are converted at fixed rates (see `rates`). */
 export type Pay = { label: string; short: string; month?: number; salary?: Salary };
 
-/** The stated figure in the company's own currency and period, for the JobPosting data Google reads.
+/** The stated figure in the company's own currency and period; aboutMonth works out the monthly amount from it.
  * Only set when the page names the period. `max: "open"` is for "at least". */
 export type Salary = { currency: keyof typeof rates; unit: "HOUR" | "WEEK" | "MONTH" | "YEAR"; min: number; max?: number | "open" };
 type Rule = { kind?: RoleKind; title?: RegExp; pay: Pay };

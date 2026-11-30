@@ -1,6 +1,7 @@
-// Structured data for search engines, beyond the JobPosting on each role page: where a page sits in the site
-// (BreadcrumbList), what a list page lists (ItemList), what the site is (WebSite, Organization) and the open data
-// (Dataset). Each function returns a schema.org object; JsonLd (components/JsonLd.tsx) puts it on the page.
+// Structured data for search engines: where a page sits in the site (BreadcrumbList), what a list page lists
+// (ItemList), what the site is (WebSite, Organization) and the open data (Dataset). No JobPosting: Google wants
+// the whole posting and the company's permission for that, and a role page only sums a posting up.
+// Each function returns a schema.org object; JsonLd (components/JsonLd.tsx) puts it on the page.
 
 import { lastChecked, links } from "../data/companies.ts";
 import { seasonOf } from "./seasons.ts";

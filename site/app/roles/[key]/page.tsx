@@ -10,7 +10,6 @@ import { breadcrumbs } from "@/lib/schema";
 import SaveButton from "@/components/SaveButton";
 import ShareButton from "@/components/ShareButton";
 import Icon from "@/components/Icon";
-import { opened } from "@/data/opened";
 import { aboutMonth, type Salary } from "@/data/pay";
 import { eventsFor } from "@/lib/ics";
 import { longDate, stripProtocol } from "@/lib/format";
@@ -51,12 +50,6 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   };
 }
 
-/** Only a figure the company states with its period; one amount, a range, or "at least". */
-function baseSalary(s: Salary) {
-  const value = s.max === undefined ? { value: s.min } : s.max === "open" ? { minValue: s.min } : { minValue: s.min, maxValue: s.max };
-  return { "@type": "MonetaryAmount", currency: s.currency, value: { "@type": "QuantitativeValue", ...value, unitText: s.unit } };
-}
-
 /** "That works out to about £18,850 a month." for a yearly or weekly figure. */
 function perMonth(s: Salary | undefined): string | undefined {
   const m = aboutMonth(s)?.slice(2);
@@ -87,42 +80,6 @@ function factsOf(p: NonNullable<ReturnType<typeof page>>): [string, string][] {
   return facts.filter((f): f is [string, string] => !!f[1]);
 }
 
-const escapeHtml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
-/** Google's job search reads this. Only for roles you can apply to now, and only facts from the posting: the same
- * lines the page shows, so the description says everything we know about the role. */
-/** The last second of a deadline day in Dutch time, offset included, so a crawler doesn't read the day as UTC and
- * end the posting an hour or two early. */
-function endOfDay(day: string): string {
-  const zone = new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Amsterdam", timeZoneName: "longOffset" })
-    .formatToParts(new Date(`${day}T12:00:00Z`))
-    .find((p) => p.type === "timeZoneName")?.value;
-  const offset = !zone || zone === "GMT" ? "+00:00" : zone.replace("GMT", "");
-  return `${day}T23:59:59${offset}`;
-}
-
-function jobPosting(p: NonNullable<ReturnType<typeof page>>, facts: [string, string][]) {
-  const { item: x, role: r, company: c } = p;
-  const lead = `<p>${escapeHtml(r.title)} at ${escapeHtml(c.name)}, ${escapeHtml(x.city)}, ${escapeHtml(x.countryName)}. ${escapeHtml(x.when)}.</p>`;
-  const lines = facts.map(([k, v]) => `<p><b>${escapeHtml(k)}:</b> ${escapeHtml(v)}</p>`).join("");
-  const data = {
-    "@context": "https://schema.org",
-    "@type": "JobPosting",
-    title: r.title,
-    description: lead + lines,
-    identifier: { "@type": "PropertyValue", name: c.name, value: x.key },
-    datePosted: opened[r.source] ?? x.added,
-    ...(r.closes ? { validThrough: endOfDay(r.closes) } : {}),
-    ...(x.pay?.salary ? { baseSalary: baseSalary(x.pay.salary) } : {}),
-    employmentType: r.kind === "Graduate" ? "FULL_TIME" : "INTERN",
-    hiringOrganization: { "@type": "Organization", name: c.name, sameAs: c.careersUrl },
-    jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: x.city, addressCountry: x.country } },
-    directApply: false,
-    url: `https://internradar.eu${roleHref(x.key)}`,
-  };
-  return JSON.stringify(data).replace(/</g, "\\u003c");
-}
-
 export default async function RolePage({ params }: { params: Promise<Params> }) {
   const { key } = await params;
   const p = page(key);
@@ -141,7 +98,6 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
 
   return (
     <Section className="pt-6 pb-16 sm:pt-8">
-      {open && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jobPosting(p, facts) }} />}
       <JsonLd
         data={breadcrumbs([
           { name: "internradar", path: "/" },

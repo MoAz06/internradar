@@ -116,8 +116,8 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@v4
 
-  # tells Google (its Indexing API, for the job pages) and the search engines on IndexNow which pages changed
-  # tonight, so they come back within hours instead of weeks. Both scripts do nothing without their secret.
+  # tells the search engines on IndexNow which pages changed tonight, so they come back within hours instead of
+  # weeks. The script does nothing without its secret.
   notify:
     needs: deploy
     if: ${{ !cancelled() && needs.deploy.result == 'success' }}
@@ -127,7 +127,7 @@ jobs:
         working-directory: site
     steps:
       - uses: actions/checkout@v4
-      # the two scripts use only Node itself and the site's own files, so nothing is installed
+      # the script uses only Node itself and the site's own files, so nothing is installed
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -141,9 +141,3 @@ jobs:
         continue-on-error: true
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-      # Google allows about 200 notifications a day, so only the night's run spends them, not every push
-      - run: npm run google-index
-        if: github.event_name != 'push'
-        continue-on-error: true
-        env:
-          GOOGLE_INDEXING_KEY: ${{ secrets.GOOGLE_INDEXING_KEY }}
