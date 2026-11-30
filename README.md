@@ -338,7 +338,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Marshall Wace](companies/marshall-wace-london.md) | Quant Developer - Quant Associate Programme - 2027 | London | 🟢 | Flexible between January and September 2027 | Not stated | Not stated | 17 Nov |
 | [Marshall Wace](companies/marshall-wace-london.md) | Quant Research Intern - London - 2027 | London | 🟢 | 28 June 2027 | Not stated | Not stated | 17 Nov |
 | [Five Rings](companies/five-rings-london.md) | Campus Full Time 2027 - Software Developer - London | London | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Barclays](companies/barclays-london.md) | 2027 Technology Developer Summer Internship Programme London | London and Glasgow | 🟢 until 27 Nov | – | Application, two short online assessments plus a technical assessment, then an assessment centre | Not stated | 17 Nov |
+| [Barclays](companies/barclays-london.md) | 2027 Technology Developer Summer Internship Programme London | London and Glasgow | 🔴 | – | Application, two short online assessments plus a technical assessment, then an assessment centre | Not stated | 30 Nov |
 | [Barclays](companies/barclays-london.md) | 2027 Technology Developer Graduate Programme Glasgow | London and Glasgow | 🔴 | – | Application, two short online assessments plus a technical assessment, then an assessment centre | Not stated | 25 Nov |
 | [Barclays](companies/barclays-london.md) | 2027 Technology Developer Summer Internship Programme Glasgow | London and Glasgow | 🔴 | – | Application, two short online assessments plus a technical assessment, then an assessment centre | Not stated | 25 Nov |
 | [Lloyds Banking Group](companies/lloyds-banking-group-leeds.md) | Software Engineer Graduate Scheme | Leeds | 🟢 until 29 Nov | – | 130-minute online coding assessment, job insight assessment, virtual assessment day | Not stated | 17 Nov |
@@ -984,7 +984,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Glovo](companies/glovo-barcelona.md) | Data Intern | Barcelona | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Glovo](companies/glovo-barcelona.md) | Data Analyst Intern | Barcelona | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Glovo](companies/glovo-barcelona.md) | Data Analyst Intern | Barcelona | 🔴 | – | Not stated | Not stated | 30 Nov |
 | [Amazon](companies/amazon-madrid.md) | 2027 Software Dev Engineer Intern - Spain | Madrid and Barcelona | 🟢 | – | Online assessment first (coding, workstyles, survey), then interviews | Not stated | 17 Nov |
 | [Amazon](companies/amazon-madrid.md) | Software Development Engineer - 2027 | Madrid and Barcelona | 🟢 | – | Online assessment first (coding, workstyles, work simulation), then interviews | Not stated | 17 Nov |
 | [Amazon](companies/amazon-madrid.md) | 2027 Applied Scientist Internship - PhD, Amazon University Talent Acquisition | Madrid and Barcelona | 🟢 rolling | Throughout the year | One application, matched to a science team; recruiter confirms team preferences before interviews | Not stated | 17 Nov |

@@ -8,7 +8,7 @@ Careers page: https://careers.glovoapp.com/jobs-at-glovo/
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Data Intern | Open, no deadline listed | Not stated | At least 6 months, full-time (40h/week) | Current studies or a degree in a STEM field; valid local work permit, no visa sponsorship | [link](https://careers.glovoapp.com/job/data-intern-in-barcelona-spain-jid-744000160871880/) | 2026-11-17 |
-| Data Analyst Intern | Open, no deadline listed | Not stated | Not stated | Recent degree or master's in Engineering, Maths, Statistics, Economics or another quantitative field; SQL is essential | [link](https://careers.glovoapp.com/job/data-analyst-intern-in-barcelona-spain-jid-744000133574326/) | 2026-11-17 |
+| Data Analyst Intern | The posting was taken down by 29 Nov 2026 | Not stated | Not stated | Recent degree or master's in Engineering, Maths, Statistics, Economics or another quantitative field; SQL is essential | [link](https://careers.glovoapp.com/job/data-analyst-intern-in-barcelona-spain-jid-744000133574326/) | 2026-11-30 |
 
 ## Process, as the company describes it
 
