@@ -41,7 +41,7 @@ export type Group = {
   opens?: string;
   /** How they hire, the same line as on the site. */
   process: string;
-  /** A strict re-apply rule in two or three words, the same label as on the site. */
+  /** The re-apply label on the site, or "" when it doesn't count for every role in the line. */
   reapplyTag: string;
 };
 
@@ -92,6 +92,8 @@ function group(items: Item[], byDeadline: boolean): Group[] {
     const k = byDeadline ? `${x.company}|${x.closes ?? ""}` : x.company;
     const g = out.get(k);
     if (g) {
+      // the label only stays when it counts for every role in the line
+      if (x.reapplyTag !== g.reapplyTag) g.reapplyTag = "";
       // the same role in another city is one link
       const title = cleanTitle(x.title, x.city, x.company);
       if (!g.roles.some((r) => r.title === title)) g.roles.push({ title, href: href(x) });

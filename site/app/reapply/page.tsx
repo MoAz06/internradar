@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import NewTab from "@/components/NewTab";
 import { links } from "@/data/companies";
@@ -8,12 +8,11 @@ import { longDate } from "@/lib/format";
 import { og } from "@/lib/og";
 import { totalCompanies } from "@/lib/totals";
 
-const blurb = `What ${reapplyRules.length} companies say about applying again after a rejection, word for word from their own page, with the source.`;
+const blurb = `What ${reapplyRules.length} companies say about applying again, word for word from their own page, with the source.`;
 
 export const metadata: Metadata = {
   title: `Can you reapply after a rejection? The rules at ${reapplyRules.length} companies`,
   description: blurb,
-  alternates: { canonical: "/reapply/" },
   ...og("When can you apply again after a rejection?", blurb, "reapply", "/reapply/"),
 };
 
@@ -27,7 +26,7 @@ export default function ReapplyPage() {
       <div className="max-w-[760px]">
         <h1 className="text-[28px] leading-tight font-bold sm:text-[36px]">When can you apply again?</h1>
         <p className="mt-3 text-[17px] leading-[1.6] text-muted">
-          {`At most of the ${totalCompanies} companies on internradar I found nothing about applying again after a rejection. Here is what ${reapplyRules.length} of them do say, word for word from the company's own page, with a link and the date it was checked. Read it before you start an online test, not after.`}
+          {`At most of the ${totalCompanies} companies on internradar I found nothing about applying again. Here is what ${reapplyRules.length} of them do say, word for word from the company's own page, with a link and the date it was checked. Read it before you start an online test, not after.`}
         </p>
         <p className="mt-2 text-[15px] text-muted">
           A rule missing or changed?{" "}

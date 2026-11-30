@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import { companies, countries } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
@@ -8,7 +8,8 @@ import { companyOf } from "@/lib/companyNames";
 import { longDate } from "@/lib/format";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
-import { countryHref, type Item } from "@/lib/items";
+import { countryPageHref, type Item } from "@/lib/items";
+import { toolLinks } from "@/lib/testPages";
 import { toolSlug } from "@/lib/tests";
 import { totalCompanies } from "@/lib/totals";
 
@@ -17,7 +18,6 @@ const blurb = "The tech internship season in Europe in numbers: when postings go
 export const metadata: Metadata = {
   title: "The season in numbers",
   description: blurb,
-  alternates: { canonical: "/stats/" },
   ...og("The internship season in numbers", blurb, "stats", "/stats/"),
 };
 
@@ -137,7 +137,6 @@ export default function StatsPage() {
 
   // re-apply rules
   const ruleGroups = count(reapplyRules, (r) => r.group);
-  const strict = reapplyRules.filter((r) => r.group !== "welcome").length;
 
   const nCountries = new Set(companies.map((c) => c.country)).size;
   const tiles: [string, string][] = [
@@ -194,7 +193,8 @@ export default function StatsPage() {
           rows={tools.map(({ t, companies: n, roles }) => ({
             key: t,
             label: (
-              <Link href={`/?test=${toolSlug(t)}`} className="link">
+              // a tool only one company names has no page of its own, but it is on /tests/
+              <Link href={toolLinks([t])[0]?.path ?? `/tests/#${toolSlug(t)}`} className="link">
                 {t}
               </Link>
             ),
@@ -223,7 +223,7 @@ export default function StatsPage() {
             return {
               key: c,
               label: (
-                <Link href={countryHref(c)} className="link">
+                <Link href={countryPageHref(c, nameOf(c))} className="link">
                   {nameOf(c)}
                 </Link>
               ),
@@ -254,12 +254,13 @@ export default function StatsPage() {
 
         <Head id="reapply">Re-apply rules</Head>
         <p className="mt-3 max-w-[720px] text-[16px] leading-[1.6]">
-          <b>{strict}</b> companies state a rule that limits when you can apply again: {ruleGroups.get("wait") ?? 0} make you wait a set time,{" "}
-          {ruleGroups.get("season") ?? 0} make you wait for the next season, and {ruleGroups.get("test") ?? 0} {ruleGroups.get("test") === 1 ? "lets" : "let"} you take their test once. The rules are on the{" "}
+          The{" "}
           <Link href="/reapply/" className="link">
             re-apply page
-          </Link>
-          .
+          </Link>{" "}
+          has what <b>{reapplyRules.length}</b> companies say about applying again: {ruleGroups.get("wait") ?? 0} name a waiting time, as a rule or as advice,{" "}
+          {ruleGroups.get("season") ?? 0} go by the season or year, {ruleGroups.get("test") ?? 0}{" "}
+          {ruleGroups.get("test") === 1 ? "lets you take its" : "let you take their"} online test only once, and {ruleGroups.get("welcome") ?? 0} give no waiting time.
         </p>
 
         <Head id="data">The data</Head>

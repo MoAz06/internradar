@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import CopyWeek from "@/components/CopyWeek";
 import RoleFinder from "@/components/RoleFinder";
 import { countries } from "@/data/companies";
 import { buildItems } from "@/lib/buildItems";
+import { companyCount } from "@/lib/companyNames";
 import { groupChatText } from "@/lib/groupchat";
-import { citiesOf } from "@/lib/landing";
+import { citiesOf, inCountry } from "@/lib/landing";
 import { today } from "@/lib/live";
 import { og } from "@/lib/og";
 import { startView } from "@/lib/rows";
+import { given } from "@/lib/titles";
 import { rolesFor, universities } from "@/lib/universities";
 
 export const dynamicParams = false;
@@ -25,8 +27,13 @@ export async function generateMetadata({ params }: { params: Promise<{ uni: stri
   const u = find((await params).uni);
   if (!u) return {};
   const title = `Tech internships near ${u.name}`;
-  const description = `Tech internships and graduate roles you can reach from ${u.city}, deadlines first, each with the company's hiring steps and pay.`;
-  return { title, description, alternates: { canonical: `/for/${u.slug}/` }, ...og(title, description, "companies", `/for/${u.slug}/`) };
+  const { roles, wide } = rolesFor(u);
+  const m = companyCount(roles.map((x) => x.company));
+  const country = inCountry(countries.find((k) => k.code === u.country)!.name);
+  const description = `${wide ? `Few roles are near ${u.name} so far, so this is all of ${country}: ` : ""}${roles.length} tech internships, graduate and thesis roles${
+    wide ? "" : ` within reach of ${u.name}`
+  }, open or opening soon, at ${m} ${m === 1 ? "company" : "companies"}, ${given(roles)}.`;
+  return { title, description, ...og(title, description, "companies", `/for/${u.slug}/`) };
 }
 
 export default async function UniversityPage({ params }: { params: Promise<{ uni: string }> }) {
@@ -59,13 +66,13 @@ export default async function UniversityPage({ params }: { params: Promise<{ uni
         {wide ? (
           <>
             The list has few roles within reach of {u.city} so far, so this is all of {country.name}: tech internships, graduate and thesis
-            roles, {count}. Deadlines first. The company pages have the interview steps and the re-apply rule.
+            roles, {count}. Deadlines first. The company pages have the interview steps and the re-apply rule where I found them.
           </>
         ) : (
           <>
             Tech internships, graduate and thesis roles you can reach from {u.city}
             {cities.length ? `, in ${cities.slice(0, 6).join(", ")}${cities.length > 6 ? " and more" : ""}` : ""}. {count}, deadlines first. The
-            company pages have the interview steps and the re-apply rule.{" "}
+            company pages have the interview steps and the re-apply rule where I found them.{" "}
             <Link href={`/?country=${country.slug}`} className="link">
               Everything in {country.name}
             </Link>

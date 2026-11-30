@@ -15,7 +15,6 @@ const description = "A one-page poster with the tech internship deadlines in you
 export const metadata: Metadata = {
   title: "Poster",
   description,
-  alternates: { canonical: "/poster/" },
   ...og("A poster with the deadlines", description, "home", "/poster/"),
 };
 

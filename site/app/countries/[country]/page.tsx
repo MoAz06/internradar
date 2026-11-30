@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
@@ -10,9 +10,10 @@ import { reapplyRules } from "@/data/reapply";
 import { countryPageHref, roleHref } from "@/lib/items";
 import { countryPages, inCountry, titleName, type CountryPage } from "@/lib/landing";
 import { today } from "@/lib/live";
-import { og } from "@/lib/og";
+import { alternates, og } from "@/lib/og";
 import { breadcrumbs, itemList } from "@/lib/schema";
 import { summerYear } from "@/lib/seasons";
+import { given, order } from "@/lib/titles";
 
 // One page per country, built like /nl/: every role there, its cities, and what its companies say about a second
 // try. The Netherlands keeps its short link, so it is not generated here.
@@ -34,7 +35,7 @@ const ownLanguage: Record<string, { lang: string; path: string; label: string } 
 const find = (slug: string) => countryPages().find((p) => p.slug === slug && p.code !== "NL");
 
 const describe = (p: CountryPage, year: number) =>
-  `${p.items.length} tech internships and graduate roles in ${inCountry(p.name)} for summer ${year}, open or open soon, at ${p.companies} ${p.companies === 1 ? "company" : "companies"}, each with the deadline, the hiring process and the rule on applying again.`;
+  `${p.items.length} tech internships and graduate roles in ${inCountry(p.name)} for summer ${year}, open or open soon, at ${p.companies} ${p.companies === 1 ? "company" : "companies"}, ${given(p.items)}.`;
 
 export async function generateMetadata({ params }: { params: Promise<{ country: string }> }): Promise<Metadata> {
   const { country } = await params;
@@ -44,8 +45,9 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
   const title = `Tech internships in ${titleName(p)} ${year}`;
   const d = describe(p, year);
   const own = ownLanguage[p.code];
-  const languages = own ? { en: `/countries/${p.slug}/`, [own.lang]: own.path } : undefined;
-  return { title, description: d, alternates: { canonical: `/countries/${p.slug}/`, ...(languages ? { languages } : {}) }, ...og(title, d, "companies", `/countries/${p.slug}/`) };
+  const path = `/countries/${p.slug}/`;
+  const languages = own ? { languages: { en: path, [own.lang]: own.path } } : {};
+  return { title, description: d, ...og(title, d, "companies", path), alternates: alternates(path, languages) };
 }
 
 function Cities({ p, className = "" }: { p: CountryPage; className?: string }) {
@@ -78,7 +80,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
   const rules = reapplyRules.filter((r) => local.has(r.slug));
   const strict = rules.filter((r) => r.group !== "welcome");
   const welcome = rules
-    .filter((r) => r.group === "welcome" && !/^no rule/i.test(r.rule))
+    .filter((r) => r.group === "welcome" && !r.aside)
     .map((r) => r.company)
     .sort((a, b) => a.localeCompare(b));
   const others = countryPages().filter((k) => k.code !== p.code);
@@ -97,7 +99,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
       <p className="text-[14px] font-bold text-accent">{p.name}</p>
       <h1 className="mt-1 text-[28px] leading-tight font-bold sm:text-[40px]">Tech internships and graduate roles in {inCountry(p.name)}</h1>
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-        {describe(p, year)} Deadlines first. The company pages have the interview steps and the re-apply rule.
+        {describe(p, year)} {order(p.items)}
         {own && (
           <>
             {" "}
@@ -142,7 +144,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
               </ul>
               {welcome.length > 0 && (
                 <p className="mt-2 text-[15px] leading-normal text-muted">
-                  {welcome.length === 1 ? welcome[0] : `${welcome.slice(0, -1).join(", ")} and ${welcome.at(-1)}`} say you can apply again.
+                  {welcome.length === 1 ? `${welcome[0]} says` : `${welcome.slice(0, -1).join(", ")} and ${welcome.at(-1)} say`} you can apply again.
                 </p>
               )}
               <Link href="/reapply/" className="link inline-flex min-h-11 items-center text-[15px]">

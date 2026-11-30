@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { readSaved, SAVED_EVENT, SAVED_KEY } from "@/lib/mine";
@@ -59,7 +59,7 @@ export default function AppTabs() {
   const activeIndex = isRoles ? 0 : isToday ? 1 : isExplore ? 2 : isSaved ? 3 : 4;
 
   useEffect(() => {
-    let start: { x: number; y: number; t: number; locked: "h" | "v" | null } | null = null;
+    let start: { x: number; y: number; t: number; locked: "h" | "v" | null; loaded?: string } | null = null;
 
     const onStart = (e: TouchEvent) => {
       if (window.innerWidth >= 768 || e.touches.length !== 1) return;
@@ -90,11 +90,13 @@ export default function AppTabs() {
         return;
       }
       if (Math.abs(dx) >= 20) {
-        setSwipeHint({
-          side: dx < 0 ? "right" : "left",
-          label: TABS[nextIndex].label,
-          ready: Math.abs(dx) >= 64,
-        });
+        const { dest, label } = TABS[nextIndex];
+        // the page starts loading with the hint, so it's there when the swipe ends
+        if (dest !== "explore" && start.loaded !== dest) {
+          start.loaded = dest;
+          router.prefetch(dest);
+        }
+        setSwipeHint({ side: dx < 0 ? "right" : "left", label, ready: Math.abs(dx) >= 64 });
       } else {
         setSwipeHint(null);
       }

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import type { ToolCompany } from "@/lib/testPages";
 
 /** Each company with its hiring steps that name the tool, the offices they are for, and its rule on applying again. */

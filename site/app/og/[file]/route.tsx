@@ -7,8 +7,10 @@ import { buildItems } from "@/lib/buildItems";
 import { companyCount } from "@/lib/companyNames";
 import { edition } from "@/lib/edition";
 import { longDate, shortDate } from "@/lib/format";
-import { live, upcoming } from "@/lib/live";
+import { live, today, upcoming } from "@/lib/live";
 import type { Item } from "@/lib/items";
+import { reapplyOn, ruleFor } from "@/lib/reapply";
+import { companyTitle, namesSteps } from "@/lib/titles";
 import { totalCompanies } from "@/lib/totals";
 
 export const dynamic = "force-static";
@@ -31,11 +33,7 @@ const paper = "#f5f0e6";
 const ink = "#1f2421";
 const muted = "#4b5048";
 const green = "#0f5a46";
-/** First sentence, if it is short enough; else the text cut at a word. */
-const firstSentence = (s: string, n: number) => {
-  const first = s.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? s;
-  return cut(first, n);
-};
+/** The text, cut at a word if it's too long. */
 const cut = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).replace(/[\s,.;:]+\S*$/, "") + "…" : s);
 
 type Preview = { kicker: string; head: string; sub?: string; label?: string; rows?: Item[]; foot?: string };
@@ -117,14 +115,16 @@ function text(page: string): Preview {
   if (page === "about")
     return { kicker: "About", head: "How to read the list", sub: "Where the data comes from, and how to add to it." };
   if (page === "companies")
-    return { kicker: "Companies", head: `${totalCompanies} companies, ${nCountries} countries`, sub: "Roles, process, re-apply rule and pay, from each company's own pages." };
+    return { kicker: "Companies", head: `${totalCompanies} companies, ${nCountries} countries`, sub: "Their roles, and the hiring steps, pay and re-apply rules they give, from their own pages." };
   const c = companies.find((x) => x.slug === page)!;
   const k = countries.find((x) => x.code === c.country)?.name ?? c.country;
   const openHere = c.roles.filter((r) => ["open", "rolling"].includes(live(r).status)).length;
-  const rule = /^not stated/i.test(c.reapply) ? "Re-apply rule: not stated." : `Re-apply rule: ${firstSentence(c.reapply, 150)}`;
+  // the short text of /reapply/ if there is one: a page's own line can take a few sentences to get to the rule
+  const reapply = ruleFor(c)?.rule ?? reapplyOn(c);
+  const rule = reapply ? `Re-apply rule: ${cut(reapply, 170)}` : "I found nothing about applying again.";
   return {
     kicker: `${c.city}, ${k}`,
-    head: `How ${c.name} hires`,
+    head: namesSteps(c) ? `How ${c.name} hires` : companyTitle(c, today()),
     sub: `${openHere} of ${c.roles.length} ${c.roles.length === 1 ? "role" : "roles"} open. ${rule}`,
   };
 }

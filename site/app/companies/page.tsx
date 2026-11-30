@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import CompanyDirectory, { type DirectoryCountry } from "@/components/CompanyDirectory";
 import { companies, countries } from "@/data/companies";
@@ -8,10 +8,12 @@ import { og } from "@/lib/og";
 import { totalCompanies } from "@/lib/totals";
 import { cityPages, fieldPages, fieldTitle } from "@/lib/landing";
 
+const blurb = `All ${totalCompanies} companies on internradar, by country, with the number of open roles at each one.`;
+
 export const metadata: Metadata = {
   title: "All companies",
-  description: "Every company on internradar, by country, with its open roles and hiring process.",
-  ...og("All companies on internradar", "Every company on internradar, by country, with its open roles and hiring process.", "companies", "/companies/"),
+  description: blurb,
+  ...og("All companies on internradar", blurb, "companies", "/companies/"),
 };
 
 export default function Companies() {
@@ -39,7 +41,7 @@ export default function Companies() {
       <Section className="pt-8 pb-6 sm:pt-10">
         <h1 className="font-display text-[28px] leading-tight font-bold sm:text-[38px]">All companies</h1>
         <p className="mt-2 max-w-[760px] font-serif text-[16.5px] leading-[1.55] text-muted">
-          {`${totalCompanies} companies across ${groups.length} countries. A company that hires in more than one country has a page for each, ${companies.length} in all. Each page lists open roles, hiring steps, stated pay, re-apply rules and sources.`}
+          {`${totalCompanies} companies across ${groups.length} countries. A company that hires in more than one country has a page for each, ${companies.length} in all. Each page lists its roles and sources, with the hiring steps, pay and re-apply rule when the company gives them.`}
         </p>
       </Section>
 

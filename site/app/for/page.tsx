@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import { countries } from "@/data/companies";
 import { buildItems } from "@/lib/buildItems";
@@ -11,7 +11,6 @@ const blurb = "Tech internships near your university, deadlines first, and a fre
 export const metadata: Metadata = {
   title: "Near your university",
   description: blurb,
-  alternates: { canonical: "/for/" },
   ...og("Tech internships near your university", blurb, "companies", "/for/"),
 };
 

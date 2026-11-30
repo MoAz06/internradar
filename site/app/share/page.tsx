@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import NewTab from "@/components/NewTab";
 import ShareTabs from "@/components/ShareTabs";

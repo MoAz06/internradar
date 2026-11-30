@@ -1,6 +1,7 @@
 // The rows of the list on the home page. The same role in several cities is one row, and so are the roles of one
 // company and one kind that close on the same day, or that have no deadline. A shared programme name ("SEB Tech
-// Trainee Programme 2027-28: ...") becomes the row's title.
+// Trainee Programme 2027-28: ...") becomes the row's title. A row shows one re-apply label, so roles with another
+// label, or none, get a row of their own.
 // No data import, so the browser can run it.
 
 import { cleanTitle, fold, type Item } from "./items.ts";
@@ -35,7 +36,7 @@ export function toRows(items: Item[], merge = true): Row[] {
   // the same title, the same day, more than one city
   const same = new Map<string, Item[]>();
   for (const x of items) {
-    const k = `${x.company}|${x.status}|${x.closes ?? ""}|${fold(cleanTitle(x.title, x.city, x.company))}`;
+    const k = `${x.company}|${x.status}|${x.closes ?? ""}|${x.reapplyTag}|${fold(cleanTitle(x.title, x.city, x.company))}`;
     same.set(k, [...(same.get(k) ?? []), x]);
   }
   let groups = [...same.values()];
@@ -44,7 +45,7 @@ export function toRows(items: Item[], merge = true): Row[] {
     const byDay = new Map<string, Item[][]>();
     for (const g of groups) {
       const x = g[0];
-      const k = `${x.company}|${x.kind}|${x.status}|${x.closes ?? ""}`;
+      const k = `${x.company}|${x.kind}|${x.status}|${x.closes ?? ""}|${x.reapplyTag}`;
       byDay.set(k, [...(byDay.get(k) ?? []), g]);
     }
     groups = [...byDay.values()].map((gs) => gs.flat());

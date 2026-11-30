@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useState } from "react";
+import { fromLink } from "@/lib/fromLink";
 import { useTurnstile } from "@/lib/useTurnstile";
 import { limits, outcomes, weekOptions } from "@/lib/reportForm";
 
@@ -21,9 +22,9 @@ export default function ShareForm({ countries, endpoint, siteKey, githubForm }: 
   const [problem, setProblem] = useState("");
   const { token, widget, reset } = useTurnstile(siteKey);
 
-  // coming from a company page: /share/?company=optiver
+  // coming from a company page: /share/#company=optiver
   useEffect(() => {
-    const slug = new URLSearchParams(window.location.search).get("company");
+    const slug = fromLink("company", window.location);
     const k = countries.find((x) => x.companies.some((c) => c.slug === slug));
     if (k && slug) {
       setCountry(k.code);

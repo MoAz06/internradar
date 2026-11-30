@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ tool: str
   const { tool } = await params;
   const p = ownPages().find((x) => x.slug === tool);
   if (!p) return {};
-  return { title: titleOf(p), description: describe(p), alternates: { canonical: p.path }, ...og(titleOf(p), describe(p), "stats", p.path) };
+  return { title: titleOf(p), description: describe(p), ...og(titleOf(p), describe(p), "stats", p.path) };
 }
 
 export default async function ToolPageView({ params }: { params: Promise<{ tool: string }> }) {

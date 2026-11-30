@@ -13,6 +13,8 @@ export default function ShareTabs(props: Props) {
 
   useEffect(() => {
     if (location.hash === "#full") setTab("full");
+    // with a company in the link (#company=imc) there's no #form to scroll to, so that happens here
+    else if (location.hash.startsWith("#company=")) top.current?.scrollIntoView({ behavior: "instant" });
   }, []);
 
   const toFull = () => {

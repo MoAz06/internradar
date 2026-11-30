@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import { companies, countries } from "@/data/companies";
 import type { Pay } from "@/data/pay";
@@ -16,7 +16,6 @@ const blurb = "What tech internships and graduate roles in Europe pay, as the co
 export const metadata: Metadata = {
   title: "Best paid tech internships in Europe 2027",
   description: blurb,
-  alternates: { canonical: "/pay/" },
   ...og("What tech internships in Europe pay", blurb, "pay", "/pay/"),
 };
 

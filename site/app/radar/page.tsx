@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import FollowButton from "@/components/FollowButton";
 import Section from "@/components/Section";
 import AddToCalendar from "@/components/AddToCalendar";

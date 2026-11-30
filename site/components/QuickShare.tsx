@@ -1,8 +1,9 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
 import type { FormCountry } from "@/components/ShareForm";
+import { fromLink } from "@/lib/fromLink";
 import { limits, quickEnds as ends, quickTimeline, weekOptions, type Sending } from "@/lib/reportForm";
 import { useTurnstile } from "@/lib/useTurnstile";
 
@@ -32,14 +33,15 @@ export default function QuickShare({ countries, endpoint, siteKey, githubForm, o
   const { token, widget, reset } = useTurnstile(siteKey);
   const monthList = useMemo(months, []);
 
-  // from a company or role page: /share/?company=optiver&role=Software%20Engineer%20Intern
+  // from a company or role page: /share/#company=optiver&role=Software%20Engineer%20Intern
   // and from My applications also &end=test-wait, how far they got
   useEffect(() => {
-    const p = new URLSearchParams(window.location.search);
-    const slug = p.get("company");
+    const given = (key: string) => fromLink(key, window.location);
+    const slug = given("company");
     if (slug && countries.some((k) => k.companies.some((c) => c.slug === slug))) setCompany(slug);
-    if (p.get("role")) setRole(p.get("role")!.slice(0, limits.role));
-    const from = ends.find((x) => x.id === p.get("end"));
+    const title = given("role");
+    if (title) setRole(title.slice(0, limits.role));
+    const from = ends.find((x) => x.id === given("end"));
     if (from) setEnd(from.id);
   }, [countries]);
 

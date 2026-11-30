@@ -1,23 +1,57 @@
 // internradar's service worker. Pages always come from the network first, so nobody sees old deadlines;
 // the cache only answers when there's no connection. Files under /_next/static/ never change (their names
 // have a hash), so those come from the cache first. Other sites (the visit counter, job boards) are left alone.
+// The pages behind the tabs on a phone are saved beforehand, and again when there's a newer build.
 //
 // Reminders: when the visitor turns them on in the installed app, Chrome wakes this worker about twice a day
 // (Periodic Background Sync). It reads the saved roles and followed companies the page left in the cache,
 // fetches /reminders.json and shows a notification for deadlines 7 and 2 days out and on the day, and for new
 // roles at followed companies and new roles that fit the profile from /profile/. Nothing is sent anywhere; it all stays on the phone.
 
-const CACHE = "internradar-v5";
-const START = ["/", "/today/", "/mine/"];
+const CACHE = "internradar-v6";
+const TABS = ["/", "/today/", "/mine/", "/profile/"];
+// every role, which the front page asks for once it's open
+const LIST = "/roles.json";
 const STATE = "internradar-state";
 const STATE_URL = "/__reminders-state";
 const TAG = "internradar-reminders";
 
+/** Saves a copy of an answer. It has to be made right away: once the browser reads the answer, it's too late. */
+function keep(key, res) {
+  if (res.ok) {
+    const copy = res.clone();
+    caches.open(CACHE).then((c) => c.put(key, copy));
+  }
+  return res;
+}
+
+/** When the site was built. GitHub Pages gives every file of a build the same time. */
+const built = (res) => Date.parse(res.headers.get("last-modified"));
+
+/** Saves the tabs, each with the scripts, styles and fonts it names: without those a page doesn't work. A new copy
+ * only replaces the old one when all its files are here. `opened` is the page someone opens: what's saved from the
+ * same build or a newer one stays as it is. */
+async function saveTabs(opened) {
+  const cache = await caches.open(CACHE);
+  const files = {};
+  const save = (file) => (files[file] ??= cache.match(file).then((hit) => hit || cache.add(file)));
+  await Promise.allSettled(
+    [...TABS, LIST].map(async (path) => {
+      const old = await cache.match(path);
+      if (old && !(opened && built(opened) > built(old))) return;
+      // no-cache asks the server whether the browser's own copy is still current; low, so the opened page goes first
+      const res = await fetch(path, { cache: "no-cache", priority: "low" });
+      if (!res.ok) return;
+      const text = await res.clone().text();
+      await Promise.all((text.match(/\/_next\/static\/[\w\-./~]+\.(?:js|css|woff2)/g) || []).map(save));
+      await cache.put(path, res);
+    }),
+  );
+}
+
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((c) => c.addAll(START))
+    saveTabs()
       .catch(() => {})
       .then(() => self.skipWaiting()),
   );
@@ -35,9 +69,10 @@ self.addEventListener("activate", (event) => {
 const offline = () =>
   new Response(
     '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Offline - internradar</title>' +
+      "<style>a{color:#0f5a46;display:inline-block;padding:14px 20px 14px 0}</style>" +
       '<body style="font-family:Georgia,serif;background:#f5f0e6;color:#1f2421;padding:24px;max-width:560px">' +
-      "<h1>No connection</h1><p>This page isn't saved on this device yet. Pages you opened before, and your saved roles, work without a connection.</p>" +
-      '<p><a href="/mine/" style="color:#0f5a46">Your saved roles</a></p></body>',
+      "<h1>No connection</h1><p>This page isn't saved on this device. These do work without a connection:</p>" +
+      '<p><a href="/">Roles</a><a href="/today/">Today</a><a href="/mine/">Saved</a><a href="/profile/">Profile</a></p></body>',
     { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } },
   );
 
@@ -48,35 +83,18 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   if (url.pathname.startsWith("/_next/static/")) {
-    event.respondWith(
-      caches.match(req).then(
-        (hit) =>
-          hit ||
-          fetch(req).then((res) => {
-            if (res.ok) caches.open(CACHE).then((c) => c.put(req, res.clone()));
-            return res;
-          }),
-      ),
-    );
+    event.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => keep(req, res))));
     return;
   }
 
-  event.respondWith(
-    fetch(req)
-      .then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
-        }
-        return res;
-      })
-      .catch(async () => {
-        const hit = await caches.match(req, { ignoreSearch: req.mode === "navigate" });
-        if (hit) return hit;
-        if (req.mode === "navigate") return offline();
-        return Response.error();
-      }),
-  );
+  // what stands behind the ? doesn't change a page, so it's saved once, without it
+  const page = req.mode === "navigate";
+  const key = page ? url.pathname : req;
+  const answer = fetch(req)
+    .then((res) => (TABS.includes(key) ? res : keep(key, res)))
+    .catch(async () => (await caches.match(key)) || (page ? offline() : Response.error()));
+  event.respondWith(answer);
+  if (page) event.waitUntil(answer.then(saveTabs));
 });
 
 // ---- reminders ----
@@ -217,5 +235,5 @@ self.addEventListener("notificationclick", (event) => {
   );
 });
 
-// for scripts/test-reminders.mjs, which runs this file outside a browser
+// for scripts/test-site.mts, which runs this file outside a browser
 if (typeof module !== "undefined") module.exports = { plan, shortKey, fitsRole };

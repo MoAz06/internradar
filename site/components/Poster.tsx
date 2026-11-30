@@ -243,7 +243,7 @@ export default function Poster({ list, updated }: { list: PosterData[]; updated:
               </div>
               <div className="min-w-0">
                 <p className="font-display text-[5.2cqw] leading-[1.05] font-bold whitespace-nowrap">Scan for all {p.open}</p>
-                <p className="mt-[0.8cqw] text-[2.4cqw] leading-[1.35]">Each with the interview steps and what the company says about applying again.</p>
+                <p className="mt-[0.8cqw] text-[2.4cqw] leading-[1.35]">With the interview steps companies give, and what some say about applying again.</p>
                 <p className="mt-[1.2cqw] font-display text-[3.6cqw] leading-none font-bold">{p.shown}</p>
                 {/* a sheet hangs for weeks: the numbers say when they were counted, the QR code is always current */}
                 <p className="mt-[0.6cqw] font-sans text-[1.7cqw] opacity-75">Numbers from {longDay(updated)}</p>

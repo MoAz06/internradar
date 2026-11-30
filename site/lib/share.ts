@@ -3,5 +3,5 @@
  * That page shows the form, or the GitHub form until the Worker is live. */
 export function shareUrl(slug?: string, role?: string, end?: string): string {
   if (!slug) return "/share/#form";
-  return `/share/?company=${slug}${role ? `&role=${encodeURIComponent(role)}` : ""}${end ? `&end=${end}` : ""}#form`;
+  return `/share/#company=${slug}${role ? `&role=${encodeURIComponent(role)}` : ""}${end ? `&end=${end}` : ""}`;
 }

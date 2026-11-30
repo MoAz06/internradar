@@ -1,7 +1,7 @@
 import { shareUrl } from "@/lib/share";
 import type { Metadata } from "next";
 import Section from "@/components/Section";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { links } from "@/data/companies";
 import { og } from "@/lib/og";
 

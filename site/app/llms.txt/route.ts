@@ -38,7 +38,7 @@ The list is rebuilt every night. New postings on the companies' job boards are a
 ## Pages
 
 - [The list](${site}/): every role, by deadline, with filters for country, type, field, study level, visa and test tool
-- [Companies](${site}/companies/): one page per company and country with its hiring process
+- [Companies](${site}/companies/): one page per company and country, with its roles and what it says about how it hires
 - [By country](${site}/countries/): one page per country, with its cities and what its companies say about applying again
 - [By city](${site}/cities/london/): one page per city, London, Amsterdam, Munich, Dublin, Zurich and more
 - [By field](${site}/fields/software/): software, data and AI, quant, hardware and embedded
@@ -51,7 +51,7 @@ The list is rebuilt every night. New postings on the companies' job boards are a
 - [Questions, answered](${site}/answers/): which internships pay the most, who lets you reapply, which online tests companies name, what opens next, what closes this week, each answered from the data
 - [Near your university](${site}/for/): the roles within reach of each university
 - [Pay](${site}/pay/): the pay companies state, side by side
-- [Re-apply rules](${site}/reapply/): companies with a waiting time after a rejection
+- [Re-apply rules](${site}/reapply/): what companies say about applying again after a rejection, with the waiting time when they name one
 - [Opening soon](${site}/radar/): programmes that open later in the season
 - [About](${site}/about/): where the data comes from and how to add to it
 

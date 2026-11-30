@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import JsonLd from "@/components/JsonLd";
@@ -9,6 +9,7 @@ import { today } from "@/lib/live";
 import { og } from "@/lib/og";
 import { breadcrumbs, itemList } from "@/lib/schema";
 import { summerYear } from "@/lib/seasons";
+import { given, order } from "@/lib/titles";
 
 // One field, or the graduate roles, in one place: "Software engineering internships in London", "Tech graduate
 // jobs in the United Kingdom". The page behind the routes under /countries/, /nl/ and /cities/, built like the
@@ -21,8 +22,8 @@ const titlePlace = (p: PlacePage) => (p.kind === "country" && p.code ? titleName
 
 const describe = (p: PlacePage, year: number) =>
   p.what === "Graduate"
-    ? `${p.items.length} tech graduate schemes and graduate jobs in ${inPlace(p)} for ${year}, open or opening soon, at ${p.companies} ${p.companies === 1 ? "company" : "companies"}, each with the deadline and the hiring process.`
-    : `${p.items.length} ${lowerField(p.what)} internships and graduate roles in ${inPlace(p)} for summer ${year}, open or open soon, at ${p.companies} ${p.companies === 1 ? "company" : "companies"}, each with the deadline and the hiring process.`;
+    ? `${p.items.length} tech graduate schemes and graduate jobs in ${inPlace(p)} for ${year}, open or opening soon, at ${p.companies} ${p.companies === 1 ? "company" : "companies"}, ${given(p.items)}.`
+    : `${p.items.length} ${lowerField(p.what)} internships and graduate roles in ${inPlace(p)} for summer ${year}, open or open soon, at ${p.companies} ${p.companies === 1 ? "company" : "companies"}, ${given(p.items)}.`;
 
 const heading = (p: PlacePage) =>
   p.what === "Graduate" ? `Graduate schemes and graduate jobs in tech in ${inPlace(p)}` : `${fieldTitle[p.what]} internships and graduate roles in ${inPlace(p)}`;
@@ -31,7 +32,7 @@ export function fieldPlaceMetadata(p: PlacePage): Metadata {
   const year = summerYear(today());
   const title = `${whatTitle(p)} in ${titlePlace(p)} ${year}`;
   const d = describe(p, year);
-  return { title, description: d, alternates: { canonical: p.path }, ...og(title, d, "companies", p.path) };
+  return { title, description: d, ...og(title, d, "companies", p.path) };
 }
 
 export default function FieldPlace({ p }: { p: PlacePage }) {
@@ -57,7 +58,7 @@ export default function FieldPlace({ p }: { p: PlacePage }) {
       </p>
       <h1 className="mt-1 text-[28px] leading-tight font-bold sm:text-[40px]">{heading(p)}</h1>
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-        {describe(p, year)} Deadlines first. The company pages have the interview steps and the re-apply rule.
+        {describe(p, year)} {order(p.items)}
       </p>
       <div className="mt-7 grid grid-cols-1 gap-8 border-t-2 border-ink pt-4 lg:grid-cols-2 lg:gap-0">
         <div className="lg:border-r lg:border-line lg:pr-7">

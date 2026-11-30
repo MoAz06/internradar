@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import Card from "@/components/Card";
@@ -17,7 +17,7 @@ import { buildItems } from "@/lib/buildItems";
 import { eventsFor } from "@/lib/ics";
 import { historyStart } from "@/data/history";
 import { opened } from "@/data/opened";
-import { firstSeason, firstSeen, seasonBefore, seasonOf, summerYear } from "@/lib/seasons";
+import { firstSeason, firstSeen, seasonBefore, seasonOf } from "@/lib/seasons";
 import AddToCalendar from "@/components/AddToCalendar";
 import CountryLink from "@/components/CountryLink";
 import FollowButton from "@/components/FollowButton";
@@ -30,8 +30,10 @@ import { cityPages, citiesOf } from "@/lib/landing";
 import { breadcrumbs } from "@/lib/schema";
 import { faqSchema } from "@/lib/answers";
 import { companyFaq } from "@/lib/companyFaq";
+import { reapplyOn } from "@/lib/reapply";
 import { toolLinks } from "@/lib/testPages";
 import { testsOf } from "@/lib/tests";
+import { companyShare, companyText, companyTitle, namesSteps } from "@/lib/titles";
 
 type Params = { slug: string };
 
@@ -75,12 +77,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params;
   const c = companies.find((x) => x.slug === slug);
   if (!c) return {};
-  // "Optiver internships" is what people type; the process is why they stay
-  const kinds = new Set(c.roles.map((r) => r.kind));
-  const what = kinds.has("Internship") ? (kinds.size > 1 ? "internships and graduate roles" : "internships") : "graduate roles";
-  const title = `${c.name} ${what} ${summerYear(today())}: hiring process and re-apply rule`;
-  const d = `${c.name}'s ${what}: the hiring steps, the pay it states and its rule on applying again after a rejection, from the company's own careers page, with the date checked.`;
-  return { title, description: d, alternates: { canonical: `/companies/${c.slug}/` }, ...og(`How ${c.name} hires`, d, c.slug, `/companies/${c.slug}/`) };
+  const now = today();
+  const title = companyTitle(c, now);
+  const d = companyText(c, buildItems(now).filter((x) => x.slug === c.slug));
+  return { title, description: d, ...og(namesSteps(c) ? `How ${c.name} hires` : title, d, c.slug, `/companies/${c.slug}/`) };
 }
 
 export default async function CompanyPage({ params }: { params: Promise<Params> }) {
@@ -101,7 +101,8 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
   const itemOf = (title: string, source: string) => mine.find((x) => x.title === title && x.source === source);
   const nextDeadline = open.map((s) => s.r.closes).filter((d): d is string => !!d && d >= now).sort()[0];
   const daysTo = (d: string) => Math.round((Date.parse(d) - Date.parse(now)) / 86_400_000);
-  const hasRule = !/^not stated/i.test(c.reapply);
+  const reapply = reapplyOn(c);
+  const hasRule = reapply !== "";
   const payMentioned = c.pay.some((p) => /\d/.test(p) && /€|£|CHF|EUR|GBP|DKK|SEK|NOK|PLN|salary|pay|allowance|remuneration/i.test(p));
   // the questions people type about this company, answered from the same data as the page
   const faq = companyFaq(c, mine, now);
@@ -139,8 +140,8 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                 <div className="flex flex-wrap items-center gap-2.5">
                   <FollowButton slug={c.slug} name={c.name} />
                   <ShareButton
-                    title={`${c.name} — hiring process & open roles`}
-                    text={`${c.name} (${c.city}): ${open.length} open tech roles, hiring steps and re-apply policy on internradar.`}
+                    title={companyTitle(c, now)}
+                    text={companyShare(c, open.length)}
                     path={`/companies/${c.slug}/`}
                   />
                   <a
@@ -200,7 +201,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                   <dd className={`mt-0.5 font-sans text-[14px] font-semibold ${hasRule ? "text-soon" : "text-muted"}`}>
                     {hasRule ? (
                       <a href="#reapply-policy" className="underline underline-offset-2">
-                        Strict rule
+                        Stated, see the rule
                       </a>
                     ) : (
                       "Not stated"
@@ -295,26 +296,28 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
               </ul>
             </section>
 
-            <section aria-labelledby="hiring-heading">
-              <div className="flex items-baseline justify-between gap-3 border-b-2 border-ink pb-2.5">
-                <h2 id="hiring-heading" className="font-display text-[22px] font-bold text-ink">
-                  How {c.name} hires
-                </h2>
-                <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
-                  From company pages
-                </span>
-              </div>
-              <ol className="divide-y divide-line">
-                {c.process.map((p, i) => (
-                  <li key={i} className="flex items-start gap-5 py-4">
-                    <span className="mono w-8 shrink-0 pt-0.5 text-[14px] font-semibold text-accent">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <p className="font-serif text-[15px] leading-[1.55] text-ink">{p}</p>
-                  </li>
-                ))}
-              </ol>
-            </section>
+            {c.process.length > 0 && (
+              <section aria-labelledby="hiring-heading">
+                <div className="flex items-baseline justify-between gap-3 border-b-2 border-ink pb-2.5">
+                  <h2 id="hiring-heading" className="font-display text-[22px] font-bold text-ink">
+                    How {c.name} hires
+                  </h2>
+                  <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
+                    From company pages
+                  </span>
+                </div>
+                <ol className="divide-y divide-line">
+                  {c.process.map((p, i) => (
+                    <li key={i} className="flex items-start gap-5 py-4">
+                      <span className="mono w-8 shrink-0 pt-0.5 text-[14px] font-semibold text-accent">
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <p className="font-serif text-[15px] leading-[1.55] text-ink">{p}</p>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             {faq.length >= 2 && (
               <section aria-labelledby="faq-heading">
@@ -410,10 +413,10 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
               }`}
             >
               <p className={`mono text-[12px] font-semibold tracking-[0.06em] uppercase ${hasRule ? "text-soon" : "text-dim"}`}>
-                {hasRule ? "Re-apply rule · Strict" : "Re-apply rule"}
+                Re-apply rule
               </p>
               <p className="mt-2 font-serif text-[15px] leading-[1.5] text-ink">
-                {hasRule ? c.reapply : `${c.name} doesn't state a re-apply wait period on its careers pages.`}
+                {hasRule ? reapply : "I found nothing about applying again on the pages I read."}
               </p>
               <Link href="/reapply/" className="mono mt-3 inline-flex min-h-11 items-center text-[12px] font-semibold tracking-[0.04em] uppercase text-link hover:underline">
                 All re-apply rules →

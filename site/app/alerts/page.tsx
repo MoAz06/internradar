@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import EmailSignup from "@/components/EmailSignup";
 import Section from "@/components/Section";
 import { companies, countries, links } from "@/data/companies";
 import { buildItems } from "@/lib/buildItems";
 import { calendarLinks } from "@/lib/calendarLinks";
-import { og } from "@/lib/og";
+import { alternates, og } from "@/lib/og";
 
 const blurb = "Hear about new tech internships in Europe without checking the site: by RSS, in your calendar, or by email.";
 
 export const metadata: Metadata = {
   title: "Alerts",
   description: blurb,
-  alternates: { types: { "application/rss+xml": "/feeds/new.xml" } },
   ...og("Alerts for new internships", blurb, "alerts", "/alerts/"),
+  alternates: alternates("/alerts/", { types: { "application/rss+xml": "/feeds/new.xml" } }),
 };
 
 export default function AlertsPage() {

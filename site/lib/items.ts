@@ -56,7 +56,7 @@ export type Item = {
   auto: boolean;
   /** How they hire, in one short line: the role's own process, or the company's for a role without one. */
   how: string;
-  /** A strict re-apply rule in two or three words ("a year", "next season", "test once"), or "" when there is none. */
+  /** A wait, season or test rule in a few words ("a year", "next season", "test once"), or "" when none counts for this role. */
   reapplyTag: string;
   /** That rule in a sentence, for the tooltip. */
   reapplyRule: string;

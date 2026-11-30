@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useMemo, useState } from "react";
+import { companyOf } from "@/lib/companyNames";
 import { roleHref, type Item } from "@/lib/items";
 import { shareUrl } from "@/lib/share";
 import { eventsFor, toIcs } from "@/lib/ics";
@@ -26,8 +27,9 @@ import {
   type Stage,
 } from "@/lib/mine";
 
-/** Waiting time by company name, where the company names one plainly: after a rejection, or from the day you applied. */
-export type Waits = Record<string, { months?: number; days?: number; fromApplication?: boolean }>;
+/** Waiting time by company, where the company names one plainly: after a rejection, or from the day you applied.
+ * Some only count for one kind of role, or not for every page of the company. */
+export type Waits = Record<string, { months?: number; days?: number; fromApplication?: boolean; only?: Item["kind"]; not?: string[] }>;
 
 const ago = (d: number) => (d === 0 ? "today" : d === 1 ? "yesterday" : `${d} days ago`);
 
@@ -111,9 +113,11 @@ export default function MyRoles({ items, waits }: { items: Item[]; waits: Waits 
 
   /** When this visitor may apply to the company again, as a sentence. */
   const again = (x: Item): string => {
-    const w = waits[x.company];
+    const w = waits[companyOf(x.company)];
     const p = progress[x.id];
-    if (w && p) {
+    // the role's own words, else the rule that counts for it
+    const said = x.reapply || x.reapplyRule;
+    if (w && p && (!w.only || w.only === x.kind) && !w.not?.includes(x.slug)) {
       const day = after(p.on, w.months ?? 0, w.days ?? 0);
       const span = w.days ? `${w.days} days` : w.months === 12 ? "a year" : `${w.months} months`;
       // only the day of the last stage is kept, so a wait that runs from the application can't be a date
@@ -122,10 +126,10 @@ export default function MyRoles({ items, waits }: { items: Item[]; waits: Waits 
         : day <= today
           ? "You can apply again now."
           : `You can apply again from ${longDate(day)}.`;
-      return x.reapply ? `${when} ${x.company}: ${x.reapply}` : when;
+      return said ? `${when} ${x.company}: ${said}` : when;
     }
-    if (x.reapply) return `${x.company} on applying again: ${x.reapply}`;
-    return `${x.company} doesn't say when you can apply again.`;
+    if (said) return `${x.company} on applying again: ${said}`;
+    return "I found nothing on when you can apply again for this role.";
   };
 
   const downloadCalendar = () => {

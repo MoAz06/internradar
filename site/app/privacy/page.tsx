@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import { links } from "@/data/companies";
 import { og } from "@/lib/og";
@@ -9,7 +9,6 @@ const blurb = "What internradar collects, where it goes, how long it stays and h
 export const metadata: Metadata = {
   title: "Privacy",
   description: blurb,
-  alternates: { canonical: "/privacy/" },
   ...og("Privacy on internradar", blurb, "about", "/privacy/"),
 };
 

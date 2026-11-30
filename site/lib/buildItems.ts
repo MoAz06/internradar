@@ -6,7 +6,8 @@ import { payFor } from "../data/pay.ts";
 import { companyNoSponsor, languagesOf, levelsOf, needsClearance, needsWorkRights, relocationLines } from "./eligibility.ts";
 import { opened } from "../data/opened.ts";
 import { testsOf } from "./tests.ts";
-import { reapplyRules, type ReapplyRule } from "../data/reapply.ts";
+import type { ReapplyRule } from "../data/reapply.ts";
+import { ruleFor } from "./reapply.ts";
 
 /** The company's step that says most in one line: the first about a test or an interview, else the first that
  * says anything. "You apply online" alone tells a student little. */
@@ -17,15 +18,9 @@ function companyStep(lines: string[]): string {
   return line.replace(/^(?:then|next),?\s+(\w)/i, (_, c: string) => c.toUpperCase());
 }
 
-/** A rule counts for every entry of the same company: Google's for Google Amsterdam, London and Zurich. */
-function strictRule(slug: string, name: string): ReapplyRule | undefined {
-  return reapplyRules.find(
-    (r) => r.group !== "welcome" && (r.slug === slug || companies.find((c) => c.slug === r.slug)?.name === name),
-  );
-}
-
-/** "a year", "8 months", "30 days", "next season", "test once". */
+/** "a year", "8 months", "30 days", "next season", "test once", or the label the rule brings itself. */
 function tagOf(r: ReapplyRule): string {
+  if (r.tag) return r.tag;
   if (r.group === "test") return "test once";
   if (r.group === "season") return "next season";
   if (r.waitMonths) return r.waitMonths === 12 ? "a year" : `${r.waitMonths} months`;
@@ -48,6 +43,7 @@ export function buildItems(now = today()): Item[] {
   const seen = new Set<string>();
   for (const c of companies) {
     const countryName = countries.find((k) => k.code === c.country)?.name ?? c.country;
+    const rule = ruleFor(c);
     c.roles.forEach((r) => {
       const l = live(r, now);
       const open = l.status === "open" || l.status === "rolling";
@@ -66,7 +62,7 @@ export function buildItems(now = today()): Item[] {
       while (seen.has(id)) id += "+";
       seen.add(id);
       const added = roleHistory[id]?.added ?? now;
-      const strict = strictRule(c.slug, c.name);
+      const strict = rule && rule.group !== "welcome" && (!rule.only || rule.only === r.kind) ? rule : undefined;
       const companyLines = [...(c.pay ?? []), ...(c.notes ?? [])];
       items.push({
         id,

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useState } from "react";
 import { levels, type Level } from "@/lib/eligibility";
 import { fits, isEmpty, readProfile, writeProfile, type Fit, type Profile } from "@/lib/profile";

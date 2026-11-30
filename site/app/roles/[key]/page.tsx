@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import NewTab from "@/components/NewTab";
@@ -21,6 +21,7 @@ import { og } from "@/lib/og";
 import { shareUrl } from "@/lib/share";
 import { toolLinks } from "@/lib/testPages";
 import { toolWords } from "@/lib/tests";
+import { companyMore, roleText, roleTitle } from "@/lib/titles";
 import { relocationLines } from "@/lib/eligibility";
 
 type Params = { key: string };
@@ -33,25 +34,20 @@ export function generateStaticParams(): Params[] {
 
 const page = (key: string) => rolePages().find((p) => p.item.key === key);
 const stated = (s?: string) => (s && !/^not stated/i.test(s) ? s : undefined);
-const end = (s: string) => s.replace(/[.\s]+$/, "");
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { key } = await params;
   const p = page(key);
   if (!p) return {};
   const { item: x, company: c } = p;
-  const how = x.auto
-    ? `How ${c.name} hires and its re-apply rule are on the page.`
-    : stated(x.process)
-      ? `Process: ${end(x.process)}.`
-      : "The posting doesn't describe the process.";
-  const text = `${x.when}. ${x.city}, ${x.countryName}. ${how}`;
+  const title = roleTitle(x);
+  const text = roleText(x, c, stated(x.process));
   return {
-    title: `${x.title} at ${c.name}`,
+    title,
     description: text,
     // a closed role stays reachable from old links, but search engines shouldn't send people to it
     robots: x.status === "closed" ? { index: false } : undefined,
-    ...og(`${x.title} at ${c.name}`, text, c.slug, roleHref(key)),
+    ...og(title, text, c.slug, roleHref(key)),
   };
 }
 
@@ -211,11 +207,11 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
         </p>
 
         <p className="mt-6 text-[17px] leading-[1.6]">
-          How {c.name} hires in general, the pay it names and what candidates reported:{" "}
+          More on the{" "}
           <Link href={`/companies/${c.slug}/`} className="link font-semibold">
             {c.name} page
           </Link>
-          .
+          : {companyMore(c, !!x.pay || others.some((o) => o.item.pay))}.
         </p>
         <p className="mt-3 text-[17px] leading-[1.6]">
           Applied for this one?{" "}

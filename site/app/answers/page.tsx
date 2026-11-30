@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import { answers, faqSchema, list } from "@/lib/answers";
@@ -21,13 +21,12 @@ const blurb =
 export const metadata: Metadata = {
   title: "Internship questions, answered from the data",
   description: blurb,
-  alternates: { canonical: "/answers/" },
   ...og("Internship questions, answered", blurb, "stats", "/answers/"),
 };
 
 function Question({ id, q, children }: { id: string; q: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="scroll-mt-4 border-t-2 border-ink pt-3">
+    <section id={id} className="scroll-mt-16 border-t-2 border-ink pt-3">
       <h2 className="text-[22px] leading-tight font-bold">{q}</h2>
       <div className="mt-2 max-w-[720px] text-[17px] leading-[1.6]">{children}</div>
     </section>
@@ -99,7 +98,7 @@ export default function AnswersPage() {
             <Link href="/reapply/" className="link">
               re-apply page
             </Link>
-            .
+            . The waiting times:
           </p>
           <ul className="mt-3">
             {d.wait.map((r) => (

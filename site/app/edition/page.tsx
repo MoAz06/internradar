@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import Confirmed from "@/components/Confirmed";
@@ -14,7 +14,6 @@ import { og } from "@/lib/og";
 export const metadata: Metadata = {
   title: "Tech internships closing this week in Europe",
   description: "Internship deadlines that close this week and next, and what opens soon, across Europe. A new edition every Monday.",
-  alternates: { canonical: "/edition/" },
   ...og("This week on internradar", "Internship deadlines that close this week and next, and what opens soon, across Europe.", "edition", "/edition/"),
 };
 
@@ -128,7 +127,7 @@ export default function Edition() {
       </div>
       <p className="mt-10 border-t border-line pt-4 text-[16px] text-muted">
         Missing a company, or something unclear on this page?{" "}
-        <Link href="/feedback/?from=/edition/" className="link">
+        <Link href="/feedback/#from=/edition/" className="link">
           Tell me
         </Link>
         .

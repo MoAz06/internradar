@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import { countryPageHref } from "@/lib/items";
@@ -12,13 +12,13 @@ import { summerYear } from "@/lib/seasons";
 // Every country on the list with a page of its own, most roles first.
 
 const describe = (n: number, year: number) =>
-  `Tech internships and graduate roles for summer ${year} in ${n} European countries, with the deadline, the hiring process and the rule on applying again, one page per country.`;
+  `Tech internships and graduate roles for summer ${year} in ${n} European countries, one page per country, with the deadlines, hiring steps and re-apply rules companies give.`;
 
 export function generateMetadata(): Metadata {
   const year = summerYear(today());
   const title = `Tech internships in Europe by country, ${year}`;
   const d = describe(countryPages().length, year);
-  return { title, description: d, alternates: { canonical: "/countries/" }, ...og(title, d, "companies", "/countries/") };
+  return { title, description: d, ...og(title, d, "companies", "/countries/") };
 }
 
 export default function CountriesPage() {

@@ -4,6 +4,7 @@ import MyRoles, { type Waits } from "@/components/MyRoles";
 import Reminders from "@/components/Reminders";
 import { reapplyRules } from "@/data/reapply";
 import { buildItems } from "@/lib/buildItems";
+import { companyOf } from "@/lib/companyNames";
 import { og } from "@/lib/og";
 
 const blurb = "The roles you saved, where each application stands, and when you can apply again after a rejection.";
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 export default function MinePage() {
   const waits: Waits = {};
   for (const r of reapplyRules)
-    if (r.waitMonths || r.waitDays) waits[r.company] = { months: r.waitMonths, days: r.waitDays, fromApplication: r.fromApplication };
+    if (r.waitMonths || r.waitDays) waits[companyOf(r.company)] = { months: r.waitMonths, days: r.waitDays, fromApplication: r.fromApplication, only: r.only, not: r.not };
   return (
     <Section className="pt-8 pb-16 sm:pt-10">
       <h1 className="text-[28px] leading-tight font-bold sm:text-[36px]">My applications</h1>

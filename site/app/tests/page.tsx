@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import ToolCompanies from "@/components/ToolCompanies";
@@ -20,7 +20,7 @@ export function generateMetadata(): Metadata {
     .map((p) => p.name);
   const title = `Online tests at tech companies in Europe: ${list(big)}`;
   const d = `${naming()} companies that hire tech interns and graduates in Europe name their online test or video interview: ${list(toolPages().map((p) => p.name))}. Who uses which, in the words of their own hiring steps.`;
-  return { title, description: d, alternates: { canonical: "/tests/" }, ...og(title, d, "stats", "/tests/") };
+  return { title, description: d, ...og(title, d, "stats", "/tests/") };
 }
 
 export default function TestsPage() {
@@ -41,7 +41,7 @@ export default function TestsPage() {
 
       <div className="mt-8 max-w-[760px] space-y-8">
         {pages.map((p) => (
-          <section key={p.slug} id={p.slug} className="scroll-mt-4 border-t-2 border-ink pt-3">
+          <section key={p.slug} id={p.slug} className="scroll-mt-16 border-t-2 border-ink pt-3">
             <h2 className="text-[22px] leading-tight font-bold">
               {toolWords(p.name)}{" "}
               <span className="text-[16px] font-normal text-muted">

@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import Reminders from "@/components/Reminders";
 import { useEffect, useState } from "react";
 import { cleanTitle, roleHref, shortWhen, type Item } from "@/lib/items";

@@ -1040,8 +1040,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Android Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.) | Braga | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Bosch](companies/bosch-braga.md) | Estágio Curricular em Engenharia Informática (f/m/div.) | Braga | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Porto and Lisbon | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
-| [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Porto and Lisbon | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
+| [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Porto | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
+| [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Lisbon | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
 | [BNP Paribas](companies/bnp-paribas-lisbon.md) | Risk Quantitative Analyst Trainee | Lisbon | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Santander](companies/santander-lisbon.md) | Estágios Profissionais Tecnologia | Lisbon | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - All engineering degrees (Lisboa) | Lisbon | 🟢 | – | Not stated | Not stated | 29 Nov |

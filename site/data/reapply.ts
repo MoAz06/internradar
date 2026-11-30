@@ -1,5 +1,7 @@
-/** What each company says about applying again after a rejection, word for word from its own page.
+/** What each company says about applying again, word for word from its own page.
  * Every quote was found on the page at `url` on the date in `checked`. Only companies that state something are here. */
+
+import type { RoleKind } from "./types.ts";
 
 export type ReapplyGroup = "wait" | "season" | "test" | "welcome";
 
@@ -21,16 +23,24 @@ export type ReapplyRule = {
   waitDays?: number;
   /** The wait runs from the day you applied, not from the rejection. */
   fromApplication?: boolean;
+  /** The rule is only for roles of this kind. Other roles at the company get no label and no date from it. */
+  only?: RoleKind;
+  /** Pages of the same company where the rule doesn't count, because their own page or posting doesn't say it. */
+  not?: string[];
+  /** The label on a role, when the label of the group would say something else than the rule. */
+  tag?: string;
+  /** Not the company itself saying you can apply again after a rejection, so never counted or named as one that does. */
+  aside?: boolean;
 };
 
 export const reapplyGroups: { id: ReapplyGroup; title: string; blurb: string }[] = [
-  { id: "wait", title: "A waiting time", blurb: "These name how long you wait before you apply again." },
-  { id: "season", title: "Once per season or year", blurb: "One go per recruitment season or year, then wait for the next one." },
+  { id: "wait", title: "A waiting time", blurb: "These name a waiting time, as a rule or as advice. Some only mean the same role or the same test." },
+  { id: "season", title: "Per season or year", blurb: "These go by the recruitment season or year. Some limit how often you can apply, others ask for a new application every year." },
   { id: "test", title: "The test only once", blurb: "Fail the online test and you can't take it again." },
-  { id: "welcome", title: "Try again, no waiting time", blurb: "These say you're welcome to apply again and give no waiting time." },
+  { id: "welcome", title: "No waiting time given", blurb: "These give no waiting time. Most say you're welcome to apply again, sometimes for another role." },
 ];
 
-const day = "2026-11-18";
+const day = "2026-11-29";
 
 export const reapplyRules: ReapplyRule[] = [
   // a waiting time, longest first
@@ -41,7 +51,7 @@ export const reapplyRules: ReapplyRule[] = [
     rule: "After a no for the internship or the graduate programme, any new application within 10 months of the first one is turned down automatically.",
     quote: "if you have an unsuccessful application and re-apply to a different position in a 10-month period, your application will be automatically regretted.",
     url: "https://www.shell.com/careers/about-careers-at-shell/assessed-internships.html",
-    checked: "2026-11-29",
+    checked: day,
     waitMonths: 10,
     fromApplication: true,
   },
@@ -64,6 +74,7 @@ export const reapplyRules: ReapplyRule[] = [
     url: "https://group.mercedes-benz.com/careers/graduates/inspire-journey/how-to-apply/",
     checked: day,
     waitMonths: 12,
+    only: "Graduate",
   },
   {
     company: "Jane Street",
@@ -100,9 +111,9 @@ export const reapplyRules: ReapplyRule[] = [
     company: "Optiver",
     slug: "optiver",
     group: "wait",
-    rule: "8 months after an online test or interview for any intern or graduate role, at any office.",
-    quote: "We welcome you to re-apply after the 8-month cool off period.",
-    url: "https://optiver.com/join-us/jobs/technology/amsterdam/software-engineer-internship-2027-start/",
+    rule: "8 months after a no for a similar role, at any office. Apply earlier and that counts as your latest no.",
+    quote: "if you reapply before the end of your 8-month cooling period, this will be considered your most recent unsuccessful application.",
+    url: "https://www.optiver.com/join-us/stories/optiver-europe-recruitment-faq/",
     checked: day,
     waitMonths: 8,
   },
@@ -117,6 +128,16 @@ export const reapplyRules: ReapplyRule[] = [
     waitMonths: 6,
   },
   {
+    company: "PA Consulting",
+    slug: "pa-consulting-uk",
+    group: "wait",
+    rule: "One early careers role. After a no at any stage, 6 months before another.",
+    quote: "If you are unsuccessful at any stage of the recruitment process, you will need to wait six months before applying for another role.",
+    url: "https://www.paconsulting.com/careers/early-careers/early-careers-faqs",
+    checked: day,
+    waitMonths: 6,
+  },
+  {
     company: "Scalable Capital",
     slug: "scalable-capital-munich",
     group: "wait",
@@ -127,13 +148,45 @@ export const reapplyRules: ReapplyRule[] = [
     waitMonths: 6,
   },
   {
+    company: "Taktile",
+    slug: "taktile-berlin",
+    group: "wait",
+    rule: "They suggest applying again in 6 months.",
+    quote: "If things don't work out now, we encourage you to reapply in six months",
+    url: "https://taktile.com/careers",
+    checked: day,
+    waitMonths: 6,
+  },
+  {
+    company: "Figma",
+    slug: "figma-london",
+    group: "wait",
+    rule: "90 days after a rejection before the same role. At most 5 applications in 30 days.",
+    quote: "Candidates may not reapply to the same role while an application is active or within 90 days of receiving a rejection.",
+    url: "https://job-boards.greenhouse.io/figma/jobs/6152695004",
+    checked: day,
+    waitDays: 90,
+  },
+  {
+    company: "Scale AI",
+    slug: "scale-ai-london",
+    group: "wait",
+    rule: "90 days before they consider you again for the same role.",
+    quote: "Our policy requires a 90-day waiting period before reconsidering candidates for the same role.",
+    url: "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+    checked: day,
+    waitDays: 90,
+  },
+  {
     company: "Accenture",
     slug: "accenture-amsterdam",
     group: "wait",
     rule: "A failed online assessment can be taken again after 90 days. Applying again is welcome.",
     quote: "If you do not pass an assessment, you must wait at least 90 days before retaking the same assessment.",
     url: "https://www.accenture.com/nl-en/careers/explore-careers/area-of-interest/journey-to-accenture",
-    checked: "2026-11-20",
+    checked: day,
+    tag: "test after 90 days",
+    not: ["accenture-portugal", "accenture-italy"],
   },
   {
     company: "Databricks",
@@ -156,6 +209,7 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "If you have already applied for this position during the current recruitment season and were not selected, you may reapply when the next recruitment season begins in Summer 2027.",
     url: "https://www.imc.com/eu/careers/jobs/4667854101",
     checked: day,
+    not: ["imc-aarhus"],
   },
   {
     company: "Deutsche Bank",
@@ -174,6 +228,7 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "Only one application per candidate is accepted per year.",
     url: "https://www.lloydsbankinggrouptalent.com/our-opportunities/graduates/graduates-faqs/",
     checked: day,
+    only: "Graduate",
   },
   {
     company: "HSBC",
@@ -185,6 +240,15 @@ export const reapplyRules: ReapplyRule[] = [
     checked: day,
   },
   {
+    company: "LSEG",
+    slug: "lseg-london",
+    group: "season",
+    rule: "One application per recruitment cycle of 12 months. You can apply again in a later one.",
+    quote: "You may submit only one application per recruitment cycle (12 months).",
+    url: "https://www.lseg.com/en/careers/graduate-internship-programmes",
+    checked: day,
+  },
+  {
     company: "UBS",
     slug: "ubs-zurich",
     group: "season",
@@ -192,6 +256,7 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "For roles based in Switzerland, the US or in APAC, we accept a maximum of three applications across all our business divisions and regional offices during the same academic year.",
     url: "https://www.ubs.com/global/en/careers/early-careers/faq.html",
     checked: day,
+    tag: "max 3 a year",
   },
   {
     company: "Microsoft",
@@ -201,6 +266,8 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "All candidates must submit a new application each year.",
     url: "https://careers.microsoft.com/v2/global/en/universityinternship",
     checked: day,
+    only: "Internship",
+    tag: "every year",
   },
   {
     company: "JPMorgan",
@@ -219,6 +286,8 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "The old applications are no longer valid for this recruitment.",
     url: "https://www.wartsila.com/summerpower/summer-power-faq",
     checked: day,
+    only: "Internship",
+    tag: "every year",
   },
 
   // the test only once
@@ -229,7 +298,7 @@ export const reapplyRules: ReapplyRule[] = [
     rule: "The online quiz can be taken once.",
     quote: "candidates are only allowed to take the same assessment once",
     url: "https://davincitrading.com/faq/",
-    checked: day,
+    checked: "2026-11-18",
   },
 
   // welcome, no waiting time
@@ -240,7 +309,8 @@ export const reapplyRules: ReapplyRule[] = [
     rule: "Students may apply to the same position for more than one term.",
     quote: "Eligible students may reapply to the same position for multiple terms.",
     url: "https://www.tesla.com/careers/intern-resources",
-    checked: day,
+    checked: "2026-11-18",
+    aside: true,
   },
   {
     company: "ASML",
@@ -259,7 +329,7 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "Ik heb een afwijzing ontvangen. Kan ik nog steeds op andere functies solliciteren? Zeker! We zijn altijd op zoek naar nieuw talent.",
     lang: "Dutch",
     url: "https://www.capgemini.com/nl-nl/carriere/kom-bij-ons-werken/recruitment-proces/",
-    checked: "2026-11-20",
+    checked: day,
   },
   {
     company: "Rabobank",
@@ -328,11 +398,12 @@ export const reapplyRules: ReapplyRule[] = [
     company: "ZEISS",
     slug: "zeiss-germany",
     group: "welcome",
-    rule: "Apply to as many jobs as you like. Nothing on what happens after a rejection.",
-    quote: "Ja, Du kannst Dich auf beliebig viele Stellen bewerben.",
+    rule: "After you withdraw an application, you can't apply for that job again with the same profile. Nothing on what happens after a rejection.",
+    quote: "Nach dem Rückzug einer Bewerbung ist es nicht möglich, sich erneut mit demselben Profil auf die betreffende Stelle zu bewerben.",
     lang: "de",
     url: "https://www.zeiss.com/career/de/bewerbung.html",
     checked: day,
+    aside: true,
   },
   {
     company: "Miro",
@@ -342,6 +413,7 @@ export const reapplyRules: ReapplyRule[] = [
     quote: "If you don't succeed the first time, it doesn't mean you're not right for Miro. So don't be put off from trying again.",
     url: "https://miro.com/careers/how-we-hire/",
     checked: day,
+    aside: true,
   },
   {
     company: "NXP Semiconductors",
@@ -350,6 +422,33 @@ export const reapplyRules: ReapplyRule[] = [
     rule: "Apply again to a similar or other role, any time.",
     quote: "If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.",
     url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ",
+    checked: day,
+  },
+  {
+    company: "TomTom",
+    slug: "tomtom-amsterdam",
+    group: "welcome",
+    rule: "Not selected last year? You can apply again.",
+    quote: "I interviewed/applied last year and wasn't selected. May I reapply? Absolutely! We're excited to see all the experience you've gained in the last year.",
+    url: "https://www.tomtom.com/careers/how-we-hire/",
+    checked: day,
+  },
+  {
+    company: "CERN",
+    slug: "cern-geneva",
+    group: "welcome",
+    rule: "Apply again. There are many openings throughout the year.",
+    quote: "just because you weren't chosen for one position doesn't mean you won't be successful with another. You're welcome to reapply.",
+    url: "https://careers.cern/top-tips/",
+    checked: day,
+  },
+  {
+    company: "Anduril Industries",
+    slug: "anduril-dublin",
+    group: "welcome",
+    rule: "No reply means no for that cohort. Apply again later.",
+    quote: "Please don't let this be the end of the road, our hiring needs change rapidly, and we highly encourage you to keep building your skills and apply again in the future.",
+    url: "https://www.anduril.com/early-careers",
     checked: day,
   },
 ];

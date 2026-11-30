@@ -253,6 +253,7 @@ export const pt: Company[] = [
         reapply: "Not stated",
         source: "https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699089",
         checked: "2026-11-17",
+        city: "Porto",
       },
       {
         title: "IT Intern, Natixis Trainee Program 2027 S1",
@@ -267,6 +268,7 @@ export const pt: Company[] = [
         reapply: "Not stated",
         source: "https://jobs.smartrecruiters.com/NatixisInPortugal/744000159699229",
         checked: "2026-11-17",
+        city: "Lisbon",
       },
     ],
     process: [

@@ -33,8 +33,8 @@ export function answers(now = today()) {
   const wait = reapplyRules.filter((r) => r.group === "wait").sort((a, b) => (b.waitMonths ?? 0) - (a.waitMonths ?? 0));
   const season = reapplyRules.filter((r) => r.group === "season");
   const test = reapplyRules.filter((r) => r.group === "test");
-  // a few there have no rule of their own, or nothing on what happens after a rejection
-  const welcome = reapplyRules.filter((r) => r.group === "welcome" && !/^no rule|nothing on what happens/i.test(r.rule));
+  // the ones that say it themselves, about a rejection
+  const welcome = reapplyRules.filter((r) => r.group === "welcome" && !r.aside);
 
   // online tests: which companies name which tool
   const byTool = new Map<string, Set<string>>();
@@ -85,9 +85,9 @@ export function answers(now = today()) {
     {
       id: "reapply",
       q: "Can you apply again after a rejection?",
-      a: `Usually, but ${wait.length + season.length + test.length} companies limit it on their own pages: ${wait.length} make you wait a set time${
+      a: `Usually yes, at the companies that say something about it. ${welcome.length} say you're welcome to apply again, sometimes for another role, and give no waiting time. ${wait.length} name a waiting time, as a rule or as advice${
         wait[0]?.waitMonths ? ` (up to ${wait[0].waitMonths} months)` : ""
-      }, ${season.length} give you one go per season or year, and ${test.length} ${test.length === 1 ? "lets you take its" : "let you take their"} online test only once. ${welcome.length} say outright that you can apply again.`,
+      }. ${season.length} go by the season or year, and ${test.length} ${test.length === 1 ? "lets you take its" : "let you take their"} online test only once.`,
     },
     {
       id: "tests",

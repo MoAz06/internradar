@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 
 export default function NotFound() {

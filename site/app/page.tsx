@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { shareUrl } from "@/lib/share";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import NewTab from "@/components/NewTab";
 import EmailSignup from "@/components/EmailSignup";
@@ -12,6 +12,7 @@ import { longDate } from "@/lib/format";
 import { today, upcoming } from "@/lib/live";
 import { buildItems } from "@/lib/buildItems";
 import { allPlacePages, fieldTitle, inCountry } from "@/lib/landing";
+import { alternates } from "@/lib/og";
 import { startView } from "@/lib/rows";
 import { dataset, siteGraph } from "@/lib/schema";
 import { totalCompanies } from "@/lib/totals";
@@ -24,8 +25,8 @@ export function generateMetadata(): Metadata {
   const countries = new Set(items.map((x) => x.country)).size;
   return {
     title: { absolute: "Tech internships in Europe 2027 - internradar" },
-    description: `${open} tech internships and graduate roles open in ${countries} European countries, with the deadline, the hiring process and when you can apply again after a rejection.`,
-    alternates: { canonical: "/" },
+    description: `${open} tech internships and graduate roles open in ${countries} European countries, with the deadlines and hiring steps companies give, and what ${reapplyRules.length} of them say about applying again after a rejection.`,
+    alternates: alternates("/"),
   };
 }
 
@@ -35,7 +36,7 @@ const RADAR_HOME = 4;
 
 /** Short versions of the strictest rules, for the front page. The full ones are on /reapply/. */
 const strictest: [slug: string, short: string][] = [
-  ["optiver", "8 months, any office, even after just the online test"],
+  ["optiver", "8 months for a similar role, even after just the online test"],
   ["helsing-munich", "6 months"],
   ["bending-spoons-milan", "1 year for a similar job"],
   ["da-vinci-trading", "the test only once"],
@@ -193,7 +194,7 @@ export default function Home() {
 
   return (
     <>
-      <JsonLd data={siteGraph("Tech internships and graduate roles in Europe, with each company's hiring process, its rule on applying again and the pay it states.")} />
+      <JsonLd data={siteGraph("Tech internships and graduate roles in Europe, with the hiring steps and pay companies name, and what they say about applying again.")} />
       <JsonLd data={dataset({ roles: items.filter((x) => x.status !== "closed").length, companies: totalCompanies, countries: options.length }, now)} />
       <Section className="pt-6 pb-10 max-md:pt-3 max-md:pb-6">
         <div className="mb-5 max-md:mb-3">

@@ -80,7 +80,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ file: s
           ))}
         </div>
         <span style={{ marginTop: "auto", paddingTop: 18, fontFamily: "Source Serif", fontSize: 28, lineHeight: 1.35 }}>
-          {`${w.open} open ${s.where === "Europe" ? `in ${countries.length} countries` : s.where.startsWith("near") ? s.where : `in ${s.where}`}, each with the hiring steps:`}
+          {`${w.open} open ${s.where === "Europe" ? `in ${countries.length} countries` : s.where.startsWith("near") ? s.where : `in ${s.where}`}, with the hiring steps companies give:`}
         </span>
         <span style={{ fontFamily: "Libre Baskerville", fontWeight: 700, fontSize: 34, color: green, marginTop: 4 }}>{s.link}</span>
       </div>

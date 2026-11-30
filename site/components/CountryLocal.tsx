@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import EmailSignup from "@/components/EmailSignup";
@@ -10,7 +10,7 @@ import { buildItems } from "@/lib/buildItems";
 import { companyCount } from "@/lib/companyNames";
 import { cityPages } from "@/lib/landing";
 import { today } from "@/lib/live";
-import { og } from "@/lib/og";
+import { alternates, og } from "@/lib/og";
 import { breadcrumbs } from "@/lib/schema";
 import { summerYear } from "@/lib/seasons";
 
@@ -35,7 +35,7 @@ export type Local = {
   byCity: string;
   afterRejection: string;
   afterRejectionBlurb: string;
-  welcomeSay: (names: string) => string;
+  welcomeSay: (names: string, n: number) => string;
   allRules: string;
   mondayH: string;
   mondayP: string;
@@ -53,8 +53,8 @@ export const dutch: Local = {
   h1: "Tech stages en startersbanen in Nederland",
   title: (year) => `Tech stages in Nederland ${year}: deadlines en sollicitatieprocedure`,
   intro: (n, m, year) =>
-    `${n} tech stages, afstudeerstages en startersbanen in Nederland voor zomer ${year}, open of binnenkort open, bij ${m} bedrijven, elk met de deadline, de sollicitatieprocedure en de regel voor opnieuw solliciteren na een afwijzing. Elke nacht gecontroleerd op de carrièrepagina's van de bedrijven zelf.`,
-  deadlinesFirst: "Deadlines eerst. Op de bedrijfspagina's staan de sollicitatiestappen en de regel voor opnieuw solliciteren.",
+    `${n} tech stages, afstudeerstages en startersbanen in Nederland voor zomer ${year}, open of binnenkort open, bij ${m} bedrijven. Met de deadline als die er is, de sollicitatiestappen die het bedrijf noemt en wat bedrijven zeggen over opnieuw solliciteren na een afwijzing. De links naar de vacatures worden elke nacht gecontroleerd.`,
+  deadlinesFirst: "Deadlines eerst, de rest staat op de bedrijfspagina's.",
   openNow: "Nu open",
   soon: "Binnenkort open",
   nothingOpen: "Op dit moment is er niets open in Nederland.",
@@ -62,7 +62,7 @@ export const dutch: Local = {
   byCity: "Per stad",
   afterRejection: "Na een afwijzing",
   afterRejectionBlurb: "Wat Nederlandse bedrijven op hun eigen pagina's zeggen over een tweede poging.",
-  welcomeSay: (names) => `${names} zeggen dat je opnieuw mag solliciteren.`,
+  welcomeSay: (names, n) => `${names} ${n === 1 ? "zegt" : "zeggen"} dat je opnieuw mag solliciteren.`,
   allRules: "Alle regels voor opnieuw solliciteren",
   mondayH: "Elke maandag in je mail",
   mondayP: "Wat die week sluit en wat nieuw is, in één mail. Of zet elke Nederlandse deadline in je agenda.",
@@ -80,8 +80,8 @@ export const german: Local = {
   h1: "Tech-Praktika und Einstiegsstellen in Deutschland",
   title: (year) => `Tech-Praktika in Deutschland ${year}: Fristen und Bewerbungsprozess`,
   intro: (n, m, year) =>
-    `${n} Tech-Praktika, Werkstudentenstellen und Einstiegsjobs in Deutschland für Sommer ${year}, offen oder bald offen, bei ${m} Unternehmen, jeweils mit Bewerbungsfrist, Bewerbungsprozess und der Regel für eine erneute Bewerbung nach einer Absage. Jede Nacht auf den Karriereseiten der Unternehmen geprüft.`,
-  deadlinesFirst: "Fristen zuerst. Auf den Unternehmensseiten stehen die Interviewschritte und die Regel für eine erneute Bewerbung.",
+    `${n} Tech-Praktika, Werkstudentenstellen und Einstiegsjobs in Deutschland für Sommer ${year}, offen oder bald offen, bei ${m} Unternehmen. Mit der Frist, falls es eine gibt, den Bewerbungsschritten, die das Unternehmen nennt, und dem, was Unternehmen zu einer erneuten Bewerbung nach einer Absage sagen. Die Links zu den Stellen werden jede Nacht geprüft.`,
+  deadlinesFirst: "Fristen zuerst, der Rest steht auf den Unternehmensseiten.",
   openNow: "Jetzt offen",
   soon: "Bald offen",
   nothingOpen: "Im Moment ist in Deutschland nichts offen.",
@@ -89,7 +89,7 @@ export const german: Local = {
   byCity: "Nach Stadt",
   afterRejection: "Nach einer Absage",
   afterRejectionBlurb: "Was deutsche Unternehmen auf ihren eigenen Seiten zu einem zweiten Versuch sagen.",
-  welcomeSay: (names) => `${names} sagen, dass man sich erneut bewerben kann.`,
+  welcomeSay: (names, n) => `${names} ${n === 1 ? "sagt" : "sagen"}, dass man sich erneut bewerben kann.`,
   allRules: "Alle Regeln für erneute Bewerbungen",
   mondayH: "Jeden Montag per E-Mail",
   mondayP: "Was in der Woche schließt und was neu ist, in einer E-Mail. Oder alle deutschen Fristen im Kalender.",
@@ -109,7 +109,7 @@ export const french: Local = {
   h1: "Stages tech et postes jeunes diplômés en France",
   title: (year) => `Stages tech en France ${year}\u00a0: offres et étapes de recrutement`,
   intro: (n, m) =>
-    `${n} stages tech et postes jeunes diplômés en France, ouverts ou bientôt ouverts, dans ${m} entreprises\u00a0: développement logiciel, data et IA, finance quantitative, électronique et systèmes embarqués. Pour chaque entreprise, les étapes de recrutement qu'elle décrit et, quand elle la donne, la règle pour postuler à nouveau après un refus. Les offres sont vérifiées chaque nuit.`,
+    `${n} stages tech et postes jeunes diplômés en France, ouverts ou bientôt ouverts, dans ${m} entreprises\u00a0: développement logiciel, data et IA, finance quantitative, électronique et systèmes embarqués. Pour chaque entreprise, les étapes de recrutement qu'elle décrit et, quand elle la donne, la règle pour postuler à nouveau après un refus. Les liens vers les offres sont vérifiés chaque nuit.`,
   deadlinesFirst: "Les offres avec une date limite passent en premier, mais la plupart n'en donnent pas.",
   openNow: "Offres ouvertes",
   soon: "Bientôt ouvertes",
@@ -118,7 +118,7 @@ export const french: Local = {
   byCity: "Par ville",
   afterRejection: "Après un refus",
   afterRejectionBlurb: "Ce que des entreprises présentes en France disent sur leurs propres pages d'une nouvelle candidature.",
-  welcomeSay: (names) => `${names} disent que l'on peut postuler à nouveau.`,
+  welcomeSay: (names, n) => `${names} ${n === 1 ? "dit" : "disent"} que l'on peut postuler à nouveau.`,
   allRules: "Toutes les règles pour postuler à nouveau",
   mondayH: "Chaque lundi par e-mail",
   mondayP: "Ce qui ferme dans la semaine et ce qui est nouveau, en un seul e-mail. Ou ajoutez les dates limites en France à votre agenda.",
@@ -136,8 +136,8 @@ export function localMetadata(t: Local): Metadata {
   return {
     title: { absolute: `${t.title(year)} - internradar` },
     description: d,
-    alternates: { canonical: t.path, languages: { en: t.englishPath, [t.lang]: t.path } },
     ...og(t.title(year), d, t.code === "NL" ? "nl" : "companies", t.path),
+    alternates: alternates(t.path, { languages: { en: t.englishPath, [t.lang]: t.path } }),
   };
 }
 
@@ -153,7 +153,7 @@ export default function CountryLocal({ t }: { t: Local }) {
   const rules = reapplyRules.filter((r) => local.has(r.slug));
   const strict = rules.filter((r) => r.group !== "welcome");
   const welcome = rules
-    .filter((r) => r.group === "welcome" && !/^no rule/i.test(r.rule))
+    .filter((r) => r.group === "welcome" && !r.aside)
     .map((r) => r.company)
     .sort((a, b) => a.localeCompare(b));
   const names = welcome.length === 1 ? welcome[0] : `${welcome.slice(0, -1).join(", ")} ${t.and} ${welcome.at(-1)}`;
@@ -227,7 +227,7 @@ export default function CountryLocal({ t }: { t: Local }) {
                     </li>
                   ))}
                 </ul>
-                {welcome.length > 0 && <p className="mt-2 text-[15px] leading-normal text-muted">{t.welcomeSay(names)}</p>}
+                {welcome.length > 0 && <p className="mt-2 text-[15px] leading-normal text-muted">{t.welcomeSay(names, welcome.length)}</p>}
                 <Link href="/reapply/" className="link inline-flex min-h-11 items-center text-[15px]">
                   {t.allRules}
                 </Link>

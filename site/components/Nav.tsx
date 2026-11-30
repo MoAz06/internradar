@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { lastChecked } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { longDate, shortDate } from "@/lib/format";

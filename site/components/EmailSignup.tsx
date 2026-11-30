@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Link";
 import { links } from "@/data/companies";
 import { editions } from "@/lib/mailEdition";
 

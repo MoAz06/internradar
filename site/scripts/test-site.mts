@@ -3,8 +3,8 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
-import { join, dirname } from "node:path";
+import { readdirSync, readFileSync } from "node:fs";
+import { join, dirname, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 import { companies, countries } from "../data/companies.ts";
@@ -12,6 +12,7 @@ import { roleHistory } from "../data/history.ts";
 import { payFor, payRules } from "../data/pay.ts";
 import { companyNoSponsor, languagesOf, levelsOf, needsClearance, needsWorkRights, relocationLines } from "../lib/eligibility.ts";
 import { reapplyRules } from "../data/reapply.ts";
+import { reapplyOn, ruleFor } from "../lib/reapply.ts";
 import { counts, openRoles, toCsv } from "../lib/openRoles.ts";
 import { firstSeen, seasonBefore, seasonOf, summerYear } from "../lib/seasons.ts";
 import { reopenBlock } from "../lib/reopen.ts";
@@ -23,7 +24,7 @@ import { toolLinks, toolPages } from "../lib/testPages.ts";
 import { companyCount, companyOf } from "../lib/companyNames.ts";
 import { totalCompanies } from "../lib/totals.ts";
 import { query, searchable } from "../lib/search.ts";
-import { countryPageHref, postedAgo, postedWords, reminderRow, shortKey, type Item } from "../lib/items.ts";
+import { countryPageHref, postedAgo, postedWords, reminderRow, roleHref, shortKey, type Item } from "../lib/items.ts";
 import { allPlacePages, cityPages, countryPages, fieldPages, fieldPlacePages, graduatePlacePages, inCountry, lowerField, placePagesFor, titleName } from "../lib/landing.ts";
 import { changedPages } from "../lib/indexing.ts";
 import { changeDays, countOf } from "../lib/changes.ts";
@@ -38,9 +39,13 @@ import { alertMail, changesFrom, cleanFollow, sign, userId, type Changes } from 
 import { cleanFeedback } from "../lib/feedbackForm.ts";
 import { askAt, returnEvent } from "../lib/mine.ts";
 import { shareUrl } from "../lib/share.ts";
+import { fromLink } from "../lib/fromLink.ts";
 import { groupChatText } from "../lib/groupchat.ts";
 import { answers, faqSchema } from "../lib/answers.ts";
 import { companyFaq } from "../lib/companyFaq.ts";
+import { alternates, og } from "../lib/og.ts";
+import { rolePages } from "../lib/rolePages.ts";
+import { companyMore, companyShare, companyText, companyTitle, given, namesSteps, order, roleText, roleTitle } from "../lib/titles.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 
@@ -52,6 +57,64 @@ function worker() {
     shortKey: (id: string) => string;
     fitsRole: (r: object, p: Profile) => boolean;
   };
+}
+
+/** The service worker in a small browser. `net` is the site: its files by path, when it was built, what was asked
+ * for, and whether there's a connection. `saved` are the caches on the device. */
+function browser() {
+  type Ask = string | { url: string };
+  const at = (r: Ask) => new URL(typeof r === "string" ? r : r.url, "https://internradar.eu");
+  const moment = () => new Promise((r) => setImmediate(r));
+  const net = { files: {} as Record<string, string>, built: "", asked: [] as string[], online: true };
+  const fetch = async (r: Ask) => {
+    if (!net.online) throw new TypeError("no connection");
+    const { pathname } = at(r);
+    net.asked.push(pathname);
+    if (!(pathname in net.files)) return new Response("Not found", { status: 404 });
+    return new Response(net.files[pathname], { headers: { "last-modified": net.built } });
+  };
+  const saved = new Map<string, Map<string, Response>>([["internradar-v5", new Map()], ["internradar-state", new Map()]]);
+  const caches = {
+    async open(name: string) {
+      // opening a cache takes a moment, and by then the page has read the answer
+      await moment();
+      const cache = saved.get(name) ?? new Map<string, Response>();
+      saved.set(name, cache);
+      return {
+        match: async (r: Ask) => cache.get(at(r).href)?.clone(),
+        put: async (r: Ask, res: Response) => void cache.set(at(r).href, res),
+        async add(r: Ask) {
+          const res = await fetch(r);
+          if (!res.ok) throw new TypeError(String(res.status));
+          cache.set(at(r).href, res);
+        },
+      };
+    },
+    match: async (r: Ask) => [...saved.values()].map((c) => c.get(at(r).href)).find(Boolean)?.clone(),
+    keys: async () => [...saved.keys()],
+    delete: async (name: string) => saved.delete(name),
+  };
+  const on: Record<string, (event: object) => void> = {};
+  const self = {
+    location: at("/"),
+    clients: { async claim() {} },
+    addEventListener: (name: string, f: (event: object) => void) => void (on[name] = f),
+    async skipWaiting() {},
+  };
+  vm.runInNewContext(readFileSync(join(here, "..", "public", "sw.js"), "utf8"), { self, caches, fetch, URL, Response });
+
+  const send = async (name: string, request?: object) => {
+    const waits: Promise<unknown>[] = [];
+    let answer: Promise<Response> | undefined;
+    on[name]({ request, waitUntil: (p: Promise<unknown>) => waits.push(p), respondWith: (p: Promise<Response>) => (answer = p) });
+    const res = await answer;
+    const text = (await res?.text()) ?? "";
+    await Promise.all(waits);
+    await moment();
+    return { status: res?.status, text };
+  };
+  const ask = (path: string, mode = "navigate") => send("fetch", { method: "GET", url: at(path).href, mode });
+  return { net, saved, send, ask };
 }
 
 test("search: synonyms, short words and typos", () => {
@@ -420,6 +483,10 @@ test("weekly mail: one edition per country, short lines, links to role pages", (
     for (const g of [...m.closing, ...m.fresh, ...m.coming]) for (const r of g.roles) assert.match(r.href, /^https:\/\/internradar\.eu\/roles\/[\w-]+\/$/);
     if (m.edition.code !== "EU") for (const g of m.closing) assert.ok(g.daysLeft !== null && g.daysLeft <= 7);
   }
+  // a line has a re-apply label only when it counts for every role in it
+  const byHref = new Map(buildItems("2026-11-30").map((x) => [`https://internradar.eu${roleHref(x.key)}`, x]));
+  for (const g of mailEditions("2026-11-30").flatMap((m) => [...m.closing, ...m.fresh, ...m.coming]))
+    if (g.reapplyTag) for (const r of g.roles) assert.equal(byHref.get(r.href)?.reapplyTag, g.reapplyTag, r.href);
 });
 
 test("home list: one row per role in several cities or per programme, headings by deadline", () => {
@@ -452,6 +519,12 @@ test("home list: one row per role in several cities or per programme, headings b
   const sameDay = [role("Firmware Engineer", "Bristol", "2026-11-29", 10), role("Cloud Engineer", "Bristol", "2026-11-29", 10)];
   assert.equal(toRows(sameDay).length, 1);
   assert.equal(toRows(sameDay, false).length, 2);
+  // a row shows one re-apply label, so another label means another row, also for the same title
+  const label = (title: string, city: string, reapplyTag: string): Item => ({ ...role(title, city), reapplyTag });
+  assert.equal(toRows([label("Firmware Engineer", "Paris", "a year"), label("Firmware Engineer", "Bristol", "a year")]).length, 1);
+  assert.equal(toRows([label("Firmware Engineer", "Paris", "a year"), label("Firmware Engineer", "Bristol", "")]).length, 2);
+  assert.equal(toRows([label("Firmware Engineer", "Paris", "a year"), label("Cloud Engineer", "Paris", "")]).length, 2);
+  for (const r of toRows(buildItems("2026-11-29"))) assert.equal(new Set(r.items.map((x) => x.reapplyTag)).size, 1, r.id);
   // Thursday 19 Nov: Friday is tomorrow, Sunday this week, the next Sunday next week
   assert.equal(closesGroup(role("A", "B", "2026-11-20", 1), "2026-11-19"), "Closes tomorrow");
   assert.equal(closesGroup(role("A", "B", "2026-11-22", 3), "2026-11-19"), "Closes this week");
@@ -731,8 +804,9 @@ test("company alerts: the night's changes are new roles and roles that just open
 
 test("my applications: the share question opens the quick form at the right answer", () => {
   for (const a of Object.values(askAt)) if (a.end) assert.ok(quickEnds.some((e) => e.id === a.end), a.end);
-  assert.equal(shareUrl("imc", "Software Engineer Intern", "test-wait"), "/share/?company=imc&role=Software%20Engineer%20Intern&end=test-wait#form");
-  assert.equal(shareUrl("imc"), "/share/?company=imc#form");
+  assert.equal(shareUrl("imc", "Software Engineer Intern", "test-wait"), "/share/#company=imc&role=Software%20Engineer%20Intern&end=test-wait");
+  assert.equal(shareUrl("imc"), "/share/#company=imc");
+  assert.equal(shareUrl(), "/share/#form");
 });
 
 test("returning visitors: one event a day, by how long since the first visit", () => {
@@ -860,6 +934,14 @@ test("answers: ten questions, each with a whole sentence from the data, the same
   assert.ok(answer("pay").startsWith(`Of the ${companyCount(d.open.filter((x) => x.pay).map((x) => x.company))} companies`));
   assert.ok(answer("moving").startsWith(`${companyCount(d.moving.map((m) => m.c.name))} companies`));
   assert.ok(companyCount(d.moving.map((m) => m.c.name)) < d.moving.length);
+  // applying again: the numbers are the ones on the re-apply page, and only a company's own yes counts as one
+  const again = answer("reapply");
+  assert.ok(d.welcome.length > 0 && d.welcome.every((r) => r.group === "welcome" && !r.aside));
+  assert.ok(reapplyRules.some((r) => r.aside));
+  assert.ok(again.includes(` ${d.welcome.length} say you're welcome to apply again`), again);
+  assert.ok(again.includes(` ${d.wait.length} name a waiting time, as a rule or as advice (up to 12 months)`), again);
+  assert.ok(again.includes(` ${d.season.length} go by the season or year`), again);
+  assert.equal(d.welcome.length + d.wait.length + d.season.length + d.test.length + reapplyRules.filter((r) => r.aside).length, reapplyRules.length);
 });
 
 test("companies: counted once, however many pages and labels they have", () => {
@@ -887,9 +969,39 @@ test("re-apply rules: one per company, each with a page, and a wait from the app
     ruled.add(companyOf(entry.name));
     assert.ok(r.url.startsWith("https://") && /^\d{4}-\d{2}-\d{2}$/.test(r.checked), r.company);
     if (r.fromApplication) assert.ok(r.group === "wait" && (r.waitMonths || r.waitDays), r.company);
+    // /mine/ looks a wait up by the company's name
+    if (r.waitMonths || r.waitDays) assert.equal(companyOf(r.company), companyOf(entry.name), r.company);
+    // a label is for a wait, a season or a test, and an aside is never one of those
+    if (r.tag || r.only) assert.notEqual(r.group, "welcome", r.company);
+    if (r.aside) assert.equal(r.group, "welcome", r.company);
+    for (const slug of r.not ?? []) assert.equal(companyOf(companies.find((c) => c.slug === slug)?.name ?? ""), companyOf(entry.name), slug);
   }
   // Shell counts from the first application and says the same for the internship and the graduate programme
   assert.ok(reapplyRules.find((r) => r.slug === "shell")?.fromApplication);
+});
+
+test("re-apply labels: only on the pages and kinds of role a rule counts for, in the rule's own words", () => {
+  const rule = (slug: string) => ruleFor(companies.find((c) => c.slug === slug)!);
+  // a rule counts for every page of the company, also one with a label in its name
+  assert.equal(rule("google-munich")?.company, "Google");
+  assert.equal(rule("tomtom-lodz")?.company, "TomTom");
+  assert.equal(rule("accenture-poland")?.company, "Accenture");
+  assert.equal(rule("microsoft-research-cambridge"), undefined);
+  // but not where the company's own page or posting leaves it out
+  for (const slug of ["accenture-portugal", "accenture-italy", "imc-aarhus"]) assert.equal(rule(slug), undefined, slug);
+  // Mercedes-Benz says it about its graduate programme, Lloyds about its graduate schemes
+  assert.equal(rule("mercedes-benz")?.only, "Graduate");
+  assert.equal(rule("lloyds-banking-group-leeds")?.only, "Graduate");
+  let labels = 0;
+  for (const x of buildItems("2026-11-29")) {
+    const r = ruleFor({ slug: x.slug, name: x.company });
+    const counts = !!r && r.group !== "welcome" && (!r.only || r.only === x.kind);
+    assert.equal(x.reapplyTag !== "", counts, x.id);
+    assert.equal(x.reapplyRule, counts ? r.rule : "", x.id);
+    if (counts && r.tag) assert.equal(x.reapplyTag, r.tag, x.id);
+    if (counts) labels++;
+  }
+  assert.ok(labels > 50);
 });
 
 test("online test pages: a page only for tools two companies name, every line from a company's own steps", () => {
@@ -956,4 +1068,204 @@ test("company questions: only what the data answers, in whole sentences, for eve
   const faq = companyFaq(optiver, items.filter((x) => x.slug === "optiver"), now);
   assert.ok(faq.some((p) => p.id === "reapply" && /eight months/.test(p.a)));
   assert.ok(faq.some((p) => p.id === "open"));
+});
+
+/** The code of every page and component. */
+const sources = ["app", "components"].flatMap((dir) =>
+  readdirSync(join(here, "..", dir), { recursive: true, encoding: "utf8" })
+    .filter((f) => /\.tsx?$/.test(f))
+    .map((f) => ({ file: `${dir}/${f.split(sep).join("/")}`, text: readFileSync(join(here, "..", dir, f), "utf8") })),
+);
+
+test("links: one Link for the whole site, and what a link passes on stands behind a #", () => {
+  assert.ok(sources.filter((s) => s.text.includes('import Link from "@/components/Link";')).length > 40);
+  for (const { file, text } of sources) {
+    if (file !== "components/Link.tsx") assert.ok(!text.includes('from "next/link"'), file);
+    assert.ok(!/\/(?:share|feedback)\/\?/.test(text), file);
+  }
+  // the season in numbers links to pages, not to the front page with a filter
+  assert.ok(!sources.find((s) => s.file === "app/stats/page.tsx")!.text.includes("/?"));
+
+  const at = (url: string) => new URL(url, "https://internradar.eu");
+  const share = at(shareUrl("imc", "C++ & Rust Intern, 50%", "test-wait"));
+  assert.equal(share.search, "");
+  assert.deepEqual(
+    ["company", "role", "end"].map((k) => fromLink(k, share)),
+    ["imc", "C++ & Rust Intern, 50%", "test-wait"],
+  );
+  assert.equal(fromLink("from", at("/feedback/#from=%2Froles%2F78qugl%2F")), "/roles/78qugl/");
+  // links from before that, with a ?, still work
+  assert.equal(fromLink("company", at("/share/?company=imc&role=Intern#form")), "imc");
+  assert.equal(fromLink("from", at("/feedback/?from=/edition/")), "/edition/");
+  assert.equal(fromLink("company", at("/share/?company=drw#company=imc")), "imc");
+  assert.equal(fromLink("company", at("/share/#form")), null);
+});
+
+test("offline: the tabs and the list work with everything they need, and a newer build replaces them", async () => {
+  const tabs = ["/", "/today/", "/mine/", "/profile/"];
+  const bar = sources.find((s) => s.file === "components/AppTabs.tsx")!.text;
+  assert.deepEqual([...bar.matchAll(/dest: "(\/[^"]*)"/g)].map((m) => m[1]), tabs);
+
+  const { net, saved, send, ask } = browser();
+  const shared = ["/_next/static/chunks/0bzw-.snup2tl.css", "/_next/static/media/99e6_b-s.p.0hia~1.woff2"];
+  const own = (page: string, n: number) => `/_next/static/chunks/0d2~${page.replaceAll("/", "") || "home"}_${n}.js`;
+  const build = (n: number) => {
+    net.built = new Date(Date.UTC(2026, 10, n)).toUTCString();
+    net.files = { ...Object.fromEntries(shared.map((f) => [f, f])), "/roles.json": `list ${n}` };
+    for (const page of [...tabs, "/pay/", "/stats/"]) {
+      const files = [...shared, own(page, n)];
+      net.files[own(page, n)] = own(page, n);
+      net.files[page] = `${[...files, ...files].map((f) => `<link href="${f}"/>`).join("")}build ${n}`;
+    }
+  };
+  /** Opens a page the way a browser does, with every file it names. */
+  const opens = async (page: string, n: number) => {
+    const { status, text } = await ask(page);
+    assert.deepEqual([status, text.slice(text.indexOf("build"))], [200, `build ${n}`], page);
+    for (const f of new Set(text.match(/\/_next[^"]+/g))) assert.equal((await ask(f, "no-cors")).text, f, `${page}: ${f}`);
+  };
+  /** Without a connection: the list and each tab from this build, except `older` from the one before. */
+  const offline = async (n: number, older?: string) => {
+    net.online = false;
+    for (const tab of tabs) await opens(tab, tab === older ? n - 1 : n);
+    assert.equal((await ask("/roles.json", "cors")).text, `list ${n}`);
+  };
+  const online = async (page: string, n: number) => {
+    net.online = true;
+    net.asked = [];
+    await opens(page, n);
+  };
+
+  build(1);
+  await send("install");
+  await send("activate");
+  assert.deepEqual([...saved.keys()], ["internradar-state", "internradar-v6"]);
+  assert.equal(new Set(net.asked).size, net.asked.length, "each file is asked for once");
+  await offline(1);
+  await opens("/mine/?r=abc", 1);
+  const none = await ask("/pay/");
+  assert.equal(none.status, 503);
+  for (const tab of tabs) assert.ok(none.text.includes(`href="${tab}"`), tab);
+
+  // the same build: nothing is fetched again for the tabs, and the page itself is saved without what's behind the ?
+  await online("/pay/?ref=linkedin", 1);
+  assert.deepEqual(net.asked, ["/pay/", own("/pay/", 1)]);
+  await offline(1);
+  await opens("/pay/", 1);
+
+  // a newer build replaces the tabs, also from another page
+  build(2);
+  await online("/stats/", 2);
+  await offline(2);
+  await opens("/pay/", 1);
+
+  // a tab that misses a file wouldn't work, so the older one stays until that file is there, also when it's opened
+  build(3);
+  delete net.files[own("/mine/", 3)];
+  net.online = true;
+  assert.match((await ask("/mine/")).text, /build 3$/);
+  await offline(3, "/mine/");
+  build(3);
+  await online("/pay/", 3);
+  assert.ok(!net.asked.includes("/today/"), "a tab that's already as new stays");
+  await offline(3);
+});
+
+test("pages: each has its own address for search engines, with the RSS feed", () => {
+  const pages = sources.filter((s) => s.file.endsWith("/page.tsx"));
+  assert.ok(pages.length > 30);
+  for (const { file, text } of pages) assert.ok(/\b(?:og|alternates|fieldPlaceMetadata|localMetadata)\(/.test(text), file);
+  // written out by hand, one of the two would be lost; the layout has only the feed
+  for (const { file, text } of sources) if (file !== "app/layout.tsx") assert.ok(!text.includes("alternates: {"), file);
+  const feed = { "application/rss+xml": "/feed.xml" };
+  assert.deepEqual(og("Title", "Text", "home", "/pay/").alternates, { canonical: "/pay/", types: feed });
+  assert.deepEqual(alternates("/nl/", { languages: { nl: "/stages/" } }), { canonical: "/nl/", types: feed, languages: { nl: "/stages/" } });
+});
+
+test("hiring steps: only when a company names one", () => {
+  const names = (...process: string[]) => namesSteps({ process });
+  for (const line of [
+    "You get an online assessment first.",
+    "First a recruiter call, then you meet the team.",
+    "The careers page lists five steps.",
+    "If selected, you record a HireVue video.",
+    "If your application is picked, Bosch invites you for an interview.",
+    "The final stage is in person.",
+    "Vous serez invité à passer un entretien avec le recruteur.",
+  ])
+    assert.ok(names(line), line);
+  for (const line of [
+    "Not stated",
+    "Interview steps: not described.",
+    "No interview steps are stated.",
+    "The posting doesn't list the interview rounds.",
+    "Neither the posting nor the students page describes tests, two interviews or a deadline.",
+    "The application form says interviews may be recorded.",
+    "Recruitment is open year-round.",
+    "The form asks for other offers and final stage interviews.",
+  ])
+    assert.ok(!names(line), line);
+  assert.ok(!names());
+  assert.ok(names("Interview steps: not described for thesis students.", "Interns get a coding test."));
+});
+
+test("titles and descriptions: never the same twice, and only with what the page has", () => {
+  const now = "2026-11-29";
+  const items = buildItems(now);
+  const titles = new Set<string>();
+  const texts = new Set<string>();
+  const add = (page: string, title: string, text: string) => {
+    assert.ok(!titles.has(title), `${page}: ${title}`);
+    assert.ok(!texts.has(text), `${page}: ${text}`);
+    assert.ok(!/undefined|\bNaN\b|\bnull\b|\[object|\bfalse\b/.test(`${title} ${text}`), `${page}: ${title} ${text}`);
+    titles.add(title);
+    texts.add(text);
+  };
+  const kinds = [["Internship", "internships"], ["Graduate", "graduate roles"], ["Thesis", "thesis projects"]] as const;
+  for (const c of companies) {
+    const mine = items.filter((x) => x.slug === c.slug);
+    const title = companyTitle(c, now);
+    const text = companyText(c, mine);
+    const share = companyShare(c, 1);
+    add(c.slug, title, text);
+    const steps = namesSteps(c);
+    assert.deepEqual([title.includes("hiring process"), text.includes("the hiring steps"), share.includes("the hiring steps")], [steps, steps, steps], c.slug);
+    const rule = reapplyOn(c) !== "";
+    assert.equal(rule, !/^not stated/i.test(c.reapply) || !!ruleFor(c), c.slug);
+    assert.deepEqual([title.includes("re-apply rule"), text.includes("applying again"), share.includes("re-apply rule")], [rule, rule, rule], c.slug);
+    const pay = mine.some((x) => !!x.pay);
+    assert.equal(text.includes("the pay it names"), pay, c.slug);
+    // what a role's page says the company's page has
+    const more = companyMore(c, pay);
+    assert.deepEqual([more.includes("how it hires"), more.includes("the pay it names"), more.includes("candidates")], [steps, pay, c.reports.length > 0], c.slug);
+    assert.ok(more.endsWith("my sources and alerts for new roles"), more);
+    for (const [kind, word] of kinds) assert.equal(title.includes(word), c.roles.some((r) => r.kind === kind), `${c.slug}: ${title}`);
+  }
+  // a page with nothing of its own has what the company says elsewhere, like the page shows it
+  assert.ok(companies.some((c) => /^not stated/i.test(c.reapply) && reapplyOn(c) !== "" && reapplyOn(c) === ruleFor(c)?.rule));
+  for (const { item: x, company } of rolePages(now)) {
+    const text = roleText(x, company, x.process && !/^not stated/i.test(x.process) ? x.process : undefined);
+    add(x.id, roleTitle(x), text);
+    assert.ok(text.startsWith(`${x.when}. ${x.title} at `), x.id);
+    if (!x.auto) continue;
+    assert.equal(text.includes(`how ${companyOf(x.company)} hires`), namesSteps(company), x.id);
+    assert.equal(text.includes("its rule on applying again"), !!x.reapply, x.id);
+  }
+  // the place is only added when the title doesn't have it yet: "Bern" isn't in "Kubernetes"
+  const role = (title: string, city: string) => roleTitle({ ...items[0], company: "Google (Munich)", title, city });
+  assert.equal(role("Software Engineer Intern", "Munich"), "Software Engineer Intern at Google, Munich");
+  assert.equal(role("Intern München, Munich", "Munich"), "Intern München, Munich at Google");
+  assert.equal(role("Kubernetes Intern", "Bern"), "Kubernetes Intern at Google, Bern");
+  assert.equal(role("Intern", "Zurich (Rüschlikon)"), "Intern at Google, Zurich");
+
+  for (const p of [...countryPages(), ...cityPages(), ...fieldPages(), ...allPlacePages()]) {
+    const page = "path" in p ? p.path : p.slug;
+    const end = given(p.items);
+    const deadlines = p.items.some((x) => x.closes);
+    assert.equal(end.includes("deadlines"), deadlines, page);
+    assert.equal(order(p.items).startsWith("Deadlines first"), deadlines, page);
+    const here = companies.filter((c) => p.items.some((x) => x.slug === c.slug));
+    assert.equal(end.includes("hiring steps"), here.some(namesSteps), page);
+    assert.equal(end.includes("re-apply rules"), here.some((c) => reapplyOn(c) !== ""), page);
+  }
 });

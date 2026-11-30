@@ -1,8 +1,9 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useEffect, useState } from "react";
 import { feedbackLimits } from "@/lib/feedbackForm";
+import { fromLink } from "@/lib/fromLink";
 import { useTurnstile } from "@/lib/useTurnstile";
 
 const label = "block font-sans text-[15px] font-semibold";
@@ -15,9 +16,9 @@ export default function FeedbackForm({ endpoint, siteKey, contact }: { endpoint:
   const [page, setPage] = useState("");
   const { token, widget, reset } = useTurnstile(siteKey);
 
-  // the page they came from: ?from=/edition/, else the page on this site that linked here (the footer link)
+  // the page they came from: #from=/edition/, else the page on this site that linked here (the footer link)
   useEffect(() => {
-    const from = new URLSearchParams(window.location.search).get("from");
+    const from = fromLink("from", window.location);
     if (from) return setPage(from);
     try {
       const r = new URL(document.referrer);

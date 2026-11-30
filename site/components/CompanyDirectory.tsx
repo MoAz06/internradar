@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Link";
 import { useMemo, useState } from "react";
 import Icon from "@/components/Icon";
 import { companyCount } from "@/lib/companyNames";

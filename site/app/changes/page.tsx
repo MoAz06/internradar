@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import { changeDays, countOf, summarise } from "@/lib/changes";
@@ -14,7 +14,6 @@ const blurb = "Every night the list is checked against the companies' own job bo
 export const metadata: Metadata = {
   title: "What changed, day by day",
   description: blurb,
-  alternates: { canonical: "/changes/" },
   ...og("What changed on internradar, day by day", blurb, "edition", "/changes/"),
 };
 

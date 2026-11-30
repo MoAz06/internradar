@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const d = find(day);
   if (!d) return {};
   const title = `What changed on ${longDate(d.day)}: ${summarise(d)}`;
-  return { title, description: describe(d), alternates: { canonical: `/changes/${d.day}/` }, ...og(title, describe(d), "edition", `/changes/${d.day}/`) };
+  return { title, description: describe(d), ...og(title, describe(d), "edition", `/changes/${d.day}/`) };
 }
 
 function Block({ title, items, empty }: { title: string; items: DayChanges["added"]; empty?: boolean }) {

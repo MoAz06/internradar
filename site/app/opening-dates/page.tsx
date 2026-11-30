@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import JsonLd from "@/components/JsonLd";
 import { companies } from "@/data/companies";
@@ -21,7 +21,7 @@ export function generateMetadata(): Metadata {
   const year = summerYear(today());
   const title = `When do tech internship applications open? Dates per company, ${year}`;
   const d = `The day each company's first internship or graduate role for ${year} went up, from its own job board or the nightly check. Sorted by date, so you see who opens early and who opens late.`;
-  return { title, description: d, alternates: { canonical: "/opening-dates/" }, ...og(title, d, "stats", "/opening-dates/") };
+  return { title, description: d, ...og(title, d, "stats", "/opening-dates/") };
 }
 
 export default function OpeningDatesPage() {

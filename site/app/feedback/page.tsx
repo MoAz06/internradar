@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/Link";
 import Section from "@/components/Section";
 import FeedbackForm from "@/components/FeedbackForm";
 import { links } from "@/data/companies";
@@ -10,13 +10,14 @@ const description = "Missing a company, found something unclear, or want a featu
 export const metadata: Metadata = {
   title: "Suggest something",
   description,
-  alternates: { canonical: "/feedback/" },
   ...og("Suggest something", description, "home", "/feedback/"),
 };
 
+/** A link here has a # that is no place on the page (#from=/pay/). Next then scrolls to the first section, and with
+ * this much scroll margin that is the top of the page, header included. */
 export default function FeedbackPage() {
   return (
-    <Section className="pt-8 pb-16 sm:pt-10">
+    <Section className="scroll-mt-64 pt-8 pb-16 sm:pt-10">
       <div className="max-w-[720px]">
         <h1 className="text-[28px] leading-tight font-bold sm:text-[40px]">Suggest something</h1>
         <p className="mt-3 text-[17px] leading-[1.6] text-muted">
