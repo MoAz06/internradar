@@ -1121,8 +1121,15 @@ test("Monday email: a form on every page a post links to, each counted on its ow
     ...[...text.matchAll(/<MondayMail [^>]*id="([^"]+)"/g)].map((m) => m[1]),
   ]);
   assert.ok(names.length > 8 && new Set(names).size === names.length, names.join(", "));
-  // with the button below it, flex-1 would make the field 21px high
-  assert.ok(!/(?<!sm:)flex-1\b/.test(code("components/EmailSignup.tsx").replace(/\/\*[\s\S]*?\*\//g, "")));
+  // in the column on a phone, flex on the field sets its height, and with flex-1 that's 21px
+  const form = code("components/EmailSignup.tsx").replace(/\/\*[\s\S]*?\*\//g, "");
+  assert.ok(!/(?<!sm:)\b(?:flex-(?:1\b|\[)|basis-)/.test(form));
+  // from sm it only goes next to the button when the whole example address fits
+  assert.match(form, /\bsm:flex-wrap\b/);
+  assert.match(form, /\bsm:flex-\[999_1_11\.5rem\]/);
+
+  // the email is about one country only when there's an edition for each
+  assert.match(code("app/countries/[country]/page.tsx"), /what is new in \$\{links\.mailEditions \? inCountry\(p\.name\) : "all of Europe"\}, in one email/);
 });
 
 test("offline: the tabs and the list work with everything they need, and a newer build replaces them", async () => {

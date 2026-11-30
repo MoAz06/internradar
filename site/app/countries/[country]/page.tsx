@@ -5,7 +5,7 @@ import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import EmailSignup from "@/components/EmailSignup";
 import JsonLd from "@/components/JsonLd";
-import { companies } from "@/data/companies";
+import { companies, links } from "@/data/companies";
 import { reapplyRules } from "@/data/reapply";
 import { countryPageHref, roleHref } from "@/lib/items";
 import { countryPages, inCountry, titleName, type CountryPage } from "@/lib/landing";
@@ -156,7 +156,7 @@ export default async function CountryPage({ params }: { params: Promise<{ countr
           <div className="mt-7 border border-line bg-surface px-4 py-3.5">
             <h2 className="text-[18px] font-bold">Every Monday in your inbox</h2>
             <p className="mt-1 text-[15px] leading-normal text-muted">
-              What closes that week and what is new in {inCountry(p.name)}, in one email. Or put every deadline here in your calendar.
+              {`What closes that week and what is new in ${links.mailEditions ? inCountry(p.name) : "all of Europe"}, in one email. Or put every deadline in ${inCountry(p.name)} in your calendar.`}
             </p>
             <EmailSignup id={`${p.slug}-email`} track="country-email" edition={p.name} className="mt-3" />
             <a href={`/calendar/${p.slug}.ics`} className="link inline-flex min-h-11 items-center text-[15px]" data-track="country-calendar">

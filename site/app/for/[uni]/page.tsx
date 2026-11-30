@@ -87,7 +87,7 @@ export default async function UniversityPage({ params }: { params: Promise<{ uni
           <RoleFinder view={startView(items, now)} countries={options} now={now} scope={{ place: `near ${u.name}`, keys: items.map((x) => x.key) }} />
         </div>
         <aside className="max-lg:mt-10">
-          <MondayBox id="for-email" anchor edition={country.name} narrow className="mb-8" />
+          <MondayBox id="for-email" anchor edition={country.name} className="mb-8" />
           <section aria-labelledby="for-associations">
             <h2 id="for-associations" className="border-t-2 border-ink pt-2.5 font-sans text-[13px] font-bold text-accent">
               For study associations

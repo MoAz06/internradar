@@ -10,7 +10,6 @@ export default function EmailSignup({
   edition = "All of Europe",
   className = "",
   note = true,
-  narrow = false,
 }: {
   id: string;
   track: string;
@@ -18,8 +17,6 @@ export default function EmailSignup({
   className?: string;
   /** false where the text around the form already says where the address goes */
   note?: boolean;
-  /** true in a column too narrow for the button next to the field: it goes below, as on a phone */
-  narrow?: boolean;
 }) {
   if (!links.newsletter) return null;
   return (
@@ -49,8 +46,9 @@ export default function EmailSignup({
           </select>
         </>
       )}
-      {/* flex-1 on the field only next to the button: above it, flex-1 sets the height and the field ends up 21px high */}
-      <div className={`flex flex-col gap-2 ${narrow ? "" : "sm:flex-row"}`}>
+      {/* From sm the button goes next to the field when both fit, and below it when they don't: 11.5rem is room for the
+          whole example address. No flex on the field without sm: in the column on a phone, it sets the height. */}
+      <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
         <label htmlFor={id} className="sr-only">
           Your email
         </label>
@@ -60,11 +58,11 @@ export default function EmailSignup({
           name="email"
           required
           placeholder="you@university.edu"
-          className={`h-11 min-w-0 rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink placeholder:text-dim ${narrow ? "" : "sm:flex-1"}`}
+          className="h-11 min-w-0 rounded-[2px] border border-ink bg-bg px-3 text-[16px] text-ink placeholder:text-dim sm:flex-[999_1_11.5rem]"
         />
         <button
           type="submit"
-          className="mono h-11 shrink-0 rounded-[2px] bg-ink px-4 text-[12px] font-semibold tracking-[0.07em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
+          className="mono h-11 shrink-0 sm:grow rounded-[2px] bg-ink px-4 text-[12px] font-semibold tracking-[0.07em] uppercase text-bg transition-opacity hover:opacity-90 cursor-pointer"
         >
           Subscribe
         </button>

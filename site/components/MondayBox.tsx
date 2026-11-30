@@ -7,13 +7,11 @@ import { links } from "@/data/companies";
 export default function MondayBox({
   id,
   edition,
-  narrow,
   anchor = false,
   className = "",
 }: {
   id: string;
   edition?: string;
-  narrow?: boolean;
   /** true for the box MondayLink goes to */
   anchor?: boolean;
   className?: string;
@@ -25,7 +23,7 @@ export default function MondayBox({
       <p className="mt-1.5 font-serif text-[14.5px] leading-[1.45] text-muted">
         {`One email on Monday with what closes that week, what is new and what opens soon, ${links.mailEditions ? "for the country you pick" : "in all of Europe"}.`}
       </p>
-      <EmailSignup id={id} track={id} edition={edition} narrow={narrow} className="mt-3" />
+      <EmailSignup id={id} track={id} edition={edition} className="mt-3" />
     </Card>
   );
 }
