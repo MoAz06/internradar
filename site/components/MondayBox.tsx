@@ -2,8 +2,8 @@ import Card from "@/components/Card";
 import EmailSignup from "@/components/EmailSignup";
 import { links } from "@/data/companies";
 
-/** The Monday email in a box, for the pages people land on from a post. A page can show it twice, next to the text on a
- * wide screen and inside it on a small one, each with its own id so the visit counter tells them apart. */
+/** The Monday email in a box, for the pages people land on from a post or a search. A page can show it twice, next to
+ * the text on a wide screen and inside it on a small one, each with its own id so the visit counter tells them apart. */
 export default function MondayBox({
   id,
   edition,

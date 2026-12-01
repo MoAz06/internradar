@@ -6,6 +6,7 @@ import NewTab from "@/components/NewTab";
 import AddToCalendar from "@/components/AddToCalendar";
 import CountryLink from "@/components/CountryLink";
 import JsonLd from "@/components/JsonLd";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import { breadcrumbs } from "@/lib/schema";
 import SaveButton from "@/components/SaveButton";
 import ShareButton from "@/components/ShareButton";
@@ -139,6 +140,7 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
           />
           <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="font-sans text-[14px]" />
         </div>
+        <MondayLink className="sm:hidden" />
 
         <dl className="mt-7 border-t-2 border-ink">
           {facts.map(([k, v]) => (
@@ -206,6 +208,8 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
             .
           </p>
         )}
+
+        <MondayBox id="role-email" anchor edition={x.countryName} className="mt-8" />
 
         {others.length > 0 && (
           <>

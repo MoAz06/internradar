@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/Link";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import Section from "@/components/Section";
 import { countries } from "@/data/companies";
 import type { Pay } from "@/data/pay";
@@ -126,6 +127,7 @@ export default function PayPage() {
           divided by 12, and pounds, francs and złoty at fixed rates (£1 = €1.17, CHF 1 = €1.06, PLN 1 = €0.235). Where
           a company gives no period, there is no monthly figure. Last checked {longDate(checked)}.
         </p>
+        <MondayLink className="md:hidden" />
 
         <section aria-labelledby="countries" className="mt-8">
           <h2 id="countries" className="border-t-2 border-ink pt-3 text-[22px] font-bold">
@@ -178,6 +180,8 @@ export default function PayPage() {
             </table>
           </div>
         </section>
+
+        <MondayBox id="pay-email" anchor className="mt-8" />
 
         <List rows={all.Internship} id="internships" title="Internships and thesis roles" />
         <List rows={all.Graduate} id="graduate" title="Graduate roles and programmes" />

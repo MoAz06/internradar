@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import JsonLd from "@/components/JsonLd";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import { roleHref } from "@/lib/items";
 import { allPlacePages, fieldTitle, inCountry, lowerField, titleName, whatTitle, whatWords, type PlacePage } from "@/lib/landing";
 import { today } from "@/lib/live";
@@ -60,12 +61,14 @@ export default function FieldPlace({ p }: { p: PlacePage }) {
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
         {describe(p, year)} {order(p.items)}
       </p>
+      <MondayLink className="lg:hidden" />
       <div className="mt-7 grid grid-cols-1 gap-8 border-t-2 border-ink pt-4 lg:grid-cols-2 lg:gap-0">
         <div className="lg:border-r lg:border-line lg:pr-7">
           <h2 className="text-[20px] font-bold">Open now ({open.length})</h2>
           <RoleList list={open} empty={`Nothing open for ${whatWords(p)} in ${inPlace(p)} right now.`} />
         </div>
         <div className="lg:pl-7">
+          <MondayBox id="place-email" anchor edition={p.kind === "country" ? p.placeName : undefined} className="mb-7" />
           <h2 className="text-[20px] font-bold">Opening soon ({soon.length})</h2>
           <RoleList list={soon} empty="No role here is marked as opening soon." />
           <h2 className="mt-7 border-t border-ink pt-3 text-[20px] font-bold">Also in {inPlace(p)}</h2>

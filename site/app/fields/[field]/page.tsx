@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import RoleList from "@/components/RoleList";
 import JsonLd from "@/components/JsonLd";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import { roleHref } from "@/lib/items";
 import { cityPages, fieldPages, fieldTitle, lowerField, type FieldPage } from "@/lib/landing";
 import { og } from "@/lib/og";
@@ -52,12 +53,14 @@ export default async function FieldPage({ params }: { params: Promise<{ field: s
         </Link>
         .
       </p>
+      <MondayLink className="lg:hidden" />
       <div className="mt-7 grid grid-cols-1 gap-8 border-t-2 border-ink pt-4 lg:grid-cols-2 lg:gap-0">
         <div className="lg:border-r lg:border-line lg:pr-7">
           <h2 className="text-[20px] font-bold">Open now ({open.length})</h2>
           <RoleList list={open} empty="Nothing open in this field right now." />
         </div>
         <div className="lg:pl-7">
+          <MondayBox id="field-email" anchor className="mb-7" />
           <h2 className="text-[20px] font-bold">Opening soon ({soon.length})</h2>
           <RoleList list={soon} empty="No role in this field is marked as opening soon." />
           <h2 className="mt-7 border-t border-ink pt-3 text-[20px] font-bold">Other fields</h2>

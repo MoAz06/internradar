@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Section from "@/components/Section";
 import RoleFinder from "@/components/RoleFinder";
 import JsonLd from "@/components/JsonLd";
+import MondayBox, { MondayLink } from "@/components/MondayBox";
 import { countries } from "@/data/companies";
 import { buildItems } from "@/lib/buildItems";
 import { countryPageHref, roleHref } from "@/lib/items";
@@ -63,23 +64,27 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
       <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
         {describe(p, summerYear(now))} {order(p.items)}
       </p>
+      <MondayLink className="xl:hidden" />
       {/* the side column only from xl, as on the front page: below that the list needs the room for the roles */}
       <div className="mt-7 xl:grid xl:grid-cols-[minmax(0,1fr)_280px] xl:gap-10">
         <div className="min-w-0">
           <RoleFinder view={startView(items, now)} countries={options} now={now} scope={{ place: p.city, keys: items.map((x) => x.key) }} />
         </div>
-        <section aria-labelledby="other-cities" className="max-xl:mt-10">
-          <h2 id="other-cities" className="border-t-2 border-ink pt-2.5 font-sans text-[13px] font-bold text-accent">
-            Other cities
-          </h2>
-          <p className="mt-1 flex flex-wrap gap-x-4 text-[15px]">
-            {others.map((x) => (
-              <Link key={x.slug} href={`/cities/${x.slug}/`} className="link inline-flex min-h-11 items-center">
-                {x.city}
-              </Link>
-            ))}
-          </p>
-        </section>
+        <div className="max-xl:mt-10">
+          <MondayBox id="city-email" anchor edition={p.countryName} className="mb-8" />
+          <section aria-labelledby="other-cities">
+            <h2 id="other-cities" className="border-t-2 border-ink pt-2.5 font-sans text-[13px] font-bold text-accent">
+              Other cities
+            </h2>
+            <p className="mt-1 flex flex-wrap gap-x-4 text-[15px]">
+              {others.map((x) => (
+                <Link key={x.slug} href={`/cities/${x.slug}/`} className="link inline-flex min-h-11 items-center">
+                  {x.city}
+                </Link>
+              ))}
+            </p>
+          </section>
+        </div>
       </div>
     </Section>
   );

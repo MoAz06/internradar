@@ -1137,17 +1137,30 @@ test("footer: on every page the fields, six cities and the pages in other langua
   assert.equal(footerCities([...known].map(page)).length, 6);
 });
 
-test("Monday email: a form on every page a post links to, each counted on its own", () => {
+test("Monday email: a form on every page a post or a search leads to, each counted on its own", () => {
   const code = (file: string) => sources.find((s) => s.file === file)!.text;
   const boxes = (text: string) => [...text.matchAll(/<MondayBox id="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(boxes(code("app/reapply/page.tsx")), ["reapply-email-phone", "reapply-email"]);
-  assert.deepEqual(boxes(code("app/for/[uni]/page.tsx")), ["for-email"]);
-  assert.deepEqual(boxes(code("app/edition/page.tsx")), ["edition-email", "edition-email-phone"]);
-  // on a small screen the box is further down, so a link at the top goes to one of them
-  for (const file of ["app/reapply/page.tsx", "app/for/[uni]/page.tsx", "app/edition/page.tsx"]) {
-    assert.deepEqual(code(file).match(/<MondayLink [^>]*>/g), ['<MondayLink className="xl:hidden" />'], file);
+  const pages: [file: string, ids: string[], wide: string][] = [
+    ["app/reapply/page.tsx", ["reapply-email-phone", "reapply-email"], "xl"],
+    ["app/for/[uni]/page.tsx", ["for-email"], "xl"],
+    ["app/edition/page.tsx", ["edition-email", "edition-email-phone"], "xl"],
+    ["app/cities/[city]/page.tsx", ["city-email"], "xl"],
+    ["app/fields/[field]/page.tsx", ["field-email"], "lg"],
+    ["components/FieldPlace.tsx", ["place-email"], "lg"],
+    ["app/pay/page.tsx", ["pay-email"], "md"],
+    ["app/roles/[key]/page.tsx", ["role-email"], "sm"],
+  ];
+  for (const [file, ids, wide] of pages) {
+    assert.deepEqual(boxes(code(file)), ids, file);
+    // on a smaller screen the box is further down, so a link at the top goes to one of them
+    assert.deepEqual(code(file).match(/<MondayLink [^>]*>/g), [`<MondayLink className="${wide}:hidden" />`], file);
     assert.equal(code(file).match(/<MondayBox id="[^"]+" anchor /g)?.length, 1, file);
   }
+  assert.deepEqual(sources.filter((s) => boxes(s.text).length).map((s) => s.file).sort(), pages.map(([file]) => file).sort());
+  // every page for a field or graduate jobs in a place is made by FieldPlace
+  const places = sources.filter((s) => /^app\/(?:nl|(?:countries|cities)\/\[\w+\])\/(?:\[field\]|graduate)\/page\.tsx$/.test(s.file));
+  assert.equal(places.length, 6);
+  for (const { file, text } of places) assert.ok(text.includes("<FieldPlace p={p} />"), file);
   // whoever confirms the email comes back to the edition, and doesn't need any of it there
   assert.equal(code("app/edition/page.tsx").match(/<UnlessConfirmed>\s*<Monday(?:Box|Link) /g)?.length, 3);
 
