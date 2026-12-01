@@ -7,6 +7,7 @@ Careers page: https://www.airbus.com/en/careers/students-and-graduates/interns/i
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Implmentation-d-un-rseau-de-neurone-sur-cible-FPGA_JR10445076) | 2026-12-01 |
 | Stage 2027 - Commercial(e) Cyberdéfense (F/H) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Stage-2027---Commercial-e--Cyberdfense--F-H-_JR10445143) | 2026-11-27 |
 | ATR – Internship 2027 – AI and structural in -service repairs | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---AI-and-structural-in--service-repairs_JR10450722) | 2026-11-25 |
 | Stage 2027 - Cyber Lab Creator (All Gender) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027---Cyber-Lab-Creator--All-Gender-_JR10449625) | 2026-11-24 |

@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/pl-en/careers/life-at-accenture/internsh
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer (C++) Internship Program (She/He/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1) | 2026-12-01 |
 | Python Developer Internship Program (She/He/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Python-Developer-Internship-Program--She-He-They-_R00360653) | 2026-11-30 |
 | Data & AI Internship Program (She/He/They) | Open, no deadline listed | Not stated | At least 3 months, 4 to 5 days a week | Interest in big data, data analytics or AI development and in cloud tools; able to work independently in a team. Paid, with flexible hours. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786) | 2026-11-29 |
 | Software Testing Internship Program (She/He/They) | Open, no deadline listed |  |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lodz/Software-Testing-Internship-Program--She-He-They-_R00373931) | 2026-11-25 |

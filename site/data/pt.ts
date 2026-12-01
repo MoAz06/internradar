@@ -46,6 +46,21 @@ export const pt: Company[] = [
     careersUrl: "https://careers.smartrecruiters.com/BoschGroup",
     roles: [
       {
+        title: "Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164291879",
+        checked: "2026-12-01",
+        city: "Ovar",
+        auto: true,
+      },
+      {
         title: "Academic Internship in Computer Science (f/m/div.)",
         kind: "Internship",
         field: "Other tech",

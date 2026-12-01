@@ -423,6 +423,22 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems",
+        kind: "Thesis",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "6 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164305545",
+        checked: "2026-12-01",
+        city: "Renningen",
+        auto: true,
+      },
+      {
         title: "Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion",
         kind: "Internship",
         field: "Other tech",

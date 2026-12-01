@@ -926,6 +926,21 @@ export const pl: Company[] = [
     careersUrl: "https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "Software Engineer (C++) Internship Program (She/He/They)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "3 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1",
+        checked: "2026-12-01",
+        auto: true,
+      },
+      {
         title: "Python Developer Internship Program (She/He/They)",
         kind: "Internship",
         field: "Software",

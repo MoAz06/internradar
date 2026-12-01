@@ -7,6 +7,8 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164261808) | 2026-12-01 |
+| Stage - Chef/fe de projet - Cybersécurité - Toulouse | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164384748) | 2026-12-01 |
 | Stage - Développeur(se) Java  - Services Financiers - Orléans | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or university student familiar with Java; insurance and social-protection clients. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000148785984) | 2026-11-29 |
 | Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java and React; banking client, Java and Cobol. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000145927008) | 2026-11-29 |
 | Stage - Développeur(se) portail Web full stack Java / Angular - Energie & Telecom – Toulouse | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or master's 2 in computer science; Java required, Angular and microservices a plus. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000151561118) | 2026-11-29 |
