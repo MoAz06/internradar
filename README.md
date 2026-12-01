@@ -169,7 +169,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Capgemini](companies/capgemini-utrecht.md) | Afstudeerstage Testing | Utrecht | 🟢 | February 2027 | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
 | [Capgemini](companies/capgemini-utrecht.md) | Young Professional Track Java Developer met AI kennis | Groningen | 🟢 | 1 February 2027 | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
 | [Capgemini](companies/capgemini-utrecht.md) | Young Professional Track Cloud | Utrecht | 🟢 | – | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
-| [Vanderlande](companies/vanderlande.md) | Internship: IT Infrastructure & systems | Veghel | 🟢 rolling | – | See the company page | Not stated. | 21 Nov |
+| [Vanderlande](companies/vanderlande.md) | Internship: IT Infrastructure & systems | Veghel | 🔴 | – | See the company page | Not stated. | 1 Dec |
 | [Vanderlande](companies/vanderlande.md) | Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande | Veghel | 🔴 | – | See the company page | Not stated. | 26 Nov |
 | [Vanderlande](companies/vanderlande.md) | Internship/Graduation: Agentic AI Systems for Software Re-engineering | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation: Operational Digital Twin Automation | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 28 Nov |
@@ -836,7 +836,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’un outil de gestion de programmation bord satellites - Spatial - Toulouse | Toulouse | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se Java - BL Région - Montpellier | Montpellier | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se Java - Biot | Biot | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’une solution de programmation multi-robots - Nantes | Bouguenais | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’une solution de programmation multi-robots - Nantes | Bouguenais | 🔴 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 1 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/euse Java - Services Publics - Lyon | Lyon | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se d'applications de simulation C++/Qt - Défense & Sécurité - Toulon | Six-Fours-les-Plages | 🟢 | Between January and March 2027 | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Développeur(se) Java / Cobol - Services Financiers - Nantes | Nantes | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
@@ -1085,8 +1085,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Google](companies/google-warsaw.md) | Software Engineering PhD Intern, 2027 | Warsaw | 🟢 until 14 Dec | May, June or July 2027 | CV and transcript in English | Not stated | 17 Nov |
 | [Google](companies/google-warsaw.md) | Data Science PhD Intern, 2027 | Warsaw | 🟢 until 14 Dec | May to July 2027 | CV and transcript in English | Not stated | 17 Nov |
 | [Goldman Sachs](companies/goldman-sachs-warsaw.md) | 2027, EMEA, Warsaw, Engineering, Summer Analyst | Warsaw | 🟢 | Summer 2027 | Technical assessment, then a HireVue video interview, then a Superday of interviews | Not stated | 17 Nov |
-| [Citi](companies/citi-warsaw.md) | Technology - Cyber Security, Full Time Analyst, Warsaw 2027 | Warsaw | 🟢 | July | Technical interviews with basic algorithmic programming exercises | Not stated | 17 Nov |
-| [Citi](companies/citi-warsaw.md) | Technology - Infrastructure, Full Time Analyst, Warsaw 2027 | Warsaw | 🟢 | July | Technical interviews with basic algorithmic programming exercises | Not stated | 17 Nov |
+| [Citi](companies/citi-warsaw.md) | Technology - Cyber Security, Full Time Analyst, Warsaw 2027 | Warsaw | 🔴 | July | Technical interviews with basic algorithmic programming exercises | Not stated | 1 Dec |
+| [Citi](companies/citi-warsaw.md) | Technology - Infrastructure, Full Time Analyst, Warsaw 2027 | Warsaw | 🔴 | July | Technical interviews with basic algorithmic programming exercises | Not stated | 1 Dec |
 | [Revolut](companies/revolut-krakow.md) | Graduate Programme 2027: Software Engineer (Java) | Kraków | 🟢 | March or September 2027 | Recruitment runs July to December 2026 | Not stated | 17 Nov |
 | [Revolut](companies/revolut-krakow.md) | Internship Programme 2027: Software Engineer (Java) | Kraków | 🟢 | June / July 2027 | Recruitment runs July to December 2026 | Not stated | 17 Nov |
 | [TomTom](companies/tomtom-lodz.md) | Software Engineering Intern | Lodz | 🟢 | – | See the company page | Not stated | 28 Nov |
@@ -1111,7 +1111,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-poland.md) | LLM Engineer Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Accenture](companies/accenture-poland.md) | AI/MLOps Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship in AI Application Team (f/m) | Warsaw | 🟢 | – | Not stated | Not stated | 29 Nov |
-| [Bosch](companies/bosch-warsaw.md) | Paid Internship – Java Development (f/m) | Warsaw | 🟢 | – | Not stated | Not stated | 29 Nov |
+| [Bosch](companies/bosch-warsaw.md) | Paid Internship – Java Development (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 1 Dec |
 
 16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 

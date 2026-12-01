@@ -7,8 +7,8 @@ Careers page: https://jobs.citi.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Technology - Cyber Security, Full Time Analyst, Warsaw 2027 | Open, posted 12 Nov 2026, no deadline listed | July | 2 years | Graduating between Dec 2026 and July 2027; bachelor's in cyber security, IT, MIS or another tech degree; authorized to work in Poland without sponsorship | [link](https://jobs.citi.com/job/warsaw/technology-cyber-security-full-time-analyst-warsaw-2027/287/102767853424) | 2026-11-17 |
-| Technology - Infrastructure, Full Time Analyst, Warsaw 2027 | Open, posted 2 Nov 2026, no deadline listed | July | 2 years | Graduating between Dec 2026 and July 2027; bachelor's in CS, computer engineering, IT, MIS or another tech degree; authorized to work in Poland without sponsorship | [link](https://jobs.citi.com/job/warsaw/technology-infrastructure-full-time-analyst-warsaw-2027/287/102767855152) | 2026-11-17 |
+| Technology - Cyber Security, Full Time Analyst, Warsaw 2027 | The posting was taken down by 30 Nov 2026 | July | 2 years | Graduating between Dec 2026 and July 2027; bachelor's in cyber security, IT, MIS or another tech degree; authorized to work in Poland without sponsorship | [link](https://jobs.citi.com/job/warsaw/technology-cyber-security-full-time-analyst-warsaw-2027/287/102767853424) | 2026-12-01 |
+| Technology - Infrastructure, Full Time Analyst, Warsaw 2027 | The posting was taken down by 30 Nov 2026 | July | 2 years | Graduating between Dec 2026 and July 2027; bachelor's in CS, computer engineering, IT, MIS or another tech degree; authorized to work in Poland without sponsorship | [link](https://jobs.citi.com/job/warsaw/technology-infrastructure-full-time-analyst-warsaw-2027/287/102767855152) | 2026-12-01 |
 
 ## Process, as the company describes it
 
