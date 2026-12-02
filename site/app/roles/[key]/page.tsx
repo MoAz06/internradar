@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "@/components/Link";
 import { notFound } from "next/navigation";
 import Section from "@/components/Section";
@@ -23,6 +24,7 @@ import { toolLinks } from "@/lib/testPages";
 import { toolWords } from "@/lib/tests";
 import { companyMore, roleText, roleTitle } from "@/lib/titles";
 import { relocationLines } from "@/lib/eligibility";
+import { ruleFor } from "@/lib/reapply";
 
 type Params = { key: string };
 
@@ -58,10 +60,30 @@ function perMonth(s: Salary | undefined): string | undefined {
   return m.endsWith("+") ? `That works out to about ${m.slice(0, -1)} a month or more.` : `That works out to about ${m} a month.`;
 }
 
+/** Who a company's rule on applying again is for. */
+const forWhom = { Internship: "all its internships", Graduate: "all its graduate roles", Thesis: "all its thesis roles" } as const;
+
 /** The facts the page lists, in order, without the ones we don't have. */
-function factsOf(p: NonNullable<ReturnType<typeof page>>): [string, string][] {
+function factsOf(p: NonNullable<ReturnType<typeof page>>): [string, ReactNode][] {
   const { item: x, role: r, company: c } = p;
-  const facts: [string, string | undefined][] = [
+  // a role without a rule of its own gets the company's rule from /reapply/, so it says where that comes from
+  const rule = ruleFor(c);
+  const reapply =
+    x.reapply && rule && !rule.aside && x.reapply === rule.rule ? (
+      <>
+        {x.reapply}
+        <span className="mt-1 block font-sans text-[14px] text-muted">
+          {rule.company} gives this rule for {rule.only ? forWhom[rule.only] : "all its roles"}.{" "}
+          {/* a plain link, so the browser itself opens /reapply/ at the row */}
+          <a href={`/reapply/#${rule.slug}`} className="link">
+            Quote and source
+          </a>
+        </span>
+      </>
+    ) : (
+      x.reapply
+    );
+  const facts: [string, ReactNode][] = [
     ["Type", `${r.kind}, ${r.field}`],
     ["Posted", x.posted ? `The job board says it went up on ${longDate(x.posted)}.` : undefined],
     ["Start", stated(r.start)],
@@ -76,9 +98,9 @@ function factsOf(p: NonNullable<ReturnType<typeof page>>): [string, string][] {
     ["Applications", stated(r.applications)],
     // a role straight from the job board: the company's own description, which covers all its roles
     ["Hiring process", stated(r.process) ?? (r.auto ? `How ${c.name} describes it for all roles: ${c.process.join(" ")}` : "The posting doesn't describe it.")],
-    ["Re-apply rule", x.reapply ?? undefined],
+    ["Re-apply rule", reapply],
   ];
-  return facts.filter((f): f is [string, string] => !!f[1]);
+  return facts.filter((f) => !!f[1]);
 }
 
 export default async function RolePage({ params }: { params: Promise<Params> }) {

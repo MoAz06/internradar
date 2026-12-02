@@ -1094,6 +1094,27 @@ test("re-apply labels: only on the pages and kinds of role a rule counts for, in
   assert.ok(labels > 50);
 });
 
+test("re-apply line on a role page: the role's own words, else the company's rule when it counts for that kind of role", () => {
+  let fromRule = 0;
+  for (const x of buildItems("2026-12-02")) {
+    const r = ruleFor({ slug: x.slug, name: x.company });
+    const counts = !!r && !r.aside && (!r.only || r.only === x.kind);
+    // a label in the list always comes with the line on the role page
+    if (x.reapplyTag) assert.ok(x.reapply, x.id);
+    // a role at a company with a rule never shows nothing
+    if (counts) assert.ok(x.reapply, x.id);
+    // an aside, or a rule for another kind of role, never stands in for the role's own line
+    if (r && !counts) assert.notEqual(x.reapply, r.rule, x.id);
+    if (r && x.reapply === r.rule) fromRule++;
+  }
+  assert.ok(fromRule > 40);
+  // the role page links the rule to its own row on /reapply/
+  const role = readFileSync(join(here, "..", "app", "roles", "[key]", "page.tsx"), "utf8");
+  const rules = readFileSync(join(here, "..", "app", "reapply", "page.tsx"), "utf8");
+  assert.ok(role.includes("href={`/reapply/#${rule.slug}`}"));
+  assert.ok(rules.includes("<li key={r.slug} id={r.slug}"));
+});
+
 test("online test pages: a page only for tools two companies name, every line from a company's own steps", () => {
   const now = "2026-11-29";
   const pages = toolPages(now);

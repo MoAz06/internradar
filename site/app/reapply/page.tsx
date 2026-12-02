@@ -53,7 +53,7 @@ export default function ReapplyPage() {
                   <p className="mt-1 text-[15px] text-muted">{g.blurb}</p>
                   <ul className="mt-2">
                     {list.map((r) => (
-                      <li key={r.slug} className="border-b border-line py-3.5">
+                      <li key={r.slug} id={r.slug} className="scroll-mt-16 border-b border-line py-3.5">
                         <p className="text-[17px] leading-snug">
                           <Link href={`/companies/${r.slug}/`} className="font-display font-bold hover:underline">
                             {r.company}

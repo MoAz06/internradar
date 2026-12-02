@@ -32,6 +32,9 @@ function daysBetween(from: string, to: string): number {
   return Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000);
 }
 
+/** The line, unless it's empty or says "Not stated". */
+const said = (s?: string) => (s && !/^not stated/i.test(s) ? s : null);
+
 /** Every role, with its status as of the build date, sorted the way the list shows it:
  * open roles by deadline (soonest first, no deadline last), then the ones opening soon, then closed. */
 let cache: { now: string; items: Item[] } | null = null;
@@ -85,8 +88,9 @@ export function buildItems(now = today()): Item[] {
         opens: r.opens,
         closes: r.closes,
         process: r.process,
-        // a role straight from the job board has no rule of its own: the company's rule, which covers every role
-        reapply: r.reapply && !/^not stated/i.test(r.reapply) ? r.reapply : r.auto && !/^not stated/i.test(c.reapply) ? c.reapply : null,
+        // the role's own rule; a role straight from the job board has none, so the company's line, which covers every role;
+        // else the company's rule from /reapply/ when it counts for this kind of role (an aside is no rule)
+        reapply: said(r.reapply) ?? (r.auto ? said(c.reapply) : null) ?? (rule && !rule.aside && (!rule.only || rule.only === r.kind) ? rule.rule : null),
         source: r.source,
         checked: r.checked,
         old: stale(r.checked, now),
