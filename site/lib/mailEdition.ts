@@ -1,13 +1,15 @@
 // The Monday email, one edition per country plus one for all of Europe.
 //
 // Each edition answers three questions in this order: what closes this week, what is new, and what opens soon.
-// The subject and the first line carry the most urgent names, so the inbox alone already tells the reader
-// what is going on. Built from the same data as the site, so every line links to the role's own page with
-// its process and re-apply rule.
+// The subject names the biggest deadline and how many companies close that week, the first line the next ones,
+// so the inbox alone already tells the reader what is going on. Built from the same data as the site, so every
+// line links to the role's own page with its process and re-apply rule.
 
 import type { Company } from "../data/types.ts";
 import { countries } from "../data/companies.ts";
+import { mailNotes } from "../data/mailNotes.ts";
 import { buildItems } from "./buildItems.ts";
+import { companyOf } from "./companyNames.ts";
 import { isoWeek } from "./edition.ts";
 import { cleanTitle, roleHref, shortProcess, type Item } from "./items.ts";
 
@@ -43,6 +45,8 @@ export type Group = {
   process: string;
   /** The re-apply label on the site, or "" when it doesn't count for every role in the line. */
   reapplyTag: string;
+  /** Role pages in the line: one role in five cities is five. */
+  pages: number;
 };
 
 export type MailEdition = {
@@ -52,6 +56,8 @@ export type MailEdition = {
   week: number;
   subject: string;
   preheader: string;
+  /** The line written by hand for the top of this week's mail (data/mailNotes.ts), or "". */
+  note: string;
   closing: Group[];
   closingMore: number;
   fresh: Group[];
@@ -84,70 +90,103 @@ function openWord(opens: string): string {
 const and = (xs: string[]) => (xs.length <= 1 ? (xs[0] ?? "") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
 const href = (x: Item) => `${site}${roleHref(x.key)}`;
 
+/** The title as the mail shows it: on top of cleanTitle, the job boards' other gender tags ("(f/m/div.)", "(H/F)",
+ * "(She/He/They)") and a "Stage 2027 -" or "#Discover I" in front. Only in the mail; the site keeps the posting's
+ * own title. When too little is left, it stays as cleanTitle has it. */
+export function mailTitle(title: string, city: string, company: string): string {
+  const t = title
+    .replace(/\s*\((?:[mfwdx]\s*\/\s*){1,3}div\.?\)/gi, "")
+    .replace(/\s*\((?:(?:h|f|nb)\s*\/\s*){1,2}(?:h|f|nb)\)/gi, "")
+    .replace(/\s*\((?:she|he|they)(?:\s*\/\s*(?:she|he|they)){1,2}\)/gi, "")
+    .replace(/^stage(?:\s+20\d\d)?\s*[-–—:]\s*/i, "")
+    .replace(/^#\w+\s+[I|]\s+/, "");
+  const short = cleanTitle(t, city, company);
+  return short.length >= 8 ? short : cleanTitle(title, city, company);
+}
+
 /** One line per company (and per deadline, for roles that close), in the order the items come. */
 function group(items: Item[], byDeadline: boolean): Group[] {
   const out = new Map<string, Group>();
   for (const x of items) {
-    // by name, so Google Amsterdam and Google London are one line
-    const k = byDeadline ? `${x.company}|${x.closes ?? ""}` : x.company;
+    // by name, so Google Amsterdam and Google London are one line, and Google (Munich) goes in it too
+    const name = companyOf(x.company);
+    const k = byDeadline ? `${name}|${x.closes ?? ""}` : name;
+    const title = mailTitle(x.title, x.city, x.company);
     const g = out.get(k);
     if (g) {
       // the label only stays when it counts for every role in the line
       if (x.reapplyTag !== g.reapplyTag) g.reapplyTag = "";
       // the same role in another city is one link
-      const title = cleanTitle(x.title, x.city, x.company);
       if (!g.roles.some((r) => r.title === title)) g.roles.push({ title, href: href(x) });
       if (!g.cities.includes(x.city)) g.cities.push(x.city);
+      g.pages++;
       continue;
     }
     out.set(k, {
-      company: x.company,
+      company: name,
       slug: x.slug,
       cities: [x.city],
-      roles: [{ title: cleanTitle(x.title, x.city, x.company), href: href(x) }],
+      roles: [{ title, href: href(x) }],
       daysLeft: x.daysLeft,
       closes: x.closes,
       when: x.when,
       opens: x.opens,
       process: x.how ? shortProcess(x.how) : "",
       reapplyTag: x.reapplyTag,
+      pages: 1,
     });
   }
   return [...out.values()];
+}
+
+/** The line the subject leads with: the first deadline of the company with the most role pages closing this week,
+ * so a programme in five cities comes before one role in one town. The sooner one when they're as big. */
+export function leadOf(closing: Group[]): Group | undefined {
+  const pages = new Map<string, number>();
+  for (const g of closing) pages.set(g.company, (pages.get(g.company) ?? 0) + g.pages);
+  // the lines are in deadline order, so a company's first line is its first deadline
+  return closing.reduce<Group | undefined>((best, g) => (!best || pages.get(g.company)! > pages.get(best.company)! ? g : best), undefined);
 }
 
 const where = (g: Group) => (g.cities.length <= 2 ? and(g.cities) : `${g.cities.length} cities`);
 
 // ---------- the words ----------
 
-function subjectOf(closing: Group[], fresh: Group[], coming: Group[]): string {
-  if (closing.length) {
-    const [a, b] = closing;
-    const da = dayWord(a.daysLeft!, a.closes!);
-    if (!b) return `${a.company} closes ${da}`;
-    const db = dayWord(b.daysLeft!, b.closes!);
-    if (a.company === b.company) return `${a.company} closes ${da}`;
-    return da === db ? `${a.company} and ${b.company} close ${da}` : `${a.company} closes ${da}, ${b.company} ${db}`;
+/** With something closing: the biggest deadline and how many other companies close this week,
+ * "Google closes Sunday, and 6 more companies this week". */
+export function subjectOf(lead: Group | undefined, companies: number, fresh: Group[], coming: Group[]): string {
+  if (lead) {
+    const first = `${lead.company} closes ${dayWord(lead.daysLeft!, lead.closes!)}`;
+    const more = companies - 1;
+    const long = `${first}, and ${more} more ${more === 1 ? "company" : "companies"} this week`;
+    return more > 0 && long.length <= 90 ? long : first;
   }
   if (fresh.length) return `New: ${and(fresh.slice(0, 3).map((g) => g.company))}`;
   const c = coming.find((g) => g.opens);
   return c ? `${c.company} opens ${openWord(c.opens!)}` : `${coming[0].company}: ${coming[0].when}`;
 }
 
-function preheaderOf(closing: Group[], fresh: Group[], coming: Group[]): string {
+export function preheaderOf(lead: Group | undefined, closing: Group[], fresh: Group[], coming: Group[]): string {
   const parts: string[] = [];
-  const later = closing.slice(2).map((g) => g.company).filter((n) => !closing.slice(0, 2).some((g) => g.company === n));
-  const names = [...new Set(later)].slice(0, 2);
-  if (closing.length && names.length) parts.push(`${and(names)} ${names.length === 1 ? "closes" : "close"} this week too.`);
-  if (fresh.length && closing.length) parts.push(`New roles at ${and(fresh.slice(0, 3).map((g) => g.company))}.`);
+  if (lead) {
+    // the next two companies by deadline; the subject already has the lead's
+    const others: Group[] = [];
+    for (const g of closing) if (g.company !== lead.company && !others.some((o) => o.company === g.company)) others.push(g);
+    const [p, q] = others.map((g) => ({ name: g.company, day: dayWord(g.daysLeft!, g.closes!) }));
+    if (p && q) parts.push(p.day === q.day ? `${p.name} and ${q.name} close ${p.day}.` : `${p.name} closes ${p.day}, ${q.name} ${q.day}.`);
+    else if (p) parts.push(`${p.name} closes ${p.day}.`);
+  }
+  if (fresh.length && lead) parts.push(`New roles at ${and(fresh.slice(0, 3).map((g) => g.company))}.`);
   // with nothing closing the subject names the companies, so the first line names the roles
-  if (fresh.length && !closing.length) {
+  if (fresh.length && !lead) {
     const roles = fresh.flatMap((g) => g.roles.map((r) => `${r.title} at ${g.company}`));
     parts.push(`${roles[0]}${roles.length > 1 ? `, and ${roles.length - 1} more` : ""}.`);
   }
   const c = coming.find((g) => g.opens);
   // without anything closing or new, the subject already names the first opening
-  if (c && (closing.length || fresh.length)) parts.push(`${c.company} opens ${openWord(c.opens!)}.`);
+  if (c && (lead || fresh.length)) parts.push(`${c.company} opens ${openWord(c.opens!)}.`);
+  // one company closes and nothing else happens: the role, not "Nothing closes this week"
+  if (!parts.length && lead) parts.push(`${lead.roles[0].title}, ${where(lead)}.`);
   if (!parts.length) parts.push(coming.slice(1).map((g) => `${g.company}: ${g.when.replace(/\.$/, "")}.`).join(" ") || "Nothing closes this week.");
   return parts.join(" ");
 }
@@ -169,7 +208,9 @@ const display = "'Libre Baskerville',Georgia,'Times New Roman',serif";
 const sans = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const a = (url: string, text: string, style = "") => `<a href="${esc(url)}" style="color:${link};${style}">${esc(text)}</a>`;
+/** Links to the site get ?ref=mail, so GoatCounter shows the visits that came from the mail. Not the unsubscribe link. */
+export const fromMail = (url: string) => (url.startsWith(`${site}/`) ? `${url}${url.includes("?") ? "&" : "?"}ref=mail` : url);
+const a = (url: string, text: string, style = "") => `<a href="${esc(fromMail(url))}" style="color:${link};${style}">${esc(text)}</a>`;
 
 function label(text: string, color: string, top: boolean): string {
   const rule = top ? `border-top:1px solid ${line};padding-top:14px;margin-top:22px;` : "margin-top:18px;";
@@ -201,11 +242,12 @@ function closingRow(g: Group): string {
 </div>`;
 }
 
+/** A new role is title, company and city; how they hire is on the role page. A re-apply rule stays. */
 function freshRow(g: Group): string {
-  const how = howLine(g);
+  const tag = g.reapplyTag ? `<b style="color:${soon};">Re-apply: ${esc(g.reapplyTag)}.</b>` : "";
   return `<div style="margin-top:10px;">
 <div style="font-family:${serif};font-size:15px;line-height:1.5;color:${ink};">${roleLinks(g)} <span style="color:${muted};">· ${esc(g.company)}, ${esc(where(g))}</span></div>
-${how ? `<div style="font-family:${serif};font-size:14px;line-height:1.5;color:${muted};margin-top:2px;">${how}</div>
+${tag ? `<div style="font-family:${serif};font-size:14px;line-height:1.5;color:${muted};margin-top:2px;">${tag}</div>
 ` : ""}</div>`;
 }
 
@@ -239,10 +281,10 @@ function render(m: Omit<MailEdition, "html">, perCountry: boolean): string {
 <tr><td style="padding-bottom:6px;font-family:${display};font-size:22px;font-weight:bold;color:${ink};">internradar</td>
 <td align="right" style="padding-bottom:6px;font-family:${sans};font-size:12px;color:${dim};">${esc(e.name)} · week ${m.week}</td></tr>
 </table>
-${parts.join("\n")}
+${m.note ? `<div style="margin-top:16px;font-family:${serif};font-size:16px;line-height:1.5;color:${ink};">${esc(m.note)}</div>\n` : ""}${parts.join("\n")}
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:24px;">
 <tr><td align="center" bgcolor="${ink}" style="background:${ink};padding:13px 12px;">
-<a href="${esc(all)}" style="font-family:${sans};font-size:15px;font-weight:bold;color:${paper};text-decoration:none;display:block;">${esc(button)}</a>
+<a href="${esc(fromMail(all))}" style="font-family:${sans};font-size:15px;font-weight:bold;color:${paper};text-decoration:none;display:block;">${esc(button)}</a>
 </td></tr>
 </table>
 <div style="margin-top:18px;font-family:${serif};font-size:13px;font-style:italic;line-height:1.55;color:${dim};">Applied to one of these? ${a(`${site}/share/`, "Tell the next person how it went")}, without your name.${perCountry ? ` Want other countries? ${a(`${site}/alerts/`, "Pick another edition")}.` : ""}</div>
@@ -255,9 +297,11 @@ ${parts.join("\n")}
 
 /** The editions for the week of `now`, one per edition that has something to say. */
 /** `perCountry` off: only the edition for all of Europe. */
-export function mailEditions(now = today(), perCountry = true): MailEdition[] {
+export function mailEditions(now = today(), perCountry = true, notes: Record<string, string> = mailNotes): MailEdition[] {
   const items = buildItems(now);
-  const { year, week } = isoWeek(now);
+  const { year, week, monday } = isoWeek(now);
+  // a line written by hand goes only in the week it was written for, so it never goes out twice
+  const note = (notes[monday] ?? "").replace(/\s+/g, " ").trim();
   const out: MailEdition[] = [];
   for (const e of perCountry ? editions : editions.filter((x) => x.code === "EU")) {
     const mine = e.code === "EU" ? items : items.filter((x) => x.country === e.code);
@@ -279,7 +323,10 @@ export function mailEditions(now = today(), perCountry = true): MailEdition[] {
       false,
     );
 
+    const lead = leadOf(closingAll);
     const closing = closingAll.slice(0, cap);
+    // the line the subject names is always in the mail, in place of the last one (it closes as late or later)
+    if (lead && !closing.includes(lead)) closing[cap - 1] = lead;
     const fresh = freshAll.slice(0, 4);
     // openings with a date first; the vaguer ones only when there is little else
     const dated = comingAll.filter((g) => g.opens);
@@ -290,10 +337,11 @@ export function mailEditions(now = today(), perCountry = true): MailEdition[] {
       edition: e,
       key: `${e.code.toLowerCase()}-${year}-w${week}`,
       week,
-      subject: subjectOf(closing, fresh, coming),
-      preheader: preheaderOf(closing, fresh, coming),
+      subject: subjectOf(lead, new Set(closingAll.map((g) => g.company)).size, fresh, coming),
+      preheader: preheaderOf(lead, closing, fresh, coming),
+      note,
       closing,
-      closingMore: closingAll.slice(cap).reduce((n, g) => n + g.roles.length, 0),
+      closingMore: closingAll.filter((g) => !closing.includes(g)).reduce((n, g) => n + g.roles.length, 0),
       fresh,
       freshMore: freshAll.length - fresh.length,
       coming,

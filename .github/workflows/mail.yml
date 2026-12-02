@@ -23,6 +23,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # the posting check of the last full deploy, so the mail leaves out postings that are gone, like the site does
+      - name: Last posting check
+        uses: actions/cache/restore@v4
+        with:
+          path: site/.linkcheck.json
+          key: linkcheck-${{ github.run_id }}
+          restore-keys: linkcheck-
       - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/mail-edition.mts
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
