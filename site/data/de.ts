@@ -987,6 +987,21 @@ export const de: Company[] = [
     careersUrl: "https://www.infineon.com/careers/students-graduates/students",
     roles: [
       {
+        title: "Working Student - Automation and AI Engineering for Support Workflows (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's student in computer science, software engineering, data science, AI, IT or similar; Python, shell scripting and JavaScript; VS Code, n8n, Jira and vector databases a plus; good English.",
+        process: "Not stated",
+        reapply: "Not stated. You may apply to more than one position at the same time.",
+        source: "https://jobs.infineon.com/careers/job/563808972434636",
+        checked: "2026-12-04",
+        city: "Munich",
+      },
+      {
         title: "Working Student - AI & Digitalization in Technical Marketing (f/m/div)",
         kind: "Internship",
         field: "Data and AI",
@@ -1332,6 +1347,7 @@ export const de: Company[] = [
       { url: "https://jobs.infineon.com/careers/job/563808971922173", checked: "2026-11-16" },
       { url: "https://jobs.infineon.com/careers/job/563808972458169", checked: "2026-12-03" },
       { url: "https://jobs.infineon.com/careers/job/563808972474840", checked: "2026-12-04" },
+      { url: "https://jobs.infineon.com/careers/job/563808972434636", checked: "2026-12-04" },
     ],
   },
   {
