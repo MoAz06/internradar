@@ -3098,6 +3098,20 @@ export const nl: Company[] = [
     careersUrl: "https://www.tomtom.com/careers/students/",
     roles: [
       {
+        title: "Software & Data Engineer Internship",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4",
+        checked: "2026-12-03",
+        auto: true,
+      },
+      {
         title: "Software Engineering Internship - API Management",
         kind: "Internship",
         field: "Software",

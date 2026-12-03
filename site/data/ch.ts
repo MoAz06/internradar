@@ -609,6 +609,20 @@ export const ch: Company[] = [
     careersUrl: "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
     roles: [
       {
+        title: "Research Scientist Intern - 2027",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742",
+        checked: "2026-12-03",
+        auto: true,
+      },
+      {
         title: "Math Device Extension Libraries Intern - 2027",
         kind: "Internship",
         field: "Software",

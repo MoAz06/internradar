@@ -7,6 +7,10 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164491498) | 2026-12-03 |
+| Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164768569) | 2026-12-03 |
+| Stage - Data Engineer - Services Financiers - Ile-de-France | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000165010488) | 2026-12-03 |
+| Stage - Analyste VOC - Cybersécurité - Île-De-France | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164980793) | 2026-12-03 |
 | Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164261808) | 2026-12-01 |
 | Stage - Développeur(se) Java  - Services Financiers - Orléans | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or university student familiar with Java; insurance and social-protection clients. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000148785984) | 2026-11-29 |
 | Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Open, no deadline listed | Not stated | Not stated | Master's or engineering school student with algorithms and data structures, Java and React; banking client, Java and Cobol. Posting in French. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000145927008) | 2026-11-29 |

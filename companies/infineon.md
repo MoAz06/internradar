@@ -7,6 +7,8 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student – CI/CD & AI Engineering (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972446712) | 2026-12-03 |
+| Working Student – R&D Software Development & Agentic Workflows (f/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972413993) | 2026-12-03 |
 | Working Student - Portfolio Management Support for Data Analytics (f/m/div) | Open, no deadline listed | Not stated | Not stated | Student of industrial engineering, electronic engineering, business management or similar; AI prompting, VS Code, GitHub, MCP, Jira, Knime, and JavaScript, Python or another language; good English and German. In the Test Technology Digital Mixed Signal team. | [link](https://jobs.infineon.com/careers/job/563808972458169) | 2026-12-03 |
 | Working Student - Test Automation (f/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972398954) | 2026-11-25 |
 | Working Student – Standard Cells Verification (f/m/div) – HRC1893656 | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972398712) | 2026-11-24 |

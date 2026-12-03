@@ -7,6 +7,9 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum Softwareentwicklung - Computer Vision und AI | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164593338) | 2026-12-03 |
+| Praktikum im Bereich Software Engineering | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164541161) | 2026-12-03 |
+| Werkstudent im Fertigungsbereich Backend für Automatisierung und Augmented Reality (w/m/div.) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165002919) | 2026-12-03 |
 | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164305545) | 2026-12-01 |
 | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Open, no deadline listed | By agreement | 6 months, mandatory internship | Studies in simulation engineering, informatics, industrial, mechanical or electrical engineering; strong Tecnomatix Plant Simulation and SimTalk 2.0, Python a plus; on site; English or German. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163872029) | 2026-11-29 |
 | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163210699) | 2026-11-24 |

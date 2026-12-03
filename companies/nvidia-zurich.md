@@ -7,6 +7,7 @@ Careers page: https://www.nvidia.com/en-us/about-nvidia/careers/university-recru
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Research Scientist Intern - 2027 | Open, no deadline listed |  | Not stated |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742) | 2026-12-03 |
 | Math Device Extension Libraries Intern - 2027 | Open, no deadline listed | 2027 (month not stated) | Not stated | Pursuing an MS or PhD in CS, AI, Applied Mathematics or related | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Math-Device-Extension-Libraries-Intern---2027_JR2028208) | 2026-11-16 |
 | Software Engineering Intern, Physics Simulation - 2027 | Open, no deadline listed | During 2027 | 6 months | Pursuing an MS or PhD in CS, Robotics, Physics or related | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Software-Engineering-Intern--Physics-Simulation---2027_JR2029066) | 2026-11-16 |
 | AI Compiler Intern, CUDA Tile IR - Summer 2027 | Open, no deadline listed | Summer 2027 | Not stated | Pursuing a Bachelor's, Master's or PhD in CE, EE, CS or similar | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069) | 2026-11-16 |
