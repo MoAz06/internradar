@@ -10,6 +10,20 @@ export const es: Company[] = [
     careersUrl: "https://careers.glovoapp.com/jobs-at-glovo/",
     roles: [
       {
+        title: "Tech Internship Program (They/She/He)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Intakes in April and October; the posting still names 20 April 2026 as the kick-off",
+        duration: "6 months; full time preferred, or at least 4 hours a day part time",
+        eligibility: "Student or recent graduate in a STEM subject with strong computer science knowledge; Java, Python or another language; English; based in or near Barcelona. Backend work in Java and Kotlin, with a chance of a junior backend job after.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/DeliveryHero/744000164188729",
+        checked: "2026-12-03",
+      },
+      {
         title: "Data Intern",
         kind: "Internship",
         field: "Data and AI",
@@ -56,6 +70,7 @@ export const es: Company[] = [
       { url: "https://careers.glovoapp.com/job/data-analyst-intern-in-barcelona-spain-jid-744000133574326/", checked: "2026-11-17" },
       { url: "https://careers.glovoapp.com/our-hiring-process/", checked: "2026-11-19" },
       { url: "https://careers.glovoapp.com/early-careers/", checked: "2026-11-19" },
+      { url: "https://jobs.smartrecruiters.com/DeliveryHero/744000164188729", checked: "2026-12-03" },
     ],
   },
   {
