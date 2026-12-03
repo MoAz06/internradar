@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1043-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1044-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -499,6 +499,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Mandatory Internship AI Agent for Automated Machine Diagnostics and Root-Cause Analysis | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | February 2027 | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Internship Agentic AI for Automated Code Generation in Safety-Critical Embedded Software | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | By agreement | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI (ETAS) | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | By agreement | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
+| [Infineon Technologies](companies/infineon.md) | Working Student - Portfolio Management Support for Data Analytics (f/m/div) | Munich | 🟢 | – | Apply with a CV in English, proof of enrolment, a transcript no older than 6 months and your school leaving certificate. | Not stated | 3 Dec |
 | [Infineon Technologies](companies/infineon.md) | Working Student - Test Automation (f/m/div) | Munich | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 25 Nov |
 | [Infineon Technologies](companies/infineon.md) | Working Student – Standard Cells Verification (f/m/div) – HRC1893656 | Munich | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 24 Nov |
 | [Infineon Technologies](companies/infineon.md) | Master Thesis - SiC for Data Center Cooling (f/m/div) | Munich | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 24 Nov |

@@ -1063,7 +1063,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "accenture-poland|Software Engineer (C++) Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1":{"added":"2026-12-01","statuses":[["2026-12-01","open"]]},
   "bosch-braga|Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164239489":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "nvidia-germany|Software Engineer Intern - Test Infrastructure|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "philips|Internship: Sports Analytics from 3D Video (Master)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
+  "philips|Internship: Sports Analytics from 3D Video (Master)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "infineon|Working Student - Portfolio Management Support for Data Analytics (f/m/div)|https://jobs.infineon.com/careers/job/563808972458169":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
 };
 
 /** Per company slug: the day it was added. */

@@ -7,6 +7,7 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student - Portfolio Management Support for Data Analytics (f/m/div) | Open, no deadline listed | Not stated | Not stated | Student of industrial engineering, electronic engineering, business management or similar; AI prompting, VS Code, GitHub, MCP, Jira, Knime, and JavaScript, Python or another language; good English and German. In the Test Technology Digital Mixed Signal team. | [link](https://jobs.infineon.com/careers/job/563808972458169) | 2026-12-03 |
 | Working Student - Test Automation (f/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972398954) | 2026-11-25 |
 | Working Student – Standard Cells Verification (f/m/div) – HRC1893656 | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972398712) | 2026-11-24 |
 | Master Thesis - SiC for Data Center Cooling (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972420840) | 2026-11-24 |
@@ -59,5 +60,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.infineon.com/careers/job/563808972098778 checked 2026-11-16
 - https://jobs.infineon.com/careers/job/563808972302838 checked 2026-11-16
 - https://jobs.infineon.com/careers/job/563808971922173 checked 2026-11-16
+- https://jobs.infineon.com/careers/job/563808972458169 checked 2026-12-03
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

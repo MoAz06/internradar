@@ -904,6 +904,21 @@ export const de: Company[] = [
     careersUrl: "https://www.infineon.com/careers/students-graduates/students",
     roles: [
       {
+        title: "Working Student - Portfolio Management Support for Data Analytics (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student of industrial engineering, electronic engineering, business management or similar; AI prompting, VS Code, GitHub, MCP, Jira, Knime, and JavaScript, Python or another language; good English and German. In the Test Technology Digital Mixed Signal team.",
+        process: "Apply with a CV in English, proof of enrolment, a transcript no older than 6 months and your school leaving certificate.",
+        reapply: "Not stated",
+        source: "https://jobs.infineon.com/careers/job/563808972458169",
+        checked: "2026-12-03",
+        city: "Munich",
+      },
+      {
         title: "Working Student - Test Automation (f/m/div)",
         kind: "Internship",
         field: "Other tech",
@@ -1186,6 +1201,7 @@ export const de: Company[] = [
       { url: "https://jobs.infineon.com/careers/job/563808972098778", checked: "2026-11-16" },
       { url: "https://jobs.infineon.com/careers/job/563808972302838", checked: "2026-11-16" },
       { url: "https://jobs.infineon.com/careers/job/563808971922173", checked: "2026-11-16" },
+      { url: "https://jobs.infineon.com/careers/job/563808972458169", checked: "2026-12-03" },
     ],
   },
   {
