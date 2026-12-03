@@ -1083,7 +1083,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "graphcore-gdansk|Cloud Software Engineering Intern|https://job-boards.greenhouse.io/graphcore/jobs/8959826002":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "bosch|Mandatory Internship Data Analysis & Quality Management in Automotive|https://jobs.smartrecruiters.com/BoschGroup/744000164981395":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "bosch|Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools|https://jobs.smartrecruiters.com/BoschGroup/744000164590420":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "qualcomm-stockholm|FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden|https://careers.qualcomm.com/careers/job/446722444291":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]}
+  "qualcomm-stockholm|FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden|https://careers.qualcomm.com/careers/job/446722444291":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "celonis-madrid|Intern AI & Management Consulting (Agentic Customer Journey)|https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]}
 };
 
 /** Per company slug: the day it was added. */

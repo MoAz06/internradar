@@ -983,6 +983,20 @@ export const es: Company[] = [
     careersUrl: "https://careers.celonis.com/early-careers",
     roles: [
       {
+        title: "Intern AI & Management Consulting (Agentic Customer Journey)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "January 2027",
+        duration: "At least 5 months, full time",
+        eligibility: "Student of computer science, information systems, data science, industrial engineering, business or economics; hands-on work with LLMs (prompting, agents, LLM APIs) shown in projects or coursework; Python and SQL; business cases and process thinking; fluent English. APIs, n8n, Zapier or Make, and consulting experience a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
+        checked: "2026-12-04",
+      },
+      {
         title: "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
         kind: "Internship",
         field: "Data and AI",
@@ -1006,6 +1020,7 @@ export const es: Company[] = [
       { url: "https://job-boards.greenhouse.io/celonis/jobs/8208057003", checked: "2026-11-29" },
       { url: "https://careers.celonis.com/early-careers", checked: "2026-11-29" },
       { url: "https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003", checked: "2026-11-29" },
+      { url: "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003", checked: "2026-12-04" },
     ],
     notes: [
       "The Madrid internships are full time for at least five months, from January 2027, in English.",

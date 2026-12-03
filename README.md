@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1063-blue) ![checked](https://img.shields.io/badge/last%20checked-4%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1064-blue) ![checked](https://img.shields.io/badge/last%20checked-4%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1042,6 +1042,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 Software Engineering DevOps, Test Automation & AI Agents Intern | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 Network and Storage Systems Intern – Mission-Critical Data Integration | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-spain.md) | #Discover II 2026-2027 Internship in Service Data Integration | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Celonis](companies/celonis-madrid.md) | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 4 Dec |
 | [Celonis](companies/celonis-madrid.md) | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 29 Nov |
 
 16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
