@@ -11,7 +11,7 @@ import { ruleFor } from "./reapply.ts";
 
 /** The company's step that says most in one line: the first about a test or an interview, else the first that
  * says anything. "You apply online" alone tells a student little. */
-function companyStep(lines: string[]): string {
+export function companyStep(lines: string[]): string {
   const said = lines.filter((p) => !/not (described|stated)/i.test(p));
   const line = said.find((p) => /interview|assess|test|coding|exercise|hirevue|case|screening|call/i.test(p)) ?? said[0] ?? "";
   // on its own the line has nothing before it: "Then you have a call" becomes "You have a call"

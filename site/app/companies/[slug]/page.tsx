@@ -9,11 +9,11 @@ import { companies, countries, links } from "@/data/companies";
 import { longDate, stripProtocol } from "@/lib/format";
 import { fuzzyDate, live, stale, today } from "@/lib/live";
 import { og } from "@/lib/og";
-import { reportUrl, roleHref } from "@/lib/items";
+import { reportUrl, roleHref, shortProcess } from "@/lib/items";
 import { shareUrl } from "@/lib/share";
 import { calendarLinks } from "@/lib/calendarLinks";
 import type { CandidateReport } from "@/data/types";
-import { buildItems } from "@/lib/buildItems";
+import { buildItems, companyStep } from "@/lib/buildItems";
 import { eventsFor } from "@/lib/ics";
 import { historyStart } from "@/data/history";
 import { opened } from "@/data/opened";
@@ -30,7 +30,7 @@ import { cityPages, citiesOf } from "@/lib/landing";
 import { breadcrumbs } from "@/lib/schema";
 import { faqSchema } from "@/lib/answers";
 import { companyFaq } from "@/lib/companyFaq";
-import { reapplyOn } from "@/lib/reapply";
+import { reapplyOn, ruleFor } from "@/lib/reapply";
 import { toolLinks } from "@/lib/testPages";
 import { testsOf } from "@/lib/tests";
 import { companyShare, companyText, companyTitle, namesSteps } from "@/lib/titles";
@@ -103,10 +103,76 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
   const daysTo = (d: string) => Math.round((Date.parse(d) - Date.parse(now)) / 86_400_000);
   const reapply = reapplyOn(c);
   const hasRule = reapply !== "";
+  // what the title promises, right under the name: the step that says most, and the rule on applying again in a few words
+  const step = shortProcess(companyStep(c.process), 160);
+  const rule = ruleFor(c);
+  const ruleWords = rule?.rule ?? reapply;
+  // closed roles fold away under the open ones, so the hiring steps come sooner
+  const shown = states.filter((s) => s.l.status !== "closed").map((s) => s.r);
+  const shut = states.filter((s) => s.l.status === "closed").map((s) => s.r);
   const payMentioned = c.pay.some((p) => /\d/.test(p) && /€|£|CHF|EUR|GBP|DKK|SEK|NOK|PLN|salary|pay|allowance|remuneration/i.test(p));
   // the questions people type about this company, answered from the same data as the page
   const faq = companyFaq(c, mine, now);
   const tools = toolLinks(testsOf([...c.process, ...c.roles.map((r) => r.process ?? "")]));
+
+  /** One role in the list: its title, status, start, who can apply and the links. */
+  const roleRow = (r: (typeof c.roles)[number]) => {
+    const x = itemOf(r.title, r.source);
+    const st = live(r, now);
+    return (
+      <li key={r.title + r.source} className="py-4">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+          <div className="min-w-0 flex-1">
+            {x ? (
+              <Link href={roleHref(x.key)} className="font-serif text-[17px] font-semibold leading-snug text-ink hover:underline">
+                {r.title}
+              </Link>
+            ) : (
+              <span className="font-serif text-[17px] font-semibold leading-snug text-ink">{r.title}</span>
+            )}
+            <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+              <StatusLabel status={st.status} text={st.long} />
+              {r.city && <span className="font-sans text-[13px] text-muted">{r.city}</span>}
+              <span className="mono text-[12px] text-dim">
+                Start: {r.start || "On the posting"}
+                {r.duration ? ` · ${r.duration}` : ""}
+              </span>
+            </div>
+            <p className="mt-1.5 font-sans text-[13.5px] leading-[1.45] text-muted">
+              <span className="font-medium text-ink">Who can apply:</span> {r.eligibility || "On the posting"}
+            </p>
+            <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-0 font-sans text-[13px] text-dim">
+              {opened[r.source] && <span className="py-1">Posted {longDate(opened[r.source])}</span>}
+              {x && x.added > historyStart && <span className="py-1">Listed since {longDate(x.added)}</span>}
+              {x && <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="inline-flex min-h-11 items-center" />}
+              <a
+                href={reportUrl({ company: c.name, title: r.title, source: r.source })}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-11 items-center underline underline-offset-2 hover:text-ink"
+              >
+                Report error
+                <span className="sr-only"> in {r.title}</span>
+                <NewTab />
+              </a>
+            </div>
+          </div>
+          <div className="shrink-0">
+            <a
+              href={r.source}
+              target="_blank"
+              rel="noreferrer"
+              className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-3.5 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink transition-colors hover:bg-ink hover:text-bg"
+            >
+              Posting
+              <Icon name="ext" className="h-3.5 w-3.5" />
+              <NewTab />
+            </a>
+          </div>
+        </div>
+      </li>
+    );
+  };
 
   return (
     <>
@@ -157,7 +223,40 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                 </div>
               </div>
 
-              <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 border-y border-line py-3.5 sm:grid-cols-5">
+              <dl className="mt-5 space-y-3">
+                {step && (
+                  <div>
+                    <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">How {c.name} hires</dt>
+                    <dd className="mt-1 font-serif text-[16px] leading-[1.5] text-ink">
+                      {step}
+                      {c.process.length > 1 && (
+                        <>
+                          {" "}
+                          <a href="#hiring-heading" className="link font-sans text-[14px] whitespace-nowrap">
+                            All {c.process.length} steps
+                          </a>
+                        </>
+                      )}
+                    </dd>
+                  </div>
+                )}
+                <div>
+                  <dt className={`mono text-[12px] font-medium tracking-[0.04em] uppercase ${ruleWords ? "text-soon" : "text-dim"}`}>Re-apply</dt>
+                  <dd className={`mt-1 font-serif text-[16px] leading-[1.5] ${ruleWords ? "text-ink" : "text-muted"}`}>
+                    {ruleWords || "Not stated"}
+                    {rule && (
+                      <>
+                        {" "}
+                        <a href={`/reapply/#${rule.slug}`} className="link font-sans text-[14px] whitespace-nowrap">
+                          Quote and source
+                        </a>
+                      </>
+                    )}
+                  </dd>
+                </div>
+              </dl>
+
+              <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3 border-y border-line py-3.5 sm:grid-cols-4">
                 <div>
                   <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Office</dt>
                   <dd className="mt-0.5 font-sans text-[14px] font-semibold text-ink">{c.city}</dd>
@@ -196,18 +295,6 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                     )}
                   </dd>
                 </div>
-                <div>
-                  <dt className="mono text-[12px] font-medium tracking-[0.04em] uppercase text-dim">Re-apply</dt>
-                  <dd className={`mt-0.5 font-sans text-[14px] font-semibold ${hasRule ? "text-soon" : "text-muted"}`}>
-                    {hasRule ? (
-                      <a href="#reapply-policy" className="underline underline-offset-2">
-                        Stated, see the rule
-                      </a>
-                    ) : (
-                      "Not stated"
-                    )}
-                  </dd>
-                </div>
               </dl>
 
               {(soonRoles.length > 0 || seasonFacts(c).length > 0) && (
@@ -235,71 +322,26 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                   {String(c.roles.length).padStart(2, "0")} {c.roles.length === 1 ? "position" : "positions"}
                 </span>
               </div>
-              <ul className="divide-y divide-line">
-                {c.roles.map((r) => {
-                  const x = itemOf(r.title, r.source);
-                  const st = live(r, now);
-                  return (
-                    <li key={r.title + r.source} className="py-4">
-                      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-                        <div className="min-w-0 flex-1">
-                          {x ? (
-                            <Link href={roleHref(x.key)} className="font-serif text-[17px] font-semibold leading-snug text-ink hover:underline">
-                              {r.title}
-                            </Link>
-                          ) : (
-                            <span className="font-serif text-[17px] font-semibold leading-snug text-ink">{r.title}</span>
-                          )}
-                          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                            <StatusLabel status={st.status} text={st.long} />
-                            {r.city && <span className="font-sans text-[13px] text-muted">{r.city}</span>}
-                            <span className="mono text-[12px] text-dim">
-                              Start: {r.start || "On the posting"}
-                              {r.duration ? ` · ${r.duration}` : ""}
-                            </span>
-                          </div>
-                          <p className="mt-1.5 font-sans text-[13.5px] leading-[1.45] text-muted">
-                            <span className="font-medium text-ink">Who can apply:</span> {r.eligibility || "On the posting"}
-                          </p>
-                          <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-0 font-sans text-[13px] text-dim">
-                            {opened[r.source] && <span className="py-1">Posted {longDate(opened[r.source])}</span>}
-                            {x && x.added > historyStart && <span className="py-1">Listed since {longDate(x.added)}</span>}
-                            {x && <AddToCalendar events={eventsFor([x])} file={`/cal/${x.key}.ics`} className="inline-flex min-h-11 items-center" />}
-                            <a
-                              href={reportUrl({ company: c.name, title: r.title, source: r.source })}
-                              target="_blank"
-                              rel="noreferrer"
-                              className="inline-flex min-h-11 items-center underline underline-offset-2 hover:text-ink"
-                            >
-                              Report error
-                              <span className="sr-only"> in {r.title}</span>
-                              <NewTab />
-                            </a>
-                          </div>
-                        </div>
-                        <div className="shrink-0">
-                          <a
-                            href={r.source}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="mono inline-flex h-11 items-center gap-1.5 rounded-[2px] border border-ink bg-surface px-3.5 text-[12px] font-semibold tracking-[0.06em] uppercase text-ink transition-colors hover:bg-ink hover:text-bg"
-                          >
-                            Posting
-                            <Icon name="ext" className="h-3.5 w-3.5" />
-                            <NewTab />
-                          </a>
-                        </div>
-                      </div>
-                    </li>
-                  );
-                })}
-              </ul>
+              {shown.length > 0 ? (
+                <ul className="divide-y divide-line">{shown.map(roleRow)}</ul>
+              ) : (
+                <p className="py-4 font-sans text-[15px] text-muted">Nothing open at {c.name} right now.</p>
+              )}
+              {shut.length > 0 && (
+                <details className="group/closed border-t border-line">
+                  <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 font-sans text-[14px] text-muted hover:text-ink [&::-webkit-details-marker]:hidden">
+                    {shut.length} closed {shut.length === 1 ? "role" : "roles"}
+                    <Icon name="chevron" className="h-3.5 w-3.5 transition-transform group-open/closed:rotate-180" />
+                  </summary>
+                  <ul className="divide-y divide-line border-t border-line">{shut.map(roleRow)}</ul>
+                </details>
+              )}
             </section>
 
             {c.process.length > 0 && (
               <section aria-labelledby="hiring-heading">
                 <div className="flex items-baseline justify-between gap-3 border-b-2 border-ink pb-2.5">
-                  <h2 id="hiring-heading" className="font-display text-[22px] font-bold text-ink">
+                  <h2 id="hiring-heading" className="scroll-mt-16 font-display text-[22px] font-bold text-ink">
                     How {c.name} hires
                   </h2>
                   <span className="mono text-[12px] tracking-[0.04em] uppercase text-dim">
@@ -455,13 +497,14 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
             </section>
 
             <section className="border-t-2 border-ink pt-3.5">
+              {/* no empty "reports · 00" block: until the first report there is only the question */}
               <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-ink">
-                Candidate reports · {String(c.reports.length).padStart(2, "0")}
+                {c.reports.length > 0 ? `Candidate reports · ${String(c.reports.length).padStart(2, "0")}` : `Applied at ${c.name}?`}
               </h2>
               {summary && <p className="mt-2 font-sans text-[14px] font-semibold leading-[1.5] text-ink">{summary}</p>}
               {c.reports.length === 0 ? (
                 <p className="mt-2 font-serif text-[14.5px] leading-[1.48] text-muted">
-                  Applied at {c.name}? Share which online test you got and how many weeks it took. Anonymous, 60 seconds.
+                  Share which online test you got and how many weeks it took. Anonymous, 60 seconds.
                 </p>
               ) : (
                 <ul className="mt-3 divide-y divide-line">

@@ -32,7 +32,7 @@ import {
 import { changedPages } from "../lib/indexing.ts";
 import { changeDays, countOf } from "../lib/changes.ts";
 import { citiesOf, closesGroup, closesShort, payParts, toRows } from "../lib/rows.ts";
-import { buildItems } from "../lib/buildItems.ts";
+import { buildItems, companyStep } from "../lib/buildItems.ts";
 import { fits, isEmpty, type Profile } from "../lib/profile.ts";
 import { cleanTitle, dayWord, editions, fromMail, leadOf, mailEditions, mailTitle, preheaderOf, shortProcess, subjectOf, type Group } from "../lib/mailEdition.ts";
 import { mailNotes } from "../data/mailNotes.ts";
@@ -1113,6 +1113,31 @@ test("re-apply line on a role page: the role's own words, else the company's rul
   const rules = readFileSync(join(here, "..", "app", "reapply", "page.tsx"), "utf8");
   assert.ok(role.includes("href={`/reapply/#${rule.slug}`}"));
   assert.ok(rules.includes("<li key={r.slug} id={r.slug}"));
+});
+
+test("company pages: what the title promises is right under the name, in the company's own words", () => {
+  const page = readFileSync(join(here, "..", "app", "companies", "[slug]", "page.tsx"), "utf8");
+  // the page builds the two lines the same way as here, folds the closed roles and has no empty reports block
+  for (const bit of ["shortProcess(companyStep(c.process), 160)", "rule?.rule ?? reapply", "shut.map(roleRow)", "Applied at ${c.name}?"]) assert.ok(page.includes(bit), bit);
+  assert.ok(!page.includes("Stated, see the rule"));
+  let steps = 0;
+  for (const c of companies) {
+    const step = shortProcess(companyStep(c.process), 160);
+    const rule = ruleFor(c);
+    const words = rule?.rule ?? reapplyOn(c);
+    // the title says "hiring process": a step under the name, short enough for a phone (a cut adds ", and more")
+    if (namesSteps(c)) assert.ok(step && step.length <= 170, c.slug);
+    // and it is one of the company's own steps, at most cut short
+    if (step) {
+      const said = step.replace(/(, and more|\.\.\.”)$/, "").toLowerCase();
+      assert.ok(c.process.some((p) => p.replace(/\s+/g, " ").toLowerCase().includes(said)), c.slug);
+      steps++;
+    }
+    // the title says "re-apply rule": the rule under the name, in the few words of /reapply/ when the company is there
+    if (reapplyOn(c)) assert.ok(words, c.slug);
+    if (rule) assert.equal(words, rule.rule, c.slug);
+  }
+  assert.ok(steps > 250);
 });
 
 test("online test pages: a page only for tools two companies name, every line from a company's own steps", () => {
