@@ -1060,7 +1060,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Chef/fe de projet - Cybersécurité - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000164384748":{"added":"2026-12-01","statuses":[["2026-12-01","open"]]},
   "airbus-spain|#Discover I 2027-2028 Data Analytics for SA Internship|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492":{"added":"2026-12-01","statuses":[["2026-12-01","open"]]},
   "bosch-braga|Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164291879":{"added":"2026-12-01","statuses":[["2026-12-01","open"]]},
-  "accenture-poland|Software Engineer (C++) Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1":{"added":"2026-12-01","statuses":[["2026-12-01","open"]]}
+  "accenture-poland|Software Engineer (C++) Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1":{"added":"2026-12-01","statuses":[["2026-12-01","open"]]},
+  "bosch-braga|Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164239489":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
 };
 
 /** Per company slug: the day it was added. */

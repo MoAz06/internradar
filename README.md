@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1040-blue) ![checked](https://img.shields.io/badge/last%20checked-1%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1041-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1031,6 +1031,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Cloudflare](companies/cloudflare-lisbon.md) | Software Engineer Intern (2027) | Lisbon | 🟢 rolling | January 2027 (Winter/Spring term) or May 2027 (Summer term) | Not stated | Not stated | 17 Nov |
+| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Ovar | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 1 Dec |
 | [Bosch](companies/bosch-braga.md) | Academic Internship in Computer Science (f/m/div.) | Braga | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Bosch](companies/bosch-braga.md) | DevOps Engineer - Internship (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |

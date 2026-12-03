@@ -7,6 +7,7 @@ Careers page: https://careers.smartrecruiters.com/BoschGroup
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Open, no deadline listed | Not stated | Not stated | Bachelor's or master's student or recent graduate in computer science, electrical, electronic, mechatronic or computer engineering; TypeScript and React, Python with FastAPI, Git; basics of UART, CAN, USB, SPI or I2C; English. In the eBike software team. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) | 2026-12-03 |
 | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) | 2026-12-01 |
 | Academic Internship in Computer Science (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163410519) | 2026-11-25 |
 | DevOps Engineer - Internship (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000143455469) | 2026-11-20 |
@@ -50,5 +51,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000142096739 checked 2026-11-17
 - https://www.bosch.pt/carreiras/ofertas-de-emprego/ checked 2026-11-19
 - https://www.bosch.com/careers/faq/ checked 2026-11-19
+- https://jobs.smartrecruiters.com/BoschGroup/744000164239489 checked 2026-12-03
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

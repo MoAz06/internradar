@@ -46,6 +46,21 @@ export const pt: Company[] = [
     careersUrl: "https://careers.smartrecruiters.com/BoschGroup",
     roles: [
       {
+        title: "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bachelor's or master's student or recent graduate in computer science, electrical, electronic, mechatronic or computer engineering; TypeScript and React, Python with FastAPI, Git; basics of UART, CAN, USB, SPI or I2C; English. In the eBike software team.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164239489",
+        checked: "2026-12-03",
+        city: "Ovar",
+      },
+      {
         title: "Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -246,6 +261,7 @@ export const pt: Company[] = [
       { url: "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000142096739", checked: "2026-11-17" },
       { url: "https://www.bosch.pt/carreiras/ofertas-de-emprego/", checked: "2026-11-19" },
       { url: "https://www.bosch.com/careers/faq/", checked: "2026-11-19" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164239489", checked: "2026-12-03" },
     ],
   },
   {
