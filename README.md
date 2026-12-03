@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1043-blue) ![checked](https://img.shields.io/badge/last%20checked-1%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1041-blue) ![checked](https://img.shields.io/badge/last%20checked-1%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -805,7 +805,6 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| The Core Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| FICC and Equities (Sales and Trading) Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Airbus](companies/airbus-toulouse.md) | STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 1 Dec |
-| [Airbus](companies/airbus-toulouse.md) | Stage 2027 - Commercial(e) Cyberdéfense (F/H) | Toulouse | 🟢 | – | See the company page | Not stated | 27 Nov |
 | [Airbus](companies/airbus-toulouse.md) | ATR – Internship 2027 – AI and structural in -service repairs | Toulouse | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-toulouse.md) | Stage 2027 - Cyber Lab Creator (All Gender) | Paris | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Airbus](companies/airbus-toulouse.md) | Stage 2027 - AI Solution Development (m/f) | Toulouse | 🟢 | February 2027 (can move) | Video interview reviewed by a recruiter, then an interview with the manager | Not stated | 20 Nov |
@@ -854,7 +853,6 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse | Colomiers | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se java augmenté/e par l'IA - Energy & Telecom - Lyon | Lyon | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/euse Java augmenté/e par l'IA - Business Line Développement Régional - Annecy | Annecy | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Chargé(e) de recrutement - Cybersécurité - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se - Fullstack - Services Publics - Rouen | Rouen | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) DevOps - Toulon | Six-Fours-les-Plages | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Data - Aéroline - Aix-en-Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 25 Nov |
