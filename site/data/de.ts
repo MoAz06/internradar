@@ -987,6 +987,21 @@ export const de: Company[] = [
     careersUrl: "https://www.infineon.com/careers/students-graduates/students",
     roles: [
       {
+        title: "Working Student - AI & Digitalization in Technical Marketing (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 6 months; at most 20 hours a week during lectures",
+        eligibility: "Student of industrial engineering, computer science, AI and robotics, systems or software engineering or similar, enrolled and not on leave; AI coding tools such as GitHub Copilot and building AI agents; software development, CI/CD a plus; good English. Living near Munich.",
+        process: "Apply with a CV in English, proof of enrolment, a transcript no older than 6 months and your school leaving certificate.",
+        reapply: "Not stated. You may apply to more than one position at the same time.",
+        source: "https://jobs.infineon.com/careers/job/563808972474840",
+        checked: "2026-12-04",
+        city: "Munich",
+      },
+      {
         title: "Working Student – CI/CD & AI Engineering (f/m/div)",
         kind: "Internship",
         field: "Data and AI",
@@ -1316,6 +1331,7 @@ export const de: Company[] = [
       { url: "https://jobs.infineon.com/careers/job/563808972302838", checked: "2026-11-16" },
       { url: "https://jobs.infineon.com/careers/job/563808971922173", checked: "2026-11-16" },
       { url: "https://jobs.infineon.com/careers/job/563808972458169", checked: "2026-12-03" },
+      { url: "https://jobs.infineon.com/careers/job/563808972474840", checked: "2026-12-04" },
     ],
   },
   {

@@ -7,6 +7,7 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student - AI & Digitalization in Technical Marketing (f/m/div) | Open, no deadline listed | Not stated | At least 6 months; at most 20 hours a week during lectures | Student of industrial engineering, computer science, AI and robotics, systems or software engineering or similar, enrolled and not on leave; AI coding tools such as GitHub Copilot and building AI agents; software development, CI/CD a plus; good English. Living near Munich. | [link](https://jobs.infineon.com/careers/job/563808972474840) | 2026-12-04 |
 | Working Student – CI/CD & AI Engineering (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972446712) | 2026-12-03 |
 | Working Student – R&D Software Development & Agentic Workflows (f/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972413993) | 2026-12-03 |
 | Working Student - Portfolio Management Support for Data Analytics (f/m/div) | Open, no deadline listed | Not stated | Not stated | Student of industrial engineering, electronic engineering, business management or similar; AI prompting, VS Code, GitHub, MCP, Jira, Knime, and JavaScript, Python or another language; good English and German. In the Test Technology Digital Mixed Signal team. | [link](https://jobs.infineon.com/careers/job/563808972458169) | 2026-12-03 |
@@ -63,5 +64,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.infineon.com/careers/job/563808972302838 checked 2026-11-16
 - https://jobs.infineon.com/careers/job/563808971922173 checked 2026-11-16
 - https://jobs.infineon.com/careers/job/563808972458169 checked 2026-12-03
+- https://jobs.infineon.com/careers/job/563808972474840 checked 2026-12-04
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
