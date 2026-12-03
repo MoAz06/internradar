@@ -3133,7 +3133,22 @@ export const de: Company[] = [
     country: "DE",
     city: "Munich",
     careersUrl: "https://analogdevices.wd1.myworkdayjobs.com/External",
-    roles: [],
+    roles: [
+      {
+        title: "RF & Embedded Software Intern",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "4 to 6 months",
+        eligibility: "Master's or PhD student in electrical, communications, RF or computer engineering or similar, enrolled for the whole internship; C/C++ or Python; 5G, SDR, RF or embedded bring-up. With a Field Applications team.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086",
+        checked: "2026-12-03",
+      },
+    ],
     process: [
       "ADI says its interviews “can be on the phone, via video conference, or in person”. For technical interviews: “Be prepared to show your work.”",
       "“At ADI, our goal is to develop our interns so they are the first to be considered for full-time roles.”",

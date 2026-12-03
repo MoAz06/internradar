@@ -7,6 +7,7 @@ Careers page: https://analogdevices.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| RF & Embedded Software Intern | Open, no deadline listed | Not stated | 4 to 6 months | Master's or PhD student in electrical, communications, RF or computer engineering or similar, enrolled for the whole internship; C/C++ or Python; 5G, SDR, RF or embedded bring-up. With a Field Applications team. | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086) | 2026-12-03 |
 
 ## Process, as the company describes it
 

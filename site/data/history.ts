@@ -1066,7 +1066,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "philips|Internship: Sports Analytics from 3D Video (Master)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "infineon|Working Student - Portfolio Management Support for Data Analytics (f/m/div)|https://jobs.infineon.com/careers/job/563808972458169":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "glovo-barcelona|Tech Internship Program (They/She/He)|https://jobs.smartrecruiters.com/DeliveryHero/744000164188729":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "abb-baden-dattwil|Internship in Machine Learning for Sensing Electronics f/m/d (80-100%)|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
+  "abb-baden-dattwil|Internship in Machine Learning for Sensing Electronics f/m/d (80-100%)|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "analog-devices-munich|RF & Embedded Software Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
 };
 
 /** Per company slug: the day it was added. */
