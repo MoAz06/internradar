@@ -5913,4 +5913,42 @@ export const gb: Company[] = [
       "Vacancies go live in October and are filled on a rolling basis, so some close quickly.",
     ],
   },
+  {
+    slug: "infineon-bristol",
+    name: "Infineon Technologies",
+    country: "GB",
+    city: "Bristol",
+    careersUrl: "https://www.infineon.com/careers/how-to-apply",
+    roles: [
+      {
+        title: "Design/Verification Engineering Trainee (f/m/div)",
+        kind: "Graduate",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "A degree in engineering, computer science, science, technology or mathematics; a scripting language such as Python; System Verilog and EDA tools such as Cadence Xcelium and Jasper a plus; fluent English.",
+        process: "Apply with your CV in English.",
+        reapply: "Not stated. You may apply to more than one position at the same time.",
+        source: "https://jobs.infineon.com/careers/job/563808972452713",
+        checked: "2026-12-03",
+      },
+    ],
+    process: [
+      "Apply online through Infineon's job search: “all applications must be submitted via this platform”, and unsolicited applications are not accepted.",
+      "“The application process depends on the position you are applying for.” The Bristol trainee posting asks for a CV in English.",
+      "No application deadlines; “Once a position is no longer visible in our job search, it means the position has already been filled.”",
+    ],
+    reapply: "Not stated. You may apply to more than one position at the same time.",
+    pay: ["Pay: not stated."],
+    reports: [],
+    sources: [
+      { url: "https://www.infineon.com/careers/how-to-apply", checked: "2026-12-03" },
+      { url: "https://jobs.infineon.com/careers/job/563808972452713", checked: "2026-12-03" },
+    ],
+    notes: [
+      "The Bristol site develops compute and memory IP for Infineon's AURIX chips and builds it into systems-on-chip for cars, including electric and autonomous ones. Its design and verification trainees work in System Verilog.",
+    ],
+  },
 ];

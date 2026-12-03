@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1058-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1060-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -448,8 +448,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Electronic Engineer - Cambridge | Melbourn | 🟢 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Digital (Digital & Data) Analyst - London | London | 🟢 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | London | 🟢 until 30 Nov | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
+| [Infineon Technologies](companies/infineon-bristol.md) | Design/Verification Engineering Trainee (f/m/div) | Bristol | 🟢 | – | Apply with your CV in English. | Not stated. You may apply to more than one position at the same time. | 3 Dec |
 
-71 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+72 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
@@ -1127,8 +1128,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-poland.md) | AI/MLOps Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship in AI Application Team (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship – Java Development (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 1 Dec |
+| [Graphcore](companies/graphcore-gdansk.md) | Cloud Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 3 Dec |
 
-16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="austria"></a>
 ## 🇦🇹 Austria

@@ -74,6 +74,7 @@ export const payRules: Record<string, Rule[]> = {
     { kind: "Graduate", pay: { label: "£45,000 a year", short: "£45k/yr", ...paid("YEAR", "GBP", 45000) } },
     { kind: "Internship", pay: { label: "£2,500 a month", short: "£2,500/mo", ...paid("MONTH", "GBP", 2500) } },
   ],
+  "graphcore-gdansk": [{ kind: "Internship", pay: { label: "Up to PLN 9,500 a month gross for full-time work, adjusted to the agreed hours", short: "≤ PLN 9,500/mo" } }],
   "lloyds-banking-group-leeds": [
     ...lloyds,
     { title: /Industrial Placement/, pay: { label: "£29,000 (period not stated)", short: "£29,000" } },

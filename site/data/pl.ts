@@ -1091,4 +1091,43 @@ export const pl: Company[] = [
       "Postings are in English.",
     ],
   },
+  {
+    slug: "graphcore-gdansk",
+    name: "Graphcore",
+    country: "PL",
+    city: "Gdańsk",
+    careersUrl: "https://www.graphcore.ai/early-careers",
+    roles: [
+      {
+        title: "Cloud Software Engineering Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months, with a possible 6-month extension",
+        eligibility: "Student of computer science, software engineering, IT or similar for the whole internship; an object-oriented language such as Go, C++ or Python; Docker, basic Kubernetes, Linux command line, Git with pull requests and networking basics; English. You need the right to work in Poland; no visa sponsorship.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://job-boards.greenhouse.io/graphcore/jobs/8959826002",
+        checked: "2026-12-03",
+      },
+    ],
+    process: [
+      "Graphcore's early careers page lists the stages as an application form with CV, a video interview and/or HackerRank challenge, and a final stage interview, and says stages “may vary depending on the role”.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Intern salary: “Up to PLN 9,500 gross per month for full-time work”, adjusted to the agreed hours.",
+      "Visa: “Applicants must have the legal right to work in Poland.” No visa sponsorship for the internship.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://www.graphcore.ai/early-careers", checked: "2026-11-17" },
+      { url: "https://job-boards.greenhouse.io/graphcore/jobs/8959826002", checked: "2026-12-03" },
+    ],
+    notes: [
+      "The Gdańsk office takes interns in Workload Management, who build Go software that runs Graphcore's AI systems in Kubernetes. Each intern gets a buddy and code reviews; 6 months, with a possible 6 more.",
+    ],
+  },
 ];
