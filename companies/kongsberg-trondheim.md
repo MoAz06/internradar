@@ -7,7 +7,7 @@ Careers page: https://www.kongsberg.com/careers/summer-interns/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Your Summer at Seatex - Kongsberg Discovery (Summer Internship 2027: Resilient Navigation) | Open until 30 Nov 2026; applications processed on an ongoing basis | June 2027 | Not stated | Students with skills or interest in areas such as software development, maths, electronics, cybernetics or machine learning | [link](https://www.kongsberg.com/careers/vacancies/summer-internship-2027/) | 2026-11-17 |
+| Your Summer at Seatex - Kongsberg Discovery (Summer Internship 2027: Resilient Navigation) | The posting was taken down by 1 Dec 2026 | June 2027 | Not stated | Students with skills or interest in areas such as software development, maths, electronics, cybernetics or machine learning | [link](https://www.kongsberg.com/careers/vacancies/summer-internship-2027/) | 2026-12-03 |
 | Summer Internship 2027 | Open until 28 Feb 2027; some offers may go out before the deadline | Not stated | Seven weeks | Mainly students in science, technology, engineering and related fields | [link](https://www.kongsberg.com/careers/vacancies/summer-internship-2027-/) | 2026-11-17 |
 
 ## Process, as the company describes it

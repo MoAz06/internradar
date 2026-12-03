@@ -315,26 +315,26 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Tower Research Capital](companies/tower-research-capital-london.md) | Quantitative Research Internship - 6 Months, Central Execution Research | London | 🟢 | When it suits you, preferably within 6 months | Not stated | Not stated | 18 Nov |
 | [Deliveroo](companies/deliveroo-london.md) | Software Engineering Summer Internship 2027 (London) | London | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Deliveroo](companies/deliveroo-london.md) | Software Engineer, New Grad | London | 🟢 | – | Typically 3-4 interview stages | Not stated | 17 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Infrastructure Solutions Engineer 2027 | Bristol | 🟢 until 29 Nov | September 2027 | Application questions, CV and cover letter, a technical assessment, then in-person final assessments in early spring | Not stated | 20 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Software Engineering Summer Intern, Drivers and Utilities 2027 | Bristol | 🟢 until 29 Nov | – | See the company page | Not stated | 20 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Silicon Summer Intern 2027 | Bristol | 🟢 until 29 Nov | – | See the company page | Not stated | 20 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, System Software QA 2027 | Bristol | 🟢 until 29 Nov | – | See the company page | Not stated | 20 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Silicon Engineer 2027 | Bristol | 🟢 until 29 Nov | – | See the company page | Not stated | 20 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Hardware Engineer 2027 | Bristol | 🟢 until 29 Nov | – | See the company page | Not stated | 20 Nov |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Infrastructure Solutions Engineer 2027 | Bristol | 🔴 | September 2027 | Application questions, CV and cover letter, a technical assessment, then in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Software Engineering Summer Intern, Drivers and Utilities 2027 | Bristol | 🔴 | – | See the company page | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Silicon Summer Intern 2027 | Bristol | 🔴 | – | See the company page | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, System Software QA 2027 | Bristol | 🔴 | – | See the company page | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Silicon Engineer 2027 | Bristol | 🔴 | – | See the company page | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Hardware Engineer 2027 | Bristol | 🔴 | – | See the company page | Not stated | 3 Dec |
 | [Graphcore](companies/graphcore-bristol.md) | AI Technology PhD Research Internship | Bristol | 🟢 | – | See the company page | Not stated | 20 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, AI Compute Libraries & Performance 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 17 Nov |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, AI Compute Libraries & Performance 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
 | [Graphcore](companies/graphcore-bristol.md) | Software Engineer Summer Intern, AI Compute Libraries & Performance 2027 | Bristol | 🔴 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 19 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Firmware Engineer 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 17 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Hardware Summer Intern 2027 | Bristol | 🟢 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 17 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Drivers and Utilities 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 17 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Accelerator Modelling 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, AI/ML Test Systems 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Analysis Tools 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, DevOps 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Frameworks 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Graduate Cloud Platform Engineer 2027 | Bristol | 🟢 until 29 Nov | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Cloud Platform Summer Intern 2027 | Bristol | 🟢 until 29 Nov | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
-| [Graphcore](companies/graphcore-bristol.md) | Firmware Summer Intern 2027 | Bristol | 🟢 until 29 Nov | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 18 Nov |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Firmware Engineer 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Hardware Summer Intern 2027 | Bristol | 🔴 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Drivers and Utilities 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Accelerator Modelling 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, AI/ML Test Systems 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Analysis Tools 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, DevOps 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Software Engineer, Frameworks 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Graduate Cloud Platform Engineer 2027 | Bristol | 🔴 | September 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Cloud Platform Summer Intern 2027 | Bristol | 🔴 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
+| [Graphcore](companies/graphcore-bristol.md) | Firmware Summer Intern 2027 | Bristol | 🔴 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
 | [Marshall Wace](companies/marshall-wace-london.md) | Technology Intern - London - 2027 | London | 🟢 | 28 June 2027 | Reply within 10 days per round; rolling interviews; final stage in person | Not stated | 17 Nov |
 | [Marshall Wace](companies/marshall-wace-london.md) | Software/Infrastructure Graduate - 2027 - London | London | 🟢 | 6 September 2027 | Final stage in person | Not stated | 17 Nov |
 | [Marshall Wace](companies/marshall-wace-london.md) | Quant Developer - Quant Associate Programme - 2027 | London | 🟢 | Flexible between January and September 2027 | Not stated | Not stated | 17 Nov |
@@ -470,7 +470,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Intern Agentic AI and Industrial Foundation Models (f/m/x) | Munich | 🟢 | Earliest 11 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [BMW Group](companies/bmw.md) | Intern Generative AI for Vehicle Design (f/m/x) | Munich | 🟢 | Earliest 16 Nov 2026 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
-| [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🟢 | – | CV screening, initial interview, assessment centre | Not stated | 16 Nov |
+| [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung - Computer Vision und AI | Abstatt | 🟢 | – | See the company page | Not stated | 3 Dec |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich Software Engineering | Immenstadt im Allgäu | 🟢 | – | See the company page | Not stated | 3 Dec |
@@ -602,7 +602,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Taktile](companies/taktile-berlin.md) | Software Engineer Internship for HPI Students | Berlin | 🟢 | – | See the company page | Taktile encourages you to “reapply in six months”. If you have recently been through its interviews, it usually recommends waiting “a few months” until you have new experience to share. | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent GenAI & Agentic AI (m/w/d) | Cologne or Frankfurt | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Graduate Program Cloud Computing | Several cities in Germany | 🟢 | – | Not stated | Not stated | 29 Nov |
-| [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Integration & Service – Schwerpunkt IT (m/w/d) | Berlin or Frankfurt | 🟢 | – | Not stated | Not stated | 29 Nov |
+| [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Integration & Service – Schwerpunkt IT (m/w/d) | Berlin or Frankfurt | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Cybersecurity (m/w/d) | Several cities in Germany | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Java Entwicklung (m/w/d) | Leipzig | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg | Hamburg | 🟢 | – | Not stated | Not stated | 29 Nov |
@@ -986,11 +986,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Nordic Semiconductor](companies/nordic-semiconductor-oslo.md) | Summer Makers 2027 – Student internship | Oslo and Trondheim | 🟢 until 29 Nov | Summer 2027 | CV, something you built, latest transcript and preferred location | Not stated | 17 Nov |
-| [Nordic Semiconductor](companies/nordic-semiconductor-oslo.md) | Embedded Software Engineer | Oslo and Trondheim | 🟢 until 13 Dec | – | Not stated | Not stated | 17 Nov |
+| [Nordic Semiconductor](companies/nordic-semiconductor-oslo.md) | Embedded Software Engineer | Oslo and Trondheim | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Aker BP](companies/aker-bp-lysaker.md) | Sommerstudent 2027 - Subsurface Data Science | Lysaker | 🟢 until 29 Nov | – | Send a short intro, CV and transcript; applications without transcripts are not assessed | Not stated | 17 Nov |
 | [Equinor](companies/equinor-stavanger.md) | 2027 Summer Internship Programme, IT & Cybernetics | Stavanger | 🔴 | Mid June | Online application, online assessment, video interview | Not stated | 17 Nov |
 | [Equinor](companies/equinor-stavanger.md) | 2027 Graduate Programme, IT & Cybernetics | Stavanger | 🔴 | Most graduates start in August or September | Not stated | Not stated | 17 Nov |
-| [Kongsberg](companies/kongsberg-trondheim.md) | Your Summer at Seatex - Kongsberg Discovery (Summer Internship 2027: Resilient Navigation) | Trondheim | 🟢 until 30 Nov | June 2027 | Not stated | Not stated | 17 Nov |
+| [Kongsberg](companies/kongsberg-trondheim.md) | Your Summer at Seatex - Kongsberg Discovery (Summer Internship 2027: Resilient Navigation) | Trondheim | 🔴 | June 2027 | Not stated | Not stated | 3 Dec |
 | [Kongsberg](companies/kongsberg-trondheim.md) | Summer Internship 2027 | Trondheim | 🟢 until 28 Feb | – | Not stated | Not stated | 17 Nov |
 
 4 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
@@ -1060,7 +1060,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: iOS Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Android Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.) | Braga | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Bosch](companies/bosch-braga.md) | Estágio Curricular em Engenharia Informática (f/m/div.) | Braga | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Bosch](companies/bosch-braga.md) | Estágio Curricular em Engenharia Informática (f/m/div.) | Braga | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Porto | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
 | [Natixis in Portugal](companies/natixis-porto.md) | IT Intern, Natixis Trainee Program 2027 S1 | Lisbon | 🟢 | April to May 2027 | Not stated | Not stated | 17 Nov |
 | [BNP Paribas](companies/bnp-paribas-lisbon.md) | Risk Quantitative Analyst Trainee | Lisbon | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -1094,7 +1094,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-gdansk.md) | Media AI Software Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | System Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer | Kraków | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (Java) | Kraków | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (Java) | Kraków | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (JavaScript & React) | Kraków | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (Salesforce) | Kraków | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Google](companies/google-warsaw.md) | Software Engineering PhD Intern, 2027 | Warsaw | 🟢 until 14 Dec | May, June or July 2027 | CV and transcript in English | Not stated | 17 Nov |
@@ -1125,7 +1125,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-poland.md) | Software Testing Internship Program (She/He/They) | Łódź | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Accenture](companies/accenture-poland.md) | LLM Engineer Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Accenture](companies/accenture-poland.md) | AI/MLOps Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
-| [Bosch](companies/bosch-warsaw.md) | Paid Internship in AI Application Team (f/m) | Warsaw | 🟢 | – | Not stated | Not stated | 29 Nov |
+| [Bosch](companies/bosch-warsaw.md) | Paid Internship in AI Application Team (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship – Java Development (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 1 Dec |
 
 16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)

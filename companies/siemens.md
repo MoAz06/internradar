@@ -7,7 +7,7 @@ Careers page: https://www.siemens.com/sgp
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Posted 12 Nov 2026, no deadline listed | Not stated | 2 years, three assignments incl. one 8-month assignment abroad | Master's, Diplom or PhD with excellent results in engineering or computer science (applied CS, AI); 4+ months international experience; excellent German and English | [link](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528844) | 2026-11-16 |
+| Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | The posting was taken down by 1 Dec 2026 | Not stated | 2 years, three assignments incl. one 8-month assignment abroad | Master's, Diplom or PhD with excellent results in engineering or computer science (applied CS, AI); 4+ months international experience; excellent German and English | [link](https://jobs.siemens.com/en_US/externaljobs/JobDetail/528844) | 2026-12-03 |
 | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Posted 27 Oct 2026, no deadline listed | Not stated | Set by your university's study regulations | Enrolled student in electrical engineering, mechatronics or similar; mandatory internship; very good German, good English | [link](https://jobs.siemens.com/en_US/externaljobs/JobDetail/526600) | 2026-11-16 |
 
 ## Process, as the company describes it

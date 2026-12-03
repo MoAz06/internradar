@@ -8,7 +8,7 @@ Careers page: https://www.nordicsemi.com/Careers/Students-and-Graduates?lang=en
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Summer Makers 2027 – Student internship | Deadline 29 November 2026 | Summer 2027 | 8 to 10 weeks | Bachelor's or master's students in electronics, electrical engineering, cybernetics, computer science or related who build their own projects | [link](https://careers.nordicsemi.com/jobs/8706612-summer-makers-2027-student-internship) | 2026-11-17 |
-| Embedded Software Engineer | Deadline 13 December 2026 | Not stated | Not stated | Bachelor's or master's in electronics, cybernetics, software or computer engineering, computer science or similar; embedded C; listed as early in career | [link](https://careers.nordicsemi.com/jobs/8691181-embedded-software-engineer) | 2026-11-17 |
+| Embedded Software Engineer | The posting was taken down by 1 Dec 2026 | Not stated | Not stated | Bachelor's or master's in electronics, cybernetics, software or computer engineering, computer science or similar; embedded C; listed as early in career | [link](https://careers.nordicsemi.com/jobs/8691181-embedded-software-engineer) | 2026-12-03 |
 
 ## Process, as the company describes it
 
