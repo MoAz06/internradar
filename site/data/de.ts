@@ -2656,6 +2656,21 @@ export const de: Company[] = [
     careersUrl: "https://www.nvidia.com/de-de/about-nvidia/careers/university-recruiting/",
     roles: [
       {
+        title: "Software Engineer Intern - Test Infrastructure",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "BS or MS student in electrical engineering, computer science or software engineering; solid Python, C/C++ a plus; AI tools and agentic workflows; Linux or Windows; English. For the Workstation Automated Test Lab in Würselen near Aachen.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593",
+        checked: "2026-12-03",
+        city: "Würselen",
+      },
+      {
         title: "Developer Technology Intern - Video",
         kind: "Internship",
         field: "Software",
@@ -2733,6 +2748,7 @@ export const de: Company[] = [
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Remote/Relational-Foundation-Model-Intern--Modern-Data-Stack---2027_JR2027829", checked: "2026-11-20" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2028210", checked: "2026-11-20" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859", checked: "2026-11-29" },
+      { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593", checked: "2026-12-03" },
     ],
   },
   {
