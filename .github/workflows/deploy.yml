@@ -91,8 +91,20 @@ jobs:
           elif [ -n "$n" ] && [ -f .linkcheck.json ]; then
             gh issue close "$n" --comment "Every posting loads again."
           fi
-      # new roles on the job boards are found by the private inbox repo at night (npm run discover and
-      # role-drafts), where each one becomes a draft to check before it goes on the list
+      # the private inbox repo (internradar-inbox, roles.yml) takes the night's posting check from here for its
+      # closing drafts, so it doesn't check every link again on its own minutes
+      - name: Hand the posting check to the inbox
+        if: steps.linkcheck.outcome == 'success' && github.event_name != 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: linkcheck
+          path: |
+            site/.linkcheck.json
+            site/.linkcheck.md
+          include-hidden-files: true
+          retention-days: 3
+      # new roles on the job boards are read by the boards job below, and the private inbox repo turns each one into
+      # a draft to check before it goes on the list
       - run: npm run build
         env:
           # served at /indexnow.txt, so the search engines on IndexNow can check the nightly pings
@@ -141,3 +153,39 @@ jobs:
         continue-on-error: true
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+
+  # Reads the job boards at night for the private inbox repo (internradar-inbox, roles.yml), which turns new roles
+  # into drafts. It runs here because Actions minutes are free in a public repo, and the inbox's 2,000 a month weren't
+  # enough for it. The Worker starts this workflow at 03:30 UTC and the inbox at 04:15, so the reading stops after
+  # 45 minutes; boards left over come early the next night. Without this reading the inbox reads the boards itself.
+  boards:
+    needs: spare
+    if: ${{ !cancelled() && needs.spare.outputs.skip != 'true' && github.event_name != 'push' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - name: Read the job boards
+        run: npm run -s discover
+        env:
+          DISCOVER_MINUTES: "45"
+      - name: Hand the reading to the inbox
+        uses: actions/upload-artifact@v4
+        with:
+          name: boards
+          path: |
+            site/.discover.json
+            site/.discover.md
+            site/.opened.json
+            site/.listed.json
+          include-hidden-files: true
+          retention-days: 3
