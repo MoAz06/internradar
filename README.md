@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1066-blue) ![checked](https://img.shields.io/badge/last%20checked-4%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1067-blue) ![checked](https://img.shields.io/badge/last%20checked-4%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -473,6 +473,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Praktikum Data Analysis & Software-Engineering UX | Stuttgart | 🟢 | From March 2027 | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 4 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | Stuttgart | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate, examination regulations and web projects from university or your own. | Not stated | 3 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship Data Analysis & Quality Management in Automotive | Stuttgart | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. The role needs an extra export-control screening later in the process. | Not stated | 3 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung - Computer Vision und AI | Abstatt | 🟢 | – | See the company page | Not stated | 3 Dec |

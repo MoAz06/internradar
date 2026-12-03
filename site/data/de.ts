@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Praktikum Data Analysis & Software-Engineering UX",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From March 2027",
+        duration: "6 months, 35 hours a week",
+        eligibility: "Student of information design, media informatics, data science or similar, enrolled at a university; Python and JavaScript, first SQL and Git; survey tools such as MS Forms or Qualtrics, Power BI, AI prompting and Azure or AWS a plus; business fluent German and very good English. Hybrid, up to two days a week from home.",
+        process: "Apply with your CV, transcript, enrolment certificate and examination regulations.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164541699",
+        checked: "2026-12-04",
+        city: "Stuttgart",
+      },
+      {
         title: "Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools",
         kind: "Internship",
         field: "Software",
@@ -977,6 +992,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163872029", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164981395", checked: "2026-12-03" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164590420", checked: "2026-12-03" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164541699", checked: "2026-12-04" },
     ],
   },
   {

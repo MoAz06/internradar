@@ -1086,7 +1086,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "qualcomm-stockholm|FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden|https://careers.qualcomm.com/careers/job/446722444291":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "celonis-madrid|Intern AI & Management Consulting (Agentic Customer Journey)|https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "infineon|Working Student - AI & Digitalization in Technical Marketing (f/m/div)|https://jobs.infineon.com/careers/job/563808972474840":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "infineon|Working Student - Automation and AI Engineering for Support Workflows (f/m/div)|https://jobs.infineon.com/careers/job/563808972434636":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]}
+  "infineon|Working Student - Automation and AI Engineering for Support Workflows (f/m/div)|https://jobs.infineon.com/careers/job/563808972434636":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "bosch|Praktikum Data Analysis & Software-Engineering UX|https://jobs.smartrecruiters.com/BoschGroup/744000164541699":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]}
 };
 
 /** Per company slug: the day it was added. */
