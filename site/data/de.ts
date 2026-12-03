@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "By agreement",
+        duration: "6 months, 35 hours a week; only as a mandatory internship, with proof from your university",
+        eligibility: "Master's student in computer science, computer engineering, media science or similar with good grades, enrolled at a university; HTML, CSS, JavaScript, Angular and Node.js; first experience from an internship or student job; very good German and English. Hybrid, on site at the start.",
+        process: "Apply with your CV, transcript, enrolment certificate, examination regulations and web projects from university or your own.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164590420",
+        checked: "2026-12-03",
+        city: "Stuttgart",
+      },
+      {
         title: "Mandatory Internship Data Analysis & Quality Management in Automotive",
         kind: "Internship",
         field: "Data and AI",
@@ -961,6 +976,7 @@ export const de: Company[] = [
       { url: "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=Praktikum%20Software&country=de", checked: "2026-11-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163872029", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164981395", checked: "2026-12-03" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164590420", checked: "2026-12-03" },
     ],
   },
   {

@@ -1081,7 +1081,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Analyste VOC - Cybersécurité - Île-De-France|https://jobs.smartrecruiters.com/SopraSteria1/744000164980793":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "infineon-bristol|Design/Verification Engineering Trainee (f/m/div)|https://jobs.infineon.com/careers/job/563808972452713":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "graphcore-gdansk|Cloud Software Engineering Intern|https://job-boards.greenhouse.io/graphcore/jobs/8959826002":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "bosch|Mandatory Internship Data Analysis & Quality Management in Automotive|https://jobs.smartrecruiters.com/BoschGroup/744000164981395":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
+  "bosch|Mandatory Internship Data Analysis & Quality Management in Automotive|https://jobs.smartrecruiters.com/BoschGroup/744000164981395":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "bosch|Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools|https://jobs.smartrecruiters.com/BoschGroup/744000164590420":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
 };
 
 /** Per company slug: the day it was added. */
