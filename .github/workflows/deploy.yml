@@ -71,6 +71,10 @@ jobs:
         if: github.event_name != 'push' || hashFiles('site/.linkcheck.json') == ''
         run: npm run linkcheck
         continue-on-error: true
+        # 40 minutes at most, so the check is ready before the boards job below (45) hands its reading to the
+        # inbox, which takes this check along with it
+        env:
+          LINKCHECK_MINUTES: "40"
       - name: Keep the posting check for pushes
         if: steps.linkcheck.outcome == 'success'
         uses: actions/cache/save@v4
