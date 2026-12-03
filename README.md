@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1062-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1063-blue) ![checked](https://img.shields.io/badge/last%20checked-4%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -932,6 +932,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-sweden.md) | Master Thesis - AgentOPS frameworks and infrastructure | Lund | 🟢 | – | Application review, then an interview at Bosch | Not stated | 20 Nov |
 | [Bosch](companies/bosch-sweden.md) | Master Thesis - Benchmarking AI on Resource-Constrained Micro Drones | Lund | 🟢 | – | Application review, then an interview at Bosch | Not stated | 20 Nov |
 | [Bosch](companies/bosch-sweden.md) | Internship in Software Engineering | Tranås | 🟢 | March 2027 (preferred) | Application review, then an interview at Bosch | Not stated | 20 Nov |
+| [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden | Linkoping | 🟢 | June 2027 | Applications are read from January 2027; shortlisted candidates are contacted after that. | Not stated | 4 Dec |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden | Linkoping | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden | Linkoping | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden | Stockholm | 🟢 | – | Talent team contacts you for an interview if you match | Not stated | 20 Nov |

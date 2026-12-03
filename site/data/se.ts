@@ -702,6 +702,21 @@ export const se: Company[] = [
     careersUrl: "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/emea",
     roles: [
       {
+        title: "FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "June 2027",
+        duration: "June to August 2027",
+        eligibility: "Python for scripting, automation and data processing; data analysis with Pandas or Excel; interest in data pipelines and tooling; hands-on with storage media and uploads as well as code. SQL, Git, APIs, Linux or computer vision a plus.",
+        process: "Applications are read from January 2027; shortlisted candidates are contacted after that.",
+        reapply: "Not stated",
+        source: "https://careers.qualcomm.com/careers/job/446722444291",
+        checked: "2026-12-04",
+        city: "Linkoping",
+      },
+      {
         title: "FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden",
         kind: "Internship",
         field: "Data and AI",
@@ -767,6 +782,7 @@ export const se: Company[] = [
       { url: "https://www.qualcomm.com/site/privacy/qualcomm-interview-policy", checked: "2026-11-20" },
       { url: "https://www.qualcomm.com/company/careers", checked: "2026-11-20" },
       { url: "https://careers.qualcomm.com/careers/job/446722110729", checked: "2026-11-20" },
+      { url: "https://careers.qualcomm.com/careers/job/446722444291", checked: "2026-12-04" },
     ],
   },
   {
