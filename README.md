@@ -78,7 +78,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Databricks](companies/databricks.md) | Software Engineering Intern (2027 Start) - Amsterdam | AMS | 🟢 | Summer 2027 | Recruiter call, pre-onsite screen, virtual onsite loop of four to six interviews (general page); SWE interviews test data structures and algorithms | One application per 30 days | 16 Nov |
 | [Databricks](companies/databricks.md) | Software Engineer - New Grad (2027 Start) - Amsterdam | AMS | 🔴 | 2027 | Recruiter call, pre-onsite screen, virtual onsite loop of four to six interviews (general page); SWE interviews test data structures and algorithms | One application per 30 days | 20 Nov |
 | [Google](companies/google-amsterdam.md) | Student Researcher, 2027 | AMS | 🟢 until 13 Dec | – | CV plus English transcript; matched to research teams; reply can take 90+ days | Not stated | 16 Nov |
-| [Google](companies/google-amsterdam.md) | Product Deployment Engineer BS/MS, Intern - 2027 (English) | AMS | 🟢 until 20 Nov | May, June or July 2027 | CV plus English transcript; reply can take 90+ days | Not stated | 16 Nov |
+| [Google](companies/google-amsterdam.md) | Product Deployment Engineer BS/MS, Intern - 2027 (English) | AMS | 🔴 | May, June or July 2027 | CV plus English transcript; reply can take 90+ days | Not stated | 3 Dec |
 | [Microsoft](companies/microsoft.md) | Cloud Solution Architecture Intern | Schiphol | 🟢 rolling | February 2027 | Virtual initial interview, then a final interview if selected | Not stated | 16 Nov |
 | [ING](companies/ing.md) | Tech Class | AMS | 🔴 | 1 September 2026 | CV, motivation letter and grade lists, screening, online technical assessment, digital selection day | Not stated | 16 Nov |
 | [ABN AMRO](companies/abn-amro.md) | Group Audit Data Science Intern | AMS | 🟢 | December (year not stated) | CV selection, interview(s), possible assessment, offer | Not stated | 16 Nov |
@@ -287,7 +287,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Amazon](companies/amazon-london.md) | 2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition | London | 🟢 rolling | Start dates throughout the year | Online assessment (coding about 70 minutes plus work styles), then matching with science teams | Not stated | 17 Nov |
 | [Google](companies/google-london.md) | Software Engineering PhD Intern, 2027 | London | 🟢 until 14 Dec | Summer 2027, starting May, June or July | CV and an English transcript; team and project matched to your background | Not stated | 17 Nov |
 | [Google](companies/google-london.md) | Data Science PhD Intern, 2027 | London | 🟢 until 14 Dec | Summer 2027, starting May, June or July | CV and an English transcript; team and project matched to your background | Not stated | 17 Nov |
-| [Google](companies/google-london.md) | Product Deployment Engineer BS/MS, Intern - 2027 (English) | London | 🟢 until 20 Nov | Summer 2027, starting May, June or July | CV and an English transcript; hearing back can take 90+ days | Not stated | 17 Nov |
+| [Google](companies/google-london.md) | Product Deployment Engineer BS/MS, Intern - 2027 (English) | London | 🔴 | Summer 2027, starting May, June or July | CV and an English transcript; hearing back can take 90+ days | Not stated | 3 Dec |
 | [Google](companies/google-london.md) | Student Researcher, 2027 | London | 🟢 until 13 Dec | – | One application is considered across Google research teams; hearing back can take 90+ days | Not stated | 17 Nov |
 | [Microsoft Research](companies/microsoft-research-cambridge.md) | Cambridge Internship Program Azure Research, Security and Privacy | Cambridge | 🟢 rolling | – | Not stated | Not stated | 17 Nov |
 | [Microsoft Research](companies/microsoft-research-cambridge.md) | Cambridge Internship Program: MSRC AI Security Research | Cambridge | 🟢 rolling | – | Not stated | Not stated | 17 Nov |
@@ -529,7 +529,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | 2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition | Berlin, Munich, Tübingen, Aachen | 🟢 rolling | Throughout the year | Online assessment (coding + work styles), team match, interviews | Not stated | 16 Nov |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | Business Intelligence Engineer Intern Germany (2027) | Berlin, Munich, Tübingen, Aachen | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | System Engineer internship 2027 (6 months), ESC Managed Operations | Berlin, Munich, Tübingen, Aachen | 🟢 | – | Not stated | Not stated | 16 Nov |
-| [Apple (Munich)](companies/apple-munich.md) | Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE | Munich | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Apple (Munich)](companies/apple-munich.md) | Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE | Munich | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Apple (Munich)](companies/apple-munich.md) | Research Scientist Intern – Human-Centric Generative AI | Munich | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Apple (Munich)](companies/apple-munich.md) | Modeling Software Intern | Munich | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Apple (Munich)](companies/apple-munich.md) | SoC Physical Design Intern (m/f/d) | Munich | 🟢 | – | Not stated | Not stated | 16 Nov |
@@ -603,7 +603,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent SAP Data & Analytics (m/w/d) | Several cities in Germany | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Frontend- & Backend-Entwicklung (m/w/d) | Hamburg | 🟢 | – | Not stated | Not stated | 29 Nov |
 
-32 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+33 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="switzerland"></a>
 ## 🇨🇭 Switzerland
@@ -676,7 +676,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Electronics Engineering | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Data Science, AI & Analytics | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 
-21 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+22 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="ireland"></a>
 ## 🇮🇪 Ireland
@@ -704,7 +704,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-limerick.md) | FY27 Intern Opportunities | Limerick | 🟢 | Aligned to your college co-op schedule | Not stated | Not stated | 17 Nov |
 | [Analog Devices](companies/analog-devices-limerick.md) | FY27 Software Engineering Graduate Opportunities | Limerick | 🟢 rolling | – | Not stated | Not stated | 17 Nov |
 | [Analog Devices](companies/analog-devices-limerick.md) | FY27 Electronic Engineering Graduate Opportunities | Limerick | 🟢 rolling | – | Not stated | Not stated | 17 Nov |
-| [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork | Cork | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 21 Nov |
+| [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork | Cork | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork | Cork | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
 | [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - Engineering Internship 2027 - 6 months, Cork | Cork | 🟢 | From as early as January 2027 | Not stated | Not stated | 17 Nov |
 | [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - CPU Engineering Internship 2027 - 6 months, Cork | Cork | 🟢 | From as early as January 2027 | Not stated | Not stated | 17 Nov |
@@ -754,7 +754,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Doctolib](companies/doctolib-paris.md) | Machine Learning Engineer Intern (x/f/m) | Paris | 🟢 | April 2027 | Online coding game, talent partner interview (30 min), technical interview (1 hour), hiring manager interview (45 min) | Not stated | 17 Nov |
 | [Doctolib](companies/doctolib-paris.md) | AI Engineer Intern (x/f/m) - Paris | Paris | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 28 Nov |
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE – Ingénieur logiciel (F/H) | Vélizy-Villacoublay | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur Logiciel & Machine Learning (F/H) | Vélizy-Villacoublay | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur Logiciel & Machine Learning (F/H) | Vélizy-Villacoublay | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur.e C++ - Développement d'Assistants IA (F/H) | Vélizy-Villacoublay | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur.e R&D en Intelligence Artificielle (LLM, Deep Learning) (F/H) | Vélizy-Villacoublay | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Back Market](companies/back-market-paris.md) | AI Content & Knowledge Manager Intern | Paris | 🟢 | January 2027 | Interview with live case study (30 min), video call with talent acquisition (30 min), interview with the manager (30 min) | Not stated | 18 Nov |
@@ -801,10 +801,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Thales](companies/thales-velizy.md) | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H | Grenoble | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Thales](companies/thales-velizy.md) | STAGE – Cellule Data, KPIs & Reporting – H/F | Vélizy-Villacoublay | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - CHERI-Based Prototype for Root of Trust Security -  6 months, Sophia | Sophia Antipolis | 🟢 | – | See the company page | Not stated | 20 Nov |
-| [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern- AI-Driven Power Modeling for Evaluating Power Consumption in NoC IP Architectures - 6 months, Guyancourt | Guyancourt | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
+| [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern- AI-Driven Power Modeling for Evaluating Power Consumption in NoC IP Architectures - 6 months, Guyancourt | Guyancourt | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg | Strasbourg | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia | Sophia Antipolis | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
-| [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia | Sophia Antipolis | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
+| [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia | Sophia Antipolis | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| The Core Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| FICC and Equities (Sales and Trading) Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Airbus](companies/airbus-toulouse.md) | STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 1 Dec |

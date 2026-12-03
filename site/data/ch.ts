@@ -1582,4 +1582,27 @@ export const ch: Company[] = [
       "Technical Studentship (monthly net allowance 3486 CHF, 4 to 12 months) and Doctoral Studentship (3907 CHF) had no open positions on 25 November 2026.",
     ],
   },
+  {
+    slug: "abb-baden-dattwil",
+    name: "ABB",
+    country: "CH",
+    city: "Baden-Dättwil",
+    careersUrl: "https://careers.abb/dach/de/early-careers",
+    roles: [],
+    process: [
+      "ABB's general steps: possibly a video interview or assessment first, then “a series of interviews with HR and hiring managers”.",
+      "After the interviews you get feedback; if that and the compliance checks are positive, you get an offer.",
+    ],
+    reapply: "Not stated",
+    pay: ["Pay: not stated."],
+    reports: [],
+    sources: [
+      { url: "https://careers.abb/global/en/how-to-apply", checked: "2026-12-03" },
+      { url: "https://careers.abb/dach/de/early-careers", checked: "2026-12-03" },
+      { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201", checked: "2026-12-03" },
+    ],
+    notes: [
+      "The research center in Baden-Dättwil takes research interns. Its machine learning internship asks for at least a 5th semester, and a Swiss work permit or proof that the internship is mandatory.",
+    ],
+  },
 ];

@@ -8,7 +8,7 @@ Careers page: https://www.google.com/about/careers/applications/jobs/results/?lo
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Student Researcher, 2027 | Open until 13 December 2026; reviewed on a rolling basis | Not stated | Varies by project, part-time to full-time | Enrolled in a Bachelor's, Master's or PhD in an EMEA programme; Amsterdam is one of the location choices | [link](https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027) | 2026-11-16 |
-| Product Deployment Engineer BS/MS, Intern - 2027 (English) | Open until 20 November 2026; reviewed on a rolling basis | May, June or July 2027 | Minimum 13 weeks, full-time | Penultimate or final year Bachelor's or Master's in the EMEA region; no visa sponsorship; Amsterdam is one of three location choices | [link](https://www.google.com/about/careers/applications/jobs/results/118991686201156294-product-deployment-engineer-bsms-intern-2027-english) | 2026-11-16 |
+| Product Deployment Engineer BS/MS, Intern - 2027 (English) | The posting was taken down by 3 December 2026 | May, June or July 2027 | Minimum 13 weeks, full-time | Penultimate or final year Bachelor's or Master's in the EMEA region; no visa sponsorship; Amsterdam is one of three location choices | [link](https://www.google.com/about/careers/applications/jobs/results/118991686201156294-product-deployment-engineer-bsms-intern-2027-english) | 2026-12-03 |
 
 ## Process, as the company describes it
 

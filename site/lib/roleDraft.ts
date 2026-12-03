@@ -65,6 +65,7 @@ const cityNames: Record<string, string[]> = {
   antwerp: ["antwerpen"],
   nuremberg: ["nurnberg"],
   wroclaw: ["wroclaw"],
+  "baden-dattwil": ["baden-daettwil"],
 };
 const names = (city: string) => [fold(city), ...(cityNames[fold(city)] ?? [])];
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
