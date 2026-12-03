@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1042-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1043-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -68,6 +68,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Picnic](companies/picnic.md) | Analytics - Future Leaders Graduate Program | AMS | 🟢 rolling | Spring Edition 2027: February or March | CV screening, online test, phone screening, interviews, assessment day, closing interview, offer | 1 year recommended | 16 Nov |
 | [bol](companies/bol.md) | Tech Young Professional | Utrecht | 🔴 | 1 March or 1 September | Resume review, informal chat, online HR assessment and coding assessment, online interview with an Engineering Manager, final interview | Not stated | 16 Nov |
 | [bol](companies/bol.md) | Stage AI-innovatie & creatieve technologie | Utrecht | 🟢 | 1 February 2027 | Not stated on the posting; general bol process is two interviews with an online assessment | Not stated | 16 Nov |
+| [Philips](companies/philips.md) | Internship: Sports Analytics from 3D Video (Master) | Eindhoven | 🟢 | As soon as possible | Not stated | Not stated | 3 Dec |
 | [Philips](companies/philips.md) | Internship: Synthetic Data Generation for Dental AI (Master) | Eindhoven | 🟢 | – | See the company page | No waiting period is stated. Philips's FAQ says it would be happy to consider you again and asks you to submit a separate application for each role you want. | 24 Nov |
 | [Philips](companies/philips.md) | Internship: AI-based scene understanding for camera-based patient monitoring | Eindhoven | 🟢 | – | See the company page | No waiting period is stated. Philips's FAQ says it would be happy to consider you again and asks you to submit a separate application for each role you want. | 20 Nov |
 | [Philips](companies/philips.md) | Product Innovation & AI Prototyping Internship – Philips Avent Experience Innovation | Eindhoven | 🟢 | – | See the company page | No waiting period is stated. Philips's FAQ says it would be happy to consider you again and asks you to submit a separate application for each role you want. | 19 Nov |

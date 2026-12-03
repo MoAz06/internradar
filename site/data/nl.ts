@@ -632,6 +632,20 @@ export const nl: Company[] = [
     careersUrl: "https://www.careers.philips.com/student/nl/en",
     roles: [
       {
+        title: "Internship: Sports Analytics from 3D Video (Master)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "As soon as possible",
+        duration: "6 to 9 months, 40 hours a week (at least 32)",
+        eligibility: "MSc student in physics, mathematics, electrical engineering or software engineering, enrolled for the whole internship; sensing, signal processing, computer vision or machine learning. In the Eindhoven office three days a week.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824",
+        checked: "2026-12-03",
+      },
+      {
         title: "Internship: Synthetic Data Generation for Dental AI (Master)",
         kind: "Internship",
         field: "Data and AI",
@@ -726,6 +740,7 @@ export const nl: Company[] = [
       { url: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship--EMC-EMI-Test-Setup-for-IVUS-Image-Interference--Master-_591987", checked: "2026-11-16" },
       { url: "https://www.careers.philips.com/nl/en/how-we-hire", checked: "2026-11-16" },
       { url: "https://www.careers.philips.com/global/en/faq", checked: "2026-11-16" },
+      { url: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824", checked: "2026-12-03" },
     ],
   },
   {
