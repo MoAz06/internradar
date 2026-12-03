@@ -24,4 +24,5 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000159352249", why: "Taken off in the check of the roles added on 2026-11-26" },
   { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Stage-2027---Commercial-e--Cyberdfense--F-H-_JR10445143", why: "Taken off in the check of the roles added on 2026-11-27" },
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163847868", why: "Taken off in the check of the roles added on 2026-11-27" },
+  { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000164384748", why: "Taken off in the check of the roles added on 2026-12-01" },
 ];
