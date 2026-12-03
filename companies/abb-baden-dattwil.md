@@ -7,6 +7,7 @@ Careers page: https://careers.abb/dach/de/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) | Open, no deadline listed | Not stated | Not stated; 80 to 100% of full time | At least in your 5th semester, or recently graduated, in data science, signal processing, electronics or similar; physics, electronics, Python and machine learning; English; a Swiss work permit or proof that the internship is mandatory. | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201) | 2026-12-03 |
 
 ## Process, as the company describes it
 

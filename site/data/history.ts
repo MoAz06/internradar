@@ -33,7 +33,7 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "databricks|Software Engineering Intern (2027 Start) - Amsterdam|https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002":{"added":"2026-11-16","statuses":[["2026-11-16","open"]]},
   "databricks|Software Engineer - New Grad (2027 Start) - Amsterdam|https://databricks.com/company/careers/open-positions/job?gh_jid=6866549002":{"added":"2026-11-16","statuses":[["2026-11-16","open"],["2026-11-20","closed"]]},
   "google-amsterdam|Student Researcher, 2027|https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027":{"added":"2026-11-16","statuses":[["2026-11-16","open"]],"closes":[["2026-11-17","2026-12-13"]]},
-  "google-amsterdam|Product Deployment Engineer BS/MS, Intern - 2027 (English)|https://www.google.com/about/careers/applications/jobs/results/118991686201156294-product-deployment-engineer-bsms-intern-2027-english":{"added":"2026-11-16","statuses":[["2026-11-16","open"]],"closes":[["2026-11-17","2026-11-20"]]},
+  "google-amsterdam|Product Deployment Engineer BS/MS, Intern - 2027 (English)|https://www.google.com/about/careers/applications/jobs/results/118991686201156294-product-deployment-engineer-bsms-intern-2027-english":{"added":"2026-11-16","statuses":[["2026-11-16","open"],["2026-12-03","closed"]],"closes":[["2026-11-17","2026-11-20"]]},
   "microsoft|Cloud Solution Architecture Intern|https://apply.careers.microsoft.com/careers?query=intern&start=0&location=Netherlands&pid=1970393557041284":{"added":"2026-11-16","statuses":[["2026-11-16","rolling"]]},
   "ing|Tech Class|https://careers.ing.com/en/nl-working-in-the-netherlands-techclass":{"added":"2026-11-16","statuses":[["2026-11-16","closed"]]},
   "abn-amro|Group Audit Data Science Intern|https://www.werkenbijabnamro.nl/en/vacancy/9725/group-audit-data-science-intern":{"added":"2026-11-16","statuses":[["2026-11-16","open"]]},
@@ -160,7 +160,7 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "amazon-germany|2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition|https://www.amazon.jobs/en/jobs/10574996/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition":{"added":"2026-11-17","statuses":[["2026-11-17","rolling"]]},
   "amazon-germany|Business Intelligence Engineer Intern Germany (2027)|https://www.amazon.jobs/en/jobs/10567688/business-intelligence-engineer-intern-germany":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "amazon-germany|System Engineer internship 2027 (6 months), ESC Managed Operations|https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
-  "apple-munich|Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE|https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
+  "apple-munich|Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE|https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte":{"added":"2026-11-17","statuses":[["2026-11-17","open"],["2026-12-03","closed"]]},
   "apple-munich|Research Scientist Intern – Human-Centric Generative AI|https://jobs.apple.com/en-us/details/200690377-1731/research-scientist-intern-human-centric-generative-ai":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "apple-munich|Modeling Software Intern|https://jobs.apple.com/en-us/details/200690119-1731/modeling-software-intern":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "apple-munich|SoC Physical Design Intern (m/f/d)|https://jobs.apple.com/en-us/details/200684438-1731/soc-physical-design-intern-m-f-d":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
@@ -247,7 +247,7 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "amazon-london|2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition|https://www.amazon.jobs/en/jobs/10567694/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition":{"added":"2026-11-17","statuses":[["2026-11-17","rolling"]]},
   "google-london|Software Engineering PhD Intern, 2027|https://www.google.com/about/careers/applications/jobs/results/80037545080955590-software-engineering-phd-intern-2027":{"added":"2026-11-17","statuses":[["2026-11-17","open"]],"closes":[["2026-11-17","2026-12-14"]]},
   "google-london|Data Science PhD Intern, 2027|https://www.google.com/about/careers/applications/jobs/results/73321728058499782-data-science-phd-intern-2027":{"added":"2026-11-17","statuses":[["2026-11-17","open"]],"closes":[["2026-11-17","2026-12-14"]]},
-  "google-london|Product Deployment Engineer BS/MS, Intern - 2027 (English)|https://www.google.com/about/careers/applications/jobs/results/112940936274551494-product-deployment-engineer-bsms-intern-2027-english":{"added":"2026-11-17","statuses":[["2026-11-17","open"]],"closes":[["2026-11-17","2026-11-20"]]},
+  "google-london|Product Deployment Engineer BS/MS, Intern - 2027 (English)|https://www.google.com/about/careers/applications/jobs/results/112940936274551494-product-deployment-engineer-bsms-intern-2027-english":{"added":"2026-11-17","statuses":[["2026-11-17","open"],["2026-12-03","closed"]],"closes":[["2026-11-17","2026-11-20"]]},
   "google-london|Student Researcher, 2027|https://www.google.com/about/careers/applications/jobs/results/86733690079453894-student-researcher-2027":{"added":"2026-11-17","statuses":[["2026-11-17","open"]],"closes":[["2026-11-17","2026-12-13"]]},
   "microsoft-research-cambridge|Cambridge Internship Program Azure Research, Security and Privacy|https://apply.careers.microsoft.com/careers/job/1970393557050102":{"added":"2026-11-17","statuses":[["2026-11-17","rolling"]]},
   "microsoft-research-cambridge|Cambridge Internship Program: MSRC AI Security Research|https://apply.careers.microsoft.com/careers/job/1970393557070382":{"added":"2026-11-17","statuses":[["2026-11-17","rolling"]]},
@@ -314,7 +314,7 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "doctolib-paris|Software Engineering Intern - Fullstack (x/f/m) - Paris|https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "doctolib-paris|Machine Learning Engineer Intern (x/f/m)|https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "dassault-systemes|STAGE – Ingénieur logiciel (F/H)|https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-f-h-549332":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
-  "dassault-systemes|STAGE - Ingénieur Logiciel & Machine Learning (F/H)|https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-machine-learning-f-h-549950":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
+  "dassault-systemes|STAGE - Ingénieur Logiciel & Machine Learning (F/H)|https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-machine-learning-f-h-549950":{"added":"2026-11-17","statuses":[["2026-11-17","open"],["2026-12-03","closed"]]},
   "dassault-systemes|STAGE - Ingénieur.e C++ - Développement d'Assistants IA (F/H)|https://www.3ds.com/careers/jobs/stage-ingenieur-e-c-developpement-d-assistants-ia-f-h-549855":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "dassault-systemes|STAGE - Ingénieur.e R&D en Intelligence Artificielle (LLM, Deep Learning) (F/H)|https://www.3ds.com/careers/jobs/stage-ingenieur-e-r-d-en-intelligence-artificielle-llm-deep-learning-f-h-550404":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
   "back-market-paris|Software Engineer Intern|https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b":{"added":"2026-11-17","statuses":[["2026-11-17","open"]]},
@@ -650,10 +650,10 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "intel-munich|Software Engineering Undergraduate Intern (f/m/d)|https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Software-Engineering-Undergraduate-Intern--f-m-d-_JR0287923":{"added":"2026-11-19","statuses":[["2026-11-19","open"],["2026-11-20","closed"]]},
   "analog-devices-limerick|Robotics and Automation Graduate|https://analogdevices.wd1.myworkdayjobs.com/External/job/Ireland-Limerick/Robotics-and-Automation-Graduate_R258855":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
   "qualcomm-cork|FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork|https://careers.qualcomm.com/careers/job/446718630683":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
-  "qualcomm-sophia-antipolis|FY27 Intern- AI-Driven Power Modeling for Evaluating Power Consumption in NoC IP Architectures - 6 months, Guyancourt|https://careers.qualcomm.com/careers/job/446721854346":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
+  "qualcomm-sophia-antipolis|FY27 Intern- AI-Driven Power Modeling for Evaluating Power Consumption in NoC IP Architectures - 6 months, Guyancourt|https://careers.qualcomm.com/careers/job/446721854346":{"added":"2026-11-19","statuses":[["2026-11-19","open"],["2026-12-03","closed"]]},
   "qualcomm-sophia-antipolis|FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg|https://careers.qualcomm.com/careers/job/446721901932":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
   "qualcomm-sophia-antipolis|FY27 Intern - HW/FW Architecture for Post-Quantum Cryptography - 6 months, Sophia|https://careers.qualcomm.com/careers/job/446721986592":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
-  "qualcomm-sophia-antipolis|FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia|https://careers.qualcomm.com/careers/job/446722029766":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
+  "qualcomm-sophia-antipolis|FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia|https://careers.qualcomm.com/careers/job/446722029766":{"added":"2026-11-19","statuses":[["2026-11-19","open"],["2026-12-03","closed"]]},
   "goldman-sachs-paris|2027 | EMEA | Paris | The Core Quantitative Strats | Seasonal/Off Cycle Internship|https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/175430":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
   "goldman-sachs-paris|2027 | EMEA | Paris | FICC and Equities (Sales and Trading) Quantitative Strats | Seasonal/Off Cycle Internship|https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/175429":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
   "analog-devices-valencia|FY27 Engineering Intern – Hardware, Software & Systems|https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/FY27--Engineering-Intern---Hardware--Software---Systems_R265309":{"added":"2026-11-19","statuses":[["2026-11-19","open"]]},
@@ -829,7 +829,7 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "vanderlande|Internship: IT Infrastructure & systems|https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel-Netherlands/Internship--IT-Infrastructure---systems_JR38223":{"added":"2026-11-21","statuses":[["2026-11-21","rolling"],["2026-12-01","closed"]]},
   "vanderlande|Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande|https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel-Netherlands/Build-the-future-of-work--Create-reusable-AI-skills-for-Vanderlande_JR38184":{"added":"2026-11-21","statuses":[["2026-11-21","open"],["2026-11-26","closed"]]},
   "qualcomm-cambridge|FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge|https://careers.qualcomm.com/careers/job/446722247294":{"added":"2026-11-21","statuses":[["2026-11-21","open"]]},
-  "qualcomm-cork|FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork|https://careers.qualcomm.com/careers/job/446722246579":{"added":"2026-11-21","statuses":[["2026-11-21","open"]]},
+  "qualcomm-cork|FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork|https://careers.qualcomm.com/careers/job/446722246579":{"added":"2026-11-21","statuses":[["2026-11-21","open"],["2026-12-03","closed"]]},
   "nvidia-germany|Software Engineering Intern|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967":{"added":"2026-11-23","statuses":[["2026-11-23","open"]]},
   "philips|Internship: Synthetic Data Generation for Dental AI (Master)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Synthetic-Data-Generation-for-Dental-AI--Master-_593359":{"added":"2026-11-24","statuses":[["2026-11-24","open"]]},
   "jpmorgan-chase-london|2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship|https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784":{"added":"2026-11-24","statuses":[["2026-11-24","open"]]},
@@ -1065,7 +1065,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "nvidia-germany|Software Engineer Intern - Test Infrastructure|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "philips|Internship: Sports Analytics from 3D Video (Master)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "infineon|Working Student - Portfolio Management Support for Data Analytics (f/m/div)|https://jobs.infineon.com/careers/job/563808972458169":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "glovo-barcelona|Tech Internship Program (They/She/He)|https://jobs.smartrecruiters.com/DeliveryHero/744000164188729":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
+  "glovo-barcelona|Tech Internship Program (They/She/He)|https://jobs.smartrecruiters.com/DeliveryHero/744000164188729":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "abb-baden-dattwil|Internship in Machine Learning for Sensing Electronics f/m/d (80-100%)|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1378,5 +1379,7 @@ export const companyAdded: Record<string, string> = {
   "accenture-sweden": "2026-11-29",
   "visa-stockholm": "2026-11-29",
   "celonis-madrid": "2026-11-29",
-  "bosch-warsaw": "2026-11-29"
+  "bosch-warsaw": "2026-11-29",
+  "analog-devices-munich": "2026-12-03",
+  "abb-baden-dattwil": "2026-12-03"
 };

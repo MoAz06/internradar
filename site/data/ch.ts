@@ -1588,7 +1588,22 @@ export const ch: Company[] = [
     country: "CH",
     city: "Baden-Dättwil",
     careersUrl: "https://careers.abb/dach/de/early-careers",
-    roles: [],
+    roles: [
+      {
+        title: "Internship in Machine Learning for Sensing Electronics f/m/d (80-100%)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated; 80 to 100% of full time",
+        eligibility: "At least in your 5th semester, or recently graduated, in data science, signal processing, electronics or similar; physics, electronics, Python and machine learning; English; a Swiss work permit or proof that the internship is mandatory.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Baden-Daettwil-Aargau-Switzerland/Internship-in-Domain-Adaptation-for-Time-Series-Using-Deep-Learning--80-100--_JR00026201",
+        checked: "2026-12-03",
+      },
+    ],
     process: [
       "ABB's general steps: possibly a video interview or assessment first, then “a series of interviews with HR and hiring managers”.",
       "After the interviews you get feedback; if that and the compliance checks are positive, you get an offer.",

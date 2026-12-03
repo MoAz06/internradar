@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1045-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1046-blue) ![checked](https://img.shields.io/badge/last%20checked-3%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -675,6 +675,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [CERN](companies/cern-geneva.md) | CERN Summer Student Programme 2027 (Member and Non-Member State) | Geneva | 🟢 until 21 Jan | 14 June 2027 | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Electronics Engineering | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Data Science, AI & Analytics | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
+| [ABB](companies/abb-baden-dattwil.md) | Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) | Baden-Dättwil | 🟢 | – | Not stated | Not stated | 3 Dec |
 
 22 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
