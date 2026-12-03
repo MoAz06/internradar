@@ -1078,7 +1078,10 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France|https://jobs.smartrecruiters.com/SopraSteria1/744000164491498":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "sopra-steria-france|Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000164768569":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "sopra-steria-france|Stage - Data Engineer - Services Financiers - Ile-de-France|https://jobs.smartrecruiters.com/SopraSteria1/744000165010488":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "sopra-steria-france|Stage - Analyste VOC - Cybersécurité - Île-De-France|https://jobs.smartrecruiters.com/SopraSteria1/744000164980793":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
+  "sopra-steria-france|Stage - Analyste VOC - Cybersécurité - Île-De-France|https://jobs.smartrecruiters.com/SopraSteria1/744000164980793":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "infineon-bristol|Design/Verification Engineering Trainee (f/m/div)|https://jobs.infineon.com/careers/job/563808972452713":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "graphcore-gdansk|Cloud Software Engineering Intern|https://job-boards.greenhouse.io/graphcore/jobs/8959826002":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
+  "bosch|Mandatory Internship Data Analysis & Quality Management in Automotive|https://jobs.smartrecruiters.com/BoschGroup/744000164981395":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1393,5 +1396,7 @@ export const companyAdded: Record<string, string> = {
   "celonis-madrid": "2026-11-29",
   "bosch-warsaw": "2026-11-29",
   "analog-devices-munich": "2026-12-03",
-  "abb-baden-dattwil": "2026-12-03"
+  "abb-baden-dattwil": "2026-12-03",
+  "infineon-bristol": "2026-12-03",
+  "graphcore-gdansk": "2026-12-03"
 };

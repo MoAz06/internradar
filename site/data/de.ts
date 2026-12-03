@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Mandatory Internship Data Analysis & Quality Management in Automotive",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "By agreement",
+        duration: "6 months; only as a mandatory internship, with proof from your university",
+        eligibility: "Student of computer science, IT or similar, enrolled at a university; first experience in data analysis, basics of quality management and an interest in AI; Python or R and databases a plus; business fluent English. Office attendance required.",
+        process: "Apply with your CV, transcript, enrolment certificate and examination regulations. The role needs an extra export-control screening later in the process.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164981395",
+        checked: "2026-12-03",
+        city: "Stuttgart",
+      },
+      {
         title: "Praktikum Softwareentwicklung - Computer Vision und AI",
         kind: "Internship",
         field: "Data and AI",
@@ -945,6 +960,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000160859365-pflichtpraktikum-im-bereich-agile-softwareentwicklung-automatisierung-ki", checked: "2026-11-16" },
       { url: "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=Praktikum%20Software&country=de", checked: "2026-11-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163872029", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164981395", checked: "2026-12-03" },
     ],
   },
   {

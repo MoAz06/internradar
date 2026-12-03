@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Mandatory Internship Data Analysis & Quality Management in Automotive | Open, no deadline listed | By agreement | 6 months; only as a mandatory internship, with proof from your university | Student of computer science, IT or similar, enrolled at a university; first experience in data analysis, basics of quality management and an interest in AI; Python or R and databases a plus; business fluent English. Office attendance required. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) | 2026-12-03 |
 | Praktikum Softwareentwicklung - Computer Vision und AI | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164593338) | 2026-12-03 |
 | Praktikum im Bereich Software Engineering | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164541161) | 2026-12-03 |
 | Werkstudent im Fertigungsbereich Backend für Automatisierung und Augmented Reality (w/m/div.) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165002919) | 2026-12-03 |
@@ -72,5 +73,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000160859365-pflichtpraktikum-im-bereich-agile-softwareentwicklung-automatisierung-ki checked 2026-11-16
 - https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?q=Praktikum%20Software&country=de checked 2026-11-16
 - https://jobs.smartrecruiters.com/BoschGroup/744000163872029 checked 2026-11-29
+- https://jobs.smartrecruiters.com/BoschGroup/744000164981395 checked 2026-12-03
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
