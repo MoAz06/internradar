@@ -14,7 +14,7 @@ import { writeFileSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
-import { workdayStatus } from "../lib/fetchGently.ts";
+import { stopAfter, timeIsUp, workdayStatus } from "../lib/fetchGently.ts";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..");
 const UA = "internradar-linkcheck (+https://internradar.eu)";
@@ -36,7 +36,7 @@ function perHost<T>(url: string, job: () => Promise<T>): Promise<T> {
 
 async function get(url: string, accept = "text/html,application/json;q=0.9,*/*;q=0.8"): Promise<Response | null> {
   let last: Response | null = null;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 3 && !timeIsUp(); attempt++) {
     try {
       last = await perHost(url, () =>
         fetch(url, {
@@ -49,7 +49,7 @@ async function get(url: string, accept = "text/html,application/json;q=0.9,*/*;q
     } catch {
       last = null;
     }
-    await sleep(5000 * (attempt + 1));
+    if (!timeIsUp()) await sleep(5000 * (attempt + 1));
   }
   return last;
 }
@@ -168,11 +168,22 @@ function names(pageTitle: string, roleTitles: string[]): boolean {
 const roles = companies.flatMap((c) => c.roles.filter((r) => r.status !== "closed").map((r) => ({ c, r })));
 const urls = [...new Set(roles.map((x) => x.r.source))];
 const results = new Map<string, Result>();
+// LINKCHECK_MINUTES caps the checking (the nightly role run sets it, so a slow night still leaves time for the steps
+// after it); links not reached by then count as unknown. Every other night the checking starts halfway down the list,
+// so the links left over one night come early the next.
+const minutes = Number(process.env.LINKCHECK_MINUTES) || 0;
+if (minutes) stopAfter(minutes);
+const queue = [...urls];
+if (Math.floor(Date.now() / 86_400_000) % 2) queue.push(...queue.splice(0, Math.floor(queue.length / 2)));
 let next = 0;
 await Promise.all(
   Array.from({ length: 6 }, async () => {
-    while (next < urls.length) {
-      const url = urls[next++];
+    while (next < queue.length) {
+      const url = queue[next++];
+      if (timeIsUp()) {
+        results.set(url, { state: "unknown", why: "not checked, out of time" });
+        continue;
+      }
       results.set(url, await check(url).catch(() => ({ state: "unknown", why: "error" }) as Result));
     }
   }),
@@ -218,6 +229,15 @@ if (gone.length || suspect.length) {
   writeFileSync(md, lines.join("\n") + "\n");
 }
 
-console.log(`${urls.length} links: ${urls.length - gone.length - suspect.length - unknown.length} ok, ${gone.length} gone, ${suspect.length} suspect, ${unknown.length} unknown`);
+const late = unknown.filter((u) => results.get(u)!.why === "not checked, out of time").length;
+console.log(`${urls.length} links: ${urls.length - gone.length - suspect.length - unknown.length} ok, ${gone.length} gone, ${suspect.length} suspect, ${unknown.length} unknown${late ? ` (${late} not checked, out of time after ${minutes} minutes)` : ""}`);
+// which job boards the unknowns that were checked are on, so a slow night shows which one stopped answering
+const unknownHosts = new Map<string, number>();
+for (const u of unknown) {
+  if (results.get(u)!.why === "not checked, out of time") continue;
+  const h = new URL(u).hostname;
+  unknownHosts.set(h, (unknownHosts.get(h) ?? 0) + 1);
+}
+console.log(`Unknown by host: ${[...unknownHosts].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([h, n]) => `${h} ${n}`).join(", ") || "none"}`);
 for (const g of gone) console.log(`gone     ${g.why}  ${g.url}`);
 for (const g of suspect) console.log(`suspect  ${g.why}  ${g.url}`);

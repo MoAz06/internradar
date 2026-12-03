@@ -15,7 +15,7 @@ import { companies, countries } from "../data/companies.ts";
 import { skip } from "../data/skip.ts";
 import { boardKey, boardOf, early, inEurope, jobId, normTitle, techTitle, type Board, type BoardCompany, type Found } from "../lib/boards.ts";
 import { readBoard, workdayPlaces, type Listed } from "../lib/readBoard.ts";
-import { sleep } from "../lib/fetchGently.ts";
+import { sleep, stopAfter, timeIsUp } from "../lib/fetchGently.ts";
 import { titlePlace } from "../lib/places.ts";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -65,8 +65,18 @@ const postedOn: Record<string, string> = {};
 /** Posting links on the list that their job board still lists tonight, closed ones too. close-role.mts --reopen
  * opens a role again that was closed because its posting was gone, when the board lists it once more. */
 const listed = new Set<string>();
+// A slow night still has to leave time for the steps after this one, so after DISCOVER_MINUTES (50) no more boards
+// are read. The boards left over are listed. Every other night the list starts halfway down, so boards left over one
+// night come early the next.
+const minutes = Number(process.env.DISCOVER_MINUTES) || 50;
+stopAfter(minutes);
+/** Boards not read tonight because the time was up. */
+const unread: string[] = [];
+/** Seconds per board, for the slowest ones in the log. */
+const took = new Map<string, number>();
 // Workday answers 429 when several of its boards are read at once, so those go one by one in a lane of their own
 const all = [...boards.entries()];
+if (Math.floor(Date.now() / 86_400_000) % 2) all.push(...all.splice(0, Math.floor(all.length / 2)));
 const rest = all.filter(([, e]) => e.board.ats !== "workday");
 const lanes = [all.filter(([, e]) => e.board.ats === "workday"), ...[0, 1, 2, 3].map((i) => rest.filter((_, j) => j % 4 === i))];
 /** One board's postings: new ones into found, known ones into the posting dates and the still-listed set. */
@@ -117,40 +127,59 @@ async function take(key: string, e: (typeof all)[number][1], jobs: Listed[]) {
   }
 }
 
-const readOne = (key: string, board: Board) =>
-  readBoard(board).catch((err) => {
+const readOne = async (key: string, board: Board) => {
+  const start = Date.now();
+  const jobs = await readBoard(board).catch((err) => {
     console.error(`${key}: ${err instanceof Error ? err.message : err}`);
     return null;
   });
+  took.set(key, (took.get(key) ?? 0) + (Date.now() - start) / 1000);
+  return jobs;
+};
 
 const again: (typeof all)[number][] = [];
 await Promise.all(
   lanes.map(async (list) => {
     for (let i = 0; i < list.length; i++) {
       const [key, e] = list[i];
+      if (timeIsUp()) {
+        unread.push(key);
+        continue;
+      }
       const jobs = await readOne(key, e.board);
+      // a board the time limit cut off halfway counts as not read, not as failed
       if (jobs) await take(key, e, jobs);
+      else if (timeIsUp()) unread.push(key);
       else again.push([key, e]);
       // Workday boards share Cloudflare rate limits across tenants, so leave a breather between boards
-      if (i + 1 < list.length && e.board.ats === "workday") await sleep(jobs ? 5_000 : 15_000);
+      if (i + 1 < list.length && e.board.ats === "workday" && !timeIsUp()) await sleep(jobs ? 5_000 : 15_000);
     }
   }),
 );
 // a board that didn't answer gets one more try at the end, after a minute: one bad moment shouldn't cost a night
-if (again.length) await sleep(60_000);
+if (again.length && !timeIsUp()) await sleep(60_000);
 for (let i = 0; i < again.length; i++) {
   const [key, e] = again[i];
+  if (timeIsUp()) {
+    unread.push(key);
+    continue;
+  }
   const jobs = await readOne(key, e.board);
   if (jobs) await take(key, e, jobs);
+  else if (timeIsUp()) unread.push(key);
   else failed.push(key);
-  if (i + 1 < again.length && e.board.ats === "workday") await sleep(5_000);
+  if (i + 1 < again.length && e.board.ats === "workday" && !timeIsUp()) await sleep(5_000);
 }
+// which boards take longest, so a slow night shows where the time went
+const slowest = [...took].sort((a, b) => b[1] - a[1]).slice(0, 5);
+console.log(`Slowest boards: ${slowest.map(([k, s]) => `${k} ${(s / 60).toFixed(1)} min`).join(", ")}`);
+const outOfTime = unread.length ? `, ${unread.length} not read, out of time after ${minutes} minutes: ${unread.join(", ")}` : "";
 
 found.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
 const checkedAt = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date());
 if (only.length) {
   writeFileSync(join(site, ".discover-only.json"), JSON.stringify({ checkedAt, boards: boards.size, failed, found }, null, 1));
-  console.log(`${boards.size} boards (${[...boards.keys()].join(", ")}), ${found.length} new (${found.filter((f) => f.tech).length} tech), ${failed.length} failed${failed.length ? ": " + failed.join(", ") : ""}, places read for ${placesRead} "N Locations" postings, ${placesUnread} left for a next night`);
+  console.log(`${boards.size} boards (${[...boards.keys()].join(", ")}), ${found.length} new (${found.filter((f) => f.tech).length} tech), ${failed.length} failed${failed.length ? ": " + failed.join(", ") : ""}, places read for ${placesRead} "N Locations" postings, ${placesUnread} left for a next night${outOfTime}`);
   console.log("Wrote .discover-only.json; the full report is untouched. Next: auto-roles --plan --found .discover-only.json");
   process.exit(0);
 }
@@ -178,7 +207,8 @@ if (found.length) {
   }
   if (other.length) lines.push("", `${other.length} more early-career roles have titles that don't look like tech. They don't get a draft.`);
   if (failed.length) lines.push("", `Could not read: ${failed.join(", ")}.`);
+  if (unread.length) lines.push("", `Not read tonight, out of time after ${minutes} minutes: ${unread.join(", ")}.`);
   writeFileSync(md, lines.join("\n") + "\n");
 }
 
-console.log(`${boards.size} boards, ${found.length} new (${techFound.length} tech), ${failed.length} failed${failed.length ? ": " + failed.join(", ") : ""}, places read for ${placesRead} "N Locations" postings, ${placesUnread} left for a next night`);
+console.log(`${boards.size} boards, ${found.length} new (${techFound.length} tech), ${failed.length} failed${failed.length ? ": " + failed.join(", ") : ""}, places read for ${placesRead} "N Locations" postings, ${placesUnread} left for a next night${outOfTime}`);

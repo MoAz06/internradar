@@ -10,6 +10,16 @@ const UA = "internradar-discover (+https://internradar.eu)";
 const TIMEOUT = 25_000;
 export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+// A night has a time limit. Once it's up, json() and workdayStatus() send nothing more and answer null, as a board
+// that doesn't answer would. On 2 and 3 December 2026 reading the boards took over 90 minutes, and GitHub stopped
+// the whole nightly run before it closed or opened anything.
+let stopAt = Infinity;
+/** From now on, at most this many minutes of requests. */
+export const stopAfter = (minutes: number) => {
+  stopAt = Date.now() + minutes * 60_000;
+};
+export const timeIsUp = () => Date.now() > stopAt;
+
 const hostQueue = new Map<string, Promise<unknown>>();
 function perHost<T>(url: string, job: () => Promise<T>): Promise<T> {
   const host = new URL(url).hostname;
@@ -49,14 +59,14 @@ function withCurl(url: string, body?: unknown): Promise<Answer> {
 /** Only the status of a Workday GET, through curl, with the same tries. null when there's no answer at all. */
 export async function workdayStatus(url: string): Promise<number | null> {
   let last: number | null = null;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 3 && !timeIsUp(); attempt++) {
     try {
       last = (await perHost(url, () => withCurl(url))).status || null;
       if (last && last !== 429 && last < 500) return last;
     } catch {
       last = null;
     }
-    await sleep(20_000 * (attempt + 1));
+    if (!timeIsUp()) await sleep(20_000 * (attempt + 1));
   }
   return last;
 }
@@ -64,7 +74,7 @@ export async function workdayStatus(url: string): Promise<number | null> {
 /** GET (or POST with a body) and parse JSON. null when the board says no, or keeps failing. */
 export async function json<T>(url: string, body?: unknown): Promise<T | null> {
   const workday = new URL(url).hostname.endsWith("myworkdayjobs.com");
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 3 && !timeIsUp(); attempt++) {
     try {
       const res = await perHost(url, () => (workday ? withCurl(url, body) : withFetch(url, body)));
       if (res.status >= 200 && res.status < 300) return JSON.parse(res.text) as T;
@@ -72,7 +82,7 @@ export async function json<T>(url: string, body?: unknown): Promise<T | null> {
     } catch {
       // timeout, network or a body that isn't JSON: try again
     }
-    await sleep((workday ? 20_000 : 4000) * (attempt + 1));
+    if (!timeIsUp()) await sleep((workday ? 20_000 : 4000) * (attempt + 1));
   }
   return null;
 }
