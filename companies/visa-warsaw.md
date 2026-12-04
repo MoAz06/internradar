@@ -7,6 +7,7 @@ Careers page: https://corporate.visa.com/en/careers/early-careers.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Data Analytics Graduate | Open, no deadline listed |  | Not stated |  | [link](https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1) | 2026-12-04 |
 | Software Engineer Intern | Open, no deadline listed |  | Not stated |  | [link](https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) | 2026-11-25 |
 
 ## Process, as the company describes it

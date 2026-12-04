@@ -880,6 +880,20 @@ export const pl: Company[] = [
     careersUrl: "https://corporate.visa.com/en/careers/early-careers.html",
     roles: [
       {
+        title: "Data Analytics Graduate",
+        kind: "Graduate",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1",
+        checked: "2026-12-04",
+        auto: true,
+      },
+      {
         title: "Software Engineer Intern",
         kind: "Internship",
         field: "Software",
