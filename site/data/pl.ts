@@ -916,7 +916,7 @@ export const pl: Company[] = [
     ],
     reapply: "Not stated",
     pay: [
-      "Pay: “The annual salary for a new hire in this position is 120 000 PLN.” on the Warsaw posting.",
+      "Pay: “The annual salary for a new hire in this position is 120 000 PLN.” on the Warsaw internship posting; the Data Analytics Graduate posting gives 148 675 PLN.",
       "Office days: “Visa requires at least 3 days in office”, confirmed by your hiring manager.",
     ],
     reports: [],
@@ -925,6 +925,7 @@ export const pl: Company[] = [
       { url: "https://corporate.visa.com/en/careers/early-careers.html", checked: "2026-11-25" },
       { url: "https://www.visa.co.uk/careers/next-gen-careers/application-process-grads-and-interns.html", checked: "2026-11-25" },
       { url: "https://visa.wd5.myworkdayjobs.com/Visa", checked: "2026-11-25" },
+      { url: "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1", checked: "2026-12-04" },
     ],
     notes: [
       "For students on a bachelor's or master's degree “graduating December 2027 or later”, with at least one language such as Java, C++, C# or Python.",

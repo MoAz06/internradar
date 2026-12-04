@@ -23,7 +23,7 @@ Not stated
 
 ## Pay, relocation, visa
 
-- Pay: “The annual salary for a new hire in this position is 120 000 PLN.” on the Warsaw posting.
+- Pay: “The annual salary for a new hire in this position is 120 000 PLN.” on the Warsaw internship posting; the Data Analytics Graduate posting gives 148 675 PLN.
 - Office days: “Visa requires at least 3 days in office”, confirmed by your hiring manager.
 
 ## Notes
@@ -42,5 +42,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://corporate.visa.com/en/careers/early-careers.html checked 2026-11-25
 - https://www.visa.co.uk/careers/next-gen-careers/application-process-grads-and-interns.html checked 2026-11-25
 - https://visa.wd5.myworkdayjobs.com/Visa checked 2026-11-25
+- https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1 checked 2026-12-04
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

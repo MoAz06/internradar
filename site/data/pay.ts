@@ -122,6 +122,7 @@ export const payRules: Record<string, Rule[]> = {
     { title: /Physical Design/, pay: { label: "At least €28,920 a year (master's or PhD)", short: "€28.9k+/yr", ...paid("YEAR", "EUR", 28920, "open") } },
     { kind: "Internship", pay: { label: "At least €11,870 a year", short: "€11.9k+/yr", ...paid("YEAR", "EUR", 11870, "open") } },
   ],
+  "intel-leixlip": [{ pay: { label: "At least €35,100 a year", short: "€35.1k+/yr", ...paid("YEAR", "EUR", 35100, "open") } }],
   "bending-spoons-milan": [{ kind: "Graduate", pay: { label: "Typical offers €66,065 to €107,837 a year outside London", short: "€66–108k/yr", ...paid("YEAR", "EUR", 66065, 107837) } }],
   "amazon-italy": [{ pay: { label: "€1,800 a month", short: "€1,800/mo", ...paid("MONTH", "EUR", 1800) } }],
   "doctolib-milan": [{ title: /AI Engineer Intern/, pay: { label: "€1,000 a month gross", short: "€1,000/mo", ...paid("MONTH", "EUR", 1000) } }],
@@ -161,7 +162,10 @@ export const payRules: Record<string, Rule[]> = {
   ],
   "airbus-spain": [{ title: /Xplorer/, pay: { label: "€450 a month gross for 25 hours a week (Xplorer programme)", short: "€450/mo", ...paid("MONTH", "EUR", 450) } }],
   "thales-uk": [{ kind: "Graduate", pay: { label: "£34,000 a year", short: "£34,000/yr", ...paid("YEAR", "GBP", 34000) } }],
-  "visa-warsaw": [{ kind: "Internship", pay: { label: "PLN 120,000 a year", short: "PLN 120k/yr", ...paid("YEAR", "PLN", 120000) } }],
+  "visa-warsaw": [
+    { kind: "Internship", pay: { label: "PLN 120,000 a year", short: "PLN 120k/yr", ...paid("YEAR", "PLN", 120000) } },
+    { kind: "Graduate", pay: { label: "PLN 148,675 a year", short: "PLN 148.7k/yr", ...paid("YEAR", "PLN", 148675) } },
+  ],
 };
 
 const symbol: Record<keyof typeof rates, string> = { EUR: "€", GBP: "£", CHF: "CHF ", PLN: "PLN " };
