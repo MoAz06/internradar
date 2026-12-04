@@ -7,7 +7,7 @@ Careers page: https://www.motorolasolutions.com/en_xu/about/careers.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineering Work Placement | Open, no deadline listed | February or March | 5 months | University student on a work placement (WPEP); no subject named in the posting | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cork-Ireland/Software-Engineering-Work-Placement_R69536) | 2026-11-20 |
+| Software Engineering Work Placement | The posting was taken down by 3 Dec 2026 | February or March | 5 months | University student on a work placement (WPEP); no subject named in the posting | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cork-Ireland/Software-Engineering-Work-Placement_R69536) | 2026-12-04 |
 
 ## Process, as the company describes it
 

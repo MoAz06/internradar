@@ -7,8 +7,8 @@ Careers page: https://sentry.io/careers/internships-and-early-careers/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer, New Grad (2027) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/sentry/f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2) | 2026-11-25 |
-| Software Engineer, Intern (Summer 2027) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2) | 2026-11-25 |
+| Software Engineer, New Grad (2027) | The posting was taken down by 3 Dec 2026 |  | Not stated |  | [link](https://jobs.ashbyhq.com/sentry/f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2) | 2026-12-04 |
+| Software Engineer, Intern (Summer 2027) | The posting was taken down by 3 Dec 2026 |  | Not stated |  | [link](https://jobs.ashbyhq.com/sentry/fa522ac5-fc9f-4ce1-a191-842496a235a2) | 2026-12-04 |
 
 ## Process, as the company describes it
 

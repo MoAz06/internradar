@@ -8,7 +8,7 @@ Careers page: https://careers.baesystems.com/locations/uk/graduates/technology
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Graduate Software Engineer (Graduate Digital Intelligence Software Engineer) | Open, posting is live | 6 September 2027 | Not stated | 2:2 or better (achieved or predicted) in Computer Science, Software Engineering or Electronic Engineering; must pass at least Baseline Personnel Security Standard | [link](https://jobsearch.baesystems.com/job/graduate-software-engineer-v06527-11597) | 2026-11-17 |
-| Graduate Software Engineer (Graduate Naval Ships Software Engineer) | Open, posting is live | 6 September 2027 | Not stated | 2:2 Bachelor's or a Master's pass (achieved or predicted) in any STEM subject; must pass at least Baseline Personnel Security Standard | [link](https://jobsearch.baesystems.com/job/graduate-software-engineer-v06572-11797) | 2026-11-17 |
+| Graduate Software Engineer (Graduate Naval Ships Software Engineer) | The posting was taken down by 3 Dec 2026 | 6 September 2027 | Not stated | 2:2 Bachelor's or a Master's pass (achieved or predicted) in any STEM subject; must pass at least Baseline Personnel Security Standard | [link](https://jobsearch.baesystems.com/job/graduate-software-engineer-v06572-11797) | 2026-12-04 |
 
 ## Process, as the company describes it
 

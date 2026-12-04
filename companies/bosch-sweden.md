@@ -7,7 +7,7 @@ Careers page: https://www.bosch.se/jobba-hos-oss/studenter-och-examinerade/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Master Thesis - AgentOPS frameworks and infrastructure | Open, no deadline listed |  | Not stated | Master student in IT, computer science, electrical engineering or similar; experience with AI, pre-trained models and agentic development; “Only applications from students at a Swedish University are accepted.” | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162509907) | 2026-11-20 |
+| Master Thesis - AgentOPS frameworks and infrastructure | The posting was taken down by 3 Dec 2026 |  | Not stated | Master student in IT, computer science, electrical engineering or similar; experience with AI, pre-trained models and agentic development; “Only applications from students at a Swedish University are accepted.” | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162509907) | 2026-12-04 |
 | Master Thesis - Benchmarking AI on Resource-Constrained Micro Drones | Open, no deadline listed |  | 20 weeks (30 credits) | Student in IT, computer science, electronics, mathematics or physics; Python or C++; students in the Lund and Malmö area preferred | [link](https://jobs.smartrecruiters.com/BoschGroup/744000159072879) | 2026-11-20 |
 | Internship in Software Engineering | Open, no deadline listed | March 2027 (preferred) | 6 months | Bachelor or Master student in control and system engineering, computer science or similar; excellent English; MATLAB/Simulink is a plus | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162282030) | 2026-11-20 |
 
