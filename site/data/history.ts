@@ -1102,7 +1102,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "philips|Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Data-Driven-Process-Improvement---Process-Mining-in-Finance--non-thesis-_596211":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
   "bosch|Praktikum Softwareentwicklung im Projektmanagement-Umfeld|https://jobs.smartrecruiters.com/BoschGroup/744000165218719":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
   "ericsson-stockholm|AI Lead Engineer | Early Career Program|https://jobs.ericsson.com/careers/job/563121777275133":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
-  "thermo-fisher-scientific-eindhoven|Intern Software Engineer – AI Escalation Support|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]}
+  "thermo-fisher-scientific-eindhoven|Intern Software Engineer – AI Escalation Support|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "bosch|Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions|https://jobs.smartrecruiters.com/BoschGroup/744000165165199":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]}
 };
 
 /** Per company slug: the day it was added. */

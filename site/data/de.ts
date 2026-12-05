@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "By agreement",
+        duration: "6 months; only as a mandatory internship, with proof from your university",
+        eligibility: "Student of business informatics, computer science, mathematics, computer engineering or similar, enrolled at a university; databases, modelling and visualization (SQL, Power BI, Git); very good English and basic German. Hybrid.",
+        process: "Apply with your CV, transcript, enrolment certificate and examination regulations.",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000165165199",
+        checked: "2026-12-05",
+        city: "Stuttgart",
+      },
+      {
         title: "Praktikum Softwareentwicklung im Projektmanagement-Umfeld",
         kind: "Internship",
         field: "Software",
@@ -992,6 +1007,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164590420", checked: "2026-12-03" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164541699", checked: "2026-12-04" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165218719", checked: "2026-12-05" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165165199", checked: "2026-12-05" },
     ],
   },
   {
