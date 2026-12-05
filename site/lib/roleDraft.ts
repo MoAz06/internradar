@@ -101,7 +101,9 @@ export function entryInCountry(f: Pick<Found, "location" | "companies">, all: Co
 
 /** Sorting a role into the site's filters. A guess from the title: it always gets "(check)". */
 export function kindOf(title: string): RoleKind | "" {
-  if (/\b(thesis|masterarbeit|abschlussarbeit|bachelorarbeit|exjobb|afstudeer\w*|th[eè]se|tesi)\b/i.test(title)) return "Thesis";
+  // "Internship (non-thesis)" says it is not a thesis
+  const notThesis = title.replace(/\bnon[- ]?thesis\b/gi, "");
+  if (/\b(thesis|masterarbeit|abschlussarbeit|bachelorarbeit|exjobb|afstudeer\w*|th[eè]se|tesi)\b/i.test(notThesis)) return "Thesis";
   if (
     /\b(intern|interns|internship|internships|praktik\w*|werkstudent\w*|working student|stagiair\w*|stage|stagiaire|alternance|alternant|tirocin\w*|pr[aá]cticas|becari[oa]|summer analyst|summer associate|placement|harjoittelija|apprentice\w*|year in industry|student)\b/i.test(
       title,

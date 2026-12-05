@@ -633,7 +633,7 @@ export const nl: Company[] = [
     roles: [
       {
         title: "Internship: AI Tool Development (non-thesis)",
-        kind: "Thesis",
+        kind: "Internship",
         field: "Data and AI",
         status: "open",
         applications: "Open, no deadline listed",

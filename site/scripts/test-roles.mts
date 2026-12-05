@@ -128,6 +128,7 @@ test("kind and field from the title", () => {
   assert.equal(kindOf("Graduate Software Engineer"), "Graduate");
   assert.equal(kindOf("Masterarbeit im Bereich KI"), "Thesis");
   assert.equal(kindOf("Werkstudent Data"), "Internship");
+  assert.equal(kindOf("Internship: AI Tool Development (non-thesis)"), "Internship");
   assert.equal(kindOf("Something else"), "");
   assert.equal(fieldOf("Quantitative Research Intern"), "Quant");
   assert.equal(fieldOf("FPGA Engineer Intern"), "Hardware and embedded");
