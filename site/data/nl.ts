@@ -632,6 +632,20 @@ export const nl: Company[] = [
     careersUrl: "https://www.careers.philips.com/student/nl/en",
     roles: [
       {
+        title: "Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "February 2027",
+        duration: "At least 6 months, 40 hours a week (at least 32)",
+        eligibility: "Bachelor's or master's student in your last year, in data science, industrial engineering, business analytics, IT or similar; strong SQL; AI agents (LLM agents, prompt engineering or agent frameworks); an interest in process mining or Lean; Power BI, Databricks or Python and Azure a plus; fluent English. In the Eindhoven office 3 days a week.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Data-Driven-Process-Improvement---Process-Mining-in-Finance--non-thesis-_596211",
+        checked: "2026-12-05",
+      },
+      {
         title: "Internship: AI Tool Development (non-thesis)",
         kind: "Internship",
         field: "Data and AI",
@@ -756,6 +770,7 @@ export const nl: Company[] = [
       { url: "https://www.careers.philips.com/nl/en/how-we-hire", checked: "2026-11-16" },
       { url: "https://www.careers.philips.com/global/en/faq", checked: "2026-11-16" },
       { url: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824", checked: "2026-12-03" },
+      { url: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Data-Driven-Process-Improvement---Process-Mining-in-Finance--non-thesis-_596211", checked: "2026-12-05" },
     ],
   },
   {

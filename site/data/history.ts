@@ -1098,7 +1098,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "infineon|Internship – AI-Assisted Collaborative Workflows (f/m/div)|https://jobs.infineon.com/careers/job/563808972410688":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
   "accenture-poland|KMP Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
   "accenture-belgium|Internship – Management Consulting: AI & Data – as of February 2027|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Management-Consulting--AI---Data---as-of-February-2027_R00355578":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
-  "thales|Internship / Graduation assignment: Software & Real-Time 3D Visualization|https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]}
+  "thales|Internship / Graduation assignment: Software & Real-Time 3D Visualization|https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "philips|Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Data-Driven-Process-Improvement---Process-Mining-in-Finance--non-thesis-_596211":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]}
 };
 
 /** Per company slug: the day it was added. */
