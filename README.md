@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1078-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1079-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -108,6 +108,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TNO](companies/tno-den-haag.md) | Internship, Operationalising a Mobile 3D Scanning Setup | Den Haag and Soesterberg | 🟢 | – | Apply with CV and cover letter, then an AIVD security screening of about 8 weeks | Not stated | 17 Nov |
 | [TNO](companies/tno-den-haag.md) | Graduation internship, MMIC/RFIC design | Den Haag and Soesterberg | 🔴 | – | Apply with CV and cover letter, then an AIVD security screening of about 8 weeks | Not stated | 25 Nov |
 | [TNO](companies/tno-den-haag.md) | TNO Traineeship | Den Haag and Soesterberg | 🟡 Closed now; applications for the next cohort open in spring 2027 | 1 September 2027 | CV, motivation letter and an assignment on your impact and learning goals | Not stated | 17 Nov |
+| [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Intern Software Engineer – AI Escalation Support | Eindhoven | 🟢 | – | Not stated | Not stated | 5 Dec |
 | [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | AI intern autonomous diagnostics | Eindhoven | 🟢 | – | See the company page | Not stated | 5 Dec |
 | [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science) | Eindhoven | 🟢 | – | See the company page | Not stated | 26 Nov |
 | [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Intern Software Scientist - X-ray Spectroscopy | Eindhoven | 🟢 | – | See the company page | Not stated | 19 Nov |

@@ -7,6 +7,7 @@ Careers page: https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCaree
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Intern Software Engineer – AI Escalation Support | Open, no deadline listed | Not stated | Not stated | Student of computer science, software engineering or similar; hands-on programming (Python, Node.js or C++); an interest in AI and ML tools such as Codex, plugins and MCP; Jira and Confluence a plus; strong English. | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038) | 2026-12-05 |
 | AI intern autonomous diagnostics | Open, no deadline listed |  | Not stated |  | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111) | 2026-12-05 |
 | Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science) | Open, no deadline listed |  | Not stated |  | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080) | 2026-11-26 |
 | Intern Software Scientist - X-ray Spectroscopy | Open, no deadline listed |  | Not stated |  | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---X-ray-Spectroscopy_R-01366276) | 2026-11-19 |
@@ -46,5 +47,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---X-ray-Spectroscopy_R-01366276 checked 2026-11-17
 - https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---Theoretical-Spectroscopy_R-01374093-1 checked 2026-11-18
 - https://jobs.thermofisher.com/global/en/science-of-hiring checked 2026-11-19
+- https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038 checked 2026-12-05
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

@@ -1687,6 +1687,20 @@ export const nl: Company[] = [
     careersUrl: "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers",
     roles: [
       {
+        title: "Intern Software Engineer – AI Escalation Support",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student of computer science, software engineering or similar; hands-on programming (Python, Node.js or C++); an interest in AI and ML tools such as Codex, plugins and MCP; Jira and Confluence a plus; strong English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038",
+        checked: "2026-12-05",
+      },
+      {
         title: "AI intern autonomous diagnostics",
         kind: "Internship",
         field: "Data and AI",
@@ -1817,6 +1831,7 @@ export const nl: Company[] = [
       { url: "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---X-ray-Spectroscopy_R-01366276", checked: "2026-11-17" },
       { url: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---Theoretical-Spectroscopy_R-01374093-1", checked: "2026-11-18" },
       { url: "https://jobs.thermofisher.com/global/en/science-of-hiring", checked: "2026-11-19" },
+      { url: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038", checked: "2026-12-05" },
     ],
   },
   {
