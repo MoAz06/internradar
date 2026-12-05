@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1073-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1074-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1189,6 +1189,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Proximus](companies/proximus-brussels.md) | Proximus Graduate Program | Brussels | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Bosch](companies/bosch-tienen.md) | Internship - Digitalization & AI for Wiper Blade Testing | Tienen | 🟢 | – | Application review, then an interview and maybe a tour of the plant | Not stated | 20 Nov |
 | [Bosch](companies/bosch-tienen.md) | Internship AI Lighthouse & Data engineering | Tienen | 🟢 | – | Application review, then an interview and maybe a tour of the plant | Not stated | 20 Nov |
+| [Accenture](companies/accenture-belgium.md) | Internship – Management Consulting: AI & Data – as of February 2027 | Brussels | 🟢 | February 2027 | Not stated | Not stated | 5 Dec |
 | [Accenture](companies/accenture-belgium.md) | Internship – Digital Core Architect (Cloud) – as of February 2027 | Brussels | 🟢 | February 2027 | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Accenture](companies/accenture-belgium.md) | Internship – Data&AI Tech – as of February 2027 | Brussels | 🟢 | February 2027 | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 

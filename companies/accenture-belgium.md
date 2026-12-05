@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/be-en/careers/life-at-accenture/internsh
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship – Management Consulting: AI & Data – as of February 2027 | Open, no deadline listed | February 2027 | Not stated | Master's student in computer science, AI, data science, engineering, business engineering or similar; fluent English and Dutch or French, and able to get by in the other one. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Management-Consulting--AI---Data---as-of-February-2027_R00355578) | 2026-12-05 |
 | Internship – Digital Core Architect (Cloud) – as of February 2027 | Open, no deadline listed | February 2027 |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Digital-Core-Architect--Cloud----as-of-February-2027_R00366968) | 2026-11-25 |
 | Internship – Data&AI Tech – as of February 2027 | Open, no deadline listed | February 2027 |  |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Data-AI-Tech---as-of-February-2027_R00356309) | 2026-11-25 |
 
@@ -43,5 +44,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.accenture.com/be-en/careers/life-at-accenture/internships-students checked 2026-11-25
 - https://www.accenture.com/be-en/careers/explore-careers/area-of-interest/journey-to-accenture checked 2026-11-25
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers checked 2026-11-25
+- https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Management-Consulting--AI---Data---as-of-February-2027_R00355578 checked 2026-12-05
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
