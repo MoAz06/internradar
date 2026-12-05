@@ -7,6 +7,7 @@ Careers page: https://www.ericsson.com/en/careers/students-early-careers/early-c
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| AI Lead Engineer \| Early Career Program | Open, no deadline listed | Not stated | 18 months, three rotations, one of them 6 months abroad | MSc or PhD in computer science, engineering physics, data science, electrical engineering, applied mathematics or similar; recently graduated or up to five years of experience; hands-on AI and ML and coding in Python or similar; knowledge of wireless and radio networks; fluent English; willing to move abroad for one 6-month rotation. | [link](https://jobs.ericsson.com/careers/job/563121777275133) | 2026-12-05 |
 | Internship: Test Automation & Integration Testing (CPI Automation Portal) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ericsson.com/careers/job/563121777415103) | 2026-11-19 |
 | AI intern | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ericsson.com/careers/job/563121777546788) | 2026-11-19 |
 | Entry level: Software Developer | Open, posting is live | Not stated | Not stated | New graduates with a bachelor's or master's in computer science, electrical engineering, wireless communication or a related field; C++ experience | [link](https://jobs.ericsson.com/careers/job/563121777201291) | 2026-11-17 |
@@ -48,5 +49,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.ericsson.com/careers/job/563121777330050 checked 2026-11-17
 - https://www.ericsson.com/en/careers/hiring-process checked 2026-11-17
 - https://www.ericsson.com/en/careers/students-early-careers/early-career-program checked 2026-11-17
+- https://jobs.ericsson.com/careers/job/563121777275133 checked 2026-12-05
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1077-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1078-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -908,6 +908,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Ericsson](companies/ericsson-stockholm.md) | AI Lead Engineer \| Early Career Program | Linkoping | 🟢 | – | Not stated | Not stated | 5 Dec |
 | [Ericsson](companies/ericsson-stockholm.md) | Internship: Test Automation & Integration Testing (CPI Automation Portal) | Stockholm | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Ericsson](companies/ericsson-stockholm.md) | AI intern | Stockholm | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Ericsson](companies/ericsson-stockholm.md) | Entry level: Software Developer | Stockholm and Lund | 🟢 | – | Recruiter call, then 1 to 3 interviews; case or assessment for some roles | Not stated | 17 Nov |

@@ -10,6 +10,21 @@ export const se: Company[] = [
     careersUrl: "https://www.ericsson.com/en/careers/students-early-careers/early-career-program",
     roles: [
       {
+        title: "AI Lead Engineer | Early Career Program",
+        kind: "Graduate",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "18 months, three rotations, one of them 6 months abroad",
+        eligibility: "MSc or PhD in computer science, engineering physics, data science, electrical engineering, applied mathematics or similar; recently graduated or up to five years of experience; hands-on AI and ML and coding in Python or similar; knowledge of wireless and radio networks; fluent English; willing to move abroad for one 6-month rotation.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.ericsson.com/careers/job/563121777275133",
+        checked: "2026-12-05",
+        city: "Linkoping",
+      },
+      {
         title: "Internship: Test Automation & Integration Testing (CPI Automation Portal)",
         kind: "Internship",
         field: "Other tech",
@@ -131,6 +146,7 @@ export const se: Company[] = [
       { url: "https://jobs.ericsson.com/careers/job/563121777330050", checked: "2026-11-17" },
       { url: "https://www.ericsson.com/en/careers/hiring-process", checked: "2026-11-17" },
       { url: "https://www.ericsson.com/en/careers/students-early-careers/early-career-program", checked: "2026-11-17" },
+      { url: "https://jobs.ericsson.com/careers/job/563121777275133", checked: "2026-12-05" },
     ],
   },
   {
