@@ -3142,21 +3142,6 @@ export const nl: Company[] = [
     careersUrl: "https://www.tomtom.com/careers/students/",
     roles: [
       {
-        title: "Data Sourcing Intern",
-        kind: "Internship",
-        field: "Data and AI",
-        status: "open",
-        applications: "Open, no deadline listed",
-        start: "",
-        duration: "6 months",
-        eligibility: "",
-        process: "",
-        reapply: "",
-        source: "https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01",
-        checked: "2026-12-05",
-        auto: true,
-      },
-      {
         title: "Software & Data Engineer Internship",
         kind: "Internship",
         field: "Data and AI",

@@ -423,23 +423,6 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
-        title: "Praktikum Human-AI Experience",
-        kind: "Internship",
-        field: "Data and AI",
-        status: "open",
-        applications: "Open, no deadline listed",
-        start: "",
-        duration: "6 months",
-        eligibility: "",
-        process: "",
-        reapply: "",
-        source: "https://jobs.smartrecruiters.com/BoschGroup/744000165166769",
-        checked: "2026-12-05",
-        city: "Stuttgart",
-        language: "German",
-        auto: true,
-      },
-      {
         title: "Praktikum Data Analysis & Software-Engineering UX",
         kind: "Internship",
         field: "Data and AI",

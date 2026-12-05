@@ -26,4 +26,6 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163847868", why: "Taken off in the check of the roles added on 2026-11-27" },
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000164384748", why: "Taken off in the check of the roles added on 2026-12-01" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165002919", why: "Taken off in the check of the roles added on 2026-12-03" },
+  { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165166769", why: "Taken off in the check of the roles added on 2026-12-05" },
+  { url: "https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01", why: "Taken off in the check of the roles added on 2026-12-05" },
 ];
