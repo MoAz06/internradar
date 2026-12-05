@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1074-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1075-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -93,6 +93,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Nebius](companies/nebius.md) | Site Reliability Engineer (SRE) - Early Talent | AMS | 🟢 | January 2027 | Nebius SRE interview page: three technical interviews, then a final interview | Not stated | 17 Nov |
 | [Mendix](companies/mendix.md) | Junior Front-end Developer | Rotterdam | 🟢 | – | Not stated on the posting; see the general process below | Not stated | 17 Nov |
 | [KPN](companies/kpn.md) | Tech & Data Young Talent Program | AMS | 🔴 | 1 March 2027 | Phone introduction, assessment, online first interview, then a second and sometimes third interview on site | Not stated | 23 Nov |
+| [Thales Nederland](companies/thales.md) | Internship / Graduation assignment: Software & Real-Time 3D Visualization | Hengelo | 🟢 | – | Apply online with your CV and motivation letter. | Not stated | 5 Dec |
 | [Thales Nederland](companies/thales.md) | Stage-/Afstudeeropdrachten- HBO/WO - computer science, software engineering - Sensor Platform Assignments | Hengelo | 🟢 | – | Apply online; name your chosen assignment in the motivation letter | Not stated | 17 Nov |
 | [Thales Nederland](companies/thales.md) | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer | Hengelo | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Thales Nederland](companies/thales.md) | Internship/graduation assignment - VSM Portal | Hengelo | 🟢 | – | Not stated | Not stated | 17 Nov |

@@ -1358,6 +1358,20 @@ export const nl: Company[] = [
     careersUrl: "https://careers.thalesgroup.com/global/en/studentandgraduates2",
     roles: [
       {
+        title: "Internship / Graduation assignment: Software & Real-Time 3D Visualization",
+        kind: "Thesis",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "5 to 6 months, as an internship or a graduation assignment",
+        eligibility: "HBO or WO bachelor's or master's students, enrolled at a school for the whole internship period; strong in real-time 3D visualization, rendering performance and live data streams. Windows 11 and Linux (RHEL 8) can be learned on the job.",
+        process: "Apply online with your CV and motivation letter.",
+        reapply: "Not stated",
+        source: "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520",
+        checked: "2026-12-05",
+      },
+      {
         title: "Stage-/Afstudeeropdrachten- HBO/WO - computer science, software engineering - Sensor Platform Assignments",
         kind: "Thesis",
         field: "Software",
@@ -1414,6 +1428,7 @@ export const nl: Company[] = [
       { url: "https://careers.thalesgroup.com/global/en/job/R0310566", checked: "2026-11-17" },
       { url: "https://careers.thalesgroup.com/global/en/job/R0345542", checked: "2026-11-17" },
       { url: "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Stage--Afstudeeropdrachten--HBO-WO---computer-science--software-engineering---Sensor-Platform-Assignments_R0222821", checked: "2026-11-19" },
+      { url: "https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520", checked: "2026-12-05" },
     ],
   },
   {

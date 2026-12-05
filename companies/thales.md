@@ -7,6 +7,7 @@ Careers page: https://careers.thalesgroup.com/global/en/studentandgraduates2
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship / Graduation assignment: Software & Real-Time 3D Visualization | Open, no deadline listed | Not stated | 5 to 6 months, as an internship or a graduation assignment | HBO or WO bachelor's or master's students, enrolled at a school for the whole internship period; strong in real-time 3D visualization, rendering performance and live data streams. Windows 11 and Linux (RHEL 8) can be learned on the job. | [link](https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520) | 2026-12-05 |
 | Stage-/Afstudeeropdrachten- HBO/WO - computer science, software engineering - Sensor Platform Assignments | Open, no deadline listed | Not stated | Not stated | HBO or WO students in computer science or software engineering, enrolled at a school for the whole internship period | [link](https://careers.thalesgroup.com/global/en/job/R0222821) | 2026-11-17 |
 | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer | Open, no deadline listed | Not stated | Not stated | HBO students, enrolled at a school for the whole internship period | [link](https://careers.thalesgroup.com/global/en/job/R0310566) | 2026-11-17 |
 | Internship/graduation assignment - VSM Portal | Open, no deadline listed | Not stated | Not stated | Not stated | [link](https://careers.thalesgroup.com/global/en/job/R0345542) | 2026-11-17 |
@@ -40,5 +41,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.thalesgroup.com/global/en/job/R0310566 checked 2026-11-17
 - https://careers.thalesgroup.com/global/en/job/R0345542 checked 2026-11-17
 - https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Stage--Afstudeeropdrachten--HBO-WO---computer-science--software-engineering---Sensor-Platform-Assignments_R0222821 checked 2026-11-19
+- https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Internship---Graduation-assignment--Software---Real-Time-3D-Visualization_R0350520 checked 2026-12-05
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
