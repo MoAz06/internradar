@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Open, no deadline listed | By agreement | 6 months | Student of business informatics, computer science, engineering or similar, enrolled at a university; your own software projects and the basics of Python and web development; C#, Angular, Power BI and PowerApps a plus; business fluent English or German. Team days on site, otherwise remote. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165218719) | 2026-12-05 |
 | Praktikum Data Analysis & Software-Engineering UX | Open, no deadline listed | From March 2027 | 6 months, 35 hours a week | Student of information design, media informatics, data science or similar, enrolled at a university; Python and JavaScript, first SQL and Git; survey tools such as MS Forms or Qualtrics, Power BI, AI prompting and Azure or AWS a plus; business fluent German and very good English. Hybrid, up to two days a week from home. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164541699) | 2026-12-04 |
 | Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools | Open, no deadline listed | By agreement | 6 months, 35 hours a week; only as a mandatory internship, with proof from your university | Master's student in computer science, computer engineering, media science or similar with good grades, enrolled at a university; HTML, CSS, JavaScript, Angular and Node.js; first experience from an internship or student job; very good German and English. Hybrid, on site at the start. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164590420) | 2026-12-03 |
 | Mandatory Internship Data Analysis & Quality Management in Automotive | Open, no deadline listed | By agreement | 6 months; only as a mandatory internship, with proof from your university | Student of computer science, IT or similar, enrolled at a university; first experience in data analysis, basics of quality management and an interest in AI; Python or R and databases a plus; business fluent English. Office attendance required. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164981395) | 2026-12-03 |
@@ -77,5 +78,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000164981395 checked 2026-12-03
 - https://jobs.smartrecruiters.com/BoschGroup/744000164590420 checked 2026-12-03
 - https://jobs.smartrecruiters.com/BoschGroup/744000164541699 checked 2026-12-04
+- https://jobs.smartrecruiters.com/BoschGroup/744000165218719 checked 2026-12-05
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
