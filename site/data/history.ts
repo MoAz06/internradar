@@ -1088,7 +1088,15 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "infineon|Working Student - AI & Digitalization in Technical Marketing (f/m/div)|https://jobs.infineon.com/careers/job/563808972474840":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "infineon|Working Student - Automation and AI Engineering for Support Workflows (f/m/div)|https://jobs.infineon.com/careers/job/563808972434636":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
   "bosch|Praktikum Data Analysis & Software-Engineering UX|https://jobs.smartrecruiters.com/BoschGroup/744000164541699":{"added":"2026-12-03","statuses":[["2026-12-03","open"]]},
-  "visa-warsaw|Data Analytics Graduate|https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]}
+  "visa-warsaw|Data Analytics Graduate|https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]},
+  "intel-leixlip|Software Solutions Eng Intern|https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1":{"added":"2026-12-04","statuses":[["2026-12-04","open"]]},
+  "philips|Internship: AI Tool Development (non-thesis)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--AI-Tool-Development--non-thesis-_596207":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "thermo-fisher-scientific-eindhoven|AI intern autonomous diagnostics|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "accenture-amsterdam|AI & Data – Data Science/ML Engineering Thesis Internship|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/XMLNAME---Data---AI---Data-Science-ML-Engineering-Graduation-Internship-_R00368686":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "tomtom-amsterdam|Data Sourcing Intern|https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "bosch|Praktikum Human-AI Experience|https://jobs.smartrecruiters.com/BoschGroup/744000165166769":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "infineon|Internship – AI-Assisted Collaborative Workflows (f/m/div)|https://jobs.infineon.com/careers/job/563808972410688":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "accenture-poland|KMP Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1405,5 +1413,6 @@ export const companyAdded: Record<string, string> = {
   "analog-devices-munich": "2026-12-03",
   "abb-baden-dattwil": "2026-12-03",
   "infineon-bristol": "2026-12-03",
-  "graphcore-gdansk": "2026-12-03"
+  "graphcore-gdansk": "2026-12-03",
+  "intel-leixlip": "2026-12-04"
 };

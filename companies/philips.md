@@ -7,6 +7,7 @@ Careers page: https://www.careers.philips.com/student/nl/en
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship: AI Tool Development (non-thesis) | Open, no deadline listed |  | 6-12 months |  | [link](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--AI-Tool-Development--non-thesis-_596207) | 2026-12-05 |
 | Internship: Sports Analytics from 3D Video (Master) | Open, no deadline listed | As soon as possible | 6 to 9 months, 40 hours a week (at least 32) | MSc student in physics, mathematics, electrical engineering or software engineering, enrolled for the whole internship; sensing, signal processing, computer vision or machine learning. In the Eindhoven office three days a week. | [link](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Sports-Analytics-from-3D-Video--Master-_595824) | 2026-12-03 |
 | Internship: Synthetic Data Generation for Dental AI (Master) | Open, no deadline listed |  | 6 months |  | [link](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Synthetic-Data-Generation-for-Dental-AI--Master-_593359) | 2026-11-24 |
 | Internship: AI-based scene understanding for camera-based patient monitoring | Open, no deadline listed |  | Not stated |  | [link](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--AI-based-scene-understanding-for-camera-based-patient-monitoring_595483) | 2026-11-20 |

@@ -7,6 +7,7 @@ Careers page: https://accenture.wd103.myworkdayjobs.com/AccentureCareers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| AI & Data – Data Science/ML Engineering Thesis Internship | Open, no deadline listed |  | 5-9 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/XMLNAME---Data---AI---Data-Science-ML-Engineering-Graduation-Internship-_R00368686) | 2026-12-05 |
 | Thesis Internship AI & Data | Open, no deadline listed | February 2027 | 4 to 6 months | Master's students at a Dutch university, in a technical, digital or business programme; Python helps | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Thesis-Internship-AI---Data_R00366919) | 2026-11-20 |
 | Afstudeerstage Data & AI | Open, no deadline listed | Flexible, on the first working day of a month | 4 to 6 months | Master's students in the last year, in IT, business, data or AI; fluent Dutch and English | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/afstudeerstage-Data---AI_R00326789) | 2026-11-20 |
 | Scriptiestage Cyber Security | Open, no deadline listed | On the first day of a month | 4 to 6 months | Master's students at a Dutch university for the whole internship; fluent Dutch and English | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Security-Transformation-New-Associate_R00337973) | 2026-11-20 |

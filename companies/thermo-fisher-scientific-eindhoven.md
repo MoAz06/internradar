@@ -7,6 +7,7 @@ Careers page: https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCaree
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| AI intern autonomous diagnostics | Open, no deadline listed |  | Not stated |  | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111) | 2026-12-05 |
 | Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science) | Open, no deadline listed |  | Not stated |  | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080) | 2026-11-26 |
 | Intern Software Scientist - X-ray Spectroscopy | Open, no deadline listed |  | Not stated |  | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---X-ray-Spectroscopy_R-01366276) | 2026-11-19 |
 | Intern Software Scientist - Theoretical Spectroscopy | Open, no deadline listed | Not stated | Not stated | Master's student in physics; basic Python or similar; relativity and quantum mechanics; at least 2 office days a week in Eindhoven | [link](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Scientist---Theoretical-Spectroscopy_R-01374093-1) | 2026-11-18 |

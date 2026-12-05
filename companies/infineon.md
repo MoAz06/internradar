@@ -7,6 +7,7 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship – AI-Assisted Collaborative Workflows (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972410688) | 2026-12-05 |
 | Working Student - Automation and AI Engineering for Support Workflows (f/m/div) | Open, no deadline listed | Not stated | Not stated | Master's student in computer science, software engineering, data science, AI, IT or similar; Python, shell scripting and JavaScript; VS Code, n8n, Jira and vector databases a plus; good English. | [link](https://jobs.infineon.com/careers/job/563808972434636) | 2026-12-04 |
 | Working Student - AI & Digitalization in Technical Marketing (f/m/div) | Open, no deadline listed | Not stated | At least 6 months; at most 20 hours a week during lectures | Student of industrial engineering, computer science, AI and robotics, systems or software engineering or similar, enrolled and not on leave; AI coding tools such as GitHub Copilot and building AI agents; software development, CI/CD a plus; good English. Living near Munich. | [link](https://jobs.infineon.com/careers/job/563808972474840) | 2026-12-04 |
 | Working Student – CI/CD & AI Engineering (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972446712) | 2026-12-03 |

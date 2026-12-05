@@ -941,6 +941,21 @@ export const pl: Company[] = [
     careersUrl: "https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "KMP Developer Internship Program (She/He/They)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "3 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714",
+        checked: "2026-12-05",
+        auto: true,
+      },
+      {
         title: "Software Engineer (C++) Internship Program (She/He/They)",
         kind: "Internship",
         field: "Software",
