@@ -7,6 +7,7 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div) | Open, no deadline listed | Not stated | At least 6 months; at most 20 hours a week during lectures, full time in the semester break | Student of computer science, AI, data science, business informatics or business with a strong technical focus, ideally a master's, enrolled and not on leave; CI/CD, Kubernetes or OpenShift, SQL databases, web scraping and RAG; strong Python; fluent English. Living near Munich. | [link](https://jobs.infineon.com/careers/job/563808972447235) | 2026-12-05 |
 | Internship – AI-Assisted Collaborative Workflows (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972410688) | 2026-12-05 |
 | Working Student - Automation and AI Engineering for Support Workflows (f/m/div) | Open, no deadline listed | Not stated | Not stated | Master's student in computer science, software engineering, data science, AI, IT or similar; Python, shell scripting and JavaScript; VS Code, n8n, Jira and vector databases a plus; good English. | [link](https://jobs.infineon.com/careers/job/563808972434636) | 2026-12-04 |
 | Working Student - AI & Digitalization in Technical Marketing (f/m/div) | Open, no deadline listed | Not stated | At least 6 months; at most 20 hours a week during lectures | Student of industrial engineering, computer science, AI and robotics, systems or software engineering or similar, enrolled and not on leave; AI coding tools such as GitHub Copilot and building AI agents; software development, CI/CD a plus; good English. Living near Munich. | [link](https://jobs.infineon.com/careers/job/563808972474840) | 2026-12-04 |
@@ -68,5 +69,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.infineon.com/careers/job/563808972458169 checked 2026-12-03
 - https://jobs.infineon.com/careers/job/563808972474840 checked 2026-12-04
 - https://jobs.infineon.com/careers/job/563808972434636 checked 2026-12-04
+- https://jobs.infineon.com/careers/job/563808972447235 checked 2026-12-05
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

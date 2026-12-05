@@ -1018,6 +1018,21 @@ export const de: Company[] = [
     careersUrl: "https://www.infineon.com/careers/students-graduates/students",
     roles: [
       {
+        title: "Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 6 months; at most 20 hours a week during lectures, full time in the semester break",
+        eligibility: "Student of computer science, AI, data science, business informatics or business with a strong technical focus, ideally a master's, enrolled and not on leave; CI/CD, Kubernetes or OpenShift, SQL databases, web scraping and RAG; strong Python; fluent English. Living near Munich.",
+        process: "Apply with a CV in English, proof of enrolment, a transcript no older than 6 months and your school leaving certificate.",
+        reapply: "Not stated",
+        source: "https://jobs.infineon.com/careers/job/563808972447235",
+        checked: "2026-12-05",
+        city: "Munich",
+      },
+      {
         title: "Internship – AI-Assisted Collaborative Workflows (f/m/div)",
         kind: "Internship",
         field: "Data and AI",
@@ -1394,6 +1409,7 @@ export const de: Company[] = [
       { url: "https://jobs.infineon.com/careers/job/563808972458169", checked: "2026-12-03" },
       { url: "https://jobs.infineon.com/careers/job/563808972474840", checked: "2026-12-04" },
       { url: "https://jobs.infineon.com/careers/job/563808972434636", checked: "2026-12-04" },
+      { url: "https://jobs.infineon.com/careers/job/563808972447235", checked: "2026-12-05" },
     ],
   },
   {
