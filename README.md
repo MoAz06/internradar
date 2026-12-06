@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1081-blue) ![checked](https://img.shields.io/badge/last%20checked-5%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1081-blue) ![checked](https://img.shields.io/badge/last%20checked-6%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -182,7 +182,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Vanderlande](companies/vanderlande.md) | Graduation: Operational Digital Twin Automation | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 28 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation: Supply chain risk assessment through an analytical digital twin | Veghel | 🔴 | January or February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 29 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation/Internship: AI Process Optimization in Engineering | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Nov |
-| [TomTom](companies/tomtom-amsterdam.md) | Software & Data Engineer Internship | AMS | 🟢 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 3 Dec |
+| [TomTom](companies/tomtom-amsterdam.md) | Software & Data Engineer Internship | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 6 Dec |
 | [TomTom](companies/tomtom-amsterdam.md) | Software Engineering Internship - API Management | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
 | [TomTom](companies/tomtom-amsterdam.md) | Platform Engineering Internship - Observability | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern in the field of RISC-V System-Level Verification & Validation | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -463,7 +463,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Celonis](companies/celonis-munich.md) | Associate Deployment Engineer - Galaxy Graduate Program | Munich | 🟢 | 1 February 2027 | Recruiter call, Galaxy manager interview, challenge exercise with interviews, final interview with senior management | Not stated | 16 Nov |
+| [Celonis](companies/celonis-munich.md) | Associate Deployment Engineer - Galaxy Graduate Program | Munich | 🔴 | 1 February 2027 | Recruiter call, Galaxy manager interview, challenge exercise with interviews, final interview with senior management | Not stated | 6 Dec |
 | [Helsing](companies/helsing-munich.md) | AI Research Intern (PhD) – 3D Computer Vision | Munich | 🟢 | – | Not stated on the posting; general Helsing process: screen, 1st stage, about 3 technical interviews, final | Wait at least 6 months | 16 Nov |
 | [Helsing](companies/helsing-munich.md) | Early Careers - Electronics and RF Engineering | Munich | 🟢 | – | Form, 10-minute project video, 2 technical interviews (60 min), 30-min final | Wait at least 6 months | 16 Nov |
 | [Helsing](companies/helsing-munich.md) | Helsing – Formula Student Programme (intern or working student) | Munich | 🟢 | Not stated (“in the next few months”) | Not stated | Wait at least 6 months | 16 Nov |
@@ -490,13 +490,13 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Bühl | 🟢 | By agreement | Not stated | Not stated | 29 Nov |
 | [Bosch](companies/bosch.md) | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Waltenhofen | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Bosch](companies/bosch.md) | Master Thesis AI-based Sensorless Edrive Control | Renningen | 🔴 | – | See the company page | Not stated | 28 Nov |
-| [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung und Datenanalyse | Ansbach | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung und Datenanalyse | Ansbach | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems | Ansbach | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Werkstudent in der Hardware-Entwicklung für Technologiebewertung und Benchmarking bei Bosch eBike Systems (w/m/div.) | Reutlingen | 🔴 | – | See the company page | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich Digital Engineering & AI | Leinfelden-Echterdingen | 🔴 | – | See the company page | Not stated | 26 Nov |
 | [Bosch](companies/bosch.md) | Master Thesis Physically Informed Machine Learning Based System Identification in MEMS Gyroscopes | Reutlingen | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich agentische KI für die automatisierte Codegenerierung in sicherheitskritischer Embedded-Software (w/m/div.) | Schwieberdingen | 🟢 | – | See the company page | Not stated | 20 Nov |
-| [Bosch](companies/bosch.md) | Mandatory Internship Full-Stack Development for Release Automation of Automotive Embedded Middleware Software | Abstatt | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch.md) | Mandatory Internship Full-Stack Development for Release Automation of Automotive Embedded Middleware Software | Abstatt | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship in State of Health Aware Bidirectional Charging Algorithm Development | Schwieberdingen | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung für Bosch eBike Systems ABS | Reutlingen | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Working Student in Automotive Security (f/m/div.) | Stuttgart | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -852,10 +852,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | Courbevoie | 🟢 | – | See the company page | Not stated | 3 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | Courbevoie | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 3 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Financiers - Ile-de-France | Paris | 🟢 | – | See the company page | Not stated | 3 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Analyste VOC - Cybersécurité - Île-De-France | Courbevoie | 🟢 | – | See the company page | Not stated | 3 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Analyste VOC - Cybersécurité - Île-De-France | Courbevoie | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 1 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java  - Services Financiers - Orléans | Orléans | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Rodez | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
@@ -1075,7 +1075,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: C# Developer (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.) | Ovar | 🔴 | – | See the company page | Not stated | 29 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
-| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI Software Engineer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI Software Engineer (f/m/div.) | Aveiro | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: iOS Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Android Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.) | Braga | 🟢 | – | Not stated | Not stated | 17 Nov |

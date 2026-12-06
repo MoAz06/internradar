@@ -15,7 +15,7 @@ Careers page: https://careers.smartrecruiters.com/BoschGroup
 | Extracurricular Internship: C# Developer (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000152107800) | 2026-11-20 |
 | Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.) | The posting was taken down by 28 Nov 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000156523049) | 2026-11-29 |
 | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000160598089) | 2026-11-20 |
-| Extracurricular Internship: AI Software Engineer (f/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162244270) | 2026-11-20 |
+| Extracurricular Internship: AI Software Engineer (f/m/div.) | The posting was taken down by 5 Dec 2026 |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162244270) | 2026-12-06 |
 | Extracurricular Internship: iOS Developer (f/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162492837) | 2026-11-20 |
 | Extracurricular Internship: Android Developer (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162493309) | 2026-11-20 |
 | Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.) | Open, no deadline listed | Not stated | Not stated | Degree in CS, Engineering, Data Science or similar; English, German a plus | [link](https://jobs.smartrecruiters.com/BoschGroup/744000158794999) | 2026-11-17 |

@@ -7,7 +7,7 @@ Careers page: https://www.tomtom.com/careers/students/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software & Data Engineer Internship | Open, no deadline listed |  | Not stated |  | [link](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4) | 2026-12-03 |
+| Software & Data Engineer Internship | The posting was taken down by 5 Dec 2026 |  | Not stated |  | [link](https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4) | 2026-12-06 |
 | Software Engineering Internship - API Management | The posting was taken down by 3 Dec 2026 |  |  |  | [link](https://jobs.eu.lever.co/tomtom/c2a190e4-8bed-431f-9e35-387271c96ded) | 2026-12-04 |
 | Platform Engineering Internship - Observability | The posting was taken down by 3 Dec 2026 |  | 6-12 months |  | [link](https://jobs.eu.lever.co/tomtom/46ed6838-5243-403b-ac44-9f4120faeda5) | 2026-12-04 |
 

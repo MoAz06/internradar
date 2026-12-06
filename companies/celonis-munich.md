@@ -7,7 +7,7 @@ Careers page: https://careers.celonis.com/early-careers/entry-level/galaxy-gradu
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Associate Deployment Engineer - Galaxy Graduate Program | Open, no deadline listed on the posting | 1 February 2027 | 12 months | Recent graduate or final-year student in CS, Data Science, Engineering or similar; native or proficient English and German | [link](https://job-boards.greenhouse.io/celonis/jobs/7627719003) | 2026-11-16 |
+| Associate Deployment Engineer - Galaxy Graduate Program | The posting was taken down by 5 Dec 2026 | 1 February 2027 | 12 months | Recent graduate or final-year student in CS, Data Science, Engineering or similar; native or proficient English and German | [link](https://job-boards.greenhouse.io/celonis/jobs/7627719003) | 2026-12-06 |
 
 ## Process, as the company describes it
 
