@@ -8,12 +8,12 @@
 // words, and writes .discover-only.json instead (auto-roles --found reads it). The full report stays as it was.
 // A role that was looked at and is not for the list goes in data/skip.ts, so it doesn't come back.
 
-import { writeFileSync, rmSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies, countries } from "../data/companies.ts";
 import { skip } from "../data/skip.ts";
-import { boardKey, boardOf, early, inEurope, jobId, normTitle, techTitle, type Board, type BoardCompany, type Found } from "../lib/boards.ts";
+import { boardKey, boardOf, early, inEurope, jobId, lastNightFirst, normTitle, techTitle, type Board, type BoardCompany, type Found } from "../lib/boards.ts";
 import { readBoard, workdayPlaces, type Listed } from "../lib/readBoard.ts";
 import { sleep, stopAfter, timeIsUp } from "../lib/fetchGently.ts";
 import { titlePlace } from "../lib/places.ts";
@@ -66,17 +66,33 @@ const postedOn: Record<string, string> = {};
  * opens a role again that was closed because its posting was gone, when the board lists it once more. */
 const listed = new Set<string>();
 // A slow night still has to leave time for the steps after this one, so after DISCOVER_MINUTES (50) no more boards
-// are read. The boards left over are listed. Every other night the list starts halfway down, so boards left over one
-// night come early the next.
+// are read. The boards left over go in .discover.json, and the next night reads them first: DISCOVER_LAST is the last
+// night's .discover.json, which the nightly deploy takes from its last reading. Workday's 429s cost about two minutes
+// a board, so a night gets through only part of the Workday boards, and just starting halfway down the list every
+// other night left the same ten boards out on 4 to 7 December 2026. Without that file the list still turns halfway.
 const minutes = Number(process.env.DISCOVER_MINUTES) || 50;
 stopAfter(minutes);
 /** Boards not read tonight because the time was up. */
 const unread: string[] = [];
 /** Seconds per board, for the slowest ones in the log. */
 const took = new Map<string, number>();
+/** Boards the last night didn't read: out of time, or no answer on both tries. */
+const notReadLast: string[] = [];
+const last = process.env.DISCOVER_LAST;
+if (last && existsSync(last)) {
+  // a reading that can't be used costs only the order, not the night
+  try {
+    const d = JSON.parse(readFileSync(last, "utf8")) as { unread?: string[]; failed?: string[] };
+    notReadLast.push(...(d.unread ?? []), ...(d.failed ?? []));
+    console.log(`Read first tonight: ${notReadLast.length} boards the last night didn't read`);
+  } catch (err) {
+    console.error(`The last night's reading (${last}): ${err instanceof Error ? err.message : err}`);
+  }
+}
+const turned = [...boards.entries()];
+if (Math.floor(Date.now() / 86_400_000) % 2) turned.push(...turned.splice(0, Math.floor(turned.length / 2)));
+const all = lastNightFirst(turned, notReadLast);
 // Workday answers 429 when several of its boards are read at once, so those go one by one in a lane of their own
-const all = [...boards.entries()];
-if (Math.floor(Date.now() / 86_400_000) % 2) all.push(...all.splice(0, Math.floor(all.length / 2)));
 const rest = all.filter(([, e]) => e.board.ats !== "workday");
 const lanes = [all.filter(([, e]) => e.board.ats === "workday"), ...[0, 1, 2, 3].map((i) => rest.filter((_, j) => j % 4 === i))];
 /** One board's postings: new ones into found, known ones into the posting dates and the still-listed set. */
@@ -183,7 +199,8 @@ if (only.length) {
   console.log("Wrote .discover-only.json; the full report is untouched. Next: auto-roles --plan --found .discover-only.json");
   process.exit(0);
 }
-writeFileSync(join(site, ".discover.json"), JSON.stringify({ checkedAt, boards: boards.size, failed, found }, null, 1));
+// unread goes first the next night, see DISCOVER_LAST above
+writeFileSync(join(site, ".discover.json"), JSON.stringify({ checkedAt, boards: boards.size, failed, unread, found }, null, 1));
 writeFileSync(join(site, ".opened.json"), JSON.stringify(postedOn, null, 1));
 writeFileSync(join(site, ".listed.json"), JSON.stringify([...listed].sort(), null, 1));
 

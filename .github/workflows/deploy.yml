@@ -161,7 +161,8 @@ jobs:
   # Reads the job boards at night for the private inbox repo (internradar-inbox, roles.yml), which turns new roles
   # into drafts. It runs here because Actions minutes are free in a public repo, and the inbox's 2,000 a month weren't
   # enough for it. The Worker starts this workflow at 03:30 UTC and the inbox at 04:15, so the reading stops after
-  # 45 minutes; boards left over come early the next night. Without this reading the inbox reads the boards itself.
+  # 45 minutes; the boards it didn't get to are read first the next night. Without this reading the inbox reads the
+  # boards itself.
   boards:
     needs: spare
     if: ${{ !cancelled() && needs.spare.outputs.skip != 'true' && github.event_name != 'push' }}
@@ -178,10 +179,22 @@ jobs:
           cache: npm
           cache-dependency-path: site/package-lock.json
       - run: npm ci
+      # the last reading says which boards it didn't get to; discover reads those first (DISCOVER_LAST)
+      - name: Take the last night's reading
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id="$(gh api "repos/${{ github.repository }}/actions/artifacts?name=boards&per_page=5" --jq '[.artifacts[] | select(.expired == false)][0].id // empty')"
+          [ -n "$id" ] || { echo "No earlier reading"; exit 0; }
+          gh api "repos/${{ github.repository }}/actions/artifacts/$id/zip" > "$RUNNER_TEMP/last.zip"
+          unzip -oq "$RUNNER_TEMP/last.zip" -d "$RUNNER_TEMP/last"
+          echo "The last reading: artifact $id"
       - name: Read the job boards
         run: npm run -s discover
         env:
           DISCOVER_MINUTES: "45"
+          DISCOVER_LAST: ${{ runner.temp }}/last/.discover.json
       - name: Hand the reading to the inbox
         uses: actions/upload-artifact@v4
         with:

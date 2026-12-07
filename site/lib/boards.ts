@@ -161,3 +161,13 @@ export type Found = {
 
 /** Stable key for a posting: never proposed twice under the same key. */
 export const postingKey = (f: Pick<Found, "board" | "url">) => `${f.board}#${jobId(f.url) ?? f.url}`;
+
+/** The boards in the order they're read tonight: the ones the last night didn't read come first, in that night's
+ * order, and the rest keep their own order behind them. A night that runs out of time then carries on where the last
+ * one stopped, instead of leaving the same boards out night after night. */
+export function lastNightFirst<T>(boards: [string, T][], notRead: string[]): [string, T][] {
+  const at = new Map<string, number>();
+  for (const [i, k] of notRead.entries()) if (!at.has(k)) at.set(k, i);
+  const rank = (k: string) => at.get(k) ?? notRead.length;
+  return [...boards].sort((a, b) => rank(a[0]) - rank(b[0]));
+}

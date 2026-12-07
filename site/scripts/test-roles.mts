@@ -8,7 +8,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
 import type { Company } from "../data/types.ts";
-import { early, jobId, postingKey, techTitle, type Found } from "../lib/boards.ts";
+import { early, jobId, lastNightFirst, postingKey, techTitle, type Found } from "../lib/boards.ts";
 import { addSkip, addSource, editRole, insertEntry, removeRole } from "../lib/dataFile.ts";
 import { autoRole, morningIssue, postingLanguage, tickedIn } from "../lib/autoRole.ts";
 import { placeOf, titlePlace } from "../lib/places.ts";
@@ -102,6 +102,17 @@ test("tech titles: a loose tech word next to another field is not a draft", () =
   ])
     assert.equal(techTitle(t), true, t);
   assert.equal(techTitle("Marketing Intern"), false);
+});
+
+test("the boards the last night didn't read go first, in that night's order", () => {
+  const boards: [string, number][] = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
+  const keys = (l: [string, number][]) => l.map(([k]) => k).join(",");
+  assert.equal(keys(lastNightFirst(boards, ["d", "b"])), "d,b,a,c,e");
+  // a board that isn't there any more is left out, and twice in the list counts once
+  assert.equal(keys(lastNightFirst(boards, ["x", "e", "e"])), "e,a,b,c,d");
+  assert.equal(keys(lastNightFirst(boards, [])), "a,b,c,d,e");
+  // the boards themselves stay as they were
+  assert.equal(keys(boards), "a,b,c,d,e");
 });
 
 test("company entry by city", () => {
