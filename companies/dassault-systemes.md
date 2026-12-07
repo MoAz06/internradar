@@ -7,7 +7,7 @@ Careers page: https://www.3ds.com/careers/students-graduates
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| STAGE – Ingénieur logiciel (F/H) | Open, no deadline listed | Not stated | 6 months | Bac+5 student at an engineering school or university; English at least C1 | [link](https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-f-h-549332) | 2026-11-17 |
+| STAGE – Ingénieur logiciel (F/H) | The posting was taken down by 7 December 2026 | Not stated | 6 months | Bac+5 student at an engineering school or university; English at least C1 | [link](https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-f-h-549332) | 2026-12-07 |
 | STAGE - Ingénieur Logiciel & Machine Learning (F/H) | The posting was taken down by 3 December 2026 | Not stated | Not stated | Bac+5 (Master or engineering school) student in computer science; Python and Java | [link](https://www.3ds.com/careers/jobs/stage-ingenieur-logiciel-machine-learning-f-h-549950) | 2026-12-03 |
 | STAGE - Ingénieur.e C++ - Développement d'Assistants IA (F/H) | Open, no deadline listed | Not stated | 6 months | Bac+5 engineering school or Master student in CS, AI, mechanical engineering, simulation, applied maths or related | [link](https://www.3ds.com/careers/jobs/stage-ingenieur-e-c-developpement-d-assistants-ia-f-h-549855) | 2026-11-17 |
 | STAGE - Ingénieur.e R&D en Intelligence Artificielle (LLM, Deep Learning) (F/H) | Open, no deadline listed | Not stated | Not stated | Final year of engineering school or Master | [link](https://www.3ds.com/careers/jobs/stage-ingenieur-e-r-d-en-intelligence-artificielle-llm-deep-learning-f-h-550404) | 2026-11-17 |
