@@ -104,6 +104,39 @@ test("tech titles: a loose tech word next to another field is not a draft", () =
   assert.equal(techTitle("Marketing Intern"), false);
 });
 
+test("tech titles: C++, Linux, site reliability and French titles", () => {
+  // left out on the night of 8 December 2026
+  for (const t of [
+    "Linux Kernel Engineering Intern",
+    "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+    "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
+    "Stage - Développeur/ se C++ Qt - Mise en place de fonctionnalités dans le produit BOREADES - Défense & Sécurité - Toulon",
+    "Stage Développeur.se C# - Services Financiers - Strasbourg",
+    "Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes",
+    "Stage - Ingénieur Full Stack - Services Financiers - Nantes",
+    "Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage",
+    "Ingénieur(e) électronique (H/F) – Stage",
+    "Ingénieur automatisation tests Electronique (H/F) - Stage",
+    "Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage",
+    "Stage - Ingénieur(e) Développement d’Applications pour la Surveillance de l’Espace - Spatial - Toulouse",
+    "Stage – Sécurisation d'une plateforme de traitement de données Kubernetes - Spatial - Toulouse",
+    "Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence",
+    // on the list already
+    "STAGE – Ingénieur logiciel (F/H)",
+    "Site Reliability Engineer Graduate: 2027",
+  ])
+    assert.equal(techTitle(t), true, t);
+  for (const t of [
+    "Stage - SEO : Contenu & recherche IA (x/f/m) - janvier 2027",
+    "Stage - IA / Contract Management - Défense et Sécurité - Le Plessis Robinson/Rungis",
+    "Stage - Consultant Développement durable – Impact environnemental & financier de l’IA - Colomiers",
+    "Stage - PMO / Gestion de Contrats - Défense & Sécurité - Le Plessis Robinson / Rungis",
+    "Stage - Business Analyst /Tests - Services Publics - Toulouse",
+    "Analyst - IAM Operations",
+  ])
+    assert.equal(techTitle(t), false, t);
+});
+
 test("the boards the last night didn't read go first, in that night's order", () => {
   const boards: [string, number][] = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
   const keys = (l: [string, number][]) => l.map(([k]) => k).join(",");
@@ -146,6 +179,10 @@ test("kind and field from the title", () => {
   assert.equal(fieldOf("Machine Learning Intern"), "Data and AI");
   assert.equal(fieldOf("Software Engineer Intern"), "Software");
   assert.equal(fieldOf("Graduate Programme"), "Other tech");
+  assert.equal(fieldOf("Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes"), "Software");
+  assert.equal(fieldOf("Stage - Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée"), "Software");
+  assert.equal(fieldOf("Ingénieur(e) électronique (H/F) – Stage"), "Hardware and embedded");
+  assert.equal(fieldOf("Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité"), "Data and AI");
 });
 
 test("dates with a year only, and never a day and month that can be swapped", () => {
@@ -375,6 +412,9 @@ test("roles that go on by themselves", () => {
   // security compliance and governance work is advice on rules, not engineering
   assert.equal(why({ title: "Stage - Consultant(e) Conformité Réglementaire Cybersécurité - Toulouse" }), "not a tech job");
   assert.equal(why({ title: "Stage : Consultant/e Cybersécurité GRC - Défense & Sécurité" }), "not a tech job");
+  // taken off in the morning check of 8 December 2026: recruiting and strategy, in French
+  assert.equal(why({ title: "Stage Chargé/e de recrutement IT" }), "not a tech job");
+  assert.equal(why({ title: "Stage - Consultant(e) Stratégie - Cybersécurité" }), "not a tech job");
   assert.equal(why({ title: "Software Engineer" }), "kind not clear from the title");
   assert.equal(why({ title: "Software Engineering Intern", location: "Paris, France" }), "no entry in that country");
   assert.equal(why({ title: "Software Engineering Intern", location: "3 Locations" }), "no city given");

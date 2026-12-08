@@ -116,10 +116,16 @@ export function kindOf(title: string): RoleKind | "" {
 
 export function fieldOf(title: string): Field {
   if (/\b(quant|quants|quantitative|trading|trader|market mak\w*)\b/i.test(title)) return "Quant";
-  if (/\b(hardware|embedded|firmware|fpga|asic|chip|silicon|semiconductor|electronic\w*|elektronik|digital design|verification|dft|analog|rf|pcb|vlsi)\b/i.test(title))
+  if (/\b(hardware|embedded|embarqu\w*|firmware|fpga|asic|chip|silicon|semiconductor|e?lectroni\w*|elektronik|digital design|verification|dft|analog|rf|pcb|vlsi)\b/i.test(title))
     return "Hardware and embedded";
-  if (/\b(data|machine learning|ml|ai|deep learning|analytics|llm|computer vision|research scientist|mlops|nlp)\b/i.test(title)) return "Data and AI";
-  if (/\b(software|softwareentwickl\w*|developer|backend|back-end|front-?end|full-?stack|devops|sre|cloud|security|cyber\w*|platform|compiler|programming|programmier\w*|engineer\w*|it)\b/i.test(title))
+  // "IA" is AI in French, only in capitals
+  if (/\b(data|machine learning|ml|ai|intelligence artificielle|deep learning|analytics|llm|computer vision|research scientist|mlops|nlp)\b/i.test(title) || /\bIA\b/.test(title))
+    return "Data and AI";
+  if (
+    /\b(software|softwareentwickl\w*|developer|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|javascript|typescript|kubernetes|devops|sysops|sre|site reliability|linux|kernel|cloud|security|cyber\w*|platform|compiler|programming|programmier\w*|engineer\w*|it)\b/i.test(
+      title,
+    )
+  )
     return "Software";
   return "Other tech";
 }

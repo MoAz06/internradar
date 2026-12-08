@@ -82,18 +82,25 @@ export function jobId(url: string): string | null {
 
 export const early =
   /\b(intern|interns|internship|internships|graduate|graduates|grad|new grad|student|students|trainee|traineeship|placement|thesis|praktik\w*|praktikum|werkstudent\w*|working student|stagiair\w*|stage|stagiaire|alternance|alternant|tirocinio|tirocinante|pr[aá]cticas|becari[oa]|summer analyst|summer associate|early careers?|apprentice\w*|ausbildung|duales studium|masterarbeit|abschlussarbeit|exjobb|harjoittelija|trainee\w*)\b/i;
+/** A tech word in the title. "e?lectroni" finds "électronique" too: \b doesn't take the é for a letter, so the word is
+ * found from its l. */
 export const tech =
-  /\b(software|softwareentwickl\w*|developer|data|ai|machine learning|ml|deep learning|quant\w*|hardware|embedded|firmware|fpga|asic|chip|silicon|semiconductor|cloud|security|cyber\w*|devops|platform engineer\w*|backend|back-end|front-?end|full-?stack|compiler|gpu|computer|informati\w*|it|algorithm\w*|robotic\w*|infrastructure|sre|analytics|mlops|llm|computer vision|simulation|electronic\w*|elektronik|programm\w*|c\+\+|python|java|rust|tech|research engineer|research scientist|digital design|verification|test automation)\b/i;
+  /\b(software|softwareentwickl\w*|developer|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|data|ai|intelligence artificielle|machine learning|ml|deep learning|quant\w*|hardware|embedded|embarqu\w*|firmware|fpga|asic|chip|silicon|semiconductor|cloud|kubernetes|security|cyber\w*|devops|sysops|platform engineer\w*|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|compiler|gpu|computer|informati\w*|it|algorithm\w*|robotic\w*|infrastructure|sre|site reliability|linux|kernel|analytics|mlops|llm|computer vision|simulation|e?lectroni\w*|elektronik|programm\w*|python|java|javascript|typescript|rust|tech|research engineer|research scientist|digital design|verification|test automation)\b/i;
 /** Goldman Sachs puts the division in the title: "| Engineering |" is tech, and "Quantitative Strats" is quant
  * even next to "Sales and Trading" or "Asset and Wealth Management". */
 export const division = /\bquantitative strats\b|\|\s*engineering\s*\|/i;
 /** Jobs that are not a tech study's, even when "engineer" or "data" is in the title. */
 export const notTech =
-  /\b(physical\)? security|security (officer|guard|specialist)|marketing|sales|business develop\w*|data protection|datenschutz|technician|techniker|\w*management\w*|\w*logisti\w*|kundenauftrag\w*|einkauf|vertrieb|account (manager|executive)|finance|financial|accounting|audit\w*|tax|controlling|hr|human resources|people|talent|recruit\w*|legal|law|compliance|conformit\w*|grc|governance|gouvernance|r[ée]glementaire|regulatory|procurement|purchasing|supply chain|logistics|warehouse|communications?|pr|public relations|journalis\w*|content|social media|designer|(graphic|product|ux|ui|visual|interior|fashion|service) design\w*|ux|graphic|operations|office|admin\w*|assistant|executive assistant|customer|support|service desk|helpdesk|quality|mechanical|civil|chemical|chemistry|biolog\w*|clinical|medical|nurse|pharma\w*|manufacturing|production|facilit\w*|construction|real estate|strategy|consult\w*|beratung|product manager|project manager|program manager|investment|banking|analyst relations|policy|translator|teacher|tutor)\b/i;
+  /\b(physical\)? security|security (officer|guard|specialist)|marketing|seo|sales|affaires|business develop\w*|data protection|datenschutz|technician|techniker|\w*management\w*|\w*logisti\w*|kundenauftrag\w*|einkauf|vertrieb|account (manager|executive)|finance|financial|accounting|audit\w*|tax|controlling|hr|human resources|people|talent|recruit\w*|recrutement|legal|law|compliance|conformit\w*|grc|governance|gouvernance|r[ée]glementaire|regulatory|procurement|purchasing|supply chain|logistics|warehouse|communications?|pr|public relations|journalis\w*|content|social media|designer|(graphic|product|ux|ui|visual|interior|fashion|service) design\w*|ux|graphic|operations|office|admin\w*|assistant|executive assistant|customer|support|service desk|helpdesk|quality|mechanical|civil|chemical|chemistry|biolog\w*|clinical|medical|nurse|pharma\w*|manufacturing|production|facilit\w*|construction|real estate|strategy|strat[ée]gie|consult\w*|beratung|product manager|project manager|program manager|investment|banking|analyst relations|policy|translator|teacher|tutor)\b/i;
 /** A title that is plainly a tech role. "IT" only in capitals, so "it" in a sentence doesn't count. */
 export const strongTech =
-  /\b(software|softwareentwickl\w*|developer|entwickler\w*|programmier\w*|programming|data|machine learning|ml|ai|deep learning|computer vision|llm|nlp|quant|quants|quantitative|algorithm\w*|hardware|embedded|firmware|fpga|asic|silicon|semiconductor|chip design|digital design|verification|backend|back-end|front-?end|full-?stack|devops|mlops|sre|cloud|cyber\w*|security engineer\w*|information security|compiler|gpu|computer science|informatik\w*|informatics|informatica|informatique|information technology|information systems|robotic\w*|research engineer|research scientist|test automation|electronic\w*|elektronik\w*|computer architecture|cryptograph\w*|automotive security|platform engineer\w*|infrastructure engineer\w*)\b/i;
+  /\b(software|softwareentwickl\w*|developer|entwickler\w*|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|programmier\w*|programming|data|machine learning|ml|ai|intelligence artificielle|deep learning|computer vision|llm|nlp|quant|quants|quantitative|algorithm\w*|hardware|embedded|embarqu\w*|firmware|fpga|asic|silicon|semiconductor|chip design|digital design|verification|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|kubernetes|devops|sysops|mlops|sre|site reliability|linux|kernel|javascript|typescript|cloud|cyber\w*|security engineer\w*|information security|compiler|gpu|computer science|informatik\w*|informatics|informatica|informatique|information technology|information systems|robotic\w*|research engineer|research scientist|test automation|e?lectroni\w*|elektronik\w*|computer architecture|cryptograph\w*|automotive security|platform engineer\w*|infrastructure engineer\w*)\b/i;
 export const strongIT = /\bIT\b/;
+/** C++ and C# on their own: a \b after "+" or "#" never matches, so they can't sit in the lists above. */
+const cLangs = /\bc\+\+|\bc#/i;
+/** "IA" is AI in French, Italian and Spanish titles. Only in capitals, like "IT", and loose: "IA / Contract Management"
+ * is not a tech job. */
+const ia = /\bIA\b/;
 /** Work for mechanical, process, lab or business students that a loose word ("simulation", "analytics", "tech")
  * pulls in: heat pumps, hydraulics, maintenance, training. */
 const otherField =
@@ -105,10 +112,12 @@ const looseKeep = /\b(simulation|python|software|research)\b/i;
  * Whether a job title is a tech role, worth a draft. A title with a plain tech word always is. A title with only
  * a loose one ("Simulation von Druckpulsationen", "Customer Supply Chain & Analytics") is not when it also names
  * another field. Checked on 321 earlier drafts: it leaves out 16 that were closed and none that went on the list.
+ * C++, C#, Linux, site reliability and the French words ("développeur", "logiciel", "électronique", "IA") came in on
+ * 8 December 2026: without them that night's reading left out 45 tech stages, 43 of them in France.
  */
 export function techTitle(title: string): boolean {
-  if (division.test(title)) return true;
-  if (!tech.test(title)) return false;
+  if (division.test(title) || cLangs.test(title)) return true;
+  if (!tech.test(title) && !ia.test(title)) return false;
   if (strongTech.test(title) || strongIT.test(title)) return true;
   if (otherField.test(title)) return false;
   return !(notTech.test(title) && !looseKeep.test(title));
