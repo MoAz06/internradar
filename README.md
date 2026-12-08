@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1081-blue) ![checked](https://img.shields.io/badge/last%20checked-7%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1081-blue) ![checked](https://img.shields.io/badge/last%20checked-8%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -595,7 +595,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Databricks](companies/databricks-berlin.md) | Software Engineering Intern (2027 Start) - Berlin | Berlin | 🟢 | Summer 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [Databricks](companies/databricks-berlin.md) | Software Engineer - New Grad (2027 Start) - Berlin | Berlin | 🔴 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 20 Nov |
 | [Doctolib](companies/doctolib-berlin.md) | Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027 | Berlin | 🟢 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 18 Nov |
-| [Doctolib](companies/doctolib-berlin.md) | AI Engineer Intern (x/f/m) - Berlin | Berlin | 🔴 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 20 Nov |
+| [Doctolib](companies/doctolib-berlin.md) | AI Engineer Intern (x/f/m) - Berlin | Berlin | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 8 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) LLM Wiki & Agentic AI Knowledge Systems | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) Embedded Software Development | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) for Edge AI Technology Scouting and Evaluation | Munich | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
@@ -1230,7 +1230,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Leonardo](companies/leonardo-turin.md) | Tesi/Real-time signal processing acceleration for altimetric applications | Turin | 🟢 | – | CV screening, then an interview with HR and the business | Not stated | 17 Nov |
 | [UniCredit](companies/unicredit-milan.md) | Internship UniCredit Leasing - Area Digital & Information | Milan | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Doctolib](companies/doctolib-milan.md) | Software Engineer Intern - Fullstack (x/f/m) - Milano | Milan | 🟢 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 18 Nov |
-| [Doctolib](companies/doctolib-milan.md) | AI Engineer Intern (x/f/m) - Milano | Milan | 🔴 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 20 Nov |
+| [Doctolib](companies/doctolib-milan.md) | AI Engineer Intern (x/f/m) - Milano | Milan | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 8 Dec |
 | [Ericsson](companies/ericsson-milan.md) | Junior IT Systems& Automation Intern RM | Rome | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Ericsson](companies/ericsson-milan.md) | Junior IT Systems& Automation Intern MI | Milan | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Ericsson](companies/ericsson-milan.md) | Cloud Infrastructure Engineer Intern | Milan | 🟢 | – | See the company page | Not stated | 19 Nov |
