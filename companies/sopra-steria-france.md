@@ -7,8 +7,6 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stage Chargé/e de recrutement IT - Aix-en-Provence | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000165745219) | 2026-12-08 |
-| Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000165688780) | 2026-12-08 |
 | Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | The posting was taken down by 5 Dec 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164491498) | 2026-12-06 |
 | Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000164768569) | 2026-12-03 |
 | Stage - Data Engineer - Services Financiers - Ile-de-France | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000165010488) | 2026-12-03 |
