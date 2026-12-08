@@ -1104,7 +1104,9 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "ericsson-stockholm|AI Lead Engineer | Early Career Program|https://jobs.ericsson.com/careers/job/563121777275133":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
   "thermo-fisher-scientific-eindhoven|Intern Software Engineer – AI Escalation Support|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-Software-Engineer---AI-Escalation-Support_R-01374038":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
   "bosch|Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions|https://jobs.smartrecruiters.com/BoschGroup/744000165165199":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
-  "infineon|Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div)|https://jobs.infineon.com/careers/job/563808972447235":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]}
+  "infineon|Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div)|https://jobs.infineon.com/careers/job/563808972447235":{"added":"2026-12-05","statuses":[["2026-12-05","open"]]},
+  "sopra-steria-france|Stage Chargé/e de recrutement IT - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000165745219":{"added":"2026-12-08","statuses":[["2026-12-08","open"]]},
+  "sopra-steria-france|Stage - Consultant(e) Stratégie - Cybersécurité - Île-De-France|https://jobs.smartrecruiters.com/SopraSteria1/744000165688780":{"added":"2026-12-08","statuses":[["2026-12-08","open"]]}
 };
 
 /** Per company slug: the day it was added. */
