@@ -121,7 +121,14 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Stage - Ingénieur(e) Développement d’Applications pour la Surveillance de l’Espace - Spatial - Toulouse",
     "Stage – Sécurisation d'une plateforme de traitement de données Kubernetes - Spatial - Toulouse",
     "Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence",
+    // chip design, left out on the night of 9 December 2026
+    "Analog Design Engineering Intern",
+    "Mixed Signal Design Engineer Intern",
+    "Werkstudent*in im Bereich Tape-Out Engineering",
+    "Stage Ingénieur : Conception Numérique IP et Circuit Intégrés (F/H)",
+    "Stage Ingénieur :  Vérification d’architectures d’interconnexion pour SoC automobiles (F/H)",
     // on the list already
+    "SoC Physical Design Intern (m/f/d)",
     "STAGE – Ingénieur logiciel (F/H)",
     "Site Reliability Engineer Graduate: 2027",
   ])
@@ -182,6 +189,7 @@ test("kind and field from the title", () => {
   assert.equal(fieldOf("Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes"), "Software");
   assert.equal(fieldOf("Stage - Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée"), "Software");
   assert.equal(fieldOf("Ingénieur(e) électronique (H/F) – Stage"), "Hardware and embedded");
+  assert.equal(fieldOf("Stage Ingénieur : Conception Numérique IP et Circuit Intégrés (F/H)"), "Hardware and embedded");
   assert.equal(fieldOf("Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité"), "Data and AI");
 });
 

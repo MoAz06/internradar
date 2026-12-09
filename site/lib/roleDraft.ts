@@ -116,7 +116,7 @@ export function kindOf(title: string): RoleKind | "" {
 
 export function fieldOf(title: string): Field {
   if (/\b(quant|quants|quantitative|trading|trader|market mak\w*)\b/i.test(title)) return "Quant";
-  if (/\b(hardware|embedded|embarqu\w*|firmware|fpga|asic|chip|silicon|semiconductor|e?lectroni\w*|elektronik|digital design|verification|dft|analog|rf|pcb|vlsi)\b/i.test(title))
+  if (/\b(hardware|embedded|embarqu\w*|firmware|fpga|asic|chip|silicon|semiconductor|e?lectroni\w*|elektronik|digital design|verification|v[ée]rification|dft|analog|mixed[- ]signal|ic design|circuit design|soc|pmic|tape[- ]?out|circuits? int[ée]gr[ée]s|conception (num[ée]rique|de circuits|circuits?)|rf|pcb|vlsi)\b/i.test(title))
     return "Hardware and embedded";
   // "IA" is AI in French, only in capitals
   if (/\b(data|machine learning|ml|ai|intelligence artificielle|deep learning|analytics|llm|computer vision|research scientist|mlops|nlp)\b/i.test(title) || /\bIA\b/.test(title))
