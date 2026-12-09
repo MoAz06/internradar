@@ -2880,6 +2880,21 @@ export const de: Company[] = [
     careersUrl: "https://www.nvidia.com/de-de/about-nvidia/careers/university-recruiting/",
     roles: [
       {
+        title: "Developer Technology Intern, AI SoC Performance - 2027",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "BSc or MSc student in computer science, electrical engineering or a related field; C/C++ and Python with debugging and profiling tools; Linux and/or Windows; ARM experience is a strong plus; English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1",
+        checked: "2026-12-09",
+        city: "Würselen",
+      },
+      {
         title: "Software Engineer Intern - Test Infrastructure",
         kind: "Internship",
         field: "Software",
@@ -2973,6 +2988,7 @@ export const de: Company[] = [
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Developer-Technology-Engineering-Intern---Compute-Performance_JR2028210", checked: "2026-11-20" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859", checked: "2026-11-29" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593", checked: "2026-12-03" },
+      { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1", checked: "2026-12-09" },
     ],
   },
   {

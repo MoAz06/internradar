@@ -1146,7 +1146,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "aumovio-toulouse|Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage|https://jobs.smartrecruiters.com/Aumovio/744000165796939":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "ubisoft-paris|Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB)|https://jobs.smartrecruiters.com/Ubisoft2/744000166020941":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "sopra-steria-france|Stage - Ingénieur IA Générative - AI4B - Strasbourg|https://jobs.smartrecruiters.com/SopraSteria1/744000166003079":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
-  "sopra-steria-france|Stage - Ingénieur(e) systèmes - Infrastructure - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000165949085":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
+  "sopra-steria-france|Stage - Ingénieur(e) systèmes - Infrastructure - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000165949085":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
+  "nvidia-germany|Developer Technology Intern, AI SoC Performance - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
 };
 
 /** Per company slug: the day it was added. */
