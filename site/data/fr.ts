@@ -2242,6 +2242,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion de crise - Défense & Sécurité - Toulouse",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bac+5 student (engineering school or university) looking for a final-year internship in web development; front-end development, ideally React.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000150614209",
+        checked: "2026-12-09",
+        city: "Toulouse",
+      },
+      {
         title: "Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse",
         kind: "Internship",
         field: "Data and AI",
@@ -3575,6 +3590,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158218769", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000156826634", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000156495620", checked: "2026-12-09" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000150614209", checked: "2026-12-09" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion de crise - Défense & Sécurité - Toulouse | Open, no deadline listed | Not stated | Not stated | Bac+5 student (engineering school or university) looking for a final-year internship in web development; front-end development, ideally React. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000150614209) | 2026-12-09 |
 | Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or M2 computer science student; Python; machine learning and deep learning appreciated. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156495620) | 2026-12-09 |
 | Stage - Développement d’un agent IA pour génération de modèles métiers - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student or equivalent; NLP and language models, Python (Transformers, spaCy), LangChain and LangGraph; C++/Qt a plus. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156826634) | 2026-12-09 |
 | Stage - Ingénieur(e) en Développement d’Agents IA pour la Création Industrialisée d’IHM - Spatial - Toulouse | Open, no deadline listed | Not stated | 6 months | Final-year engineering student in computer science or an equivalent university degree; frontend development in React, TypeScript and HTML/CSS; interest in LLMs and coding agents. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000158218769) | 2026-12-09 |
@@ -164,5 +165,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000158218769 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000156826634 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000156495620 checked 2026-12-09
+- https://jobs.smartrecruiters.com/SopraSteria1/744000150614209 checked 2026-12-09
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

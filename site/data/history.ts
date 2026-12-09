@@ -1154,7 +1154,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000159870119":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "sopra-steria-france|Stage - Ingénieur(e) en Développement d’Agents IA pour la Création Industrialisée d’IHM - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000158218769":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "sopra-steria-france|Stage - Développement d’un agent IA pour génération de modèles métiers - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000156826634":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
-  "sopra-steria-france|Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000156495620":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
+  "sopra-steria-france|Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000156495620":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
+  "sopra-steria-france|Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion de crise - Défense & Sécurité - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000150614209":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
 };
 
 /** Per company slug: the day it was added. */
