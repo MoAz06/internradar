@@ -45,9 +45,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Optiver](companies/optiver.md) | Software Engineer Internship (2027 Start) | AMS | 🟢 | 2027 | Online assessments if selected; you confirm you can take them within 7 days | 8 months, any office | 16 Nov |
-| [Optiver](companies/optiver.md) | Quantitative Research Internship (2027 Start) | AMS | 🟢 | 2027 | Not stated on the posting | 8 months, any office | 16 Nov |
+| [Optiver](companies/optiver.md) | Quantitative Research Internship (2027 Start) | AMS | 🔴 | 2027 | Not stated on the posting | 8 months, any office | 9 Dec |
 | [Optiver](companies/optiver.md) | FPGA Internship (2027 Start) | AMS | 🟢 | 2027 | OA within 7 days | 8 months, any office | 16 Nov |
-| [IMC](companies/imc.md) | Quantitative Trader Intern | AMS | 🟢 | – | See the company page | If you applied for this position this recruitment season and were not selected, “you may reapply when the next recruitment season begins in Summer 2027”. | 20 Nov |
+| [IMC](companies/imc.md) | Quantitative Trader Intern | AMS | 🔴 | – | See the company page | If you applied for this position this recruitment season and were not selected, “you may reapply when the next recruitment season begins in Summer 2027”. | 9 Dec |
 | [IMC](companies/imc.md) | Software Engineer Intern (summer 2027) | AMS | 🔴 | 28 June 2027, fixed | Application and review, (online) assessment, first-round interview(s), final-round interview(s), offer; prep guide linked | Next season, summer 2027 | 4 Dec |
 | [IMC](companies/imc.md) | Graduate Software Engineer (2027) | AMS | 🟢 | February or August 2027 | Application and review, (online) assessment, first-round interview(s), final-round interview(s), offer; Java or C++ of your choice | Next season, summer 2027 | 16 Nov |
 | [IMC](companies/imc.md) | Deep Learning Research Intern - Summer 2027 - Amsterdam | AMS | 🟢 | Last week of June 2027, in person | Application and review, (online) assessment, first-round interview(s), final-round interview(s), offer | One application per role each year | 18 Nov |
@@ -681,7 +681,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ANYbotics](companies/anybotics.md) | Internship - Reinforcement Learning for Navigation | Zurich | 🟢 rolling | Preferred September 2026; any month, on the 1st | Not stated | Not stated | 16 Nov |
 | [ANYbotics](companies/anybotics.md) | Internship – 3D Perception, Computer Vision & AI | Zurich | 🔴 | Preferred September 2026; any month, on the 1st | Not stated | Not stated | 25 Nov |
 | [Sensirion](companies/sensirion.md) | Intern Automotive and Environmental Sensors | Stäfa | 🔴 | Around January 2027 | Online interview, then on-site interview with a short task | Not stated | 26 Nov |
-| [Huawei Zurich](companies/huawei-zurich.md) | Research Intern – Adaptive CPU Microarchitecture and Memory Hierarchy | Zurich | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Huawei Zurich](companies/huawei-zurich.md) | Research Intern – Adaptive CPU Microarchitecture and Memory Hierarchy | Zurich | 🔴 | – | Not stated | Not stated | 9 Dec |
 | [Huawei Zurich](companies/huawei-zurich.md) | Research Intern – Hardware Optimization for AI Accelerators | Zurich | 🟢 | Flexible, with preference for people who can start soon | Motivation letter with preferred start date | Not stated | 17 Nov |
 | [Huawei Zurich](companies/huawei-zurich.md) | Junior Technical Engineer- Fresh Graduates Program | Zurich | 🟢 | December 2026/January 2027 | Not stated | Not stated | 17 Nov |
 | [Huawei Zurich](companies/huawei-zurich.md) | Huawei Research Centre – Competition Talent Program | Zurich | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -780,7 +780,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Doctolib](companies/doctolib-paris.md) | Stage - Business Data Analyst (x/f/m) - janvier 2027 | Paris | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Doctolib](companies/doctolib-paris.md) | Software Engineering Intern - Fullstack (x/f/m) - Paris | Paris | 🟢 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 17 Nov |
 | [Doctolib](companies/doctolib-paris.md) | Machine Learning Engineer Intern (x/f/m) | Paris | 🟢 | April 2027 | Online coding game, talent partner interview (30 min), technical interview (1 hour), hiring manager interview (45 min) | Not stated | 17 Nov |
-| [Doctolib](companies/doctolib-paris.md) | AI Engineer Intern (x/f/m) - Paris | Paris | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 28 Nov |
+| [Doctolib](companies/doctolib-paris.md) | AI Engineer Intern (x/f/m) - Paris | Paris | 🔴 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 9 Dec |
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE – Ingénieur logiciel (F/H) | Vélizy-Villacoublay | 🔴 | – | Not stated | Not stated | 7 Dec |
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur Logiciel & Machine Learning (F/H) | Vélizy-Villacoublay | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur.e C++ - Développement d'Assistants IA (F/H) | Vélizy-Villacoublay | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -792,7 +792,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Alan](companies/alan-paris.md) | Security Associate - Internship | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Ubisoft](companies/ubisoft-paris.md) | Data Business Analyst Assistant – Internship (6-month) January 2027 (W/M/NB) | Paris and Lyon | 🔴 | January 2027 | Phone call with the Campus Team, then an interview with your future manager (on site or Teams) | Not stated | 20 Nov |
 | [Ubisoft](companies/ubisoft-paris.md) | Mobile Data Analyst Assistant – Stage (6 mois) Janvier 2027 (F/H/NB) | Paris and Lyon | 🔴 | January 2027 | Phone call with the Campus team, a practical case, then an interview with your future tutor and the Technical Director | Not stated | 20 Nov |
-| [Ubisoft](companies/ubisoft-paris.md) | Web & Online Programmer Assistant (F/H/NB) – Stage 6 mois – The Crew Motorfest | Paris and Lyon | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Ubisoft](companies/ubisoft-paris.md) | Web & Online Programmer Assistant (F/H/NB) – Stage 6 mois – The Crew Motorfest | Paris and Lyon | 🔴 | – | Not stated | Not stated | 9 Dec |
 | [Capital Fund Management (CFM)](companies/cfm-paris.md) | Internship - Applied AI & Cloud Engineering | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Capital Fund Management (CFM)](companies/cfm-paris.md) | Internship - Time Series Foundation Models for Forecasting | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Capital Fund Management (CFM)](companies/cfm-paris.md) | Internship - Market Data Announcements Tool Redesign & AI Assistance | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |

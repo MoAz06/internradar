@@ -8,7 +8,7 @@ Careers page: https://optiver.com/working-at-optiver/career-opportunities/?locat
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Software Engineer Internship (2027 Start) | Open, no deadline listed | 2027 | 10 weeks | Penultimate-year student in Computer Science, Computer Engineering or equivalent, able to work full time after graduating in 2028 | [link](https://optiver.com/join-us/jobs/technology/amsterdam/software-engineer-internship-2027-start/) | 2026-11-16 |
-| Quantitative Research Internship (2027 Start) | Open, no deadline listed | 2027 | 10 weeks | Penultimate-year student in Mathematics, Statistics, Computer Science, Physics or a related STEM field, able to work full time after graduating in 2028 | [link](https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/amsterdam/quantitative-research-internship-2027-start/) | 2026-11-16 |
+| Quantitative Research Internship (2027 Start) | The posting was taken down by 8 Dec 2026 | 2027 | 10 weeks | Penultimate-year student in Mathematics, Statistics, Computer Science, Physics or a related STEM field, able to work full time after graduating in 2028 | [link](https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/amsterdam/quantitative-research-internship-2027-start/) | 2026-12-09 |
 | FPGA Internship (2027 Start) | Open, no deadline listed | 2027 | 10 weeks | Master's student in Electrical/Electronic Engineering, Computer Engineering or similar, able to work full time after graduating in 2028; VHDL, Verilog or SystemVerilog | [link](https://optiver.com/join-us/jobs/technology/amsterdam/fpga-internship-2027-start/) | 2026-11-16 |
 
 ## Process, as the company describes it
