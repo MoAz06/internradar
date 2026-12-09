@@ -1405,6 +1405,21 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Stage ingénieur : IA Adaptative de confiance : Apprentissage Fédéré et Continu sous Enveloppe de Sécurité (F/M)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering student (Bac+5) in electronics or computer science with an embedded systems, machine learning or digital profile; Python, PyTorch or TensorFlow, C/C++, Matlab; good English required.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638",
+        checked: "2026-12-09",
+        city: "Toulouse",
+      },
+      {
         title: "Stage Ingénieur : Génération de VIP et d’assertions pour IP mixtes par agents IA (F/H)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1518,6 +1533,7 @@ export const fr: Company[] = [
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454", checked: "2026-11-29" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990", checked: "2026-12-09" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638", checked: "2026-12-09" },
     ],
   },
   {
