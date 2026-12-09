@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage Ingénieur : L'IA appliquée à l'implémentation physique des circuits numériques (F/H) | Open, no deadline listed | Not stated | 6 months | Final-year engineering student in microelectronics or integrated circuit design, with an interest in AI; good English required. | [link](https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453) | 2026-12-09 |
 | Stage ingénieur : IA Adaptative de confiance : Apprentissage Fédéré et Continu sous Enveloppe de Sécurité (F/M) | Open, no deadline listed | Not stated | Not stated | Final-year engineering student (Bac+5) in electronics or computer science with an embedded systems, machine learning or digital profile; Python, PyTorch or TensorFlow, C/C++, Matlab; good English required. | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638) | 2026-12-09 |
 | Stage Ingénieur : Génération de VIP et d’assertions pour IP mixtes par agents IA (F/H) | Open, no deadline listed | Not stated | Not stated | Final-year engineering or master's student in electronics, microelectronics, embedded systems or applied AI; RTL, SystemVerilog and UVM basics; Python. | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990) | 2026-12-09 |
 | Stage ingénieur : Détection embarquée dans l’habitacle, Collecte et fusion de données multi-capteurs (F/H) | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Dtection-embarque-dans-l-habitacle---Collecte-et-fusion-de-donnes-multi-capteurs--F-H-_R-10066952) | 2026-12-09 |
@@ -47,5 +48,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454 checked 2026-11-29
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990 checked 2026-12-09
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638 checked 2026-12-09
+- https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453 checked 2026-12-09
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

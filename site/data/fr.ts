@@ -1405,6 +1405,20 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Stage Ingénieur : L'IA appliquée à l'implémentation physique des circuits numériques (F/H)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Final-year engineering student in microelectronics or integrated circuit design, with an interest in AI; good English required.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453",
+        checked: "2026-12-09",
+      },
+      {
         title: "Stage ingénieur : IA Adaptative de confiance : Apprentissage Fédéré et Continu sous Enveloppe de Sécurité (F/M)",
         kind: "Internship",
         field: "Data and AI",
@@ -1534,6 +1548,7 @@ export const fr: Company[] = [
       { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454", checked: "2026-11-29" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990", checked: "2026-12-09" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638", checked: "2026-12-09" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453", checked: "2026-12-09" },
     ],
   },
   {
