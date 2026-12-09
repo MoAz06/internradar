@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1081-blue) ![checked](https://img.shields.io/badge/last%20checked-8%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1118-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -265,6 +265,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Jump Trading](companies/jump-trading-london.md) | Campus Quantitative Researcher (Full-Time) | London | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Jump Trading](companies/jump-trading-london.md) | Campus ML Research Engineer (Full-Time) | London | 🔴 | – | Not stated | Not stated | 27 Nov |
 | [Jump Trading](companies/jump-trading-london.md) | Campus Systems Engineer (Full-Time) | London | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London | 🟢 rolling | – | See the company page | Not stated | 9 Dec |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Business Data Analytics | London | 🟢 rolling | – | See the company page | Not stated | 20 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Software Engineering and Quantitative Development | London | 🟢 | 2027 | Coding challenge, then interviews at an assessment centre or on Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Data Engineering | London | 🟢 | 2027 | Coding challenge, then interviews on-site or on Microsoft Teams | Not stated | 17 Nov |
@@ -479,6 +480,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Praktikum in Data Analytics und Automation | Wernau | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Stuttgart | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Reutlingen | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. The role needs an extra export-control screening later in the process. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Data Analysis & Software-Engineering UX | Stuttgart | 🟢 | From March 2027 | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 4 Dec |
@@ -684,6 +686,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Huawei Zurich](companies/huawei-zurich.md) | Junior Technical Engineer- Fresh Graduates Program | Zurich | 🟢 | December 2026/January 2027 | Not stated | Not stated | 17 Nov |
 | [Huawei Zurich](companies/huawei-zurich.md) | Huawei Research Centre – Competition Talent Program | Zurich | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Swiss Post (Die Post)](companies/swiss-post-bern.md) | Hochschulpraktikum | Bern | 🟢 rolling | Any time | Not stated | Not stated | 17 Nov |
+| [Amazon](companies/amazon-zurich.md) | Hardware Development Intern, RIVR | Zurich | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Amazon](companies/amazon-zurich.md) | SLAM / Computer Vision Intern, RIVR | Zurich | 🟢 | – | Rolling review; you are matched to a team before the interviews | Not stated | 20 Nov |
 | [Amazon](companies/amazon-zurich.md) | Applied Scientist Intern - VLA and DATA, RIVR | Zurich | 🟢 | – | Online assessment, then interviews | Not stated | 20 Nov |
 | [Adobe](companies/adobe-basel.md) | 2027 Intern- Software Engineer | Basel | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |
@@ -816,6 +819,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Data Scientist - F/M | Paris | 🟢 | January 2027 | Not stated | Not stated | 17 Nov |
 | [Murex](companies/murex-paris.md) | INTERNSHIP 2027 - Software Engineer Java | Paris | 🟢 | – | Online test, then a first chat interview and usually one or more further interviews | Not stated | 17 Nov |
 | [Palantir](companies/palantir-paris.md) | Forward Deployed Software Engineer, Internship | Paris | 🟢 | – | 1-2 phone interviews, then onsite round | Not stated | 18 Nov |
+| [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage ingénieur : Détection embarquée dans l’habitacle, Collecte et fusion de données multi-capteurs (F/H) | Toulouse | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 9 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F) | Sophia Antipolis | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : Application de l'Intelligence Artificielle à l'intégration de blocs RTL (ASIC/FPGA) (H/F) | Sophia Antipolis | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 25 Nov |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage ingénieur : Simulation CEM de cartes électroniques (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -852,6 +856,31 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur/e d'étude développeur/se Simulateurs d’entraînement tactique trajectoires kml • joystick • unreal engine | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Développeur.se C# - Services Financiers - Strasbourg | Strasbourg | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se .NET - Services financiers - Lille | Villeneuve-d'Ascq | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Concepteur(trice) / Développeur(se) GMAO Carl - Business Line Solutions & Expertises - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/ se C++ Qt - Mise en place de fonctionnalités dans le produit BOREADES - Défense & Sécurité - Toulon | La Garde | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur / se C++/QT - IA - Implémentation d'un chatbot dans le produit BOREADES - Défense & Sécurité - Toulon | La Garde | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Passerelle d'interconnexion de simulateurs - Défense & Sécurité - Aix en Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel de conception de Réseau L16 - Défense & Sécurité - Aix en Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel d’extraction de trames LDT - Défense & Sécurité - Aix en Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée - Défense & Sécurité - Aix en Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur /e Développement C# / React - Refonte des outils OVI/OEM2 - Défense & Sécurité - Bordeaux | Mérignac | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Développement d’Applications pour la Surveillance de l’Espace - Spatial - Toulouse | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se .NET - BL Région - Aix-en-Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur Full Stack - Services Financiers - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur Full Stack - Services Financiers - Brest | Guipavas | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement Applicatif Scientifique - Nucléaire - Lyon | Lyon | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Concepteur(trice) / Développeur(se) GMAO Maximo - Business Line Solutions et Expertises - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Développement Logiciel d’un outil de statistique - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot | Biot | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage – Sécurisation d'une plateforme de traitement de données Kubernetes - Spatial - Toulouse | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage – Étude et mise en place d'une solution de système de fichiers partagé pour un cluster Kubernetes - Spatial - Toulouse | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement Applicatif - Nucléaire - Lyon | Lyon | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Intelligence Artificielle - IA Générative, Agents IA, LLM & RAG - Business Line Solutions & Expertises - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Publics - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | Courbevoie | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 3 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Financiers - Ile-de-France | Paris | 🟢 | – | See the company page | Not stated | 3 Dec |
@@ -901,6 +930,14 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Ingénieur/e IA générative & industrialisation Cloud – Aeroline – Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Dataiku](companies/dataiku-paris.md) | Software Engineer Intern - France, Paris | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Bigblue](companies/bigblue-paris.md) | Software Engineer Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Stagiaire en Électronique de Puissance, Analyse de Pannes & Guide de Diagnostic (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur automatisation tests Electronique (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Développeur d’outils de modélisation électronique et systèmes basse fréquence (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur électronique antennes radiofréquences (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Système de Contrôle Visuel Assisté pour carte électronique (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) électronique (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) Informatique(H/F) - Stage | Toulouse | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Philips](companies/philips-paris.md) | Stage AI Scientist – Medical Synthetic Data Generation | Paris | 🟢 | By April 2027, ideally March or earlier | Not stated | Not stated | 29 Nov |
 

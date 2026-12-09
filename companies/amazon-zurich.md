@@ -7,6 +7,7 @@ Careers page: https://www.amazon.jobs/content/en/career-programs/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Hardware Development Intern, RIVR | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr) | 2026-12-09 |
 | SLAM / Computer Vision Intern, RIVR | Open, no deadline listed |  | Not stated | BSc or above in computer science, robotics or engineering with computer vision, SLAM or 3D geometry work; C++ and/or Python; only citizens of Schengen countries, except ETHZ and EPFL students on a compulsory internship; role at RIVR Technologies AG | [link](https://www.amazon.jobs/en/jobs/10595274/slam-computer-vision-intern-rivr) | 2026-11-20 |
 | Applied Scientist Intern - VLA and DATA, RIVR | Open, no deadline listed |  | Not stated | Bachelor's student or above in computer science, machine learning, engineering or related (the intro asks for MS or PhD students); Python, Java, C++ or SQL; role at RIVR Technologies AG | [link](https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr) | 2026-11-20 |
 

@@ -1355,6 +1355,21 @@ export const gb: Company[] = [
     careersUrl: "https://www.qube-rt.com/careers",
     roles: [
       {
+        title: "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+        kind: "Internship",
+        field: "Software",
+        status: "rolling",
+        applications: "Rolling, no deadline listed",
+        start: "",
+        duration: "12 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+        checked: "2026-12-09",
+        auto: true,
+      },
+      {
         title: "2027 - Internship, Business Data Analytics",
         kind: "Internship",
         field: "Data and AI",
