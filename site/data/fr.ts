@@ -2242,6 +2242,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering school or university student specialising in computer science and/or networks.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000161279271",
+        checked: "2026-12-09",
+        city: "Le Plessis-Robinson",
+      },
+      {
         title: "Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis",
         kind: "Internship",
         field: "Data and AI",
@@ -3479,6 +3494,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000166003079", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000165949085", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000162684729", checked: "2026-12-09" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161279271", checked: "2026-12-09" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or university student specialising in computer science and/or networks. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000161279271) | 2026-12-09 |
 | Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis | Open, no deadline listed | Not stated | 6 months | Engineering student in a final-year option in generative AI, RAG, semantic models or knowledge bases. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000162684729) | 2026-12-09 |
 | Stage - Ingénieur(e) systèmes - Infrastructure - Rennes | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student or equivalent, with general knowledge of IT infrastructure; professional English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000165949085) | 2026-12-09 |
 | Stage - Ingénieur IA Générative - AI4B - Strasbourg | Open, no deadline listed | Not stated | Not stated | Fifth-year engineering school student. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166003079) | 2026-12-09 |
@@ -152,5 +153,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000166003079 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000165949085 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000162684729 checked 2026-12-09
+- https://jobs.smartrecruiters.com/SopraSteria1/744000161279271 checked 2026-12-09
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
