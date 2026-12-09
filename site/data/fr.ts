@@ -3751,6 +3751,20 @@ export const fr: Company[] = [
     careersUrl: "https://jobs.smartrecruiters.com/Aumovio",
     roles: [
       {
+        title: "Ingénieur électronique antennes radiofréquences (H/F) - Stage – antenne satellite",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering school or master's student specialising in RF and microwave antennas; satellite communication (LEO/MEO), Ku- and Ka-band antenna design, HFSS or FEKO and ADS.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/Aumovio/744000154041166",
+        checked: "2026-12-09",
+      },
+      {
         title: "Ingénieur automatisation tests Electronique (H/F) - Stage",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -3863,6 +3877,7 @@ export const fr: Company[] = [
     sources: [
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000163873274", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/Aumovio", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/Aumovio/744000154041166", checked: "2026-12-09" },
     ],
     notes: [
       "The Toulouse site works on automated hardware test benches for automotive electronics; the internship posting is in French.",

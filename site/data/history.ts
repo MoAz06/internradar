@@ -1159,7 +1159,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "nxp-sophia-antipolis|Stage Ingénieur : Génération de VIP et d’assertions pour IP mixtes par agents IA (F/H)|https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "nxp-sophia-antipolis|Stage ingénieur : IA Adaptative de confiance : Apprentissage Fédéré et Continu sous Enveloppe de Sécurité (F/M)|https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "nxp-sophia-antipolis|Stage Ingénieur : L'IA appliquée à l'implémentation physique des circuits numériques (F/H)|https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
-  "accenture-belgium|Internship - Intelligent Infrastructure Services|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
+  "accenture-belgium|Internship - Intelligent Infrastructure Services|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
+  "aumovio-toulouse|Ingénieur électronique antennes radiofréquences (H/F) - Stage – antenne satellite|https://jobs.smartrecruiters.com/Aumovio/744000154041166":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
 };
 
 /** Per company slug: the day it was added. */
