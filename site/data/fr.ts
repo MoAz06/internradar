@@ -694,6 +694,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.smartrecruiters.com/Ubisoft2",
     roles: [
       {
+        title: "Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "March 2027",
+        duration: "6 months",
+        eligibility: "Student in statistics, applied mathematics or similar, with solid skills in building and deploying statistical models; very good SQL and Python, Tableau a plus; strong statistics (time series, sequential data, clustering).",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/Ubisoft2/744000166020941",
+        checked: "2026-12-09",
+        city: "Paris",
+      },
+      {
         title: "Data Business Analyst Assistant – Internship (6-month) January 2027 (W/M/NB)",
         kind: "Internship",
         field: "Data and AI",
@@ -753,6 +768,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/Ubisoft2/744000155221189", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Ubisoft2/744000159641259", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Ubisoft2/744000152183679-web-online-programmer-assistant-f-h-nb-stage-6-mois-the-crew-motorfest-", checked: "2026-11-17" },
+      { url: "https://jobs.smartrecruiters.com/Ubisoft2/744000166020941", checked: "2026-12-09" },
     ],
   },
   {

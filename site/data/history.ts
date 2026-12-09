@@ -1143,7 +1143,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "aumovio-toulouse|Système de Contrôle Visuel Assisté pour carte électronique (H/F) - Stage|https://jobs.smartrecruiters.com/Aumovio/744000160622709":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "aumovio-toulouse|Ingénieur(e) électronique (H/F) – Stage|https://jobs.smartrecruiters.com/Aumovio/744000160618545":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "aumovio-toulouse|Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage|https://jobs.smartrecruiters.com/Aumovio/744000163876484":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
-  "aumovio-toulouse|Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage|https://jobs.smartrecruiters.com/Aumovio/744000165796939":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
+  "aumovio-toulouse|Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage|https://jobs.smartrecruiters.com/Aumovio/744000165796939":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
+  "ubisoft-paris|Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB)|https://jobs.smartrecruiters.com/Ubisoft2/744000166020941":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
 };
 
 /** Per company slug: the day it was added. */

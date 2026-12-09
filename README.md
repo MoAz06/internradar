@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1115-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1116-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -789,6 +789,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Alan](companies/alan-paris.md) | Summer Intern 2027 - Alan Summer Internship Program | Paris | 🟢 rolling | Early June 2027 | Application, short call with the team, technical case, final fit interview | Not stated | 17 Nov |
 | [Alan](companies/alan-paris.md) | Data Associate - Internship (6 months, flexible start) | Paris | 🔴 | Flexible start date | Not stated | Not stated | 20 Nov |
 | [Alan](companies/alan-paris.md) | Security Associate - Internship | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Ubisoft](companies/ubisoft-paris.md) | Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB) | Paris | 🟢 | March 2027 | Not stated | Not stated | 9 Dec |
 | [Ubisoft](companies/ubisoft-paris.md) | Data Business Analyst Assistant – Internship (6-month) January 2027 (W/M/NB) | Paris and Lyon | 🔴 | January 2027 | Phone call with the Campus Team, then an interview with your future manager (on site or Teams) | Not stated | 20 Nov |
 | [Ubisoft](companies/ubisoft-paris.md) | Mobile Data Analyst Assistant – Stage (6 mois) Janvier 2027 (F/H/NB) | Paris and Lyon | 🔴 | January 2027 | Phone call with the Campus team, a practical case, then an interview with your future tutor and the Technical Director | Not stated | 20 Nov |
 | [Ubisoft](companies/ubisoft-paris.md) | Web & Online Programmer Assistant (F/H/NB) – Stage 6 mois – The Crew Motorfest | Paris and Lyon | 🔴 | – | Not stated | Not stated | 9 Dec |
