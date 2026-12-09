@@ -418,6 +418,20 @@ export const be: Company[] = [
     careersUrl: "https://www.accenture.com/be-en/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "Internship - Intelligent Infrastructure Services",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "1 February or 1 March 2027",
+        duration: "At least 3 months, as your school requires",
+        eligibility: "Bachelor's or master's student in computer science, IT, engineering or a related field, with first experience or a strong interest in cloud, infrastructure or DevOps; fluent English, French or Dutch a plus; a university internship agreement is required.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382",
+        checked: "2026-12-09",
+      },
+      {
         title: "Internship – Management Consulting: AI & Data – as of February 2027",
         kind: "Internship",
         field: "Data and AI",
@@ -478,6 +492,7 @@ export const be: Company[] = [
       { url: "https://www.accenture.com/be-en/careers/explore-careers/area-of-interest/journey-to-accenture", checked: "2026-11-25" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers", checked: "2026-11-25" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Management-Consulting--AI---Data---as-of-February-2027_R00355578", checked: "2026-12-05" },
+      { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Brussels/Internship---Intelligent-Infrastructure-Services_R00380382", checked: "2026-12-09" },
     ],
     notes: [
       "Two open intern roles in Brussels, both from February 2027: Data & AI Technology Intern and Digital Core Architect (Cloud) Intern.",
