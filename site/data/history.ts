@@ -1151,7 +1151,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000162684729":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "sopra-steria-france|Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000161279271":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "sopra-steria-france|Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000160816599":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
-  "sopra-steria-france|Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000159870119":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
+  "sopra-steria-france|Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000159870119":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
+  "sopra-steria-france|Stage - Ingénieur(e) en Développement d’Agents IA pour la Création Industrialisée d’IHM - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000158218769":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
 };
 
 /** Per company slug: the day it was added. */
