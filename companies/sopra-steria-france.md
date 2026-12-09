@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Ingénieur IA Générative - AI4B - Strasbourg | Open, no deadline listed | Not stated | Not stated | Fifth-year engineering school student. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166003079) | 2026-12-09 |
 | Stage Ingénieur/e d'étude développeur/se Simulateurs d’entraînement tactique trajectoires kml • joystick • unreal engine | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000084211275) | 2026-12-09 |
 | Stage Développeur.se C# - Services Financiers - Strasbourg | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000145940698) | 2026-12-09 |
 | Stage - Développeur/se .NET - Services financiers - Lille | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000145961948) | 2026-12-09 |
@@ -146,5 +147,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000151561118 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000145927008 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000148785984 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000166003079 checked 2026-12-09
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
