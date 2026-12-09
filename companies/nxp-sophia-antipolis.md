@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage Ingénieur : Génération de VIP et d’assertions pour IP mixtes par agents IA (F/H) | Open, no deadline listed | Not stated | Not stated | Final-year engineering or master's student in electronics, microelectronics, embedded systems or applied AI; RTL, SystemVerilog and UVM basics; Python. | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990) | 2026-12-09 |
 | Stage ingénieur : Détection embarquée dans l’habitacle, Collecte et fusion de données multi-capteurs (F/H) | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Dtection-embarque-dans-l-habitacle---Collecte-et-fusion-de-donnes-multi-capteurs--F-H-_R-10066952) | 2026-12-09 |
 | Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F) | Open, no deadline listed | Not stated | 6 months | Final-year engineering school or master's 2 in microelectronics; the chip design flow; Python and AI tools for development; test and scan techniques a plus; good English. Posting in French and English. | [link](https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454) | 2026-11-29 |
 | Stage Ingénieur : Application de l'Intelligence Artificielle à l'intégration de blocs RTL (ASIC/FPGA) (H/F) | Open, no deadline listed |  |  |  | [link](https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-Ingnieur---Application-de-l-Intelligence-Artificielle--l-intgration-de-blocs-RTL--ASIC-FPGA---H-F-_R-10064620-1) | 2026-11-25 |
@@ -43,5 +44,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Ingnierie-produit---IA--F-H-_R-10064676 checked 2026-11-19
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465 checked 2026-11-19
 - https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454 checked 2026-11-29
+- https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990 checked 2026-12-09
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

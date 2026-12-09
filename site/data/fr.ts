@@ -1405,6 +1405,21 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Stage Ingénieur : Génération de VIP et d’assertions pour IP mixtes par agents IA (F/H)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering or master's student in electronics, microelectronics, embedded systems or applied AI; RTL, SystemVerilog and UVM basics; Python.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990",
+        checked: "2026-12-09",
+        city: "Toulouse",
+      },
+      {
         title: "Stage ingénieur : Détection embarquée dans l’habitacle, Collecte et fusion de données multi-capteurs (F/H)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1502,6 +1517,7 @@ export const fr: Company[] = [
       { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Ingnierie-produit---IA--F-H-_R-10064676", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/General-Job-Application-Candidature-Spontane_R-10014465", checked: "2026-11-19" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Stage-ingnieur---Analyse-de-la-consommation-et-optimisation-des-tests-pour-les-System-on-Chip---SoC--de-nouvelle-gnration--H-F-_R-10065454", checked: "2026-11-29" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990", checked: "2026-12-09" },
     ],
   },
   {
