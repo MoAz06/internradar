@@ -30,4 +30,7 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.eu.lever.co/tomtom/289cc06c-77e3-4317-bbaf-f960c3cefa01", why: "Taken off in the check of the roles added on 2026-12-05" },
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000165745219", why: "Taken off in the check of the roles added on 2026-12-08" },
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000165688780", why: "Taken off in the check of the roles added on 2026-12-08" },
+  { url: "https://jobs.smartrecruiters.com/Aumovio/744000160622709", why: "Taken off in the check of the roles added on 2026-12-09" },
+  { url: "https://jobs.smartrecruiters.com/Aumovio/744000153462587", why: "Taken off in the check of the roles added on 2026-12-09" },
+  { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165975204", why: "Taken off in the check of the roles added on 2026-12-09" },
 ];

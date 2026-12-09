@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1118-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1115-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -480,7 +480,6 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
-| [Bosch](companies/bosch.md) | Praktikum in Data Analytics und Automation | Wernau | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Stuttgart | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Reutlingen | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. The role needs an extra export-control screening later in the process. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Data Analysis & Software-Engineering UX | Stuttgart | 🟢 | From March 2027 | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 4 Dec |
@@ -930,11 +929,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Ingénieur/e IA générative & industrialisation Cloud – Aeroline – Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Dataiku](companies/dataiku-paris.md) | Software Engineer Intern - France, Paris | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Bigblue](companies/bigblue-paris.md) | Software Engineer Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Stagiaire en Électronique de Puissance, Analyse de Pannes & Guide de Diagnostic (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur automatisation tests Electronique (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Développeur d’outils de modélisation électronique et systèmes basse fréquence (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur électronique antennes radiofréquences (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
-| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Système de Contrôle Visuel Assisté pour carte électronique (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) électronique (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |

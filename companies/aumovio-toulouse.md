@@ -7,11 +7,9 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stagiaire en Électronique de Puissance, Analyse de Pannes & Guide de Diagnostic (H/F) | Open, no deadline listed |  | 2 months |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000153462587) | 2026-12-09 |
 | Ingénieur automatisation tests Electronique (H/F) - Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000154042436) | 2026-12-09 |
 | Développeur d’outils de modélisation électronique et systèmes basse fréquence (H/F) - Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000154665660) | 2026-12-09 |
 | Ingénieur électronique antennes radiofréquences (H/F) - Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000155985435) | 2026-12-09 |
-| Système de Contrôle Visuel Assisté pour carte électronique (H/F) - Stage | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000160622709) | 2026-12-09 |
 | Ingénieur(e) électronique (H/F) – Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000160618545) | 2026-12-09 |
 | Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000163876484) | 2026-12-09 |
 | Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000165796939) | 2026-12-09 |

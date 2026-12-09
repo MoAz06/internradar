@@ -423,23 +423,6 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
-        title: "Praktikum in Data Analytics und Automation",
-        kind: "Internship",
-        field: "Data and AI",
-        status: "open",
-        applications: "Open, no deadline listed",
-        start: "",
-        duration: "6 months",
-        eligibility: "",
-        process: "",
-        reapply: "",
-        source: "https://jobs.smartrecruiters.com/BoschGroup/744000165975204",
-        checked: "2026-12-09",
-        city: "Wernau",
-        language: "German",
-        auto: true,
-      },
-      {
         title: "Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions",
         kind: "Internship",
         field: "Data and AI",
