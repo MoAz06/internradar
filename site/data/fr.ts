@@ -2242,6 +2242,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering student or equivalent, with solid knowledge of Linux, networks, log analysis and above all AI.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000159870119",
+        checked: "2026-12-09",
+        city: "Le Plessis-Robinson",
+      },
+      {
         title: "Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence",
         kind: "Internship",
         field: "Data and AI",
@@ -3511,6 +3526,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000162684729", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161279271", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160816599", checked: "2026-12-09" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000159870119", checked: "2026-12-09" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

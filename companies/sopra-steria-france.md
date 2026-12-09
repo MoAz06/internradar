@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - IVQ - IA - Défense & Sécurité - Le Plessis Robinson | Open, no deadline listed | Not stated | Not stated | Final-year engineering student or equivalent, with solid knowledge of Linux, networks, log analysis and above all AI. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000159870119) | 2026-12-09 |
 | Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student specialising in AI, computer science or applied mathematics; good Python; React, Stable-Baselines3, PyTorch or Gymnasium appreciated. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160816599) | 2026-12-09 |
 | Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or university student specialising in computer science and/or networks. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000161279271) | 2026-12-09 |
 | Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis | Open, no deadline listed | Not stated | 6 months | Engineering student in a final-year option in generative AI, RAG, semantic models or knowledge bases. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000162684729) | 2026-12-09 |
@@ -156,5 +157,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000162684729 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000161279271 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160816599 checked 2026-12-09
+- https://jobs.smartrecruiters.com/SopraSteria1/744000159870119 checked 2026-12-09
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
