@@ -2242,6 +2242,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering school student specialising in AI, computer science or applied mathematics; good Python; React, Stable-Baselines3, PyTorch or Gymnasium appreciated.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000160816599",
+        checked: "2026-12-09",
+        city: "Aix-en-Provence",
+      },
+      {
         title: "Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis",
         kind: "Internship",
         field: "Software",
@@ -3495,6 +3510,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000165949085", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000162684729", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161279271", checked: "2026-12-09" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160816599", checked: "2026-12-09" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

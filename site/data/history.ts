@@ -1149,7 +1149,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Ingénieur(e) systèmes - Infrastructure - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000165949085":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "nvidia-germany|Developer Technology Intern, AI SoC Performance - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
   "sopra-steria-france|Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000162684729":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
-  "sopra-steria-france|Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000161279271":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
+  "sopra-steria-france|Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000161279271":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]},
+  "sopra-steria-france|Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000160816599":{"added":"2026-12-09","statuses":[["2026-12-09","open"]]}
 };
 
 /** Per company slug: the day it was added. */

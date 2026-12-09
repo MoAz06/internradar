@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1121-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1122-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -857,6 +857,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur/e IA – Reinforcement Learning - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Automatisation de la qualification de logiciels de télécommunication IP - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - IA/Maitrise Technique Système - Défense et Sécurité - Le Plessis Robinson / Rungis | Le Plessis-Robinson | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) systèmes - Infrastructure - Rennes | Cesson-Sévigné | 🟢 | – | Not stated | Not stated | 9 Dec |
