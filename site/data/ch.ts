@@ -1493,6 +1493,21 @@ export const ch: Company[] = [
     careersUrl: "https://careers.cern/programmes/summer-studentship/",
     roles: [
       {
+        title: "Doctoral Student Programme 2027-2",
+        kind: "Thesis",
+        field: "Other tech",
+        status: "open",
+        applications: "Closes 3 Mar 2027",
+        closes: "2027-03-03",
+        start: "September 2027 (ideal start 1 Sep)",
+        duration: "12 to 36 months",
+        eligibility: "Enrolled in a doctoral programme in physics, engineering, computing or a related field, already started; your university supports the research at CERN; a national of a CERN Member or Associate Member State; good English or French.",
+        process: "Apply with a CV; an academic reference letter and transcript are optional.",
+        reapply: "CERN's tips page says “You’re welcome to reapply.”",
+        source: "https://jobs.smartrecruiters.com/CERN/744000166237984",
+        checked: "2026-12-10",
+      },
+      {
         title: "Short Term Internship 2027 - Information Technologies",
         kind: "Internship",
         field: "Software",
@@ -1599,6 +1614,7 @@ export const ch: Company[] = [
       { url: "https://openlab.cern/faqs-summer-student-programme/", checked: "2026-11-25" },
       { url: "https://home.cern/summer-student-programme", checked: "2026-11-25" },
       { url: "https://jobs.smartrecruiters.com/CERN", checked: "2026-11-25" },
+      { url: "https://jobs.smartrecruiters.com/CERN/744000166237984", checked: "2026-12-10" },
     ],
     notes: [
       "Nationality, summer programmes: “Candidates of all nationalities are welcome to apply”. Nationals of Canada, Japan or the United States must also apply through their national websites.",

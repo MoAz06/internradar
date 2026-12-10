@@ -1164,7 +1164,9 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "qualcomm-cambridge|FY27 Intern - GPU Formal Engineer - 6 months, Cambridge|https://careers.qualcomm.com/careers/job/446722595202":{"added":"2026-12-10","statuses":[["2026-12-10","open"]]},
   "qualcomm-cambridge|FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge|https://careers.qualcomm.com/careers/job/446722594015":{"added":"2026-12-10","statuses":[["2026-12-10","open"]]},
   "bosch|Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement|https://jobs.smartrecruiters.com/BoschGroup/744000165202274":{"added":"2026-12-10","statuses":[["2026-12-10","open"]]},
-  "qualcomm-cork|FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork|https://careers.qualcomm.com/careers/job/446722561204":{"added":"2026-12-10","statuses":[["2026-12-10","open"]]}
+  "qualcomm-cork|FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork|https://careers.qualcomm.com/careers/job/446722561204":{"added":"2026-12-10","statuses":[["2026-12-10","open"]]},
+  "motorola-solutions-glostrup|Student Worker - Software Engineer - on prem communication systems|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glostrup-Denmark-ZDK02/Student-Worker---Software-Engineer---on-prem-communication-systems_R70993":{"added":"2026-12-10","statuses":[["2026-12-10","open"]]},
+  "cern-geneva|Doctoral Student Programme 2027-2|https://jobs.smartrecruiters.com/CERN/744000166237984":{"added":"2026-12-10","statuses":[["2026-12-10","open"]],"closes":[["2026-12-10","2027-03-03"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1482,5 +1484,6 @@ export const companyAdded: Record<string, string> = {
   "abb-baden-dattwil": "2026-12-03",
   "infineon-bristol": "2026-12-03",
   "graphcore-gdansk": "2026-12-03",
-  "intel-leixlip": "2026-12-04"
+  "intel-leixlip": "2026-12-04",
+  "motorola-solutions-glostrup": "2026-12-10"
 };

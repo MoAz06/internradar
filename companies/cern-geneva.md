@@ -7,6 +7,7 @@ Careers page: https://careers.cern/programmes/summer-studentship/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Doctoral Student Programme 2027-2 | Closes 3 Mar 2027 | September 2027 (ideal start 1 Sep) | 12 to 36 months | Enrolled in a doctoral programme in physics, engineering, computing or a related field, already started; your university supports the research at CERN; a national of a CERN Member or Associate Member State; good English or French. | [link](https://jobs.smartrecruiters.com/CERN/744000166237984) | 2026-12-10 |
 | Short Term Internship 2027 - Information Technologies | Open, no deadline listed |  | 1 to 6 months |  | [link](https://jobs.smartrecruiters.com/CERN/744000159634239) | 2026-11-25 |
 | CERN openlab Summer Student Programme 2027 | Closes 21 Jan 2027 | 21 or 28 June 2027 | 9 weeks |  | [link](https://jobs.smartrecruiters.com/CERN/744000159596524) | 2026-11-25 |
 | CERN Summer Student Programme 2027 (Member and Non-Member State) | Closes 21 Jan 2027 | 14 June 2027 | 8 to 13 weeks |  | [link](https://jobs.smartrecruiters.com/CERN/744000159603499) | 2026-11-25 |
@@ -66,5 +67,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://openlab.cern/faqs-summer-student-programme/ checked 2026-11-25
 - https://home.cern/summer-student-programme checked 2026-11-25
 - https://jobs.smartrecruiters.com/CERN checked 2026-11-25
+- https://jobs.smartrecruiters.com/CERN/744000166237984 checked 2026-12-10
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

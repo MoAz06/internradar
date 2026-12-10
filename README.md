@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1137-blue) ![checked](https://img.shields.io/badge/last%20checked-10%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1138-blue) ![checked](https://img.shields.io/badge/last%20checked-10%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -699,6 +699,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Pinterest](companies/pinterest-zurich.md) | Machine Learning Intern 2027 (Zurich) | Zurich | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Roche](companies/roche-basel.md) | AI Research Internship – Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel) | Basel | 🟢 | – | See the company page | Not stated | 28 Nov |
 | [Roche](companies/roche-basel.md) | AI & Automation Intern, Data Access and Sharing (Basel, 6 months) | Basel | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [CERN](companies/cern-geneva.md) | Doctoral Student Programme 2027-2 | Geneva | 🟢 until 3 Mar | September 2027 (ideal start 1 Sep) | Apply with a CV; an academic reference letter and transcript are optional. | CERN's tips page says “You’re welcome to reapply.” | 10 Dec |
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Information Technologies | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [CERN](companies/cern-geneva.md) | CERN openlab Summer Student Programme 2027 | Geneva | 🟢 until 21 Jan | 21 or 28 June 2027 | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [CERN](companies/cern-geneva.md) | CERN Summer Student Programme 2027 (Member and Non-Member State) | Geneva | 🟢 until 21 Jan | 14 June 2027 | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
