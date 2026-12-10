@@ -95,7 +95,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Mendix](companies/mendix.md) | Junior Front-end Developer | Rotterdam | 🟢 | – | Not stated on the posting; see the general process below | Not stated | 17 Nov |
 | [KPN](companies/kpn.md) | Tech & Data Young Talent Program | AMS | 🔴 | 1 March 2027 | Phone introduction, assessment, online first interview, then a second and sometimes third interview on site | Not stated | 23 Nov |
 | [Thales Nederland](companies/thales.md) | Internship / Graduation assignment: Software & Real-Time 3D Visualization | Hengelo | 🟢 | – | Apply online with your CV and motivation letter. | Not stated | 5 Dec |
-| [Thales Nederland](companies/thales.md) | Stage-/Afstudeeropdrachten- HBO/WO - computer science, software engineering - Sensor Platform Assignments | Hengelo | 🟢 | – | Apply online; name your chosen assignment in the motivation letter | Not stated | 17 Nov |
+| [Thales Nederland](companies/thales.md) | Stage-/Afstudeeropdrachten- HBO/WO - computer science, software engineering - Sensor Platform Assignments | Hengelo | 🔴 | – | Apply online; name your chosen assignment in the motivation letter | Not stated | 10 Dec |
 | [Thales Nederland](companies/thales.md) | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer | Hengelo | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Thales Nederland](companies/thales.md) | Internship/graduation assignment - VSM Portal | Hengelo | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Ahold Delhaize](companies/ahold-delhaize.md) | International IT Traineeship | Zaandam | 🟡 2026 intake closed; vacancy expected to reopen in March 2027 | – | Not stated | Not stated | 17 Nov |
@@ -944,7 +944,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Exploration et prototypage de solutions de Machine Learning | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) EPP / EDR - Cybersécurité - Île-de-France | Courbevoie | 🔴 | – | See the company page | Not stated | 28 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Cybersécurité - Architecture et IA - Protect by Design - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 4 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Front-end React.js - Cybersécurité - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Front-end React.js - Cybersécurité - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 10 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Ingénieur/e IA générative & industrialisation Cloud – Aeroline – Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Dataiku](companies/dataiku-paris.md) | Software Engineer Intern - France, Paris | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Bigblue](companies/bigblue-paris.md) | Software Engineer Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -1124,7 +1124,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Ovar | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 1 Dec |
 | [Bosch](companies/bosch-braga.md) | Academic Internship in Computer Science (f/m/div.) | Braga | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [Bosch](companies/bosch-braga.md) | DevOps Engineer - Internship (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch-braga.md) | DevOps Engineer - Internship (f/m/div.) | Ovar | 🔴 | – | See the company page | Not stated | 10 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI & Automation Development (f/m/div.) | Aveiro | 🔴 | – | See the company page | Not stated | 27 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: C# Developer (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.) | Ovar | 🔴 | – | See the company page | Not stated | 29 Nov |
@@ -1163,7 +1163,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-gdansk.md) | AI Software Development Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 18 Nov |
 | [Intel](companies/intel-gdansk.md) | Compiler Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Intel](companies/intel-gdansk.md) | GPU Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 28 Nov |
-| [Intel](companies/intel-gdansk.md) | Middleware Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Intel](companies/intel-gdansk.md) | Middleware Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 10 Dec |
 | [Intel](companies/intel-gdansk.md) | Media AI Software Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | System Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer | Kraków | 🔴 | – | Not stated | Not stated | 4 Dec |
