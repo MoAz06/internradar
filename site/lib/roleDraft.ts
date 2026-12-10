@@ -116,13 +116,13 @@ export function kindOf(title: string): RoleKind | "" {
 
 export function fieldOf(title: string): Field {
   if (/\b(quant|quants|quantitative|trading|trader|market mak\w*)\b/i.test(title)) return "Quant";
-  if (/\b(hardware|embedded|embarqu\w*|firmware|fpga|asic|chip|silicon|semiconductor|e?lectroni\w*|elektronik|digital design|verification|v[ée]rification|dft|analog|mixed[- ]signal|ic design|circuit design|soc|pmic|tape[- ]?out|circuits? int[ée]gr[ée]s|conception (num[ée]rique|de circuits|circuits?)|rf|pcb|vlsi)\b/i.test(title))
+  if (/\b(hardware|embedded|embarqu\w*|firmware|fpga|asic|chip|silicon|semiconductor|\w*e?lectroni\w*|\w*elektronik\w*|digital design|verification|v[ée]rification|dft|analog|mixed[- ]signal|ic design|circuit design|soc|pmic|tape[- ]?out|circuits? int[ée]gr[ée]s|conception (num[ée]rique|de circuits|circuits?)|rf|pcb|vlsi|radar|uwb|5g|6g|modem\w*|radio interface|wireless|signalverarbeitung|signal processing|dsp|wafer\w*)\b/i.test(title))
     return "Hardware and embedded";
   // "IA" is AI in French, only in capitals
-  if (/\b(data|machine learning|ml|ai|intelligence artificielle|deep learning|analytics|llm|computer vision|research scientist|mlops|nlp)\b/i.test(title) || /\bIA\b/.test(title))
+  if (/\b(data|machine learning|ml|ai|intelligence artificielle|deep learning|analytics|llm|computer vision|research scientist|mlops|nlp|datenanaly\w*|bildverarbeitung|image processing|donn[ée]es)\b/i.test(title) || /\bIA\b|\bKI\b/.test(title))
     return "Data and AI";
   if (
-    /\b(software|softwareentwickl\w*|developer|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|javascript|typescript|kubernetes|devops|sysops|sre|site reliability|linux|kernel|cloud|security|cyber\w*|platform|compiler|programming|programmier\w*|engineer\w*|it)\b/i.test(
+    /\b(software|softwareentwickl\w*|developer|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|javascript|typescript|kubernetes|devops|sysops|sre|site reliability|linux|kernel|cloud|security|cyber\w*|platform|compiler|programming|programmier\w*|engineer\w*|it|d[ée]veloppement|webanwendung\w*|webentwicklung|web development|ing[ée]nieur\w*|syst[èe]me\w*|network\w*|ipv6|t[ée]l[ée]phonie|automated driving)\b/i.test(
       title,
     )
   )

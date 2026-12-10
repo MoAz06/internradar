@@ -127,6 +127,23 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Werkstudent*in im Bereich Tape-Out Engineering",
     "Stage Ingénieur : Conception Numérique IP et Circuit Intégrés (F/H)",
     "Stage Ingénieur :  Vérification d’architectures d’interconnexion pour SoC automobiles (F/H)",
+    // radio, radar, networks, German and French data and development words, left out on the night of 10 December 2026
+    "System Dev Engineer Internship 2027",
+    "FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy",
+    "FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany",
+    "FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany",
+    "Stage Ingénieur RF (H/F)",
+    "Ingénieur Localisation IR-UWB — Radar & ToF - Stage (H/F)",
+    "Core Network Engineer Intern",
+    "Praktikum - Optoelektronik & digitale Signalverarbeitung",
+    "Praktikum - System-Test bzw. System-Integration von High Performance Computern",
+    "Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI",
+    "Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)",
+    "Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse",
+    "Stage - Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence",
+    "Stage : Ingénieur/e Système – Défense & Sécurité - Le Plessis-Robinson",
+    "Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson",
+    "Stage Ingénieur(e) Urbanisation SI - DSI - Annecy",
     // on the list already
     "SoC Physical Design Intern (m/f/d)",
     "STAGE – Ingénieur logiciel (F/H)",
@@ -140,6 +157,13 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Stage - PMO / Gestion de Contrats - Défense & Sécurité - Le Plessis Robinson / Rungis",
     "Stage - Business Analyst /Tests - Services Publics - Toulouse",
     "Analyst - IAM Operations",
+    // a technician's training, business analysis, consulting and sales stay out
+    "Ausbildung Elektroniker*in für Geräte & Systeme 2027",
+    "Stage - Business Analyst - Energie & Telecom - Nantes",
+    "Stage Conseil - Transformation Digitale - Télécom - IDF",
+    "Shell Assessed Internship Programme 2027 - Commercial – Germany",
+    "Stage - Juriste protection des données personnelles",
+    "Stage - Consultant(e) Développement durable",
   ])
     assert.equal(techTitle(t), false, t);
 });
