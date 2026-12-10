@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1132-blue) ![checked](https://img.shields.io/badge/last%20checked-9%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1136-blue) ![checked](https://img.shields.io/badge/last%20checked-10%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -402,6 +402,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Software Tools Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Design Verification Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Design Verification Engineering Intern | Newbury | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Formal Engineer - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
+| [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 21 Nov |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Compiler - 3 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough | Farnborough | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
@@ -480,6 +482,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement | Dresden | 🟢 | – | See the company page | Not stated | 10 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Stuttgart | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Reutlingen | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. The role needs an extra export-control screening later in the process. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Data Analysis & Software-Engineering UX | Stuttgart | 🟢 | From March 2027 | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 4 Dec |
@@ -731,6 +734,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-limerick.md) | FY27 Intern Opportunities | Limerick | 🟢 | Aligned to your college co-op schedule | Not stated | Not stated | 17 Nov |
 | [Analog Devices](companies/analog-devices-limerick.md) | FY27 Software Engineering Graduate Opportunities | Limerick | 🟢 rolling | – | Not stated | Not stated | 17 Nov |
 | [Analog Devices](companies/analog-devices-limerick.md) | FY27 Electronic Engineering Graduate Opportunities | Limerick | 🟢 rolling | – | Not stated | Not stated | 17 Nov |
+| [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork | Cork | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
 | [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork | Cork | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork | Cork | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
 | [Qualcomm](companies/qualcomm-cork.md) | FY27 Intern - Engineering Internship 2027 - 6 months, Cork | Cork | 🟢 | From as early as January 2027 | Not stated | Not stated | 17 Nov |

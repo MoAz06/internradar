@@ -7,6 +7,8 @@ Careers page: https://careers.qualcomm.com/careers?query=intern&location=United%
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - GPU Formal Engineer - 6 months, Cambridge | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722595202) | 2026-12-10 |
+| FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722594015) | 2026-12-10 |
 | FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge | Open, no deadline listed |  | 6 months |  | [link](https://careers.qualcomm.com/careers/job/446722247294) | 2026-11-21 |
 | FY27 Intern - GPU Compiler - 3 months, Cambridge | Open, no deadline listed |  | 3 months |  | [link](https://careers.qualcomm.com/careers/job/446722152489) | 2026-11-19 |
 | FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722197636) | 2026-11-19 |

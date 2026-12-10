@@ -479,6 +479,21 @@ export const ie: Company[] = [
     careersUrl: "https://careers.qualcomm.com/careers?query=intern&location=Ireland",
     roles: [
       {
+        title: "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "3-6 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://careers.qualcomm.com/careers/job/446722561204",
+        checked: "2026-12-10",
+        auto: true,
+      },
+      {
         title: "FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork",
         kind: "Internship",
         field: "Software",

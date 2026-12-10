@@ -423,6 +423,23 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "6 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000165202274",
+        checked: "2026-12-10",
+        city: "Dresden",
+        language: "German",
+        auto: true,
+      },
+      {
         title: "Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions",
         kind: "Internship",
         field: "Data and AI",
