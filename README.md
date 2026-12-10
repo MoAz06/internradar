@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1136-blue) ![checked](https://img.shields.io/badge/last%20checked-10%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1137-blue) ![checked](https://img.shields.io/badge/last%20checked-10%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1030,8 +1030,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Databricks](companies/databricks-aarhus.md) | Software Engineering Intern (2027 Start) - Aarhus | Aarhus | 🟢 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [Databricks](companies/databricks-aarhus.md) | Software Engineer - New Grad (2027 Start) - Aarhus | Aarhus | 🟢 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [IMC](companies/imc-aarhus.md) | Working Student - Tech | Aarhus | 🟢 | – | Application, assessment, first and final interview rounds, offer | Not stated | 20 Nov |
+| [Motorola Solutions](companies/motorola-solutions-glostrup.md) | Student Worker - Software Engineer - on prem communication systems | Glostrup | 🟢 | – | Not stated | Not stated | 10 Dec |
 
-5 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="finland"></a>
 ## 🇫🇮 Finland

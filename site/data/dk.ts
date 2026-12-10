@@ -258,4 +258,42 @@ export const dk: Company[] = [
       { url: "https://job-boards.eu.greenhouse.io/imc/jobs/4685421101", checked: "2026-11-20" },
     ],
   },
+  {
+    slug: "motorola-solutions-glostrup",
+    name: "Motorola Solutions",
+    country: "DK",
+    city: "Glostrup",
+    careersUrl: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
+    roles: [
+      {
+        title: "Student Worker - Software Engineer - on prem communication systems",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "A student in software development, computer science or similar, close to finishing a BSc or a year before an MSc; good English; programming in C/C++, Python and Linux.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glostrup-Denmark-ZDK02/Student-Worker---Software-Engineer---on-prem-communication-systems_R70993",
+        checked: "2026-12-10",
+      },
+    ],
+    process: [
+      "You apply online through Motorola Solutions' Workday careers site.",
+      "The Glostrup posting is a student job next to your studies and says “We can potentially collaborate on Bachelor/Master Thesis project.” It lists no interview steps.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure given.",
+      "Relocation: the posting says none is provided.",
+      "Visa: not mentioned.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glostrup-Denmark-ZDK02/Student-Worker---Software-Engineer---on-prem-communication-systems_R70993", checked: "2026-12-10" },
+      { url: "https://www.motorolasolutions.com/en_xu/about/careers.html", checked: "2026-11-19" },
+    ],
+  },
 ];
