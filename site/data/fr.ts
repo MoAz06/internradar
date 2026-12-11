@@ -1405,6 +1405,21 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications",
+        kind: "Graduate",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "A recent PhD graduate in RF, analog, microwave or mmWave IC design.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1",
+        checked: "2026-12-11",
+        city: "Grenoble",
+      },
+      {
         title: "Stage Ingénieur : Conception Numérique IP et Circuit Intégrés (F/H)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1580,6 +1595,7 @@ export const fr: Company[] = [
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Gnration-de-VIP-et-d-assertions-pour-IP-mixtes-par-agents-IA--F-H-_R-10066990", checked: "2026-12-09" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638", checked: "2026-12-09" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453", checked: "2026-12-09" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1", checked: "2026-12-11" },
     ],
   },
   {
