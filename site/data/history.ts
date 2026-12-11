@@ -1196,7 +1196,11 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "ericsson-milan|Core Network Engineer Intern|https://jobs.ericsson.com/careers/job/563121776796856":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "analog-devices-milan|Mixed Signal Design Engineer Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Bari/Mixed-Signal-Design-Engineer-Intern_R268177":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "analog-devices-milan|Analog Design Engineering Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-Design-Engineering-Intern_R267031":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "analog-devices-milan|Analog Design Engineering Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268180":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "analog-devices-milan|Analog Design Engineering Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268180":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "globalfoundries-dresden|Werkstudent*in im Bereich Tape-Out Engineering|https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Tape-Out-Engineering_JR-2502945":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "globalfoundries-dresden|Werkstudent*in im Bereich Digital Design & Microelectronics|https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Digital-Design---Microelectronics_JR-2604389":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "bosch-vienna|Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000166387321":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "bosch|Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164245939":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1515,5 +1519,7 @@ export const companyAdded: Record<string, string> = {
   "infineon-bristol": "2026-12-03",
   "graphcore-gdansk": "2026-12-03",
   "intel-leixlip": "2026-12-04",
-  "motorola-solutions-glostrup": "2026-12-10"
+  "motorola-solutions-glostrup": "2026-12-10",
+  "globalfoundries-dresden": "2026-12-11",
+  "bosch-vienna": "2026-12-11"
 };

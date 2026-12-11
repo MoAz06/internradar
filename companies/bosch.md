@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) | Open, no deadline listed | By arrangement | 6 months, 10 hours a week, can be extended | Studying business informatics, computer science or a related subject, enrolled at a university. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164245939) | 2026-12-11 |
 | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165748197) | 2026-12-11 |
 | Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165202274) | 2026-12-10 |
 | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Open, no deadline listed | By agreement | 6 months; only as a mandatory internship, with proof from your university | Student of business informatics, computer science, mathematics, computer engineering or similar, enrolled at a university; databases, modelling and visualization (SQL, Power BI, Git); very good English and basic German. Hybrid. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165165199) | 2026-12-05 |
@@ -83,5 +84,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000164541699 checked 2026-12-04
 - https://jobs.smartrecruiters.com/BoschGroup/744000165218719 checked 2026-12-05
 - https://jobs.smartrecruiters.com/BoschGroup/744000165165199 checked 2026-12-05
+- https://jobs.smartrecruiters.com/BoschGroup/744000164245939 checked 2026-12-11
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

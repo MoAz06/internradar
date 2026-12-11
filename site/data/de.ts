@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "By arrangement",
+        duration: "6 months, 10 hours a week, can be extended",
+        eligibility: "Studying business informatics, computer science or a related subject, enrolled at a university.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164245939",
+        checked: "2026-12-11",
+        city: "Reutlingen",
+      },
+      {
         title: "Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI",
         kind: "Internship",
         field: "Data and AI",
@@ -1042,6 +1057,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164541699", checked: "2026-12-04" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165218719", checked: "2026-12-05" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165165199", checked: "2026-12-05" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164245939", checked: "2026-12-11" },
     ],
   },
   {
