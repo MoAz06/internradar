@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse | Open, no deadline listed | Not stated | End-of-studies internship, length not stated | A master's level (Bac+5) course; object-oriented software development, ideally in C++. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000150610810) | 2026-12-11 |
 | Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed | Not stated | Not stated | Final year of an engineering school or equivalent, interested in IP, SIP and VoIP with some first experience; good written technical English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000159138610) | 2026-12-11 |
 | Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes | Open, no deadline listed | Not stated | End-of-studies internship, length not stated | An engineering school, a Master 2 in computer science or equivalent; programming knowledge. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000160226407) | 2026-12-11 |
 | Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed | Not stated | Not stated | Final year of an engineering school or equivalent; Python and Wireshark. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000152617539) | 2026-12-11 |
@@ -179,5 +180,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000152617539 checked 2026-12-11
 - https://jobs.smartrecruiters.com/SopraSteria1/744000160226407 checked 2026-12-11
 - https://jobs.smartrecruiters.com/SopraSteria1/744000159138610 checked 2026-12-11
+- https://jobs.smartrecruiters.com/SopraSteria1/744000150610810 checked 2026-12-11
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
