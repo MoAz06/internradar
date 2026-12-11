@@ -1200,7 +1200,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "globalfoundries-dresden|Werkstudent*in im Bereich Tape-Out Engineering|https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Tape-Out-Engineering_JR-2502945":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "globalfoundries-dresden|Werkstudent*in im Bereich Digital Design & Microelectronics|https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Digital-Design---Microelectronics_JR-2604389":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "bosch-vienna|Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000166387321":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "bosch|Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164245939":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "bosch|Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164245939":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "analog-devices-edinburgh|Analog Design Engineering Intern (Power Management)|https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */

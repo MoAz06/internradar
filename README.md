@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1171-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1172-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -400,6 +400,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Leonardo](companies/leonardo-uk.md) | Graduate Electronics Engineer | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 19 Nov |
 | [Leonardo](companies/leonardo-uk.md) | Electronic Engineering MEng Placement | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 19 Nov |
 | [Leonardo](companies/leonardo-uk.md) | Graduate Test Software Engineer | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 19 Nov |
+| [Analog Devices](companies/analog-devices-edinburgh.md) | Analog Design Engineering Intern (Power Management) | Edinburgh | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Analog/Mixed Signal Design Intern | Newbury | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Analog Design Engineering Intern (Audio) | Edinburgh | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Analog Design Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 11 Dec |

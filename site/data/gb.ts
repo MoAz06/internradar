@@ -4170,6 +4170,20 @@ export const gb: Company[] = [
     careersUrl: "https://analogdevices.wd1.myworkdayjobs.com/External",
     roles: [
       {
+        title: "Analog Design Engineering Intern (Power Management)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Studying for a BEng, MEng, MSc or PhD in electronic or electrical engineering, microelectronics or similar; analog electronics, CMOS and basic power electronics.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1",
+        checked: "2026-12-11",
+      },
+      {
         title: "Analog/Mixed Signal Design Intern",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -4274,6 +4288,7 @@ export const gb: Company[] = [
       { url: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/FY27-Engineering-Internship-United-Kingdom_R266707", checked: "2026-11-19" },
       { url: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/FY27-Graduate-Engineers-United-Kingdom_R266708", checked: "2026-11-19" },
       { url: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Newbury/Analog-Mixed-Signal-Design-Intern_R267108", checked: "2026-11-19" },
+      { url: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1", checked: "2026-12-11" },
     ],
   },
   {

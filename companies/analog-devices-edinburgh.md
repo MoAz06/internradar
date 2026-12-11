@@ -7,6 +7,7 @@ Careers page: https://analogdevices.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Analog Design Engineering Intern (Power Management) | Open, no deadline listed | Not stated | Not stated | Studying for a BEng, MEng, MSc or PhD in electronic or electrical engineering, microelectronics or similar; analog electronics, CMOS and basic power electronics. | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1) | 2026-12-11 |
 | Analog/Mixed Signal Design Intern | Open, no deadline listed |  | 3-12 months |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Newbury/Analog-Mixed-Signal-Design-Intern_R267108) | 2026-12-11 |
 | Analog Design Engineering Intern (Audio) | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Audio-_R267095) | 2026-12-11 |
 | Analog Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern_R267421) | 2026-12-11 |
@@ -40,5 +41,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/FY27-Engineering-Internship-United-Kingdom_R266707 checked 2026-11-19
 - https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/FY27-Graduate-Engineers-United-Kingdom_R266708 checked 2026-11-19
 - https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Newbury/Analog-Mixed-Signal-Design-Intern_R267108 checked 2026-11-19
+- https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1 checked 2026-12-11
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
