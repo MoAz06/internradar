@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed | Not stated | Not stated | Final year of an engineering school or equivalent; Python and Wireshark. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000152617539) | 2026-12-11 |
 | Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse | Open, no deadline listed | Not stated | 6 months, end-of-studies internship | Final year of an engineering school or an equivalent university degree; Python, AI and LLMs, and DevOps tools such as Docker and Kubernetes. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000163823699) | 2026-12-11 |
 | Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed | Not stated | Not stated | Final year of an engineering school or equivalent, able to design and build software solutions end to end. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000152946159) | 2026-12-11 |
 | Stage Ingénieur(e) Urbanisation SI - DSI - Annecy | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156498806) | 2026-12-11 |
@@ -173,5 +174,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000150614209 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000152946159 checked 2026-12-11
 - https://jobs.smartrecruiters.com/SopraSteria1/744000163823699 checked 2026-12-11
+- https://jobs.smartrecruiters.com/SopraSteria1/744000152617539 checked 2026-12-11
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
