@@ -2320,6 +2320,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final year of an engineering school or equivalent, able to design and build software solutions end to end.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000152946159",
+        checked: "2026-12-11",
+        city: "Aix-en-Provence",
+      },
+      {
         title: "Stage Ingénieur(e) Urbanisation SI - DSI - Annecy",
         kind: "Internship",
         field: "Software",
@@ -3717,6 +3732,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000156826634", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000156495620", checked: "2026-12-09" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000150614209", checked: "2026-12-09" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000152946159", checked: "2026-12-11" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed | Not stated | Not stated | Final year of an engineering school or equivalent, able to design and build software solutions end to end. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000152946159) | 2026-12-11 |
 | Stage Ingénieur(e) Urbanisation SI - DSI - Annecy | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156498806) | 2026-12-11 |
 | Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166019709) | 2026-12-11 |
 | Stage : Ingénieur/e Système – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166229589) | 2026-12-11 |
@@ -169,5 +170,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000156826634 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000156495620 checked 2026-12-09
 - https://jobs.smartrecruiters.com/SopraSteria1/744000150614209 checked 2026-12-09
+- https://jobs.smartrecruiters.com/SopraSteria1/744000152946159 checked 2026-12-11
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

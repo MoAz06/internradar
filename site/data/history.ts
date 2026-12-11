@@ -1201,7 +1201,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "globalfoundries-dresden|Werkstudent*in im Bereich Digital Design & Microelectronics|https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Digital-Design---Microelectronics_JR-2604389":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "bosch-vienna|Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000166387321":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "bosch|Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000164245939":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "analog-devices-edinburgh|Analog Design Engineering Intern (Power Management)|https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "analog-devices-edinburgh|Analog Design Engineering Intern (Power Management)|https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "sopra-steria-france|Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000152946159":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */
