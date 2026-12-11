@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1175-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1176-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -488,6 +488,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Praktikum im Bereich Manufacturing IT / AI | Stuttgart | 🟢 | From March 2027 | Not stated | Not stated | 11 Dec |
 | [Bosch](companies/bosch.md) | Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) | Reutlingen | 🟢 | By arrangement | Not stated | Not stated | 11 Dec |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Reutlingen | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Bosch](companies/bosch.md) | Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement | Dresden | 🟢 | – | See the company page | Not stated | 10 Dec |

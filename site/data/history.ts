@@ -1204,7 +1204,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "analog-devices-edinburgh|Analog Design Engineering Intern (Power Management)|https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "sopra-steria-france|Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000152946159":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "nxp-sophia-antipolis|Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications|https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "aumovio-ingolstadt|Praktikum - Datenanalyse / Innovationsmanagement|https://jobs.smartrecruiters.com/Aumovio/744000156531809":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "aumovio-ingolstadt|Praktikum - Datenanalyse / Innovationsmanagement|https://jobs.smartrecruiters.com/Aumovio/744000156531809":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "bosch|Praktikum im Bereich Manufacturing IT / AI|https://jobs.smartrecruiters.com/BoschGroup/744000166422634":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */

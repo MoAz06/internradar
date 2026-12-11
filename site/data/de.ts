@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Praktikum im Bereich Manufacturing IT / AI",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From March 2027",
+        duration: "6 months",
+        eligibility: "Studying computer science, business informatics, software engineering, engineering or a related subject.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000166422634",
+        checked: "2026-12-11",
+        city: "Stuttgart",
+      },
+      {
         title: "Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.)",
         kind: "Internship",
         field: "Software",
@@ -1058,6 +1073,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165218719", checked: "2026-12-05" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165165199", checked: "2026-12-05" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164245939", checked: "2026-12-11" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166422634", checked: "2026-12-11" },
     ],
   },
   {
