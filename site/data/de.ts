@@ -2529,6 +2529,21 @@ export const de: Company[] = [
     careersUrl: "https://jobs.smartrecruiters.com/Aumovio",
     roles: [
       {
+        title: "Praktikum - Datenanalyse / Innovationsmanagement",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From February 2027",
+        duration: "About 6 months",
+        eligibility: "Studying computer science, information science, business administration or a related subject.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/Aumovio/744000156531809",
+        checked: "2026-12-11",
+        city: "Regensburg",
+      },
+      {
         title: "Praktikum - System-Test bzw. System-Integration von High Performance Computern",
         kind: "Internship",
         field: "Other tech",
@@ -2694,6 +2709,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000158219718-pflichtpraktikum-net-entwicklung-adas-testsysteme", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000158219039-pflichtpraktikum-embedded-linux-entwicklung-adas-testsysteme", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000153757619-praktikum-softwareentwicklung-mit-net-web-mobile-client-", checked: "2026-11-17" },
+      { url: "https://jobs.smartrecruiters.com/Aumovio/744000156531809", checked: "2026-12-11" },
     ],
   },
   {
