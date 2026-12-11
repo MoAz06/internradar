@@ -74,15 +74,20 @@ export async function workdayStatus(url: string): Promise<number | null> {
 /** GET (or POST with a body) and parse JSON. null when the board says no, or keeps failing. */
 export async function json<T>(url: string, body?: unknown): Promise<T | null> {
   const workday = new URL(url).hostname.endsWith("myworkdayjobs.com");
+  let last = "no try";
   for (let attempt = 0; attempt < 3 && !timeIsUp(); attempt++) {
     try {
       const res = await perHost(url, () => (workday ? withCurl(url, body) : withFetch(url, body)));
       if (res.status >= 200 && res.status < 300) return JSON.parse(res.text) as T;
-      if (res.status !== 429 && res.status < 500 && res.status !== 0) return null;
-    } catch {
+      last = `status ${res.status}`;
+      if (res.status !== 429 && res.status < 500 && res.status !== 0) break;
+    } catch (err) {
       // timeout, network or a body that isn't JSON: try again
+      last = err instanceof Error ? err.message : String(err);
     }
     if (!timeIsUp()) await sleep((workday ? 20_000 : 4000) * (attempt + 1));
   }
+  // Workday boards that stayed unread three nights in a row (9 to 11 December 2026) said nothing in the log
+  if (workday) console.error(`${url}: no answer, last ${last}`);
   return null;
 }
