@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1138-blue) ![checked](https://img.shields.io/badge/last%20checked-10%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1168-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -285,6 +285,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Susquehanna (SIG)](companies/susquehanna-london.md) | Quantitative Research Internship: Summer 2027 | London | 🟢 rolling | Late June | Not stated | Not stated | 17 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-london.md) | Quantitative Researcher - Graduate: 2027 | London | 🟢 rolling | June 2027 | Not stated | Not stated | 17 Nov |
 | [Two Sigma](companies/two-sigma-london.md) | Software Engineering Full-Time Campus Hire - London | London | 🟢 | – | Hired into a general Software Engineering role, matched to a team 2-3 months before you start | Not stated | 17 Nov |
+| [Amazon](companies/amazon-london.md) | System Dev Engineer Internship 2027 | Cambridge | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Amazon](companies/amazon-london.md) | Graduate Devops Engineer, AWS | Thames Valley | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Amazon](companies/amazon-london.md) | Data Engineer Internship | London | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Amazon](companies/amazon-london.md) | Ring - ASIC DV Engineer Intern | Cambridge | 🔴 | – | See the company page | Not stated | 4 Dec |
@@ -399,9 +400,13 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Leonardo](companies/leonardo-uk.md) | Graduate Electronics Engineer | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 19 Nov |
 | [Leonardo](companies/leonardo-uk.md) | Electronic Engineering MEng Placement | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 19 Nov |
 | [Leonardo](companies/leonardo-uk.md) | Graduate Test Software Engineer | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 19 Nov |
+| [Analog Devices](companies/analog-devices-edinburgh.md) | Analog/Mixed Signal Design Intern | Newbury | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Analog Devices](companies/analog-devices-edinburgh.md) | Analog Design Engineering Intern (Audio) | Edinburgh | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Analog Devices](companies/analog-devices-edinburgh.md) | Analog Design Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Software Tools Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Design Verification Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Design Verification Engineering Intern | Newbury | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 11 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Formal Engineer - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 21 Nov |
@@ -482,6 +487,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Praktikum im Bereich Prozess- und Datenanalyse (Industrie 4.0) | Eisenach | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Bosch](companies/bosch.md) | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Reutlingen | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Bosch](companies/bosch.md) | Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement | Dresden | 🟢 | – | See the company page | Not stated | 10 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions | Stuttgart | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. | Not stated | 5 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung im Projektmanagement-Umfeld | Reutlingen | 🟢 | By agreement | Apply with your CV, transcript, enrolment certificate and examination regulations. The role needs an extra export-control screening later in the process. | Not stated | 5 Dec |
@@ -518,6 +525,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Mandatory Internship AI Agent for Automated Machine Diagnostics and Root-Cause Analysis | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | February 2027 | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Internship Agentic AI for Automated Code Generation in Safety-Critical Embedded Software | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | By agreement | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI (ETAS) | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | By agreement | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
+| [Infineon Technologies](companies/infineon.md) | Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) | Dresden | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 11 Dec |
+| [Infineon Technologies](companies/infineon.md) | Werkstudent - Datenanalyse und Stabilität im Wafertest (w/m/div) | Dresden | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 11 Dec |
 | [Infineon Technologies](companies/infineon.md) | Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div) | Munich | 🟢 | – | Apply with a CV in English, proof of enrolment, a transcript no older than 6 months and your school leaving certificate. | Not stated | 5 Dec |
 | [Infineon Technologies](companies/infineon.md) | Internship – AI-Assisted Collaborative Workflows (f/m/div) | Dresden | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 5 Dec |
 | [Infineon Technologies](companies/infineon.md) | Working Student - Automation and AI Engineering for Support Workflows (f/m/div) | Munich | 🟢 | – | Not stated | Not stated. You may apply to more than one position at the same time. | 4 Dec |
@@ -589,6 +598,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Rohde & Schwarz](companies/rohde-schwarz-munich.md) | Intern EMC Software Development (m/f/d) | München | 🟢 | As early as possible | Apply online with the reference number | Not stated | 17 Nov |
 | [Rohde & Schwarz](companies/rohde-schwarz-munich.md) | Intern near field antenna measurement algorithms (m/f/d) | München | 🟢 | As early as possible | Apply online with the reference number | Not stated | 17 Nov |
 | [CARIAD (Volkswagen Group)](companies/cariad-ingolstadt.md) | Internship - App Store & Companion App Development (m/f/d) | Ingolstadt | 🟢 | – | Online application, a technical assessment for some roles, then a technical interview and an HR interview | Not stated | 17 Nov |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - System-Test bzw. System-Integration von High Performance Computern | Regensburg | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - Analyse Entwicklungsbereich Fahrerassistenzsysteme | Ingolstadt | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - Optoelektronik & digitale Signalverarbeitung | Ingolstadt | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum – Tech Scouting / Emerging Technologies | Regensburg | 🔴 | March 2027 | Send enrolment certificate and transcript; a thesis is possible by arrangement | Not stated | 26 Nov |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Mandatory Internship - Software Engineering & HMI Design - REF6497T | Babenhausen | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum im Bereich Software-Entwicklung - REF8204W | Ingolstadt | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -600,6 +612,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Databricks](companies/databricks-berlin.md) | Software Engineer - New Grad (2027 Start) - Berlin | Berlin | 🔴 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 20 Nov |
 | [Doctolib](companies/doctolib-berlin.md) | Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027 | Berlin | 🟢 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 18 Nov |
 | [Doctolib](companies/doctolib-berlin.md) | AI Engineer Intern (x/f/m) - Berlin | Berlin | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 8 Dec |
+| [NXP Semiconductors](companies/nxp-hamburg.md) | Werkstudent:in (w/m/d) RF-Messtechnik und Laborautomatisierung | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 11 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) LLM Wiki & Agentic AI Knowledge Systems | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) Embedded Software Development | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) for Edge AI Technology Scouting and Evaluation | Munich | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
@@ -614,6 +627,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [NVIDIA](companies/nvidia-germany.md) | Software Engineering Intern | Munich | 🟢 | – | See the company page | Not stated | 23 Nov |
 | [NVIDIA](companies/nvidia-germany.md) | Developer Technology Engineering Intern - Compute Performance | Munich | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
 | [NVIDIA](companies/nvidia-germany.md) | Relational Foundation Model Intern, Modern Data Stack – 2027 | Remote | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
+| [Qualcomm](companies/qualcomm-munich.md) | FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany | Sulzbach Am Taunus | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Qualcomm](companies/qualcomm-munich.md) | FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany | Munich | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Qualcomm](companies/qualcomm-munich.md) | FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany | Unterschleißheim | 🟢 | – | Talent team contacts you for an interview if you match | Not stated | 20 Nov |
 | [Thales](companies/thales-germany.md) | Masterarbeit Chip-Placement mittels Strömungs-/Temperatur-Modellierung: Entropiebasiertes globales Placement als Alternative zu elektrostatischen Partikelmodellen | Stuttgart | 🟢 | – | Online application; supervised at the ITLR institute of the University of Stuttgart | Not stated | 20 Nov |
 | [ABB](companies/abb-mannheim.md) | Internship mobile robotics software development | Gilching | 🟢 | – | See the company page | Not stated | 27 Nov |
@@ -628,6 +643,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-germany.md) | Praktikum Softwareentwicklung - Industriepraktikum Universität Hamburg | Hamburg | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent SAP Data & Analytics (m/w/d) | Several cities in Germany | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Frontend- & Backend-Entwicklung (m/w/d) | Hamburg | 🟢 | – | Not stated | Not stated | 29 Nov |
+| [Analog Devices](companies/analog-devices-munich.md) | Analog Design Engineering Intern | Munich | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-munich.md) | RF & Embedded Software Intern | Munich | 🟢 | – | Not stated | Not stated | 3 Dec |
 
 33 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
@@ -825,6 +841,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Data Scientist - F/M | Paris | 🟢 | January 2027 | Not stated | Not stated | 17 Nov |
 | [Murex](companies/murex-paris.md) | INTERNSHIP 2027 - Software Engineer Java | Paris | 🟢 | – | Online test, then a first chat interview and usually one or more further interviews | Not stated | 17 Nov |
 | [Palantir](companies/palantir-paris.md) | Forward Deployed Software Engineer, Internship | Paris | 🟢 | – | 1-2 phone interviews, then onsite round | Not stated | 18 Nov |
+| [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : Conception Numérique IP et Circuit Intégrés (F/H) | Toulouse | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 11 Dec |
+| [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : Vérification d’architectures d’interconnexion pour SoC automobiles (F/H) | Toulouse | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 11 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : L'IA appliquée à l'implémentation physique des circuits numériques (F/H) | Sophia Antipolis | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage ingénieur : IA Adaptative de confiance : Apprentissage Fédéré et Continu sous Enveloppe de Sécurité (F/M) | Toulouse | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : Génération de VIP et d’assertions pour IP mixtes par agents IA (F/H) | Toulouse | 🟢 | – | Not stated | Not stated | 9 Dec |
@@ -865,6 +883,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur(e) Urbanisation SI - DSI - Annecy | Annecy | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage : Ingénieur/e Système – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion de crise - Défense & Sécurité - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse | Colomiers | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’un agent IA pour génération de modèles métiers - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | Not stated | Not stated | 9 Dec |
@@ -949,6 +970,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Ingénieur/e IA générative & industrialisation Cloud – Aeroline – Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Dataiku](companies/dataiku-paris.md) | Software Engineer Intern - France, Paris | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Bigblue](companies/bigblue-paris.md) | Software Engineer Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Stage -Conception et Validation d’une solution de fusion radar et Smartphone UWB pour système d’accès automobile | Toulouse | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur Localisation IR-UWB, Radar & ToF - Stage (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Stage Ingénieur RF (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur électronique antennes radiofréquences (H/F) - Stage – antenne satellite | Toulouse | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur automatisation tests Electronique (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Développeur d’outils de modélisation électronique et systèmes basse fréquence (H/F) - Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
@@ -1217,6 +1241,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bitpanda](companies/bitpanda-vienna.md) | Intern, Business Intelligence | Vienna | 🔴 | 1 February 2027 | Not stated | Not stated | 29 Nov |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Upper Austria | Linz and Vienna | 🟢 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Nov |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Vienna | Linz and Vienna | 🟢 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Nov |
+| [Infineon](companies/infineon-villach.md) | Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Infineon](companies/infineon-villach.md) | Internship - AMS System-Level Simulation and AI Automation (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Infineon](companies/infineon-villach.md) | Internship - Lab Verification Engineer in the AMS Lab of the Development Center Villach (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Infineon](companies/infineon-villach.md) | Internship: 3rd Party IP Automation using Agentic AI (f/m/div) | Villach | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -1288,9 +1313,14 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [UniCredit](companies/unicredit-milan.md) | Internship UniCredit Leasing - Area Digital & Information | Milan | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Doctolib](companies/doctolib-milan.md) | Software Engineer Intern - Fullstack (x/f/m) - Milano | Milan | 🟢 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 18 Nov |
 | [Doctolib](companies/doctolib-milan.md) | AI Engineer Intern (x/f/m) - Milano | Milan | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 8 Dec |
+| [Ericsson](companies/ericsson-milan.md) | RAN 5G Solution Intern | Milan | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Ericsson](companies/ericsson-milan.md) | Core Network Engineer Intern | Rome | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Ericsson](companies/ericsson-milan.md) | Junior IT Systems& Automation Intern RM | Rome | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Ericsson](companies/ericsson-milan.md) | Junior IT Systems& Automation Intern MI | Milan | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Ericsson](companies/ericsson-milan.md) | Cloud Infrastructure Engineer Intern | Milan | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Analog Devices](companies/analog-devices-milan.md) | Mixed Signal Design Engineer Intern | Bari | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Analog Devices](companies/analog-devices-milan.md) | Analog Design Engineering Intern | Catania | 🟢 | – | See the company page | Not stated | 11 Dec |
+| [Analog Devices](companies/analog-devices-milan.md) | Analog Design Engineering Intern | Assago | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-milan.md) | Digital Design Engineering Intern | Assago | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-milan.md) | AMS Design Verification Intern | Assago | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-milan.md) | Digital Verification Engineer Intern | Assago | 🟢 | – | See the company page | Not stated | 19 Nov |

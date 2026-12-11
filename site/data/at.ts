@@ -113,6 +113,21 @@ export const at: Company[] = [
     careersUrl: "https://jobs.infineon.com/careers?location=Austria",
     roles: [
       {
+        title: "Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "12 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.infineon.com/careers/job/563808971118853",
+        checked: "2026-12-11",
+        auto: true,
+      },
+      {
         title: "Internship - AMS System-Level Simulation and AI Automation (f/m/div)",
         kind: "Internship",
         field: "Data and AI",

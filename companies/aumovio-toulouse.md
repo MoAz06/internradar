@@ -7,6 +7,9 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage -Conception et Validation d’une solution de fusion radar et Smartphone UWB pour système d’accès automobile | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000151647360) | 2026-12-11 |
+| Ingénieur Localisation IR-UWB, Radar & ToF - Stage (H/F) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000154665339) | 2026-12-11 |
+| Stage Ingénieur RF (H/F) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000161485041) | 2026-12-11 |
 | Ingénieur électronique antennes radiofréquences (H/F) - Stage – antenne satellite | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or master's student specialising in RF and microwave antennas; satellite communication (LEO/MEO), Ku- and Ka-band antenna design, HFSS or FEKO and ADS. | [link](https://jobs.smartrecruiters.com/Aumovio/744000154041166) | 2026-12-09 |
 | Ingénieur automatisation tests Electronique (H/F) - Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000154042436) | 2026-12-09 |
 | Développeur d’outils de modélisation électronique et systèmes basse fréquence (H/F) - Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000154665660) | 2026-12-09 |

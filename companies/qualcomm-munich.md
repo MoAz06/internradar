@@ -7,6 +7,8 @@ Careers page: https://www.qualcomm.com/company/careers/internships-and-early-in-
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany | Open, no deadline listed |  | 6 months |  | [link](https://careers.qualcomm.com/careers/job/446722243186) | 2026-12-11 |
+| FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722334540) | 2026-12-11 |
 | FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany | Open, no deadline listed |  | 6 months | PhD student in computer science, robotics, AI, machine learning, computer vision or related; PyTorch and Python; strong English | [link](https://careers.qualcomm.com/careers/job/446722003217) | 2026-11-20 |
 
 ## Process, as the company describes it

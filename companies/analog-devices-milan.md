@@ -7,6 +7,9 @@ Careers page: https://analogdevices.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Mixed Signal Design Engineer Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Bari/Mixed-Signal-Design-Engineer-Intern_R268177) | 2026-12-11 |
+| Analog Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-Design-Engineering-Intern_R267031) | 2026-12-11 |
+| Analog Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268180) | 2026-12-11 |
 | Digital Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Digital-Design-Engineering-Intern_R267538) | 2026-11-19 |
 | AMS Design Verification Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/AMS-Design-Verification-Intern_R267539) | 2026-11-19 |
 | Digital Verification Engineer Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Digital-Verification-Engineer-Intern_R268182-1) | 2026-11-19 |

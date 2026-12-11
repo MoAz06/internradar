@@ -7,6 +7,8 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972335297) | 2026-12-11 |
+| Werkstudent - Datenanalyse und Stabilität im Wafertest (w/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972502151) | 2026-12-11 |
 | Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div) | Open, no deadline listed | Not stated | At least 6 months; at most 20 hours a week during lectures, full time in the semester break | Student of computer science, AI, data science, business informatics or business with a strong technical focus, ideally a master's, enrolled and not on leave; CI/CD, Kubernetes or OpenShift, SQL databases, web scraping and RAG; strong Python; fluent English. Living near Munich. | [link](https://jobs.infineon.com/careers/job/563808972447235) | 2026-12-05 |
 | Internship – AI-Assisted Collaborative Workflows (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972410688) | 2026-12-05 |
 | Working Student - Automation and AI Engineering for Support Workflows (f/m/div) | Open, no deadline listed | Not stated | Not stated | Master's student in computer science, software engineering, data science, AI, IT or similar; Python, shell scripting and JavaScript; VS Code, n8n, Jira and vector databases a plus; good English. | [link](https://jobs.infineon.com/careers/job/563808972434636) | 2026-12-04 |

@@ -7,6 +7,7 @@ Careers page: https://jobs.infineon.com/careers?location=Austria
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.infineon.com/careers/job/563808971118853) | 2026-12-11 |
 | Internship - AMS System-Level Simulation and AI Automation (f/m/div) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.infineon.com/careers/job/563808972409303) | 2026-11-25 |
 | Internship - Lab Verification Engineer in the AMS Lab of the Development Center Villach (f/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808971620732) | 2026-11-19 |
 | Internship: 3rd Party IP Automation using Agentic AI (f/m/div) | Posted on Infineon's job board, no deadline listed | Not stated | 12 months | Enrolled in electronic engineering or CS; good English | [link](https://jobs.infineon.com/careers/job/563808971946727) | 2026-11-17 |

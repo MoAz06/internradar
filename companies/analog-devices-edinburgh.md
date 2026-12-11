@@ -7,6 +7,9 @@ Careers page: https://analogdevices.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Analog/Mixed Signal Design Intern | Open, no deadline listed |  | 3-12 months |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Newbury/Analog-Mixed-Signal-Design-Intern_R267108) | 2026-12-11 |
+| Analog Design Engineering Intern (Audio) | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Audio-_R267095) | 2026-12-11 |
+| Analog Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern_R267421) | 2026-12-11 |
 | Software Tools Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128) | 2026-11-19 |
 | Design Verification Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Design-Verification-Engineering-Intern_R267097) | 2026-11-19 |
 | Design Verification Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Newbury/Design-Verification-Engineering-Intern_R267098) | 2026-11-19 |

@@ -7,6 +7,9 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum - System-Test bzw. System-Integration von High Performance Computern | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000150988164) | 2026-12-11 |
+| Praktikum - Analyse Entwicklungsbereich Fahrerassistenzsysteme | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000158220079) | 2026-12-11 |
+| Praktikum - Optoelektronik & digitale Signalverarbeitung | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000164278124) | 2026-12-11 |
 | Praktikum – Tech Scouting / Emerging Technologies | The posting was taken down by 25 Nov 2026 | March 2027 | At least 4 months | Students of AI and data science, computer science, intelligent systems engineering or other technical subjects; good German and fluent English; non-EU applicants need a residence title and work permit | [link](https://jobs.smartrecruiters.com/Aumovio/744000152381969) | 2026-11-26 |
 | Mandatory Internship - Software Engineering & HMI Design - REF6497T | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000113753117) | 2026-11-20 |
 | Praktikum im Bereich Software-Entwicklung - REF8204W | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000119114588) | 2026-11-20 |

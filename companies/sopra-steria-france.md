@@ -7,6 +7,9 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage Ingénieur(e) Urbanisation SI - DSI - Annecy | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156498806) | 2026-12-11 |
+| Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166019709) | 2026-12-11 |
+| Stage : Ingénieur/e Système – Défense & Sécurité - Le Plessis-Robinson | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166229589) | 2026-12-11 |
 | Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion de crise - Défense & Sécurité - Toulouse | Open, no deadline listed | Not stated | Not stated | Bac+5 student (engineering school or university) looking for a final-year internship in web development; front-end development, ideally React. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000150614209) | 2026-12-09 |
 | Stage - Ingénieur(e) IA Industrielle - Aeroline - Toulouse | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or M2 computer science student; Python; machine learning and deep learning appreciated. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156495620) | 2026-12-09 |
 | Stage - Développement d’un agent IA pour génération de modèles métiers - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student or equivalent; NLP and language models, Python (Transformers, spaCy), LangChain and LangGraph; C++/Qt a plus. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000156826634) | 2026-12-09 |
