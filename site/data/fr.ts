@@ -2352,6 +2352,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final year of an engineering school or equivalent, interested in IP, SIP and VoIP with some first experience; good written technical English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000159138610",
+        checked: "2026-12-11",
+        city: "Le Plessis-Robinson",
+      },
+      {
         title: "Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes",
         kind: "Internship",
         field: "Software",
@@ -3813,6 +3828,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000163823699", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000152617539", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160226407", checked: "2026-12-11" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000159138610", checked: "2026-12-11" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

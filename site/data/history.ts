@@ -1209,7 +1209,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000163823699":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "nxp-sophia-antipolis|Stage ingénieur : Conception circuits analogiques: Etude du buffer pour une référence de tension ultra précise et invariable dans le temps (F/M)|https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "sopra-steria-france|Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000152617539":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "sopra-steria-france|Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000160226407":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "sopra-steria-france|Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000160226407":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "sopra-steria-france|Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000159138610":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */
