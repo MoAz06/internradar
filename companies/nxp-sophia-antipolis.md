@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage ingénieur : Conception circuits analogiques: Etude du buffer pour une référence de tension ultra précise et invariable dans le temps (F/M) | Open, no deadline listed | Not stated | Not stated | Not stated | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998) | 2026-12-11 |
 | Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications | Open, no deadline listed | Not stated | Not stated | A recent PhD graduate in RF, analog, microwave or mmWave IC design. | [link](https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1) | 2026-12-11 |
 | Stage Ingénieur : Conception Numérique IP et Circuit Intégrés (F/H) | Open, no deadline listed |  | 6 months |  | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Conception-Numrique-IP-et-Circuit-Intgrs--F-H-_R-10066959-1) | 2026-12-11 |
 | Stage Ingénieur : Vérification d’architectures d’interconnexion pour SoC automobiles (F/H) | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur----Vrification-d-architectures-d-interconnexion-pour-SoC-automobiles--F-H-_R-10067015) | 2026-12-11 |
@@ -53,5 +54,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---IA-Adaptative-de-confiance---Apprentissage-Fdr-et-Continu-sous-Enveloppe-de-Scurit--F-M-_R-10066638 checked 2026-12-09
 - https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453 checked 2026-12-09
 - https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1 checked 2026-12-11
+- https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998 checked 2026-12-11
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

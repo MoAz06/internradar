@@ -1206,7 +1206,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "nxp-sophia-antipolis|Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications|https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "aumovio-ingolstadt|Praktikum - Datenanalyse / Innovationsmanagement|https://jobs.smartrecruiters.com/Aumovio/744000156531809":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "bosch|Praktikum im Bereich Manufacturing IT / AI|https://jobs.smartrecruiters.com/BoschGroup/744000166422634":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "sopra-steria-france|Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000163823699":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "sopra-steria-france|Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000163823699":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "nxp-sophia-antipolis|Stage ingénieur : Conception circuits analogiques: Etude du buffer pour une référence de tension ultra précise et invariable dans le temps (F/M)|https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */
