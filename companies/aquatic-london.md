@@ -7,7 +7,7 @@ Careers page: https://www.aquatic.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Quantitative Researcher, Intern (Summer 2027) | Open, no deadline listed |  | Not stated |  | [link](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002) | 2026-11-25 |
+| Quantitative Researcher, Intern (Summer 2027) | The posting was taken down by 9 Dec 2026 |  | Not stated |  | [link](https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002) | 2026-12-11 |
 
 ## Process, as the company describes it
 

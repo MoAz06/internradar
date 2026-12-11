@@ -8,7 +8,7 @@ Careers page: https://jobs.ashbyhq.com/backmarket
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | AI Content & Knowledge Manager Intern | Open, no deadline listed | January 2027 | 6 months | Master 2 student in data science, applied maths, statistics or another engineering field; English, French helps | [link](https://jobs.ashbyhq.com/backmarket/ae0b69b8-4051-4a31-a11f-f624be54b4e8) | 2026-11-18 |
-| Software Engineer Intern | Open, no deadline listed | March/April 2027 | 6 months | Final-year engineering school or university Master's student, school gives an internship agreement, already based in France, authorized to work in France | [link](https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b) | 2026-11-17 |
+| Software Engineer Intern | The posting was taken down by 10 Dec 2026 | March/April 2027 | 6 months | Final-year engineering school or university Master's student, school gives an internship agreement, already based in France, authorized to work in France | [link](https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b) | 2026-12-11 |
 
 ## Process, as the company describes it
 

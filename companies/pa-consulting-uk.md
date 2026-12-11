@@ -7,8 +7,8 @@ Careers page: https://www.paconsulting.com/careers/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027 Graduate - Electronic Engineer - Cambridge | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/PAConsulting/744000155681297) | 2026-11-25 |
-| 2027 Graduate - Digital (Digital & Data) Analyst - London | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/PAConsulting/744000156514555) | 2026-11-25 |
+| 2027 Graduate - Electronic Engineer - Cambridge | The posting was taken down by 9 Dec 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/PAConsulting/744000155681297) | 2026-12-11 |
+| 2027 Graduate - Digital (Digital & Data) Analyst - London | The posting was taken down by 9 Dec 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/PAConsulting/744000156514555) | 2026-12-11 |
 | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | Closes 30 Nov 2026 |  | 8 weeks |  | [link](https://jobs.smartrecruiters.com/PAConsulting/744000163421819) | 2026-11-25 |
 
 ## Process, as the company describes it

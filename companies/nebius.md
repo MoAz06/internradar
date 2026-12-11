@@ -7,7 +7,7 @@ Careers page: https://careers.nebius.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer (Early Talent) | Open on the job board, no deadline listed | Winter 2027 | 3 months | Current university student (Computer Science or related), recent graduate or early career specialist; permitted to work in the job's location; Go is a must | [link](https://careers.nebius.com/job?gh_jid=5026027101) | 2026-11-17 |
+| Software Engineer (Early Talent) | The posting was taken down by 10 Dec 2026 | Winter 2027 | 3 months | Current university student (Computer Science or related), recent graduate or early career specialist; permitted to work in the job's location; Go is a must | [link](https://careers.nebius.com/job?gh_jid=5026027101) | 2026-12-11 |
 | Site Reliability Engineer (SRE) - Early Talent | Open on the job board, no deadline listed | January 2027 | 3-6 months | Current university student (Computer Science or related), recent graduate or early career specialist; permitted to work in the job's location | [link](https://careers.nebius.com/job?gh_jid=4967085101) | 2026-11-17 |
 
 ## Process, as the company describes it

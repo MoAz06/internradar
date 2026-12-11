@@ -7,7 +7,7 @@ Careers page: https://stripe.com/careers/emerging-talent
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer, New Grad | Rolling hiring for full-time roles | Not stated | Not stated | Degree by summer 2027 (or equivalent experience); at most 18 months of work experience, internships excluded | [link](https://stripe.com/jobs/search?gh_jid=8130930) | 2026-11-24 |
+| Software Engineer, New Grad | The posting was taken down by 9 Dec 2026 | Not stated | Not stated | Degree by summer 2027 (or equivalent experience); at most 18 months of work experience, internships excluded | [link](https://stripe.com/jobs/search?gh_jid=8130930) | 2026-12-11 |
 | Software Engineer, Intern | Open, no deadline listed |  | Not stated |  | [link](https://stripe.com/jobs/search?gh_jid=8130867) | 2026-11-24 |
 
 ## Process, as the company describes it
