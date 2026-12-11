@@ -33,4 +33,5 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/Aumovio/744000160622709", why: "Taken off in the check of the roles added on 2026-12-09" },
   { url: "https://jobs.smartrecruiters.com/Aumovio/744000153462587", why: "Taken off in the check of the roles added on 2026-12-09" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165975204", why: "Taken off in the check of the roles added on 2026-12-09" },
+  { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164258499", why: "Taken off in the check of the roles added on 2026-12-11" },
 ];
