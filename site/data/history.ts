@@ -1211,7 +1211,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000152617539":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "sopra-steria-france|Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes|https://jobs.smartrecruiters.com/SopraSteria1/744000160226407":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "sopra-steria-france|Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000159138610":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "sopra-steria-france|Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000150610810":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "sopra-steria-france|Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000150610810":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "sopra-steria-france|Stage - Développement d’outils d’exploitation de données en surveillance de l’espace - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000156543346":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
 };
 
 /** Per company slug: the day it was added. */

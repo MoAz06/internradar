@@ -2352,6 +2352,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développement d’outils d’exploitation de données en surveillance de l’espace - Toulouse",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months, end-of-studies internship",
+        eligibility: "Final year of an engineering school or an equivalent degree in space mechanics; strong in developing mathematical algorithms.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000156543346",
+        checked: "2026-12-11",
+        city: "Toulouse",
+      },
+      {
         title: "Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse",
         kind: "Internship",
         field: "Software",
@@ -3845,6 +3860,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000160226407", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000159138610", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000150610810", checked: "2026-12-11" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000156543346", checked: "2026-12-11" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",
