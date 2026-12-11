@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1167-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1170-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -644,8 +644,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-germany.md) | Werkstudent Frontend- & Backend-Entwicklung (m/w/d) | Hamburg | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Analog Devices](companies/analog-devices-munich.md) | Analog Design Engineering Intern | Munich | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-munich.md) | RF & Embedded Software Intern | Munich | 🟢 | – | Not stated | Not stated | 3 Dec |
+| [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Tape-Out Engineering | Dresden | 🟢 | As soon as possible | Not stated | Not stated | 11 Dec |
+| [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Digital Design & Microelectronics | Dresden | 🟢 | From 1 Feb 2027 | Not stated | Not stated | 11 Dec |
 
-33 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+34 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="switzerland"></a>
 ## 🇨🇭 Switzerland
@@ -1250,8 +1252,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Infineon](companies/infineon-villach.md) | Ferial-/Pflichtpraktikum bei Infineon Österreich (Villach, Klagenfurt, Graz, Linz, Innsbruck) Sommer 2027 Initiativbewerbung (w/m/div) | Villach | 🟢 | July, August or September 2027 | Students send CV, motivation letter, enrolment certificate, proof of study progress and latest school or degree certificate | Not stated | 17 Nov |
 | [Sentry](companies/sentry-vienna.md) | Software Engineer, New Grad (2027) | Vienna | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Sentry](companies/sentry-vienna.md) | Software Engineer, Intern (Summer 2027) | Vienna | 🔴 | – | See the company page | Not stated | 4 Dec |
+| [Bosch](companies/bosch-vienna.md) | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) | Vienna | 🟢 | By arrangement | Not stated | Not stated | 11 Dec |
 
-4 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+5 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="belgium"></a>
 ## 🇧🇪 Belgium

@@ -312,4 +312,41 @@ export const at: Company[] = [
       "New grad: for people who “Recently completed or completing” a degree, full-time, start in 2027. At least one previous internship or equivalent experience is also asked.",
     ],
   },
+  {
+    slug: "bosch-vienna",
+    name: "Bosch",
+    country: "AT",
+    city: "Vienna",
+    careersUrl: "https://jobs.smartrecruiters.com/BoschGroup",
+    roles: [
+      {
+        title: "Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "By arrangement",
+        duration: "At least 12 months, from 20 hours a week",
+        eligibility: "A technical degree (electrical engineering, IT, business informatics, physics, electronics or similar), enrolled for the whole internship; fluent German and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000166387321",
+        checked: "2026-12-11",
+      },
+    ],
+    process: [
+      "You apply on Bosch's SmartRecruiters job board. The Vienna posting lists no interview steps.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure on the Vienna posting.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166387321", checked: "2026-12-11" },
+    ],
+    notes: [
+      "The Vienna internship is in German and runs at least 12 months, from 20 hours a week, next to your studies.",
+    ],
+  },
 ];
