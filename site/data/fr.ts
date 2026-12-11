@@ -1405,6 +1405,21 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Stage d’ingénieur : Automatisation des tâches de sûreté de fonctionnement (Functional Safety) (F/H)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Final-year engineering or master's student; familiar with AI tools such as Copilot; good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-d-ingnieur---Automatisation-des-tches-de-sret-de-fonctionnement--Functional-Safety---F-H-_R-10066949",
+        checked: "2026-12-11",
+        city: "Toulouse",
+      },
+      {
         title: "Stage ingénieur : Conception circuits analogiques: Etude du buffer pour une référence de tension ultra précise et invariable dans le temps (F/M)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1612,6 +1627,7 @@ export const fr: Company[] = [
       { url: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Stage-Ingnieur---L-IA-applique--l-implmentation-physique-des-circuits-numriques--F-H-_R-10065453", checked: "2026-12-09" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1", checked: "2026-12-11" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998", checked: "2026-12-11" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-d-ingnieur---Automatisation-des-tches-de-sret-de-fonctionnement--Functional-Safety---F-H-_R-10066949", checked: "2026-12-11" },
     ],
   },
   {
