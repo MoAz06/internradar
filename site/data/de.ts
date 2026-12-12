@@ -3224,6 +3224,21 @@ export const de: Company[] = [
     careersUrl: "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/emea",
     roles: [
       {
+        title: "FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "PhD student in electrical engineering, computer science or related; signal processing, information, network or communication theory; Python, Matlab and C++. Listed for Nuremberg and remote in Italy.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://careers.qualcomm.com/careers/job/446722069611",
+        checked: "2026-12-12",
+        city: "Nuremberg",
+      },
+      {
         title: "FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -3291,6 +3306,7 @@ export const de: Company[] = [
       { url: "https://www.qualcomm.com/site/privacy/qualcomm-interview-policy", checked: "2026-11-20" },
       { url: "https://www.qualcomm.com/company/careers", checked: "2026-11-20" },
       { url: "https://careers.qualcomm.com/careers/job/446722003217", checked: "2026-11-20" },
+      { url: "https://careers.qualcomm.com/careers/job/446722069611", checked: "2026-12-12" },
     ],
   },
   {

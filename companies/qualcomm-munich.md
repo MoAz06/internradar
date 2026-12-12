@@ -7,6 +7,7 @@ Careers page: https://www.qualcomm.com/company/careers/internships-and-early-in-
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy | Open, no deadline listed | Not stated | 6 months | PhD student in electrical engineering, computer science or related; signal processing, information, network or communication theory; Python, Matlab and C++. Listed for Nuremberg and remote in Italy. | [link](https://careers.qualcomm.com/careers/job/446722069611) | 2026-12-12 |
 | FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany | Open, no deadline listed |  | 6 months |  | [link](https://careers.qualcomm.com/careers/job/446722243186) | 2026-12-11 |
 | FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722334540) | 2026-12-11 |
 | FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany | Open, no deadline listed |  | 6 months | PhD student in computer science, robotics, AI, machine learning, computer vision or related; PyTorch and Python; strong English | [link](https://careers.qualcomm.com/careers/job/446722003217) | 2026-11-20 |
@@ -41,5 +42,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.qualcomm.com/site/privacy/qualcomm-interview-policy checked 2026-11-20
 - https://www.qualcomm.com/company/careers checked 2026-11-20
 - https://careers.qualcomm.com/careers/job/446722003217 checked 2026-11-20
+- https://careers.qualcomm.com/careers/job/446722069611 checked 2026-12-12
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

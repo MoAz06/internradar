@@ -1224,7 +1224,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "hpe-wallisellen|OpenCLIC GPU Engineer - Phd Intern|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Wallisellen-Zurich-Switzerland/OpenCLIC-GPU-Engineer---Phd-Intern_1219405":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "infineon|Working Student - AI Program Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972537042":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Rome-Roma-Italy/Intern_1214495":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
-  "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milan-Milano-Italy/Intern_1214496":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
+  "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milan-Milano-Italy/Intern_1214496":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "qualcomm-munich|FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy|https://careers.qualcomm.com/careers/job/446722069611":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
 };
 
 /** Per company slug: the day it was added. */
