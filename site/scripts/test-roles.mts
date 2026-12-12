@@ -135,6 +135,7 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Stage Ingénieur RF (H/F)",
     "Ingénieur Localisation IR-UWB — Radar & ToF - Stage (H/F)",
     "Core Network Engineer Intern",
+    "Internet Measurement Research Intern - BGP Research Team",
     "Praktikum - Optoelektronik & digitale Signalverarbeitung",
     "Praktikum - System-Test bzw. System-Integration von High Performance Computern",
     "Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI",
