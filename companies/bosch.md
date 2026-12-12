@@ -37,7 +37,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 | Werkstudent im Testlabor – Hardware & Automation (w/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161082579) | 2026-11-20 |
 | Thesis AI Agent for Automated Machine Diagnostics and Root-Cause Analysis | Open, no deadline listed |  | 3-6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161056509) | 2026-11-20 |
 | Werkstudent IT (w/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161474019) | 2026-11-20 |
-| Werkstudent Data Engineering & Backend (w/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161444639) | 2026-11-20 |
+| Werkstudent Data Engineering & Backend (w/m/div.) | The posting was taken down by 11 Dec 2026 |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161444639) | 2026-12-12 |
 | Werkstudent Data Analytics & Business Intelligence (w/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162039594) | 2026-11-20 |
 | Mandatory Internship Automotive Networking Innovation and Software-Defined Vehicle Technologies | The posting was taken down by 27 Nov 2026 |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162011479) | 2026-11-28 |
 | Internship in Development of an AI-Based Competitive Database and Product Matching Tool | The posting was taken down by 3 Dec 2026 |  | 3 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162723219) | 2026-12-05 |

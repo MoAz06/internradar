@@ -7,7 +7,7 @@ Careers page: https://careers.allianz.com/global/en/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | Not stated (no deadline on the posting) | Immediately | Ideally 6 months or longer, 38 h/week | Enrolled in computer science, IT, software engineering, interaction design or related; at least one programming language; enrolled at a university or in a gap year; non-EU citizens need a valid work and residence permit | [link](https://careers.allianz.com/global/en/job/95718/) | 2026-11-17 |
+| Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | The posting was taken down by 11 Dec 2026 | Immediately | Ideally 6 months or longer, 38 h/week | Enrolled in computer science, IT, software engineering, interaction design or related; at least one programming language; enrolled at a university or in a gap year; non-EU citizens need a valid work and residence permit | [link](https://careers.allianz.com/global/en/job/95718/) | 2026-12-12 |
 
 ## Process, as the company describes it
 

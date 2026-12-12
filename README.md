@@ -519,7 +519,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Werkstudent im Testlabor – Hardware & Automation (w/m/div.) | Hildesheim | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Thesis AI Agent for Automated Machine Diagnostics and Root-Cause Analysis | Elchingen | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Werkstudent IT (w/m/div.) | Arnstadt | 🟢 | – | See the company page | Not stated | 20 Nov |
-| [Bosch](companies/bosch.md) | Werkstudent Data Engineering & Backend (w/m/div.) | Wernau | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch.md) | Werkstudent Data Engineering & Backend (w/m/div.) | Wernau | 🔴 | – | See the company page | Not stated | 12 Dec |
 | [Bosch](companies/bosch.md) | Werkstudent Data Analytics & Business Intelligence (w/m/div.) | Gunzenhausen | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch.md) | Mandatory Internship Automotive Networking Innovation and Software-Defined Vehicle Technologies | Stuttgart | 🔴 | – | See the company page | Not stated | 28 Nov |
 | [Bosch](companies/bosch.md) | Internship in Development of an AI-Based Competitive Database and Product Matching Tool | Ulm | 🔴 | – | See the company page | Not stated | 5 Dec |
@@ -585,7 +585,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ZEISS](companies/zeiss-germany.md) | Internship in AI & Machine Learning (f/m/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Praktikum im Bereich FPGA-Entwicklung (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Praktikum Softwareentwicklung eingebettete Systeme (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
-| [Allianz Technology](companies/allianz-technology-munich.md) | Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | Unterföhring (Munich) | 🟢 | Immediately | Resume review, then interview or assessment centre | Not stated | 17 Nov |
+| [Allianz Technology](companies/allianz-technology-munich.md) | Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | Unterföhring (Munich) | 🔴 | Immediately | Resume review, then interview or assessment centre | Not stated | 12 Dec |
 | [Airbus](companies/airbus-germany.md) | Working Student (d/f/m) – Data Analytics in Master Data Governance | Hamburg | 🟢 until 10 Dec | – | Not stated | Not stated | 29 Nov |
 | [Airbus](companies/airbus-germany.md) | Praktikum "AI Softwareentwicklung" (d/m/w) | Stuttgart area and Backnang | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Airbus](companies/airbus-germany.md) | Werkstudent (w/m/d) A320 Family FCO AI Implementation & Process Automation | Hamburg | 🟢 | – | See the company page | Not stated | 19 Nov |
@@ -617,7 +617,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Databricks](companies/databricks-berlin.md) | Software Engineering Intern (2027 Start) - Berlin | Berlin | 🟢 | Summer 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [Databricks](companies/databricks-berlin.md) | Software Engineer - New Grad (2027 Start) - Berlin | Berlin | 🔴 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 20 Nov |
 | [Doctolib](companies/doctolib-berlin.md) | Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027 | Berlin | 🔴 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 11 Dec |
-| [Doctolib](companies/doctolib-berlin.md) | AI Engineer Intern (x/f/m) - Berlin | Berlin | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 8 Dec |
+| [Doctolib](companies/doctolib-berlin.md) | AI Engineer Intern (x/f/m) - Berlin | Berlin | 🔴 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 12 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Werkstudent:in (w/m/d) RF-Messtechnik und Laborautomatisierung | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 11 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) LLM Wiki & Agentic AI Knowledge Systems | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) Embedded Software Development | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
@@ -697,7 +697,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Apple](companies/apple-zurich.md) | Internship - AIML Research | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Apple](companies/apple-zurich.md) | AI Research Intern - Foundation Models & Multimodal Intelligence | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Apple](companies/apple-zurich.md) | Human-Centric Modeling Internship | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
-| [Apple](companies/apple-zurich.md) | Internship - Reasoning and agentic capabilities of LLMs (Lausanne) | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Apple](companies/apple-zurich.md) | Internship - Reasoning and agentic capabilities of LLMs (Lausanne) | Zurich | 🔴 | – | Not stated | Not stated | 12 Dec |
 | [Meta](companies/meta-zurich.md) | Research Scientist Intern, Generative AI & 3D Generation (PhD) | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Meta](companies/meta-zurich.md) | Research Scientist Intern -GenAI, VLM, FlowMatching, Spatial Understanding (PhD) | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
 | [Meta](companies/meta-zurich.md) | Research Scientist Intern, Generative AI (PhD) (multiple locations) | Zurich | 🟢 | – | Not stated | Not stated | 16 Nov |
@@ -1334,8 +1334,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Leonardo](companies/leonardo-turin.md) | Tesi - Progettazione ed implementazione di modelli per l'interazione di precisione in ambienti virtuali e complessi | Turin | 🟢 | – | CV screening, then an interview with HR and the business | Not stated | 17 Nov |
 | [Leonardo](companies/leonardo-turin.md) | Tesi/Real-time signal processing acceleration for altimetric applications | Turin | 🟢 | – | CV screening, then an interview with HR and the business | Not stated | 17 Nov |
 | [UniCredit](companies/unicredit-milan.md) | Internship UniCredit Leasing - Area Digital & Information | Milan | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [Doctolib](companies/doctolib-milan.md) | Software Engineer Intern - Fullstack (x/f/m) - Milano | Milan | 🟢 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 18 Nov |
-| [Doctolib](companies/doctolib-milan.md) | AI Engineer Intern (x/f/m) - Milano | Milan | 🟢 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 8 Dec |
+| [Doctolib](companies/doctolib-milan.md) | Software Engineer Intern - Fullstack (x/f/m) - Milano | Milan | 🔴 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 12 Dec |
+| [Doctolib](companies/doctolib-milan.md) | AI Engineer Intern (x/f/m) - Milano | Milan | 🔴 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 12 Dec |
 | [Ericsson](companies/ericsson-milan.md) | RAN 5G Solution Intern | Milan | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Ericsson](companies/ericsson-milan.md) | Core Network Engineer Intern | Rome | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Ericsson](companies/ericsson-milan.md) | Junior IT Systems& Automation Intern RM | Rome | 🟢 | – | See the company page | Not stated | 20 Nov |
