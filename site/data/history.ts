@@ -1223,7 +1223,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développeur.se Full Stack Services Financiers - Paris|https://jobs.smartrecruiters.com/SopraSteria1/744000166717188":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "hpe-wallisellen|OpenCLIC GPU Engineer - Phd Intern|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Wallisellen-Zurich-Switzerland/OpenCLIC-GPU-Engineer---Phd-Intern_1219405":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "infineon|Working Student - AI Program Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972537042":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
-  "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Rome-Roma-Italy/Intern_1214495":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
+  "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Rome-Roma-Italy/Intern_1214495":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milan-Milano-Italy/Intern_1214496":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
 };
 
 /** Per company slug: the day it was added. */
