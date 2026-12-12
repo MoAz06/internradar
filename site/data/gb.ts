@@ -1769,6 +1769,21 @@ export const gb: Company[] = [
     careersUrl: "https://www.amazon.jobs/content/en/career-programs/university",
     roles: [
       {
+        title: "2027 Software Dev Engineer Intern - Edinburgh",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+        checked: "2026-12-12",
+        city: "Edinburgh",
+        auto: true,
+      },
+      {
         title: "System Dev Engineer Internship 2027",
         kind: "Internship",
         field: "Software",

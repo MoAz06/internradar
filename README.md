@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1185-blue) ![checked](https://img.shields.io/badge/last%20checked-11%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1191-blue) ![checked](https://img.shields.io/badge/last%20checked-12%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -285,6 +285,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Susquehanna (SIG)](companies/susquehanna-london.md) | Quantitative Research Internship: Summer 2027 | London | 🟢 rolling | Late June | Not stated | Not stated | 17 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-london.md) | Quantitative Researcher - Graduate: 2027 | London | 🟢 rolling | June 2027 | Not stated | Not stated | 17 Nov |
 | [Two Sigma](companies/two-sigma-london.md) | Software Engineering Full-Time Campus Hire - London | London | 🟢 | – | Hired into a general Software Engineering role, matched to a team 2-3 months before you start | Not stated | 17 Nov |
+| [Amazon](companies/amazon-london.md) | 2027 Software Dev Engineer Intern - Edinburgh | Edinburgh | 🟢 | – | See the company page | Not stated | 12 Dec |
 | [Amazon](companies/amazon-london.md) | System Dev Engineer Internship 2027 | Cambridge | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Amazon](companies/amazon-london.md) | Graduate Devops Engineer, AWS | Thames Valley | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Amazon](companies/amazon-london.md) | Data Engineer Internship | London | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -527,6 +528,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Mandatory Internship AI Agent for Automated Machine Diagnostics and Root-Cause Analysis | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | February 2027 | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Internship Agentic AI for Automated Code Generation in Safety-Critical Embedded Software | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | By agreement | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI (ETAS) | Gerlingen, Abstatt, Schwieberdingen (Baden-Württemberg) and Elchingen (Bavaria) | 🟢 | By agreement | Not stated on posting; general internship process: document pre-selection, interview with department | Not stated | 16 Nov |
+| [Infineon Technologies](companies/infineon.md) | Working Student – Post-Silicon Validation (f/m/div) | Munich | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 12 Dec |
+| [Infineon Technologies](companies/infineon.md) | Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div) | Munich | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 12 Dec |
 | [Infineon Technologies](companies/infineon.md) | Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) | Dresden | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 11 Dec |
 | [Infineon Technologies](companies/infineon.md) | Werkstudent - Datenanalyse und Stabilität im Wafertest (w/m/div) | Dresden | 🟢 | – | See the company page | Not stated. You may apply to more than one position at the same time. | 11 Dec |
 | [Infineon Technologies](companies/infineon.md) | Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div) | Munich | 🟢 | – | Apply with a CV in English, proof of enrolment, a transcript no older than 6 months and your school leaving certificate. | Not stated | 5 Dec |
@@ -891,6 +894,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 12 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand | Aubière | 🟢 | – | See the company page | Not stated | 12 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur.se Full Stack Services Financiers - Paris | Paris | 🟢 | – | See the company page | Not stated | 12 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’outils d’exploitation de données en surveillance de l’espace - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |

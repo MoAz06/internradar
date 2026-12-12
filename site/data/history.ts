@@ -1214,7 +1214,13 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000150610810":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "sopra-steria-france|Stage - Développement d’outils d’exploitation de données en surveillance de l’espace - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000156543346":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
   "nxp-sophia-antipolis|Stage d’ingénieur : Automatisation des tâches de sûreté de fonctionnement (Functional Safety) (F/H)|https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-d-ingnieur---Automatisation-des-tches-de-sret-de-fonctionnement--Functional-Safety---F-H-_R-10066949":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
-  "sopra-steria-france|Stage - Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000158000474":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]}
+  "sopra-steria-france|Stage - Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000158000474":{"added":"2026-12-11","statuses":[["2026-12-11","open"]]},
+  "amazon-london|2027 Software Dev Engineer Intern - Edinburgh|https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "infineon|Working Student – Post-Silicon Validation (f/m/div)|https://jobs.infineon.com/careers/job/563808972545109":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "infineon|Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)|https://jobs.infineon.com/careers/job/563808972544917":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "sopra-steria-france|Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000166680119":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "sopra-steria-france|Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand|https://jobs.smartrecruiters.com/SopraSteria1/744000166599173":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "sopra-steria-france|Stage - Développeur.se Full Stack Services Financiers - Paris|https://jobs.smartrecruiters.com/SopraSteria1/744000166717188":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
 };
 
 /** Per company slug: the day it was added. */

@@ -7,6 +7,7 @@ Careers page: https://www.amazon.jobs/content/en/career-programs/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027 Software Dev Engineer Intern - Edinburgh | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) | 2026-12-12 |
 | System Dev Engineer Internship 2027 | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027) | 2026-12-11 |
 | Graduate Devops Engineer, AWS | Open, no deadline listed |  | Not stated | UK nationals only, able to get UK government security clearance; Linux administration, scripting (Bash, Python, Perl) and network basics; 24/7 on-call rotation | [link](https://www.amazon.jobs/en/jobs/3087178/graduate-devops-engineer-aws) | 2026-11-20 |
 | Data Engineer Internship | Open, no deadline listed |  | 6 months |  | [link](https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship) | 2026-11-20 |
