@@ -1220,7 +1220,9 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "infineon|Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)|https://jobs.infineon.com/careers/job/563808972544917":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "sopra-steria-france|Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000166680119":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "sopra-steria-france|Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand|https://jobs.smartrecruiters.com/SopraSteria1/744000166599173":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
-  "sopra-steria-france|Stage - Développeur.se Full Stack Services Financiers - Paris|https://jobs.smartrecruiters.com/SopraSteria1/744000166717188":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
+  "sopra-steria-france|Stage - Développeur.se Full Stack Services Financiers - Paris|https://jobs.smartrecruiters.com/SopraSteria1/744000166717188":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "hpe-wallisellen|OpenCLIC GPU Engineer - Phd Intern|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Wallisellen-Zurich-Switzerland/OpenCLIC-GPU-Engineer---Phd-Intern_1219405":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "infineon|Working Student - AI Program Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972537042":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1541,5 +1543,6 @@ export const companyAdded: Record<string, string> = {
   "intel-leixlip": "2026-12-04",
   "motorola-solutions-glostrup": "2026-12-10",
   "globalfoundries-dresden": "2026-12-11",
-  "bosch-vienna": "2026-12-11"
+  "bosch-vienna": "2026-12-11",
+  "hpe-wallisellen": "2026-12-12"
 };

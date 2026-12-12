@@ -7,6 +7,7 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student - AI Program Management (f/m/div) | Open, no deadline listed | Not stated | Not stated | Enrolled in computer science, business informatics, data science or similar; hands-on with AI coding tools, basic Python or web programming, first experience with Git; very good English. | [link](https://jobs.infineon.com/careers/job/563808972537042) | 2026-12-12 |
 | Working Student – Post-Silicon Validation (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972545109) | 2026-12-12 |
 | Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972544917) | 2026-12-12 |
 | Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808972335297) | 2026-12-11 |
@@ -74,5 +75,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.infineon.com/careers/job/563808972474840 checked 2026-12-04
 - https://jobs.infineon.com/careers/job/563808972434636 checked 2026-12-04
 - https://jobs.infineon.com/careers/job/563808972447235 checked 2026-12-05
+- https://jobs.infineon.com/careers/job/563808972537042 checked 2026-12-12
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
