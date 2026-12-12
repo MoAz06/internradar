@@ -1664,4 +1664,46 @@ export const ch: Company[] = [
       "The research center in Baden-Dättwil takes research interns. Its machine learning internship asks for at least a 5th semester, and a Swiss work permit or proof that the internship is mandatory.",
     ],
   },
+  {
+    slug: "hpe-wallisellen",
+    name: "Hewlett Packard Enterprise",
+    country: "CH",
+    city: "Wallisellen, near Zurich",
+    careersUrl: "https://careers.hpe.com/us/en/students",
+    roles: [
+      {
+        title: "OpenCLIC GPU Engineer - Phd Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "PhD student in computer science, computer or electrical engineering, data science or similar; programming in Python, R or other tools for the field.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Wallisellen-Zurich-Switzerland/OpenCLIC-GPU-Engineer---Phd-Intern_1219405",
+        checked: "2026-12-12",
+      },
+    ],
+    process: [
+      "HPE's FAQ: the process “typically includes application review, recruiter engagement, interviews, assessments where appropriate”.",
+      "It can include pre-employment checks such as work eligibility or a background check; HPE tells you which steps apply to your role.",
+      "No test platform is named.",
+      "HPE says it takes student applications year-round, with rolling deadlines.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure on the Wallisellen posting.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Wallisellen-Zurich-Switzerland/OpenCLIC-GPU-Engineer---Phd-Intern_1219405", checked: "2026-12-12" },
+      { url: "https://careers.hpe.com/us/en/students", checked: "2026-11-24" },
+      { url: "https://careers.hpe.com/us/en/FAQs", checked: "2026-11-24" },
+    ],
+    notes: [
+      "The GPU internship is for PhD students and hybrid: on average two days a week in an HPE office.",
+    ],
+  },
 ];
