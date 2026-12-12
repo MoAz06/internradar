@@ -808,6 +808,21 @@ export const it: Company[] = [
     careersUrl: "https://careers.hpe.com/us/en/students",
     roles: [
       {
+        title: "Internship – Networking Systems Engineer",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "15 February 2027",
+        duration: "Not stated",
+        eligibility: "Recent graduate in computer engineering, telecommunications, computer science or similar; networking basics (TCP/IP, switching, VLANs, Wi-Fi), network security and cloud; native Italian and good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Rome-Roma-Italy/Intern_1214495",
+        checked: "2026-12-12",
+        city: "Rome",
+      },
+      {
         title: "Intern Master Tech",
         kind: "Internship",
         field: "Software",
@@ -870,6 +885,7 @@ export const it: Company[] = [
       { url: "https://careers.hpe.com/us/en/job/1214496", checked: "2026-11-24" },
       { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe", checked: "2026-11-24" },
       { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/Intern-Master-Tech_1213977", checked: "2026-11-29" },
+      { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Rome-Roma-Italy/Intern_1214495", checked: "2026-12-12" },
     ],
     notes: [
       "The Bolzano Vicentino internships last 6 months and are for students enrolled at a university.",
