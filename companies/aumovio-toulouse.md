@@ -16,7 +16,7 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 | Ingénieur électronique antennes radiofréquences (H/F) - Stage | The posting was taken down by 10 Dec 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000155985435) | 2026-12-11 |
 | Ingénieur(e) électronique (H/F) – Stage | The posting was taken down by 10 Dec 2026 |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000160618545) | 2026-12-11 |
 | Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000163876484) | 2026-12-09 |
-| Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000165796939) | 2026-12-09 |
+| Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | The posting was taken down by 12 Dec 2026 |  | 6 months |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000165796939) | 2026-12-13 |
 | Ingénieur(e) Informatique(H/F) - Stage | Open, no deadline listed | Not stated | Not stated | Bac+4 or Bac+5 in computer engineering, AI or embedded systems; solid Python and scripting; some NLP, LLM or generative AI applied to code; understanding of hardware test benches and I/O signals. Posting in French. | [link](https://jobs.smartrecruiters.com/Aumovio/744000163873274) | 2026-11-29 |
 
 ## Process, as the company describes it

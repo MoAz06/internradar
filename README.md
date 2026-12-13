@@ -776,9 +776,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Cisco](companies/cisco-galway.md) | Software Engineer Intern | Galway | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Cisco](companies/cisco-galway.md) | Graduate Software Engineer | Galway | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Virtu Financial](companies/virtu-dublin.md) | 2027 Internship - Quantitative Trading | Dublin | 🔴 | – | See the company page | Not stated | 27 Nov |
-| [Virtu Financial](companies/virtu-dublin.md) | 2027 Internship - Quantitative Researcher (Master or PhD) | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Virtu Financial](companies/virtu-dublin.md) | 2027 Internship - Quantitative Researcher (Master or PhD) | Dublin | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [Virtu Financial](companies/virtu-dublin.md) | 2027 Internship - Software Engineer | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [MongoDB](companies/mongodb-dublin.md) | 2027 - Software Engineer Intern, Dublin - 6 Month Internship | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [MongoDB](companies/mongodb-dublin.md) | 2027 - Software Engineer Intern, Dublin - 6 Month Internship | Dublin | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [MongoDB](companies/mongodb-dublin.md) | 2027 - Summer Software Engineer Intern, Dublin | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pinterest](companies/pinterest-dublin.md) | Software Engineering Intern 2027 (Dublin) | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pinterest](companies/pinterest-dublin.md) | Machine Learning Intern 2027 (Dublin) | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -821,7 +821,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Dassault Systèmes](companies/dassault-systemes.md) | STAGE - Ingénieur.e R&D en Intelligence Artificielle (LLM, Deep Learning) (F/H) | Vélizy-Villacoublay | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Back Market](companies/back-market-paris.md) | AI Content & Knowledge Manager Intern | Paris | 🟢 | January 2027 | Interview with live case study (30 min), video call with talent acquisition (30 min), interview with the manager (30 min) | Not stated | 18 Nov |
 | [Back Market](companies/back-market-paris.md) | Software Engineer Intern | Paris | 🔴 | March/April 2027 | Campus recruitment manager video call (30 min), technical interview with live coding (60 min), team fit interview (30 min) | Not stated | 11 Dec |
-| [Alan](companies/alan-paris.md) | Summer Intern 2027 - Alan Summer Internship Program | Paris | 🟢 rolling | Early June 2027 | Application, short call with the team, technical case, final fit interview | Not stated | 17 Nov |
+| [Alan](companies/alan-paris.md) | Summer Intern 2027 - Alan Summer Internship Program | Paris | 🔴 | Early June 2027 | Application, short call with the team, technical case, final fit interview | Not stated | 13 Dec |
 | [Alan](companies/alan-paris.md) | Data Associate - Internship (6 months, flexible start) | Paris | 🔴 | Flexible start date | Not stated | Not stated | 20 Nov |
 | [Alan](companies/alan-paris.md) | Security Associate - Internship | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Ubisoft](companies/ubisoft-paris.md) | Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB) | Paris | 🟢 | March 2027 | Not stated | Not stated | 9 Dec |
@@ -903,7 +903,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand | Aubière | 🟢 | – | See the company page | Not stated | 12 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur.se Full Stack Services Financiers - Paris | Paris | 🟢 | – | See the company page | Not stated | 12 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | Not stated | Not stated | 11 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’outils d’exploitation de données en surveillance de l’espace - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’outils d’exploitation de données en surveillance de l’espace - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 13 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes | Cesson-Sévigné | 🟢 | – | Not stated | Not stated | 11 Dec |
@@ -947,13 +947,13 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement Applicatif - Nucléaire - Lyon | Lyon | 🔴 | – | See the company page | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Intelligence Artificielle - IA Générative, Agents IA, LLM & RAG - Business Line Solutions & Expertises - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 9 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Publics - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Publics - Nantes | Nantes | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | Courbevoie | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 3 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Financiers - Ile-de-France | Paris | 🟢 | – | See the company page | Not stated | 3 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Financiers - Ile-de-France | Paris | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Analyste VOC - Cybersécurité - Île-De-France | Courbevoie | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence | Aix-en-Provence | 🔴 | – | See the company page | Not stated | 11 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java  - Services Financiers - Orléans | Orléans | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java  - Services Financiers - Orléans | Orléans | 🔴 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 13 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java / Cobol - Services Financiers - Rodez | Rodez | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) portail Web full stack Java / Angular - Energie & Telecom – Toulouse | Colomiers | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java R&D pour un Centre de Mission - Spatial - Toulouse | Toulouse | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
@@ -1006,7 +1006,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur électronique antennes radiofréquences (H/F) - Stage | Toulouse | 🔴 | – | See the company page | Not stated | 11 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) électronique (H/F) – Stage | Toulouse | 🔴 | – | See the company page | Not stated | 11 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
-| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Toulouse | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) Informatique(H/F) - Stage | Toulouse | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Philips](companies/philips-paris.md) | Stage AI Scientist – Medical Synthetic Data Generation | Paris | 🟢 | By April 2027, ideally March or earlier | Not stated | Not stated | 29 Nov |
 

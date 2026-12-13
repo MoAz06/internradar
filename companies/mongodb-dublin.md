@@ -7,7 +7,7 @@ Careers page: https://www.mongodb.com/company/careers/students-and-graduates
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027 - Software Engineer Intern, Dublin - 6 Month Internship | Open, no deadline listed |  | 6 months |  | [link](https://www.mongodb.com/careers/job/?gh_jid=8258279) | 2026-11-25 |
+| 2027 - Software Engineer Intern, Dublin - 6 Month Internship | The posting was taken down by 12 Dec 2026 |  | 6 months |  | [link](https://www.mongodb.com/careers/job/?gh_jid=8258279) | 2026-12-13 |
 | 2027 - Summer Software Engineer Intern, Dublin | Open, no deadline listed |  | 10 weeks |  | [link](https://www.mongodb.com/careers/job/?gh_jid=8267099) | 2026-11-25 |
 
 ## Process, as the company describes it
