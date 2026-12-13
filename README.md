@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-198-blue) ![roles](https://img.shields.io/badge/roles-1213-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-199-blue) ![roles](https://img.shields.io/badge/roles-1217-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1020,8 +1020,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Ledger](companies/ledger-paris.md) | Products Analytics Engineer - Internship | Paris | 🟢 | – | Talent acquisition interview (30 min), technical or skills assessment, final interview(s) | Not stated | 13 Dec |
 | [Pennylane](companies/pennylane-paris.md) | Software Engineering Internship (CI, AI Security & Engineering Factory) | Paris | 🟢 | March or April 2027 | Not stated | Not stated | 13 Dec |
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
 
-42 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+43 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden
@@ -1210,8 +1212,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - All engineering degrees (Braga) | Braga | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - French Speaker | Coimbra | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Data & AI Graduate Programme '27 | Lisbon | 🟢 | – | See the company page | Yes. Accenture Portugal’s hiring page says “Sim, podes voltar a candidatar-te” (yes, you can apply again), and each role needs a new application. | 25 Nov |
+| [Voodoo](companies/voodoo-lisbon.md) | Game Developer - Midcore Games - Internship | Lisbon | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-lisbon.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Lisbon | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
 
-6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+7 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="poland"></a>
 ## 🇵🇱 Poland
