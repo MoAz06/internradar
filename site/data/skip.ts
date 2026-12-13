@@ -34,4 +34,7 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/Aumovio/744000153462587", why: "Taken off in the check of the roles added on 2026-12-09" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165975204", why: "Taken off in the check of the roles added on 2026-12-09" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164258499", why: "Taken off in the check of the roles added on 2026-12-11" },
+  { url: "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd", why: "London copy of Keyrock's Brussels posting, same internship (keyrock-brussels)" },
+  { url: "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03", why: "London copy of Keyrock's Brussels posting, same internship (keyrock-brussels)" },
+  { url: "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1", why: "London copy of Keyrock's Brussels posting, same internship (keyrock-brussels)" },
 ];
