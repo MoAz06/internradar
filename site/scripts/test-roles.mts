@@ -1,5 +1,5 @@
 // Offline tests for the role drafts: finding the company entry, reading a posting, the draft issue and its checks,
-// and writing into a data file. No network. Run: npm run test-roles
+// and writing into a data file, and the pages the posting check reads as gone. No network. Run: npm run test-roles
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -14,6 +14,7 @@ import { autoRole, morningIssue, postingLanguage, tickedIn } from "../lib/autoRo
 import { placeOf, titlePlace } from "../lib/places.ts";
 import { workdayPathPlace } from "../lib/readBoard.ts";
 import { jobRefs, srLink } from "../lib/sameJob.ts";
+import { closedNote } from "../lib/closedPosting.ts";
 import { checkRole, datesIn, draftsFor, entryInCountry, fieldOf, htmlToText, kindOf, matchCompanies, pickNew, readPosting, readRoleIssue } from "../lib/roleDraft.ts";
 
 const dataDir = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
@@ -538,4 +539,67 @@ test("a place from the link or the title when the board's location says nothing"
   assert.equal(titlePlace("Software Engineer Intern (2027)"), "");
   assert.equal(titlePlace("Graduate Consultant - Software Engineering - 2027"), "");
   assert.deepEqual(placeOf(titlePlace("Software Engineer Intern (2027) - London, UK")), { city: "London", country: "GB" });
+});
+
+test("a posting page that says the job is gone, and one that doesn't", () => {
+  // trimmed from the real pages on 13 December 2026
+  const sf = (shell: string, job: string) =>
+    `<html><head><title>Intern in the Electrical Department Job Details | ESA</title></head><body>
+     <div class="jobDisplayShell" itemscope="itemscope"${shell}><div class="jobDisplay"><div class="content">
+     <div class="jobTitle">
+     </div>
+     <div class="job">${job}</div><div class="clear clearfix"></div></div></div></div></body></html>`;
+  const esa = "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Electrical-Department-Flight-Software-Section/1452880433/";
+  const klm = "https://vacancy.klm.com/KLM/job/Schiphol-Oost-Internship-Computer-Science/1377065357/";
+  assert.equal(
+    closedNote(sf("", `      \n<p><strong>There are currently no open position matching your search</strong></p>\n`), esa),
+    'SuccessFactors page says "There are currently no open position matching your search"',
+  );
+  assert.equal(closedNote(sf("", `<p><strong>Sorry, this position has been filled.</strong></p>`), klm), 'SuccessFactors page says "Sorry, this position has been filled."');
+  assert.equal(
+    closedNote(sf("", `\n<p class="jobErrMsg"><strong>You can't view this job because it's not available at this time.</strong></p>\n`), "https://jobs.bmwgroup.com/job/x/196152-en_US/"),
+    `SuccessFactors page says "You can't view this job because it's not available at this time."`,
+  );
+  assert.equal(closedNote(sf("", `<p><strong>Lo sentimos, esta publicación ha expirado.</strong></p>`), "https://jobs.telefonica.com/job/x/1454849733/"), 'SuccessFactors page says "Lo sentimos, esta publicación ha expirado."');
+  // a live SuccessFactors posting: the block is a JobPosting and holds the description
+  const live = `<span itemprop="description"><p><strong>About the role</strong></p><p>You will work on flight software.</p></span>`;
+  assert.equal(closedNote(sf(` itemtype="http://schema.org/JobPosting"`, live), esa), null);
+  assert.equal(closedNote(sf(` itemtype="http://schema.org/JobPosting"`, `<p><strong>Sorry, this position has been filled.</strong></p>`), esa), null, "a JobPosting is live");
+  assert.equal(closedNote(sf("", live), esa), null, "more than one bold line is a description");
+  // the words alone, in a cookie banner, a footer or a list of other jobs, are no sign
+  const noise = `<html><body><h1>Software Engineering Intern</h1><div class="cookie">Sorry, this position has been filled. These cookies have expired.</div>
+    <div class="similar"><p><strong>Sorry, this position has been filled.</strong></p></div>
+    <footer>This position is no longer active. Helaas, iemand anders was je nét voor. This program is no longer active.</footer></body></html>`;
+  for (const u of [esa, klm, "https://www.werkenbijachmea.nl/vacatures/x", "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/1", "https://careers.huaweirc.ch/jobs/1-x"])
+    assert.equal(closedNote(noise, u), null, u);
+
+  // Teamtailor: the heading stays, the text goes
+  const tt = (h2: string) =>
+    `<div><h1 class="font-company-header mb-64">Huawei Research Centre – Competition Talent Program</h1>\n<h2 class="font-company-header text-2xl">\n  ${h2}\n</h2>\n<p class="text-lg">Either the position was filled, or the ad has expired.</p></div>`;
+  assert.equal(closedNote(tt("This position is no longer active"), "https://careers.huaweirc.ch/jobs/7996042-x"), 'Teamtailor page says "This position is no longer active"');
+  assert.equal(closedNote(tt("About the role"), "https://careers.huaweirc.ch/jobs/8484415-x"), null);
+
+  // Achmea: the job's heading is swapped for a banner, but only on werkenbijachmea.nl
+  const achmea = `<div class="headings"><h1 class="heading heading-one text-align-left " tabindex="120">Maar er zijn meer kansen!</h1><h2 class="heading heading-two text-align-left " tabindex="121">Helaas, iemand anders was je nét voor. </h2></div>`;
+  const achmeaUrl = "https://www.werkenbijachmea.nl/vacatures/it-management-trainee-apeldoorn-a0wqs00000dyhyriaj";
+  assert.equal(closedNote(achmea, achmeaUrl), 'Achmea page says "Helaas, iemand anders was je nét voor."');
+  assert.equal(closedNote(achmea, "https://example.com/vacatures/x"), null);
+  assert.equal(closedNote(`<h1 class="heading">Data Governance &amp; Compliance Specialist</h1><a>Solliciteer direct</a>`, achmeaUrl), null);
+
+  // Oleeo at Morgan Stanley: the apply button is swapped for a line
+  const ms = "https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21636";
+  assert.equal(
+    closedNote(`</form></div><p><span style="font-size: 18px;"><strong>This program is no longer active.</strong></span></p>`, ms),
+    'Oleeo page says "This program is no longer active."',
+  );
+  assert.equal(closedNote(`</form></div><a class="btn">Apply</a>`, ms), null);
+
+  // Mercedes-Benz sends a gone posting to a page with this heading
+  const merc = "https://group.mercedes-benz.com/karriere/jobsuche/nicht-mehr-verfuegbar/";
+  assert.equal(
+    closedNote(`<h1 class="wb-type-heading-l width-40" style="margin: 0;" >Die gewählte Stellenanzeige wurde nicht gefunden.</h1>`, merc),
+    'Mercedes-Benz page says "Die gewählte Stellenanzeige wurde nicht gefunden."',
+  );
+  assert.equal(closedNote(`<h1>Praktikant*in Data Analytics &amp; AI</h1>`, "https://jobs.mercedes-benz.com/en/x"), null);
+  assert.equal(closedNote("", "not a link"), null);
 });

@@ -1,20 +1,25 @@
 // Checks every role's posting link and writes .linkcheck.json, which the site build reads.
-// A posting only counts as gone on a clear answer: a 404 or 410, or the job board's own API
-// saying the job is not there. Blocked pages (403), timeouts and server errors count as unknown.
+// A posting only counts as gone on a clear answer: a 404 or 410, the job board's own API
+// saying the job is not there, or the posting's page saying so where the job used to be. Blocked pages (403), timeouts and server errors count as unknown.
 //
 // Many careers sites answer 200 for a posting that is gone: they send you to the job search, or show
 // their own page without the job. Those count as "suspect": the site doesn't mark them, but the issue
 // lists them to open by hand. Two signs:
 // - the posting link ends on a job search or a "not available" page;
 // - on a host whose live postings name the role in the page title, a posting whose title doesn't.
+// Some sites do mark them: the page keeps the link but says the job is filled or expired where the job used to be
+// (SuccessFactors sites such as jobs.esa.int and vacancy.klm.com, Teamtailor, Achmea). Those count as gone,
+// see lib/closedPosting.ts.
 //
 // Also writes .linkcheck.md with the gone and suspect postings, for the GitHub issue. Run: npm run linkcheck
+// With links as arguments it checks only those, prints what it found and writes nothing.
 
 import { writeFileSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
 import { stopAfter, timeIsUp, workdayStatus } from "../lib/fetchGently.ts";
+import { closedNote } from "../lib/closedPosting.ts";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..");
 const UA = "internradar-linkcheck (+https://internradar.eu)";
@@ -134,10 +139,12 @@ async function page(url: string, res: Response | null): Promise<Result> {
   if (r.state !== "ok" || !res) return r;
   const final = new URL(res.url || url);
   const from = new URL(url);
+  const html = await res.text().catch(() => "");
+  const note = closedNote(html, final.href);
+  if (note) return { state: "gone", why: note };
   if (goneUrl.test(final.pathname) && !goneUrl.test(from.pathname)) return { state: "suspect", why: `sent to ${final.pathname}` };
   if (final.href !== from.href && (final.pathname === "/" || listing.test(final.pathname)) && final.pathname !== from.pathname)
     return { state: "suspect", why: `sent to ${final.pathname}` };
-  const html = await res.text().catch(() => "");
   const title = [/<title[^>]*>([^<]*)/i, /<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']*)/i, /<h1[^>]*>([\s\S]{0,300}?)<\/h1>/i]
     .map((re) => html.match(re)?.[1] ?? "")
     .join(" ")
@@ -166,7 +173,8 @@ function names(pageTitle: string, roleTitles: string[]): boolean {
 
 // one check per URL, a few at a time
 const roles = companies.flatMap((c) => c.roles.filter((r) => r.status !== "closed").map((r) => ({ c, r })));
-const urls = [...new Set(roles.map((x) => x.r.source))];
+const only = process.argv.slice(2);
+const urls = only.length ? [...new Set(only)] : [...new Set(roles.map((x) => x.r.source))];
 const results = new Map<string, Result>();
 // LINKCHECK_MINUTES caps the checking (the nightly role run sets it, so a slow night still leaves time for the steps
 // after it); links not reached by then count as unknown. Every other night the checking starts halfway down the list,
@@ -195,7 +203,7 @@ const titlesFor = (url: string) => roles.filter((x) => x.r.source === url).map((
 const byHost = new Map<string, string[]>();
 for (const url of urls) {
   const r = results.get(url)!;
-  if (r.state !== "ok" || r.title === undefined || !/\d{4,}/.test(new URL(url).pathname + new URL(url).search)) continue;
+  if (r.state !== "ok" || r.title === undefined || !/\d{4,}/.test(new URL(url).pathname + new URL(url).search) || !titlesFor(url).length) continue;
   const h = new URL(url).hostname;
   byHost.set(h, [...(byHost.get(h) ?? []), url]);
 }
@@ -203,6 +211,11 @@ for (const [, list] of byHost) {
   const named = list.filter((u) => names(results.get(u)!.title!, titlesFor(u)));
   if (list.length < 3 || named.length < list.length * 0.8) continue;
   for (const u of list) if (!named.includes(u)) results.set(u, { state: "suspect", why: "page title doesn't name the role" });
+}
+
+if (only.length) {
+  for (const u of urls) console.log(`${results.get(u)!.state.padEnd(8)} ${results.get(u)!.why}  ${u}`);
+  process.exit(0);
 }
 
 const checkedAt = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date());
