@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-201-blue) ![roles](https://img.shields.io/badge/roles-1222-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-202-blue) ![roles](https://img.shields.io/badge/roles-1223-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -187,8 +187,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TomTom](companies/tomtom-amsterdam.md) | Platform Engineering Internship - Observability | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern in the field of RISC-V System-Level Verification & Validation | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern ASIC Digital Design - System IP Verification | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Exact](companies/exact-delft.md) | Meewerkstage Technology | Delft | 🟢 | February 2027 | Not stated | Not stated | 13 Dec |
 
-43 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+44 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="united-kingdom"></a>
 ## 🇬🇧 United Kingdom
