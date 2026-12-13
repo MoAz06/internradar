@@ -4501,4 +4501,46 @@ export const fr: Company[] = [
       "Ashby lists the posting as full time; the title and text say it is an end-of-studies internship.",
     ],
   },
+  {
+    slug: "pennylane-paris",
+    name: "Pennylane",
+    country: "FR",
+    city: "Paris",
+    careersUrl: "https://www.pennylane.com/fr/careers",
+    roles: [
+      {
+        title: "Software Engineering Internship (CI, AI Security & Engineering Factory)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "March or April 2027",
+        duration: "5 to 6 months (final-year internship)",
+        eligibility: "Final year of a Master's or engineering school in computer science or a related field; strong coding fundamentals and projects you have built; no accounting knowledge needed.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "The posting lists no interview steps.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure on the posting.",
+      "Office days: at least three days a week on site in Paris with your tutor.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c", checked: "2026-12-13" },
+      { url: "https://jobs.ashbyhq.com/pennylane", checked: "2026-12-13" },
+      { url: "https://www.pennylane.com/fr/careers", checked: "2026-12-13" },
+    ],
+    notes: [
+      "One topic for the whole internship, with a dedicated tutor. The 2027 topics: faster and more reliable CI (it runs on 3,500 machines at peak), AI to investigate suspicious activity in security logs, internal engineering tools including the AI agent that reviews pull requests, and rewriting hot Ruby code paths in Rust.",
+      "Stack: Ruby on Rails, React, TypeScript, PostgreSQL, AWS.",
+      "The posting mentions the chance to join full time on a permanent contract after the internship. Pennylane also has engineering teams in Bordeaux and Lyon.",
+    ],
+  },
 ];

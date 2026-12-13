@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-196-blue) ![roles](https://img.shields.io/badge/roles-1211-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-197-blue) ![roles](https://img.shields.io/badge/roles-1212-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1018,8 +1018,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Doctrine](companies/doctrine-paris.md) | STAGE - Junior Fullstack Engineer - Productivity | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
 | [Doctrine](companies/doctrine-paris.md) | STAGE - Junior SRE (Foundation squad) | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
 | [Ledger](companies/ledger-paris.md) | Products Analytics Engineer - Internship | Paris | 🟢 | – | Talent acquisition interview (30 min), technical or skills assessment, final interview(s) | Not stated | 13 Dec |
+| [Pennylane](companies/pennylane-paris.md) | Software Engineering Internship (CI, AI Security & Engineering Factory) | Paris | 🟢 | March or April 2027 | Not stated | Not stated | 13 Dec |
 
-40 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+41 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden
