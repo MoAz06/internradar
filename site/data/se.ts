@@ -746,6 +746,7 @@ export const se: Company[] = [
         checked: "2026-11-24",
         city: "Linkoping",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "FY27 - Software Test Modernization Summer Intern - June-Aug 2027, Linköping, Sweden",
@@ -761,6 +762,7 @@ export const se: Company[] = [
         checked: "2026-11-24",
         city: "Linkoping",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "FY27 Intern - Multimedia R&D Intern – Video & AI - 6 months, Stockholm (Bromma) - Sweden",

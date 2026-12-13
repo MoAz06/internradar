@@ -120,6 +120,7 @@ export const fi: Company[] = [
         source: "https://jobs.ericsson.com/careers/job/563121777633381",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Research Intern: Cyber-Physical Systems",

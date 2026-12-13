@@ -126,6 +126,7 @@ export const at: Company[] = [
         source: "https://jobs.infineon.com/careers/job/563808971118853",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Internship - AMS System-Level Simulation and AI Automation (f/m/div)",

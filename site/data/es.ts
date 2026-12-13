@@ -586,6 +586,7 @@ export const es: Company[] = [
         checked: "2026-11-26",
         city: "Madrid",
         auto: true,
+        reviewed: "2026-11-26",
       },
       {
         title: "Ericsson Málaga Tech Internships - A Place for Impact",
@@ -834,6 +835,7 @@ export const es: Company[] = [
         source: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492",
         checked: "2026-12-01",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "#Discover I 2027-2028 - Digital Transformation & Data Strategy Internship",

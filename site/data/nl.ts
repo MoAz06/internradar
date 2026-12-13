@@ -92,6 +92,7 @@ export const nl: Company[] = [
         source: "https://job-boards.eu.greenhouse.io/imc/jobs/4936262101",
         checked: "2026-12-09",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Software Engineer Intern (summer 2027)",
@@ -659,6 +660,7 @@ export const nl: Company[] = [
         source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--AI-Tool-Development--non-thesis-_596207",
         checked: "2026-12-05",
         auto: true,
+        reviewed: "2026-12-05",
       },
       {
         title: "Internship: Sports Analytics from 3D Video (Master)",
@@ -688,6 +690,7 @@ export const nl: Company[] = [
         source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--Synthetic-Data-Generation-for-Dental-AI--Master-_593359",
         checked: "2026-11-24",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Internship: AI-based scene understanding for camera-based patient monitoring",
@@ -702,6 +705,7 @@ export const nl: Company[] = [
         source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Internship--AI-based-scene-understanding-for-camera-based-patient-monitoring_595483",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Product Innovation & AI Prototyping Internship – Philips Avent Experience Innovation",
@@ -1713,6 +1717,7 @@ export const nl: Company[] = [
         source: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/AI-intern-autonomous-diagnostics_R-01374111",
         checked: "2026-12-05",
         auto: true,
+        reviewed: "2026-12-05",
       },
       {
         title: "Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science)",
@@ -1727,6 +1732,7 @@ export const nl: Company[] = [
         source: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080",
         checked: "2026-11-26",
         auto: true,
+        reviewed: "2026-11-26",
       },
       {
         title: "Intern Software Scientist - X-ray Spectroscopy",
@@ -1891,6 +1897,7 @@ export const nl: Company[] = [
         source: "https://nxp.myworkdayjobs.com/careers/job/Eindhoven/Software--Electrical--Industrial-or-Computer-Engineering-AI-Internship_R-10067974",
         checked: "2026-11-26",
         auto: true,
+        reviewed: "2026-11-26",
       },
       {
         title: "Master Thesis Internship – Intelligent Thread across Semiconductor Product Lifecycle",
@@ -2663,6 +2670,7 @@ export const nl: Company[] = [
         checked: "2026-11-27",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "(MSc/PhD) AI Research Intern - LLMs, Causal Inference & Decision Making",
@@ -2840,6 +2848,7 @@ export const nl: Company[] = [
         source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/XMLNAME---Data---AI---Data-Science-ML-Engineering-Graduation-Internship-_R00368686",
         checked: "2026-12-05",
         auto: true,
+        reviewed: "2026-12-05",
       },
       {
         title: "Thesis Internship AI & Data",
@@ -3088,6 +3097,7 @@ export const nl: Company[] = [
         source: "https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel-Netherlands/Internship--IT-Infrastructure---systems_JR38223",
         checked: "2026-12-01",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande",
@@ -3103,6 +3113,7 @@ export const nl: Company[] = [
         source: "https://vanderlande.wd3.myworkdayjobs.com/careers/job/Veghel-Netherlands/Build-the-future-of-work--Create-reusable-AI-skills-for-Vanderlande_JR38184",
         checked: "2026-11-26",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Internship/Graduation: Agentic AI Systems for Software Re-engineering",
@@ -3199,6 +3210,7 @@ export const nl: Company[] = [
         source: "https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4",
         checked: "2026-12-06",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Software Engineering Internship - API Management",

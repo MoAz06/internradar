@@ -621,6 +621,7 @@ export const ch: Company[] = [
         source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742",
         checked: "2026-12-03",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Math Device Extension Libraries Intern - 2027",
@@ -1198,6 +1199,7 @@ export const ch: Company[] = [
         source: "https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr",
         checked: "2026-12-09",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "SLAM / Computer Vision Intern, RIVR",
@@ -1441,6 +1443,7 @@ export const ch: Company[] = [
         source: "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Research-Internship---Retrospective-Safety-Prediction-and-Evidence-Based-Validation--for-6-months-in-Basel-_202611-130530",
         checked: "2026-11-28",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "AI & Automation Intern, Data Access and Sharing (Basel, 6 months)",

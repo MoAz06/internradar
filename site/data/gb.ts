@@ -411,6 +411,7 @@ export const gb: Company[] = [
         source: "https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Software Engineer, Internship",
@@ -1204,6 +1205,7 @@ export const gb: Company[] = [
         source: "https://www.jumptrading.com/hr/job?gh_jid=8050772",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Campus UI Software Engineer (Intern)",
@@ -1368,6 +1370,7 @@ export const gb: Company[] = [
         source: "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
         checked: "2026-12-09",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "2027 - Internship, Business Data Analytics",
@@ -1383,6 +1386,7 @@ export const gb: Company[] = [
         source: "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "2027 - Internship, Software Engineering and Quantitative Development",
@@ -1515,6 +1519,7 @@ export const gb: Company[] = [
         source: "https://job-boards.greenhouse.io/drweng/jobs/7957243",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Software Developer Intern",
@@ -1782,6 +1787,7 @@ export const gb: Company[] = [
         checked: "2026-12-12",
         city: "Edinburgh",
         auto: true,
+        reviewed: "2026-12-12",
       },
       {
         title: "System Dev Engineer Internship 2027",
@@ -1797,6 +1803,7 @@ export const gb: Company[] = [
         checked: "2026-12-11",
         city: "Cambridge",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Graduate Devops Engineer, AWS",
@@ -1827,6 +1834,7 @@ export const gb: Company[] = [
         source: "https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship",
         checked: "2026-11-20",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Ring - ASIC DV Engineer Intern",
@@ -1842,6 +1850,7 @@ export const gb: Company[] = [
         checked: "2026-12-04",
         city: "Cambridge",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "2027 Software Dev Engineer Intern - United Kingdom",
@@ -2248,6 +2257,7 @@ export const gb: Company[] = [
         source: "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784",
         checked: "2026-11-24",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "2027 Machine Learning Center of Excellence (NLP) - Internship",
@@ -2550,6 +2560,7 @@ export const gb: Company[] = [
         checked: "2026-11-20",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Software Engineer, New Grad",
@@ -2619,6 +2630,7 @@ export const gb: Company[] = [
         checked: "2026-12-03",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Silicon Summer Intern 2027",
@@ -2636,6 +2648,7 @@ export const gb: Company[] = [
         checked: "2026-12-03",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Graduate Software Engineer, System Software QA 2027",
@@ -2652,6 +2665,7 @@ export const gb: Company[] = [
         checked: "2026-12-03",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Graduate Silicon Engineer 2027",
@@ -2668,6 +2682,7 @@ export const gb: Company[] = [
         checked: "2026-12-03",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Graduate Hardware Engineer 2027",
@@ -2684,6 +2699,7 @@ export const gb: Company[] = [
         checked: "2026-12-03",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "AI Technology PhD Research Internship",
@@ -2699,6 +2715,7 @@ export const gb: Company[] = [
         checked: "2026-11-20",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Graduate Software Engineer, AI Compute Libraries & Performance 2027",
@@ -3702,6 +3719,7 @@ export const gb: Company[] = [
         source: "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Digital-Electronics-Engineering-Intern--3-6-months-_R57319",
         checked: "2026-11-24",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Intern Software Engineer, Summer 2027, Three Month Duration",
@@ -4213,6 +4231,7 @@ export const gb: Company[] = [
         checked: "2026-12-11",
         city: "Newbury",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Analog Design Engineering Intern (Audio)",
@@ -4227,6 +4246,7 @@ export const gb: Company[] = [
         source: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Audio-_R267095",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Analog Design Engineering Intern",
@@ -4241,6 +4261,7 @@ export const gb: Company[] = [
         source: "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern_R267421",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Software Tools Engineering Intern",
@@ -4326,6 +4347,7 @@ export const gb: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722069792",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "FY27 Intern - GPU Formal Engineer - 6 months, Cambridge",
@@ -4340,6 +4362,7 @@ export const gb: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722595202",
         checked: "2026-12-10",
         auto: true,
+        reviewed: "2026-12-10",
       },
       {
         title: "FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge",
@@ -4354,6 +4377,7 @@ export const gb: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722594015",
         checked: "2026-12-10",
         auto: true,
+        reviewed: "2026-12-10",
       },
       {
         title: "FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge",
@@ -4369,6 +4393,7 @@ export const gb: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722247294",
         checked: "2026-11-21",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "FY27 Intern - GPU Compiler - 3 months, Cambridge",
@@ -4531,6 +4556,7 @@ export const gb: Company[] = [
         checked: "2026-12-13",
         city: "London",
         auto: true,
+        reviewed: "2026-12-13",
       },
       {
         title: "Graduate Software Engineer (July 2027 Intake)",
@@ -5325,6 +5351,7 @@ export const gb: Company[] = [
         city: "Belfast",
         workRights: true,
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "2027 Software Engineering Graduate",

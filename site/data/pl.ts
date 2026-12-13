@@ -36,6 +36,7 @@ export const pl: Company[] = [
         source: "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698",
         checked: "2026-12-13",
         auto: true,
+        reviewed: "2026-12-13",
       },
       {
         title: "Compiler Development Intern",
@@ -50,6 +51,7 @@ export const pl: Company[] = [
         source: "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478",
         checked: "2026-11-24",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Intern C++ Developer - Graphics Compute Driver (AI, HPC)",
@@ -530,6 +532,7 @@ export const pl: Company[] = [
         checked: "2026-12-04",
         city: "Lodz",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Software Engineer Internship",
@@ -863,6 +866,7 @@ export const pl: Company[] = [
         source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Internship---FrontEnd-Software-Engineer_JR00034867",
         checked: "2026-11-28",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Student Internship - Master Data Cross Domain Service",
@@ -921,6 +925,7 @@ export const pl: Company[] = [
         source: "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Data-Analytics-Graduate_REF091210W-1",
         checked: "2026-12-04",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Software Engineer Intern",
@@ -983,6 +988,7 @@ export const pl: Company[] = [
         source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714",
         checked: "2026-12-05",
         auto: true,
+        reviewed: "2026-12-05",
       },
       {
         title: "Software Engineer (C++) Internship Program (She/He/They)",
@@ -998,6 +1004,7 @@ export const pl: Company[] = [
         source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1",
         checked: "2026-12-01",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Python Developer Internship Program (She/He/They)",
@@ -1013,6 +1020,7 @@ export const pl: Company[] = [
         source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Python-Developer-Internship-Program--She-He-They-_R00360653",
         checked: "2026-11-30",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Data & AI Internship Program (She/He/They)",

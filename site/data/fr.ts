@@ -413,6 +413,7 @@ export const fr: Company[] = [
         checked: "2026-12-04",
         language: "French",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Software Engineering Intern - Fullstack (x/f/m) - Paris",
@@ -1464,6 +1465,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         city: "Toulouse",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Stage Ingénieur : Vérification d’architectures d’interconnexion pour SoC automobiles (F/H)",
@@ -1479,6 +1481,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         city: "Toulouse",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Stage Ingénieur : L'IA appliquée à l'implémentation physique des circuits numériques (F/H)",
@@ -1538,6 +1541,7 @@ export const fr: Company[] = [
         checked: "2026-12-09",
         city: "Toulouse",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage ingénieur : Analyse de la consommation et optimisation des tests pour les System-on-Chip  (SoC) de nouvelle génération (H/F)",
@@ -1939,6 +1943,7 @@ export const fr: Company[] = [
         checked: "2026-12-01",
         language: "French",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "ATR – Internship 2027 – AI and structural in -service repairs",
@@ -1971,6 +1976,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Stage 2027 - AI Solution Development (m/f)",
@@ -2382,6 +2388,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-12",
       },
       {
         title: "Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand",
@@ -2399,6 +2406,7 @@ export const fr: Company[] = [
         city: "Aubière",
         language: "French",
         auto: true,
+        reviewed: "2026-12-12",
       },
       {
         title: "Stage - Développeur.se Full Stack Services Financiers - Paris",
@@ -2416,6 +2424,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-12-12",
       },
       {
         title: "Stage - Ingénieur/ Développement - Défense & Sécurité - Aix-en-Provence",
@@ -2552,6 +2561,7 @@ export const fr: Company[] = [
         city: "Annecy",
         language: "French",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson",
@@ -2568,6 +2578,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Stage : Ingénieur/e Système – Défense & Sécurité - Le Plessis-Robinson",
@@ -2584,6 +2595,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Stage - UX, développement React et déploiement de Crimson PICS, solution numérique de gestion de crise - Défense & Sécurité - Toulouse",
@@ -2750,6 +2762,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage Développeur.se C# - Services Financiers - Strasbourg",
@@ -2766,6 +2779,7 @@ export const fr: Company[] = [
         city: "Strasbourg",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développeur/se .NET - Services financiers - Lille",
@@ -2782,6 +2796,7 @@ export const fr: Company[] = [
         city: "Villeneuve-d'Ascq",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Concepteur(trice) / Développeur(se) GMAO Carl - Business Line Solutions & Expertises - Toulouse",
@@ -2798,6 +2813,7 @@ export const fr: Company[] = [
         city: "Colomiers",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développeur/ se C++ Qt - Mise en place de fonctionnalités dans le produit BOREADES - Défense & Sécurité - Toulon",
@@ -2815,6 +2831,7 @@ export const fr: Company[] = [
         city: "La Garde",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développeur / se C++/QT - IA - Implémentation d'un chatbot dans le produit BOREADES - Défense & Sécurité - Toulon",
@@ -2832,6 +2849,7 @@ export const fr: Company[] = [
         city: "La Garde",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Passerelle d'interconnexion de simulateurs - Défense & Sécurité - Aix en Provence",
@@ -2848,6 +2866,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel de conception de Réseau L16 - Défense & Sécurité - Aix en Provence",
@@ -2864,6 +2883,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel d’extraction de trames LDT - Défense & Sécurité - Aix en Provence",
@@ -2880,6 +2900,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée - Défense & Sécurité - Aix en Provence",
@@ -2896,6 +2917,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur /e Développement C# / React - Refonte des outils OVI/OEM2 - Défense & Sécurité - Bordeaux",
@@ -2912,6 +2934,7 @@ export const fr: Company[] = [
         city: "Mérignac",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur(e) Développement d’Applications pour la Surveillance de l’Espace - Spatial - Toulouse",
@@ -2929,6 +2952,7 @@ export const fr: Company[] = [
         city: "Toulouse",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développeur/se .NET - BL Région - Aix-en-Provence",
@@ -2946,6 +2970,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur Full Stack - Services Financiers - Nantes",
@@ -2962,6 +2987,7 @@ export const fr: Company[] = [
         city: "Nantes",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur Full Stack - Services Financiers - Brest",
@@ -2978,6 +3004,7 @@ export const fr: Company[] = [
         city: "Guipavas",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développement Applicatif Scientifique - Nucléaire - Lyon",
@@ -2994,6 +3021,7 @@ export const fr: Company[] = [
         city: "Lyon",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Concepteur(trice) / Développeur(se) GMAO Maximo - Business Line Solutions et Expertises - Toulouse",
@@ -3010,6 +3038,7 @@ export const fr: Company[] = [
         city: "Colomiers",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage Développement Logiciel d’un outil de statistique - Défense & Sécurité - Le Plessis-Robinson/Rungis",
@@ -3026,6 +3055,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
@@ -3043,6 +3073,7 @@ export const fr: Company[] = [
         city: "Biot",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage – Sécurisation d'une plateforme de traitement de données Kubernetes - Spatial - Toulouse",
@@ -3060,6 +3091,7 @@ export const fr: Company[] = [
         city: "Toulouse",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage – Étude et mise en place d'une solution de système de fichiers partagé pour un cluster Kubernetes - Spatial - Toulouse",
@@ -3077,6 +3109,7 @@ export const fr: Company[] = [
         city: "Toulouse",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développement Applicatif - Nucléaire - Lyon",
@@ -3093,6 +3126,7 @@ export const fr: Company[] = [
         city: "Lyon",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Ingénieur(e) Intelligence Artificielle - IA Générative, Agents IA, LLM & RAG - Business Line Solutions & Expertises - Toulouse",
@@ -3109,6 +3143,7 @@ export const fr: Company[] = [
         city: "Colomiers",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes",
@@ -3125,6 +3160,7 @@ export const fr: Company[] = [
         city: "Nantes",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Data Engineer - Services Publics - Nantes",
@@ -3141,6 +3177,7 @@ export const fr: Company[] = [
         city: "Nantes",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France",
@@ -3157,6 +3194,7 @@ export const fr: Company[] = [
         city: "Courbevoie",
         language: "French",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis",
@@ -3174,6 +3212,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Stage - Data Engineer - Services Financiers - Ile-de-France",
@@ -3191,6 +3230,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Stage - Analyste VOC - Cybersécurité - Île-De-France",
@@ -3207,6 +3247,7 @@ export const fr: Company[] = [
         city: "Courbevoie",
         language: "French",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Stage - Ingénieur(e) Cybersécurité Industrielle - Aix-en-Provence",
@@ -3223,6 +3264,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Stage - Développeur(se) Java  - Services Financiers - Orléans",
@@ -4069,6 +4111,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Ingénieur Localisation IR-UWB, Radar & ToF - Stage (H/F)",
@@ -4084,6 +4127,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Stage Ingénieur RF (H/F)",
@@ -4099,6 +4143,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Ingénieur électronique antennes radiofréquences (H/F) - Stage – antenne satellite",
@@ -4128,6 +4173,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Développeur d’outils de modélisation électronique et systèmes basse fréquence (H/F) - Stage",
@@ -4143,6 +4189,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Ingénieur électronique antennes radiofréquences (H/F) - Stage",
@@ -4158,6 +4205,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Ingénieur(e) électronique (H/F) – Stage",
@@ -4173,6 +4221,7 @@ export const fr: Company[] = [
         checked: "2026-12-11",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Ingénieur Intégration Logiciel UWB Radar (H/F) – Stage",
@@ -4188,6 +4237,7 @@ export const fr: Company[] = [
         checked: "2026-12-09",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage",
@@ -4204,6 +4254,7 @@ export const fr: Company[] = [
         checked: "2026-12-13",
         language: "French",
         auto: true,
+        reviewed: "2026-12-09",
       },
       {
         title: "Ingénieur(e) Informatique(H/F) - Stage",

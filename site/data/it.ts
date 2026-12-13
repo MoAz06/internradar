@@ -563,6 +563,7 @@ export const it: Company[] = [
         source: "https://jobs.ericsson.com/careers/job/563121776776876",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Core Network Engineer Intern",
@@ -578,6 +579,7 @@ export const it: Company[] = [
         checked: "2026-12-11",
         city: "Rome",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Junior IT Systems& Automation Intern RM",
@@ -666,6 +668,7 @@ export const it: Company[] = [
         checked: "2026-12-11",
         city: "Bari",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Analog Design Engineering Intern",
@@ -681,6 +684,7 @@ export const it: Company[] = [
         checked: "2026-12-11",
         city: "Catania",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Analog Design Engineering Intern",
@@ -695,6 +699,7 @@ export const it: Company[] = [
         source: "https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268180",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Digital Design Engineering Intern",
@@ -928,6 +933,7 @@ export const it: Company[] = [
         source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Digital-IC-Design-Engineer--Intern_2604105",
         checked: "2026-12-13",
         auto: true,
+        reviewed: "2026-12-13",
       },
       {
         title: "Analog IC Design Engineer, Intern",
@@ -943,6 +949,7 @@ export const it: Company[] = [
         source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779",
         checked: "2026-12-13",
         auto: true,
+        reviewed: "2026-12-13",
       },
       {
         title: "Firmware Engineering Intern",

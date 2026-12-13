@@ -74,6 +74,7 @@ export const pt: Company[] = [
         checked: "2026-12-01",
         city: "Ovar",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Academic Internship in Computer Science (f/m/div.)",
@@ -103,6 +104,7 @@ export const pt: Company[] = [
         checked: "2026-12-10",
         city: "Ovar",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: AI & Automation Development (f/m/div.)",
@@ -119,6 +121,7 @@ export const pt: Company[] = [
         checked: "2026-11-27",
         city: "Aveiro",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: C# Developer (f/m/div.)",
@@ -134,6 +137,7 @@ export const pt: Company[] = [
         checked: "2026-11-20",
         city: "Ovar",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.)",
@@ -149,6 +153,7 @@ export const pt: Company[] = [
         checked: "2026-11-29",
         city: "Ovar",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)",
@@ -165,6 +170,7 @@ export const pt: Company[] = [
         checked: "2026-11-20",
         city: "Aveiro",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: AI Software Engineer (f/m/div.)",
@@ -181,6 +187,7 @@ export const pt: Company[] = [
         checked: "2026-12-06",
         city: "Aveiro",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: iOS Developer (f/m/div.)",
@@ -197,6 +204,7 @@ export const pt: Company[] = [
         checked: "2026-11-20",
         city: "Aveiro",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship: Android Developer (f/m/div.)",
@@ -212,6 +220,7 @@ export const pt: Company[] = [
         checked: "2026-11-20",
         city: "Aveiro",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.)",

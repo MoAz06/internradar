@@ -492,6 +492,7 @@ export const ie: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722561204",
         checked: "2026-12-10",
         auto: true,
+        reviewed: "2026-12-10",
       },
       {
         title: "FY27 Intern - IT Artificial Intelligence & Automation - Up to 8 Months, Cork",
@@ -506,6 +507,7 @@ export const ie: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722246579",
         checked: "2026-12-03",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork",

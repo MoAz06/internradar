@@ -468,6 +468,7 @@ export const de: Company[] = [
         city: "Reutlingen",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement",
@@ -485,6 +486,7 @@ export const de: Company[] = [
         city: "Dresden",
         language: "German",
         auto: true,
+        reviewed: "2026-12-10",
       },
       {
         title: "Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions",
@@ -577,6 +579,7 @@ export const de: Company[] = [
         city: "Abstatt",
         language: "German",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Praktikum im Bereich Software Engineering",
@@ -594,6 +597,7 @@ export const de: Company[] = [
         city: "Immenstadt im Allgäu",
         language: "German",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems",
@@ -610,6 +614,7 @@ export const de: Company[] = [
         checked: "2026-12-01",
         city: "Renningen",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion",
@@ -641,6 +646,7 @@ export const de: Company[] = [
         city: "Waltenhofen",
         language: "German",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Master Thesis AI-based Sensorless Edrive Control",
@@ -657,6 +663,7 @@ export const de: Company[] = [
         checked: "2026-11-28",
         city: "Renningen",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum Softwareentwicklung und Datenanalyse",
@@ -674,6 +681,7 @@ export const de: Company[] = [
         city: "Ansbach",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems",
@@ -691,6 +699,7 @@ export const de: Company[] = [
         city: "Ansbach",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Werkstudent in der Hardware-Entwicklung für Technologiebewertung und Benchmarking bei Bosch eBike Systems (w/m/div.)",
@@ -708,6 +717,7 @@ export const de: Company[] = [
         city: "Reutlingen",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum im Bereich Digital Engineering & AI",
@@ -725,6 +735,7 @@ export const de: Company[] = [
         city: "Leinfelden-Echterdingen",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Master Thesis Physically Informed Machine Learning Based System Identification in MEMS Gyroscopes",
@@ -741,6 +752,7 @@ export const de: Company[] = [
         checked: "2026-12-11",
         city: "Reutlingen",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum im Bereich agentische KI für die automatisierte Codegenerierung in sicherheitskritischer Embedded-Software (w/m/div.)",
@@ -758,6 +770,7 @@ export const de: Company[] = [
         city: "Schwieberdingen",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Mandatory Internship Full-Stack Development for Release Automation of Automotive Embedded Middleware Software",
@@ -774,6 +787,7 @@ export const de: Company[] = [
         checked: "2026-12-06",
         city: "Abstatt",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Mandatory Internship in State of Health Aware Bidirectional Charging Algorithm Development",
@@ -790,6 +804,7 @@ export const de: Company[] = [
         checked: "2026-11-20",
         city: "Schwieberdingen",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum Softwareentwicklung für Bosch eBike Systems ABS",
@@ -807,6 +822,7 @@ export const de: Company[] = [
         city: "Reutlingen",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Working Student in Automotive Security (f/m/div.)",
@@ -823,6 +839,7 @@ export const de: Company[] = [
         checked: "2026-12-11",
         city: "Stuttgart",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum im Bereich Enterprise Data & AI im Sondermaschinenbau",
@@ -840,6 +857,7 @@ export const de: Company[] = [
         city: "Stuttgart",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Internship in MEMS & Electronics – Development, Characterization, and Prototyping",
@@ -856,6 +874,7 @@ export const de: Company[] = [
         checked: "2026-12-05",
         city: "Reutlingen",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Werkstudent im Testlabor – Hardware & Automation (w/m/div.)",
@@ -873,6 +892,7 @@ export const de: Company[] = [
         city: "Hildesheim",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Thesis AI Agent for Automated Machine Diagnostics and Root-Cause Analysis",
@@ -889,6 +909,7 @@ export const de: Company[] = [
         checked: "2026-11-20",
         city: "Elchingen",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Werkstudent IT (w/m/div.)",
@@ -905,6 +926,7 @@ export const de: Company[] = [
         city: "Arnstadt",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Werkstudent Data Engineering & Backend (w/m/div.)",
@@ -922,6 +944,7 @@ export const de: Company[] = [
         city: "Wernau",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Werkstudent Data Analytics & Business Intelligence (w/m/div.)",
@@ -939,6 +962,7 @@ export const de: Company[] = [
         city: "Gunzenhausen",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Mandatory Internship Automotive Networking Innovation and Software-Defined Vehicle Technologies",
@@ -955,6 +979,7 @@ export const de: Company[] = [
         checked: "2026-11-28",
         city: "Stuttgart",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Internship in Development of an AI-Based Competitive Database and Product Matching Tool",
@@ -971,6 +996,7 @@ export const de: Company[] = [
         checked: "2026-12-05",
         city: "Ulm",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Junior Managers Program (Trainee) - Start your Leadership Journey in Information Technology",
@@ -1112,6 +1138,7 @@ export const de: Company[] = [
         checked: "2026-12-12",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-12",
       },
       {
         title: "Master Thesis - Real Time Signal Processing for Embedded Systems (f/m/div)",
@@ -1127,6 +1154,7 @@ export const de: Company[] = [
         checked: "2026-12-12",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-12",
       },
       {
         title: "Werkstudent – Digitalisierung und Datenanalyse in der Metrology (w/m/div)",
@@ -1144,6 +1172,7 @@ export const de: Company[] = [
         city: "Dresden",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Werkstudent - Datenanalyse und Stabilität im Wafertest (w/m/div)",
@@ -1161,6 +1190,7 @@ export const de: Company[] = [
         city: "Dresden",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div)",
@@ -1191,6 +1221,7 @@ export const de: Company[] = [
         checked: "2026-12-05",
         city: "Dresden",
         auto: true,
+        reviewed: "2026-12-05",
       },
       {
         title: "Working Student - Automation and AI Engineering for Support Workflows (f/m/div)",
@@ -1236,6 +1267,7 @@ export const de: Company[] = [
         checked: "2026-12-03",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Working Student – R&D Software Development & Agentic Workflows (f/m/div)",
@@ -1252,6 +1284,7 @@ export const de: Company[] = [
         checked: "2026-12-03",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-04",
       },
       {
         title: "Working Student - Portfolio Management Support for Data Analytics (f/m/div)",
@@ -1299,6 +1332,7 @@ export const de: Company[] = [
         checked: "2026-11-24",
         city: "Munich",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Master Thesis - SiC for Data Center Cooling (f/m/div)",
@@ -1314,6 +1348,7 @@ export const de: Company[] = [
         checked: "2026-11-24",
         city: "Munich",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Working Student - Quality Assurance & Software Testing (f/m/div)",
@@ -1738,6 +1773,7 @@ export const de: Company[] = [
         checked: "2026-11-27",
         city: "Berlin",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "2027 Software Dev Engineer Intern - Germany",
@@ -2620,6 +2656,7 @@ export const de: Company[] = [
         city: "Regensburg",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Praktikum - Analyse Entwicklungsbereich Fahrerassistenzsysteme",
@@ -2636,6 +2673,7 @@ export const de: Company[] = [
         city: "Ingolstadt",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Praktikum - Optoelektronik & digitale Signalverarbeitung",
@@ -2652,6 +2690,7 @@ export const de: Company[] = [
         city: "Ingolstadt",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Praktikum – Tech Scouting / Emerging Technologies",
@@ -2684,6 +2723,7 @@ export const de: Company[] = [
         checked: "2026-11-20",
         city: "Babenhausen",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum im Bereich Software-Entwicklung - REF8204W",
@@ -2700,6 +2740,7 @@ export const de: Company[] = [
         city: "Ingolstadt",
         language: "German",
         auto: true,
+        reviewed: "2026-11-21",
       },
       {
         title: "Praktikum - embedded Software-Entwicklung",
@@ -2903,6 +2944,7 @@ export const de: Company[] = [
         checked: "2026-12-11",
         language: "German",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "Working Student (f/m/d) LLM Wiki & Agentic AI Knowledge Systems",
@@ -3031,6 +3073,7 @@ export const de: Company[] = [
         source: "https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481",
         checked: "2026-12-13",
         auto: true,
+        reviewed: "2026-12-13",
       },
       {
         title: "MLIR Compiler Engineering Undergraduate Intern (f/m/d)",
@@ -3176,6 +3219,7 @@ export const de: Company[] = [
         source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967",
         checked: "2026-11-23",
         auto: true,
+        reviewed: "2026-11-25",
       },
       {
         title: "Developer Technology Engineering Intern - Compute Performance",
@@ -3268,6 +3312,7 @@ export const de: Company[] = [
         city: "Sulzbach Am Taunus",
         workRights: true,
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany",
@@ -3282,6 +3327,7 @@ export const de: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722334540",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany",
@@ -3387,6 +3433,7 @@ export const de: Company[] = [
         checked: "2026-11-27",
         city: "Gilching",
         auto: true,
+        reviewed: "2026-12-03",
       },
       {
         title: "MSc or BSc Thesis / Internship (m/f/d) AI for Intent-Based Networking",
@@ -3657,6 +3704,7 @@ export const de: Company[] = [
         source: "https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/Analog-Design-Engineering-Intern_R267032-1",
         checked: "2026-12-11",
         auto: true,
+        reviewed: "2026-12-11",
       },
       {
         title: "RF & Embedded Software Intern",
