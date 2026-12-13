@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-199-blue) ![roles](https://img.shields.io/badge/roles-1225-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-200-blue) ![roles](https://img.shields.io/badge/roles-1227-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1180,8 +1180,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Celonis](companies/celonis-madrid.md) | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 4 Dec |
 | [Celonis](companies/celonis-madrid.md) | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 29 Nov |
 | [ICEYE](companies/iceye-valencia.md) | Engineering Intern - HAPS | Valencia | 🟢 | – | Talent call, hiring manager, task or case study for technical roles, team, leadership | Not stated | 13 Dec |
+| [Nexthink](companies/nexthink-madrid.md) | Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
+| [Nexthink](companies/nexthink-madrid.md) | Java Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
 
-17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
