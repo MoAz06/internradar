@@ -70,6 +70,7 @@ export const nl: Company[] = [
       { url: "https://optiver.com/join-us/students/", checked: "2026-11-16" },
       { url: "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/amsterdam/quantitative-research-internship-2027-start/", checked: "2026-11-16" },
       { url: "https://optiver.com/join-us/jobs/technology/amsterdam/fpga-internship-2027-start/", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/optiverus", checked: "2026-12-13" },
     ],
   },
   {
@@ -189,6 +190,7 @@ export const nl: Company[] = [
     reports: [],
     sources: [
       { url: "https://www.flowtraders.com/careers", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/flowtraders", checked: "2026-12-13" },
     ],
     notes: [
       "The careers page lists internships only in Trading (Amsterdam and New York), none in software, on the date checked.",
@@ -622,6 +624,7 @@ export const nl: Company[] = [
       { url: "https://careers.bol.com/nl/vacatures/stage-ai-innovatie-en-creatieve-technologie/8905222002/", checked: "2026-11-16" },
       { url: "https://careers.bol.com/en/about-bol/application-process/", checked: "2026-11-16" },
       { url: "https://careers.bol.com/en/about-bol/frequently-asked-questions/", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/bolcom", checked: "2026-12-13" },
     ],
   },
   {
@@ -812,6 +815,7 @@ export const nl: Company[] = [
       { url: "https://miro.com/careers/how-we-hire/", checked: "2026-11-16" },
       { url: "https://miro.com/careers/life-at-miro/hiring-101/amsterdam-is-calling-join-miros-graduate-program-and-kickstart-your-career/", checked: "2026-11-16" },
       { url: "https://miro.com/careers/open-positions/", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/realtimeboardglobal", checked: "2026-12-13" },
     ],
   },
   {
@@ -1018,6 +1022,7 @@ export const nl: Company[] = [
       { url: "https://careers.ing.com/en/working-in-the-netherlands-recruitment-faq", checked: "2026-11-16" },
       { url: "https://careers.ing.com/en/nl-working-in-the-netherlands-early-careers", checked: "2026-11-16" },
       { url: "https://careers.ing.com/en/tech-traineeship", checked: "2026-11-16" },
+      { url: "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR", checked: "2026-12-13" },
     ],
   },
   {

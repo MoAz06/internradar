@@ -19,6 +19,8 @@ const eightfold: Record<string, string> = {
   "careers.qualcomm.com": "qualcomm.com",
   "jobs.infineon.com": "infineon.com",
   "jobs.ericsson.com": "ericsson.com",
+  // the search wants the company's long domain: with st.com it answers 404
+  "stmicroelectronics.eightfold.ai": "stmicroelectronics.com",
 };
 
 export function boardKey(b: Board): string {
@@ -50,7 +52,8 @@ export function boardOf(url: string): Board | null {
   if (h === "jobs.smartrecruiters.com" || h === "careers.smartrecruiters.com") return parts[0] ? { ats: "smartrecruiters", board: parts[0] } : null;
   if (h === "api.smartrecruiters.com" && parts[2]) return { ats: "smartrecruiters", board: parts[2] };
   if (h === "amazon.jobs" || h === "www.amazon.jobs") return { ats: "amazon" };
-  if (h.endsWith(".oraclecloud.com")) {
+  // Danske Bank's board is on Oracle's EU cloud, .oraclecloud.eu
+  if (h.endsWith(".oraclecloud.com") || h.endsWith(".oraclecloud.eu")) {
     const site = u.pathname.match(/\/sites\/([^/]+)/)?.[1];
     return site ? { ats: "oracle", origin: u.origin, site } : null;
   }

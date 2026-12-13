@@ -31,5 +31,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 
 - https://danskebank.com/careers/students-and-graduates/internships checked 2026-11-17
 - https://danskebank.com/careers/students-and-graduates/internships/internship-in-software-engineering-aarhus checked 2026-11-17
+- https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/jobs checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

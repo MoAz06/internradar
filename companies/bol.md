@@ -40,5 +40,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.bol.com/nl/vacatures/stage-ai-innovatie-en-creatieve-technologie/8905222002/ checked 2026-11-16
 - https://careers.bol.com/en/about-bol/application-process/ checked 2026-11-16
 - https://careers.bol.com/en/about-bol/frequently-asked-questions/ checked 2026-11-16
+- https://job-boards.greenhouse.io/bolcom checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

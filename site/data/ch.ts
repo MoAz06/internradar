@@ -553,6 +553,7 @@ export const ch: Company[] = [
       { url: "https://www.swisscom.ch/en/about/career/vocational-training-study/studierende-absolvierende/praktikum.html", checked: "2026-11-16" },
       { url: "https://www.swisscom.ch/en/about/career/application.html", checked: "2026-11-16" },
       { url: "https://www.swisscom.ch/en/about/career/faq.html", checked: "2026-11-16" },
+      { url: "https://swisscom.wd103.myworkdayjobs.com/SwisscomExternalCareers", checked: "2026-12-13" },
     ],
   },
   {

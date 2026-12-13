@@ -39,5 +39,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.swisscom.ch/en/about/career/vocational-training-study/studierende-absolvierende/praktikum.html checked 2026-11-16
 - https://www.swisscom.ch/en/about/career/application.html checked 2026-11-16
 - https://www.swisscom.ch/en/about/career/faq.html checked 2026-11-16
+- https://swisscom.wd103.myworkdayjobs.com/SwisscomExternalCareers checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

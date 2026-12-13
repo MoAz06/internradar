@@ -97,6 +97,7 @@ export const dk: Company[] = [
     sources: [
       { url: "https://danskebank.com/careers/students-and-graduates/internships", checked: "2026-11-17" },
       { url: "https://danskebank.com/careers/students-and-graduates/internships/internship-in-software-engineering-aarhus", checked: "2026-11-17" },
+      { url: "https://ejqi.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1001/jobs", checked: "2026-12-13" },
     ],
   },
   {

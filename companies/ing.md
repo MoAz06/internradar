@@ -40,5 +40,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.ing.com/en/working-in-the-netherlands-recruitment-faq checked 2026-11-16
 - https://careers.ing.com/en/nl-working-in-the-netherlands-early-careers checked 2026-11-16
 - https://careers.ing.com/en/tech-traineeship checked 2026-11-16
+- https://ing.wd3.myworkdayjobs.com/ICSGBLCOR checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

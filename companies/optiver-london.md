@@ -38,5 +38,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.optiver.com/join-us/jobs/8713435002/ checked 2026-11-16
 - https://www.optiver.com/join-us/jobs/8585609002/ checked 2026-11-16
 - https://www.optiver.com/join-us/stories/optiver-europe-recruitment-faq/ checked 2026-11-16
+- https://job-boards.greenhouse.io/optiverus checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

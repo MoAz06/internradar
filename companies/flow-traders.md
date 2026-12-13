@@ -36,5 +36,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 ## Sources
 
 - https://www.flowtraders.com/careers checked 2026-11-16
+- https://job-boards.greenhouse.io/flowtraders checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

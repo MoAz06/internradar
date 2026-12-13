@@ -35,5 +35,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 
 - https://jobs.nokia.com/en/sites/CX_1/job/41680 checked 2026-11-17
 - https://www.nokia.com/careers/ checked 2026-11-17
+- https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

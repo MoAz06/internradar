@@ -39,5 +39,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://miro.com/careers/how-we-hire/ checked 2026-11-16
 - https://miro.com/careers/life-at-miro/hiring-101/amsterdam-is-calling-join-miros-graduate-program-and-kickstart-your-career/ checked 2026-11-16
 - https://miro.com/careers/open-positions/ checked 2026-11-16
+- https://job-boards.greenhouse.io/realtimeboardglobal checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

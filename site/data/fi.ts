@@ -39,6 +39,7 @@ export const fi: Company[] = [
     sources: [
       { url: "https://jobs.nokia.com/en/sites/CX_1/job/41680", checked: "2026-11-17" },
       { url: "https://www.nokia.com/careers/", checked: "2026-11-17" },
+      { url: "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs", checked: "2026-12-13" },
     ],
   },
   {
