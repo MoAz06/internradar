@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-195-blue) ![roles](https://img.shields.io/badge/roles-1214-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-196-blue) ![roles](https://img.shields.io/badge/roles-1219-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -664,8 +664,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-munich.md) | RF & Embedded Software Intern | Munich | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Tape-Out Engineering | Dresden | 🟢 | As soon as possible | Not stated | Not stated | 11 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Digital Design & Microelectronics | Dresden | 🟢 | From 1 Feb 2027 | Not stated | Not stated | 11 Dec |
+| [Snowflake](companies/snowflake-berlin.md) | Software Engineer Intern - Berlin (2027) | Berlin | 🟢 | February 2027 or later, flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 
-34 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+35 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="switzerland"></a>
 ## 🇨🇭 Switzerland
@@ -742,8 +743,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Data Science, AI & Analytics | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [ABB](companies/abb-baden-dattwil.md) | Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) | Baden-Dättwil | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Hewlett Packard Enterprise](companies/hpe-wallisellen.md) | OpenCLIC GPU Engineer - Phd Intern | Wallisellen, near Zurich | 🟢 | – | Not stated | Not stated | 12 Dec |
+| [Snowflake](companies/snowflake-zurich.md) | Software Engineer Intern - Zurich (2027) | Zurich | 🟢 | January 2027 or later, flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 
-23 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+24 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="ireland"></a>
 ## 🇮🇪 Ireland
@@ -1265,8 +1267,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship in AI Application Team (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship – Java Development (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 1 Dec |
 | [Graphcore](companies/graphcore-gdansk.md) | Cloud Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 3 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineer Intern AI/ML - Warsaw (2027) | Warsaw | 🟢 | – | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 
-17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="austria"></a>
 ## 🇦🇹 Austria
