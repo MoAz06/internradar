@@ -9,8 +9,8 @@ import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
 import type { Company } from "../data/types.ts";
 import { early, jobId, lastNightFirst, postingKey, techTitle, type Found } from "../lib/boards.ts";
-import { addSkip, addSource, editRole, insertEntry, removeRole } from "../lib/dataFile.ts";
-import { autoRole, morningIssue, postingLanguage, tickedIn } from "../lib/autoRole.ts";
+import { addSkip, addSource, editRole, insertEntry, markReviewed, removeRole } from "../lib/dataFile.ts";
+import { autoRole, listedIn, morningIssue, postingLanguage, tickedIn } from "../lib/autoRole.ts";
 import { placeOf, titlePlace } from "../lib/places.ts";
 import { workdayPathPlace } from "../lib/readBoard.ts";
 import { jobRefs, srLink } from "../lib/sameJob.ts";
@@ -489,6 +489,21 @@ test("the morning issue: tick a role and it is read back", () => {
   assert.ok(!body.includes("—"), "no em dash");
   assert.deepEqual(tickedIn(body), [], "nothing ticked yet");
   assert.deepEqual(tickedIn(body.replace("- [ ]", "- [x]")), [a.role.source]);
+  assert.deepEqual(listedIn(body), [a.role.source]);
+  assert.deepEqual(listedIn(body.replace("- [ ]", "- [x]")), [a.role.source], "ticked or not");
+});
+
+test("the morning check marks the roles it kept", () => {
+  const text = readFileSync(join(dataDir, "nl.ts"), "utf8").replace(/\r\n/g, "\n");
+  const role = { title: "Auto Role", kind: "Internship", field: "Software", status: "open", applications: "Open", start: "", eligibility: "", process: "", reapply: "", source: "https://example.com/auto", checked: today, auto: true };
+  const withRole = insertEntry(text, "optiver", "roles", role)!;
+  const kept = markReviewed(withRole, role.source, "2026-11-19")!;
+  assert.equal(kept, withRole.replace("        auto: true,\n", '        auto: true,\n        reviewed: "2026-11-19",\n'));
+  assert.equal(markReviewed(kept, role.source, "2026-11-20"), kept, "the first day stays");
+  assert.equal(markReviewed(text, role.source, "2026-11-19"), null, "not in this file");
+  // a role a person filled in has no auto line: nothing to mark
+  const byHand = insertEntry(text, "optiver", "roles", { ...role, auto: undefined })!;
+  assert.equal(markReviewed(byHand, role.source, "2026-11-19"), null);
 });
 
 test("taking a role out of a data file, changing one, and the skip list", () => {

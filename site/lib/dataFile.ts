@@ -114,6 +114,32 @@ export function editRole(text: string, url: string, edit: (block: string) => str
   return text.slice(0, b.start) + edit(text.slice(b.start, b.end)) + text.slice(b.end);
 }
 
+/** Marks the roles with this posting link that the nightly run put on (`auto: true`) as kept in the morning check of
+ * `day`: a `reviewed` line under `auto`. A role marked before keeps its day. null when no such role is in this file. */
+export function markReviewed(text: string, url: string, day: string): string | null {
+  const needle = `source: ${JSON.stringify(url)},`;
+  const auto = "\n        auto: true,";
+  let out = text;
+  let found = false;
+  for (let from = 0; ; ) {
+    const at = out.indexOf(needle, from);
+    if (at < 0) break;
+    const start = out.lastIndexOf("\n      {\n", at);
+    const end = out.indexOf("\n      },", at);
+    if (start < 0 || end < 0) break;
+    const block = out.slice(start, end);
+    from = end;
+    if (!block.includes(auto)) continue;
+    found = true;
+    if (block.includes("\n        reviewed: ")) continue;
+    const i = start + block.indexOf(auto) + auto.length;
+    const line = `\n        reviewed: ${JSON.stringify(day)},`;
+    out = out.slice(0, i) + line + out.slice(i);
+    from += line.length;
+  }
+  return found ? out : null;
+}
+
 /** Adds a posting to data/skip.ts, so the nightly run never brings it back. */
 export function addSkip(text: string, url: string, why: string): string {
   if (text.includes(`url: ${JSON.stringify(url)}`)) return text;

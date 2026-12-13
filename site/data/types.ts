@@ -32,9 +32,12 @@ export type Role = {
   language?: string;
   /** The posting says it doesn't sponsor visas, or that you need the right to work there already. */
   workRights?: boolean;
-  /** Put on the list straight from the job board by the nightly run, and not looked at by a person yet.
+  /** Put on the list straight from the job board by the nightly run; `reviewed` says when a person kept it.
    * Such a role leaves start, eligibility, process and reapply empty: the company page has the process. */
   auto?: boolean;
+  /** For a role with `auto`: the day its morning issue was closed without it ticked (YYYY-MM-DD). A person saw then
+   * that the posting is real and plainly a tech role for students or graduates; the empty fields stay empty. */
+  reviewed?: string;
 };
 
 export type CandidateReport = {

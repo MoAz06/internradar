@@ -4,7 +4,8 @@
 // kind and field from the title, and a deadline or duration when the posting names exactly one. Who can apply,
 // the process and the re-apply rule stay empty: the site shows "on the posting" and the company's own process.
 // Anything the rules below aren't sure about stays a draft for a person. Every role put on this way is in the
-// next morning's issue, where a wrong one is taken off with one tick.
+// next morning's issue, where a wrong one is taken off with one tick; closing that issue marks the rest as kept
+// (`reviewed`), and the site then says a person saw they are tech roles. The empty fields stay empty.
 
 import type { Company, Role, RoleKind } from "../data/types.ts";
 import { division, type Found, normTitle, notTech, strongIT, strongTech } from "./boards.ts";
@@ -150,7 +151,7 @@ export function morningIssue(put: Planned[], day: string): string {
     `<!-- auto-roles: ${day} -->`,
     `Put on the list on the night of ${shortDay(day)}, straight from the job boards: ${put.length} ${put.length === 1 ? "role" : "roles"}. They are on the site now, marked as not checked by hand yet.`,
     "",
-    "Tick every role that shouldn't be on the list, then close this issue. Ticked roles come off the list and never come back. Nothing happens before you close it.",
+    "Tick every role that shouldn't be on the list, then close this issue. Ticked roles come off the list and never come back. The rest stay, and the site then says it was checked that they are tech roles, with the hiring steps not filled in yet. Nothing happens before you close it.",
     "",
     ...groups.flatMap(([head, ps]) => [
       `### ${head}`,
@@ -167,3 +168,6 @@ export function morningIssue(put: Planned[], day: string): string {
 
 /** The posting links of the roles ticked in a morning issue. */
 export const tickedIn = (body: string): string[] => [...body.matchAll(/^\s*[-*] \[[xX]\] .*<!-- url: (\S+) -->/gm)].map((m) => m[1]);
+
+/** The posting links of every role in a morning issue, ticked or not. */
+export const listedIn = (body: string): string[] => [...body.matchAll(/^\s*[-*] \[[ xX]\] .*<!-- url: (\S+) -->/gm)].map((m) => m[1]);

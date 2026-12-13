@@ -268,12 +268,17 @@ function pageList(cur: number, pages: number): (number | "gap")[] {
   return out;
 }
 
-/** The process line in a role's details. A role straight from the job board points to the company page. */
+/** The process line in a role's details. A role straight from the job board points to the company page; once the
+ * morning check kept it, the line says what that check looked at, and that the steps are still empty. */
 function Process({ x }: { x: Item }) {
   if (x.auto || !x.process)
     return (
       <>
-        Added from {x.company}&apos;s job board, not checked by hand yet.{" "}
+        {x.reviewed ? (
+          <>Added from {x.company}&apos;s job board and checked that it&apos;s a tech role; hiring steps not filled in yet.</>
+        ) : (
+          <>Added from {x.company}&apos;s job board, not checked by hand yet.</>
+        )}{" "}
         <Link href={`/companies/${x.slug}/`} className="link">
           How {x.company} hires
         </Link>

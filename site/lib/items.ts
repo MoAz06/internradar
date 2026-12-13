@@ -1,6 +1,7 @@
 import type { Field, RoleKind, Status } from "../data/types.ts";
 import type { Pay } from "../data/pay.ts";
 import type { Level } from "./eligibility.ts";
+import { longDate } from "./format.ts";
 
 /** One role as the search list on the home page needs it. Built at build time, so it holds no functions. */
 export type Item = {
@@ -52,8 +53,10 @@ export type Item = {
   languages: string[];
   /** Online test and interview tools the company names in its hiring steps ("HackerRank", "HireVue"). Empty when it names none. */
   tests: string[];
-  /** Put on the list straight from the job board, not looked at by a person yet. */
+  /** Put on the list straight from the job board. */
   auto: boolean;
+  /** Such a role kept in the morning check: a person saw it's a tech role, but its own hiring steps stay empty. */
+  reviewed: boolean;
   /** How they hire, in one short line: the role's own process, or the company's for a role without one. */
   how: string;
   /** A wait, season or test rule in a few words ("a year", "next season", "test once"), or "" when none counts for this role. */
@@ -180,6 +183,15 @@ export function shortKey(id: string): string {
     h = Math.imul(h, 0x01000193) >>> 0;
   }
   return h.toString(36);
+}
+
+/** How a role's details were looked at, for the line under them on its page. A role straight from the job board says
+ * how far the morning check went once it was kept: that it's a tech role, with its own hiring steps still empty. */
+export function checkedLine(r: { auto?: boolean; reviewed?: string; checked: string }): string {
+  if (!r.auto) return `checked ${longDate(r.checked)}`;
+  const added = `added from the job board on ${longDate(r.checked)}`;
+  if (!r.reviewed) return `${added}, not checked by hand yet`;
+  return `${added}, checked on ${longDate(r.reviewed)} that it's a tech role for students or graduates; hiring steps not filled in yet`;
 }
 
 /** A prefilled GitHub issue for a mistake in one role. Opens the form; nothing is sent until the person submits it. */

@@ -6,7 +6,8 @@
 //   --apply dir/plan.json --issue issue.md       puts them in site/data (skips any that are there by now)
 //                                                and writes the morning issue for the ones it put in
 //   --covered open.json                          the open drafts whose posting is on the list now, one number a line
-//   --review body.md                             the morning issue, closed: ticked roles come off the list for good
+//   --review body.md                             the morning issue, closed: ticked roles come off the list for good,
+//                                                the rest are marked as kept (reviewed: today)
 //
 // seen.txt is every closed draft issue: a draft closed without publishing means "not for the list".
 // open.json is `gh issue list --json number,body` of the open drafts.
@@ -17,9 +18,9 @@ import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
 import { skip } from "../data/skip.ts";
 import type { Company } from "../data/types.ts";
-import { autoRole, beforeText, morningIssue, tickedIn, type Planned } from "../lib/autoRole.ts";
+import { autoRole, beforeText, listedIn, morningIssue, tickedIn, type Planned } from "../lib/autoRole.ts";
 import type { Found } from "../lib/boards.ts";
-import { addSkip, insertEntry, removeRole } from "../lib/dataFile.ts";
+import { addSkip, insertEntry, markReviewed, removeRole } from "../lib/dataFile.ts";
 import { postingText, srRefNumber } from "../lib/postingText.ts";
 import { pickNew } from "../lib/roleDraft.ts";
 import { jobRefs } from "../lib/sameJob.ts";
@@ -144,5 +145,17 @@ if (args.includes("--review")) {
     skipText = addSkip(skipText, url, `Taken off in the check of the roles added on ${day}`);
   }
   writeFileSync(join(dataDir, "skip.ts"), skipText);
-  console.log(`${ticked.length} ticked, ${gone} taken off the list`);
+  // the rest were looked at and kept: the site says so, and that their own hiring steps are still empty
+  let kept = 0;
+  for (const url of listedIn(body).filter((u) => !ticked.includes(u))) {
+    for (const f of dataFiles()) {
+      const path = join(dataDir, f);
+      const next = markReviewed(readFileSync(path, "utf8").replace(/\r\n/g, "\n"), url, today);
+      if (next === null) continue;
+      writeFileSync(path, next);
+      kept++;
+      break;
+    }
+  }
+  console.log(`${ticked.length} ticked, ${gone} taken off the list, ${kept} marked as checked`);
 }

@@ -15,7 +15,7 @@ import Icon from "@/components/Icon";
 import { aboutMonth, type Salary } from "@/data/pay";
 import { eventsFor } from "@/lib/ics";
 import { longDate, stripProtocol } from "@/lib/format";
-import { reportUrl, roleHref, shortWhen } from "@/lib/items";
+import { checkedLine, reportUrl, roleHref, shortWhen } from "@/lib/items";
 import { inCountry, placePagesFor, whatWords } from "@/lib/landing";
 import { rolePages } from "@/lib/rolePages";
 import { og } from "@/lib/og";
@@ -178,7 +178,7 @@ export default async function RolePage({ params }: { params: Promise<Params> }) 
             {stripProtocol(r.source).split("/")[0]}
             <NewTab />
           </a>
-          , {r.auto ? `added from the job board on ${longDate(r.checked)}, not checked by hand yet` : `checked ${longDate(r.checked)}`}.
+          , {checkedLine(r)}.
           Dates and rules can change, so check the posting before you apply.{" "}
           <a href={reportUrl(x)} target="_blank" rel="noreferrer" className="underline underline-offset-2">
             Something wrong?

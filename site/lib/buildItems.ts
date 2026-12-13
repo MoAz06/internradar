@@ -104,6 +104,7 @@ export function buildItems(now = today()): Item[] {
         ...(opened[r.source] ? { posted: opened[r.source] } : {}),
         languages: r.language ? [...new Set([...languagesOf(r.eligibility), r.language])] : languagesOf(r.eligibility),
         auto: !!r.auto,
+        reviewed: !!r.auto && !!r.reviewed,
         tests: testsOf([...c.process, r.process ?? ""]),
         // the role's own line, else the company's first step that says something; the list shows one line of it
         how: (!r.auto && r.process && !/^not stated/i.test(r.process) ? r.process : companyStep(c.process))

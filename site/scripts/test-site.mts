@@ -24,7 +24,7 @@ import { toolLinks, toolPages } from "../lib/testPages.ts";
 import { companyCount, companyOf } from "../lib/companyNames.ts";
 import { totalCompanies } from "../lib/totals.ts";
 import { query, searchable } from "../lib/search.ts";
-import { countryPageHref, postedAgo, postedWords, reminderRow, roleHref, shortKey, type Item } from "../lib/items.ts";
+import { checkedLine, countryPageHref, postedAgo, postedWords, reminderRow, roleHref, shortKey, type Item } from "../lib/items.ts";
 import {
   allPlacePages, citiesOf as citiesIn, cityPages, countryPages, fieldPages, fieldPlacePages, footerCities, graduatePlacePages, inCountry, lowerField,
   placePagesFor, titleName,
@@ -243,6 +243,20 @@ test("relocation: lines that name help with moving or housing, never the ones th
   assert.ok(!rel("Visa: “Ericsson supports work permits, but you’ll need to be based in, or ready to relocate to, the location of the role you apply for.”"));
   // "international" is not about interns
   assert.ok(rel("Graduate Programme: international applicants moving to a tech hub get “visa assistance, travel costs, and your first month of accommodation (conditions apply)”.", "Graduate"));
+});
+
+test("roles from the job board: what the morning check looked at, and nothing more", () => {
+  const r = { checked: "2026-12-09" };
+  assert.equal(checkedLine(r), "checked 9 Dec 2026");
+  assert.equal(checkedLine({ ...r, auto: true }), "added from the job board on 9 Dec 2026, not checked by hand yet");
+  const kept = checkedLine({ ...r, auto: true, reviewed: "2026-12-10" });
+  assert.equal(kept, "added from the job board on 9 Dec 2026, checked on 10 Dec 2026 that it's a tech role for students or graduates; hiring steps not filled in yet");
+  // every kept role on the list was put on by the nightly run, and the data says when
+  for (const x of companies.flatMap((c) => c.roles).filter((x) => x.reviewed)) {
+    assert.ok(x.auto, x.source);
+    assert.match(x.reviewed!, /^\d{4}-\d{2}-\d{2}$/, x.source);
+  }
+  assert.ok(buildItems("2026-12-13").every((x) => !x.reviewed || x.auto));
 });
 
 test("posting age: from the day the job board says it went up", () => {
