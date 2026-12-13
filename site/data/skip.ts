@@ -35,4 +35,5 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165975204", why: "Taken off in the check of the roles added on 2026-12-09" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164258499", why: "Taken off in the check of the roles added on 2026-12-11" },
   { url: "https://jobs.lever.co/alice-bob/b6135aa8-d30a-403a-831f-2844b1b502e1", why: "Experimental physics in the lab (stray radiation, cryogenic hardware) for physics students, not a tech study" },
+  { url: "https://jobs.lever.co/brevo/3b67a6d7-a059-4906-a189-60225853c25f", why: "Sales operations: automating the monthly sales cycle and coaching the sales team, not a software or data role" },
 ];

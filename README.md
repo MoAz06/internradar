@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-193-blue) ![roles](https://img.shields.io/badge/roles-1207-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-194-blue) ![roles](https://img.shields.io/badge/roles-1208-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1014,8 +1014,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Alice & Bob](companies/alice-bob-paris.md) | Quantum Compilation Intern M/F | Paris | 🟢 | Between January and March 2027 | Not stated | Not stated | 13 Dec |
 | [Alice & Bob](companies/alice-bob-paris.md) | Quantum Compilation Intern M/F (magic state distillation) | Paris | 🟢 | Between January and March 2027 | Not stated | Not stated | 13 Dec |
 | [Alice & Bob](companies/alice-bob-paris.md) | Nanofabrication AOI software Intern M/F | Aubervilliers | 🟢 | January 2027 (ideally) | Not stated | Not stated | 13 Dec |
+| [Brevo](companies/brevo-paris.md) | Forward Deployed Engineer Intern | Paris | 🟢 | – | Talent acquisition call (30 min), interview with the RevOps manager, take-home assignment and debrief | Not stated | 13 Dec |
 
-37 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+38 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden

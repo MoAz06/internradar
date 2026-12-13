@@ -4343,4 +4343,48 @@ export const fr: Company[] = [
       "All three postings say you can apply even if you match only part of the requirements.",
     ],
   },
+  {
+    slug: "brevo-paris",
+    name: "Brevo",
+    country: "FR",
+    city: "Paris",
+    careersUrl: "https://www.brevo.com/careers/",
+    roles: [
+      {
+        title: "Forward Deployed Engineer Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Engineering school, business school or an atypical path; an internship agreement with your school; you have shipped apps, agents or integrations; fluent English.",
+        process: "Talent acquisition call (30 min), interview with the RevOps manager, take-home assignment and debrief",
+        reapply: "Not stated",
+        source: "https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "The posting lists its “candidate journey” in three steps. First, an introductory call with talent acquisition (30 minutes).",
+      "Then an interview with the RevOps manager.",
+      "Then a take-home assignment and a debrief.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure on the posting.",
+      "Perks stated: 50% of public transport costs, a sustainable mobility package and Swile meal vouchers (€12.50 a day). The posting is hybrid.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae", checked: "2026-12-13" },
+      { url: "https://jobs.lever.co/brevo", checked: "2026-12-13" },
+      { url: "https://www.brevo.com/careers/", checked: "2026-12-13" },
+    ],
+    notes: [
+      "The intern builds Brevo's internal sales tools for the PRO business unit: apps, API and MCP connectors to the CRM and other tools, and data that AI tools can use.",
+      "The posting says you don't need to code by hand, but you need to understand how a system is built (APIs, CI, deployment, data) and get it built with AI coding tools. Side projects or a deployed app are a strong plus.",
+      "Start date not stated.",
+    ],
+  },
 ];
