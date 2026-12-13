@@ -469,7 +469,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | London | 🟢 until 30 Nov | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
 | [Infineon Technologies](companies/infineon-bristol.md) | Design/Verification Engineering Trainee (f/m/div) | Bristol | 🟢 | – | Apply with your CV in English. | Not stated. You may apply to more than one position at the same time. | 3 Dec |
 
-72 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+73 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
@@ -1012,7 +1012,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) Informatique(H/F) - Stage | Toulouse | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Philips](companies/philips-paris.md) | Stage AI Scientist – Medical Synthetic Data Generation | Paris | 🟢 | By April 2027, ideally March or earlier | Not stated | Not stated | 29 Nov |
 
-36 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+37 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden

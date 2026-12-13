@@ -6149,4 +6149,27 @@ export const gb: Company[] = [
       "The Bristol site develops compute and memory IP for Infineon's AURIX chips and builds it into systems-on-chip for cars, including electric and autonomous ones. Its design and verification trainees work in System Verilog.",
     ],
   },
+  {
+    slug: "stmicroelectronics-edinburgh",
+    name: "STMicroelectronics",
+    country: "GB",
+    city: "Edinburgh",
+    careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
+    roles: [],
+    process: [
+      "Not stated. ST's Edinburgh internship postings describe the work and who can apply, not the steps after you apply.",
+      "Two postings are internships of 6 to 7 months for students on a Master's or MEng course; another is open to Bachelor's, Master's and MEng students.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: not stated in the Edinburgh postings.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://stmicroelectronics.eightfold.ai/careers", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173820266", checked: "2026-12-13" },
+    ],
+  },
 ];
