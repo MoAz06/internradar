@@ -173,6 +173,13 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     assert.equal(techTitle(t), false, t);
 });
 
+test("early titles: grads in the plural", () => {
+  // Hudson River Trading
+  assert.ok(early.test("Electronic Trading Operations Engineer - 2026/2027 Grads"));
+  assert.ok(early.test("Software Engineer (C++ or Python) – 2027 Grads"));
+  assert.ok(!early.test("Gradsoft Platform Engineer"));
+});
+
 test("the boards the last night didn't read go first, in that night's order", () => {
   const boards: [string, number][] = [["a", 1], ["b", 2], ["c", 3], ["d", 4], ["e", 5]];
   const keys = (l: [string, number][]) => l.map(([k]) => k).join(",");
