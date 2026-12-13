@@ -1181,4 +1181,44 @@ export const es: Company[] = [
       "After the programme you can move into a permanent job “if there is a strong mutual fit”.",
     ],
   },
+  {
+    slug: "prima-madrid",
+    name: "Prima",
+    country: "ES",
+    city: "Madrid",
+    careersUrl: "https://jobs.eu.lever.co/prima",
+    roles: [
+      {
+        title: "Math, Physics & Engineering Graduates",
+        kind: "Graduate",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Strong academic background in maths, physics, engineering, data science, computer science or statistics; statistics and probability; fluent English. Python and machine learning are nice to have.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.eu.lever.co/prima/9affe73b-c6ef-417a-83e5-62163d2454a1",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "The posting doesn't describe the process.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: “€50,000 - €100,000 a year”; the posting says salaries start from €50k.",
+      "Work from home, the office or a mix, and from anywhere for up to 30 days a year.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.eu.lever.co/prima/9affe73b-c6ef-417a-83e5-62163d2454a1", checked: "2026-12-13" },
+      { url: "https://jobs.eu.lever.co/prima", checked: "2026-12-13" },
+    ],
+    notes: [
+      "Prima is an online motor insurer that started in Italy and is expanding in Spain and the UK.",
+      "This is a Data Scientist job in Pricing & Underwriting Spain: risk and pricing models with machine learning. Prima says it is “the same position” as its Data Scientist posting, under a title meant to reach STEM students and graduates.",
+      "A permanent job. Start date not stated.",
+    ],
+  },
 ];

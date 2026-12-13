@@ -40,4 +40,6 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f", why: "No-code and low-code automation for business informatics students, not a software role" },
   { url: "https://jobs.ashbyhq.com/enpal/9a7314e8-4669-4491-b401-a66ed2854d0b", why: "No-code and low-code automation for business informatics students, not a software role" },
   { url: "https://jobs.ashbyhq.com/enpal/92a4b0d6-3eeb-414d-b609-7aa2d796734c", why: "No-code and low-code automation for business informatics students, not a software role" },
+  { url: "https://jobs.lever.co/alice-bob/b6135aa8-d30a-403a-831f-2844b1b502e1", why: "Experimental physics in the lab (stray radiation, cryogenic hardware) for physics students, not a tech study" },
+  { url: "https://jobs.lever.co/brevo/3b67a6d7-a059-4906-a189-60225853c25f", why: "Sales operations: automating the monthly sales cycle and coaching the sales team, not a software or data role" },
 ];

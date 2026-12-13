@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-202-blue) ![roles](https://img.shields.io/badge/roles-1230-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1249-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -189,8 +189,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern ASIC Digital Design - System IP Verification | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Graviton Research Capital](companies/graviton-amsterdam.md) | Quantitative Researcher - 2027 Graduates | AMS | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
 | [Graviton Research Capital](companies/graviton-amsterdam.md) | Quantitative Researcher PhD - 2027 Internship | AMS | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
+| [Exact](companies/exact-delft.md) | Meewerkstage Technology | Delft | 🟢 | February 2027 | Not stated | Not stated | 13 Dec |
 
-44 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+45 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="united-kingdom"></a>
 ## 🇬🇧 United Kingdom
@@ -476,8 +477,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Wayve](companies/wayve-london.md) | Research Scientist Intern - GAIA World Models | London | 🟢 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 13 Dec |
 | [Wayve](companies/wayve-london.md) | Research Scientist Intern - Reward Models & Reinforcement Learning | London | 🟢 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 13 Dec |
 | [Wayve](companies/wayve-london.md) | Intern, FORGE | London | 🟢 | – | Recruiter call, programming interview, domain interview, values interview | Not stated | 13 Dec |
+| [Prima](companies/prima-london.md) | Math, Physics & Engineering Graduates | London | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Prima](companies/prima-london.md) | Junior Software Engineer | London | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-75 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+76 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
@@ -1022,8 +1025,19 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) en intelligence artificielle embarquée (H/F) – Stage | Toulouse | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-toulouse.md) | Ingénieur(e) Informatique(H/F) - Stage | Toulouse | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Philips](companies/philips-paris.md) | Stage AI Scientist – Medical Synthetic Data Generation | Paris | 🟢 | By April 2027, ideally March or earlier | Not stated | Not stated | 29 Nov |
+| [Alice & Bob](companies/alice-bob-paris.md) | Quantum Compilation Intern M/F | Paris | 🟢 | Between January and March 2027 | Not stated | Not stated | 13 Dec |
+| [Alice & Bob](companies/alice-bob-paris.md) | Quantum Compilation Intern M/F (magic state distillation) | Paris | 🟢 | Between January and March 2027 | Not stated | Not stated | 13 Dec |
+| [Alice & Bob](companies/alice-bob-paris.md) | Nanofabrication AOI software Intern M/F | Aubervilliers | 🟢 | January 2027 (ideally) | Not stated | Not stated | 13 Dec |
+| [Brevo](companies/brevo-paris.md) | Forward Deployed Engineer Intern | Paris | 🟢 | – | Talent acquisition call (30 min), interview with the RevOps manager, take-home assignment and debrief | Not stated | 13 Dec |
+| [Doctrine](companies/doctrine-paris.md) | STAGE - Junior Fullstack Engineer - Productivity | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
+| [Doctrine](companies/doctrine-paris.md) | STAGE - Junior SRE (Foundation squad) | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
+| [Ledger](companies/ledger-paris.md) | Products Analytics Engineer - Internship | Paris | 🟢 | – | Talent acquisition interview (30 min), technical or skills assessment, final interview(s) | Not stated | 13 Dec |
+| [Pennylane](companies/pennylane-paris.md) | Software Engineering Internship (CI, AI Security & Engineering Factory) | Paris | 🟢 | March or April 2027 | Not stated | Not stated | 13 Dec |
+| [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
 
-36 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+43 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden
@@ -1184,8 +1198,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Nexthink](companies/nexthink-madrid.md) | Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
 | [Nexthink](companies/nexthink-madrid.md) | Java Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
 | [Fever](companies/fever-madrid.md) | Graduate Software Engineer | Madrid | 🟢 | – | Apply online, interview, case study or technical challenge, offer | Not stated | 13 Dec |
+| [Prima](companies/prima-madrid.md) | Math, Physics & Engineering Graduates | Madrid | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-19 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+20 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
@@ -1218,8 +1233,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - All engineering degrees (Braga) | Braga | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - French Speaker | Coimbra | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Data & AI Graduate Programme '27 | Lisbon | 🟢 | – | See the company page | Yes. Accenture Portugal’s hiring page says “Sim, podes voltar a candidatar-te” (yes, you can apply again), and each role needs a new application. | 25 Nov |
+| [Voodoo](companies/voodoo-lisbon.md) | Game Developer - Midcore Games - Internship | Lisbon | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-lisbon.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Lisbon | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
 
-6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+7 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="poland"></a>
 ## 🇵🇱 Poland
@@ -1394,8 +1411,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-italy.md) | Cloud Transformation Internship | Milan | 🟢 | – | See the company page | Yes. Accenture Italy’s hiring page says “Certo, puoi presentare nuovamente la tua candidatura” (yes, you can apply again), and each role needs a new application. | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-italy.md) | Stage ambito Testing del Software | Rome | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Enpal](companies/enpal-milan.md) | Automation & Software Developer Intern (f/m/x) | Milan | 🟢 | – | Recruiter call, deep dive, panel interview, final feedback | Not stated | 13 Dec |
+| [Musixmatch](companies/musixmatch-bologna.md) | Frontend Intern | Bologna | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Prima](companies/prima-milan.md) | Math, Physics & Engineering Graduates | Milan | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+19 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->
 
 <a id="how-to-read-this"></a>
