@@ -1,0 +1,44 @@
+# Enpal
+
+Location: Berlin, Germany
+Careers page: https://www.jobs.enpal.com/
+
+## Roles
+
+| Role | Applications | Start | Duration | Who can apply | Source | Checked |
+| --- | --- | --- | --- | --- | --- | --- |
+| Venture Development \| AI Engineering - Internship | Open, no deadline listed | Not stated | Not stated | Enrolled in or finished a technical degree such as engineering, maths or computer science; hands-on experience building and evaluating agentic tools; the basics behind modern AI, such as attention. | [link](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1) | 2026-12-13 |
+
+## Process, as the company describes it
+
+- Enpal's interview page lists four steps: a recruiter call by phone or video; a deep dive into the role with your potential manager and the team; a panel interview with your future team; then final feedback and, if it fits, an offer.
+- Enpal says the details vary by position.
+- No online test is named.
+
+## Re-apply rule
+
+Not stated
+
+## Pay, relocation, visa
+
+- Pay: no figure given.
+- Relocation: not mentioned.
+- Visa: not mentioned.
+
+## Notes
+
+- The Berlin intern works for Omniwatt, Enpal's electricity business, building AI for customer service tickets: automated answers, smart routing and help for agents.
+- Enpal's other Berlin internships with AI or automation in the title use no-code and low-code tools and are aimed at business informatics students, so they are not on this list.
+- Enpal works hybrid.
+
+## Candidate reports
+
+None yet. Went through this process? [Share what it looked like](https://internradar.eu/share/?company=enpal-berlin#form).
+
+## Sources
+
+- https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1 checked 2026-12-13
+- https://jobs.ashbyhq.com/enpal checked 2026-12-13
+- https://www.jobs.enpal.com/interview checked 2026-12-13
+
+<!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

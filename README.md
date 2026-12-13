@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1204-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-202-blue) ![roles](https://img.shields.io/badge/roles-1230-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -187,8 +187,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TomTom](companies/tomtom-amsterdam.md) | Platform Engineering Internship - Observability | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern in the field of RISC-V System-Level Verification & Validation | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern ASIC Digital Design - System IP Verification | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Graviton Research Capital](companies/graviton-amsterdam.md) | Quantitative Researcher - 2027 Graduates | AMS | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
+| [Graviton Research Capital](companies/graviton-amsterdam.md) | Quantitative Researcher PhD - 2027 Internship | AMS | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
 
-43 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+44 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="united-kingdom"></a>
 ## 🇬🇧 United Kingdom
@@ -468,8 +470,14 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Digital (Digital & Data) Analyst - London | London | 🔴 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 11 Dec |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | London | 🟢 until 30 Nov | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
 | [Infineon Technologies](companies/infineon-bristol.md) | Design/Verification Engineering Trainee (f/m/div) | Bristol | 🟢 | – | Apply with your CV in English. | Not stated. You may apply to more than one position at the same time. | 3 Dec |
+| [Graviton Research Capital](companies/graviton-london.md) | Quantitative Researcher - 2027 Graduates | London | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
+| [Graviton Research Capital](companies/graviton-london.md) | Quantitative Researcher PhD - 2027 Internship | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
+| [Quadrature Capital](companies/quadrature-london.md) | Internships | London | 🟢 | Summer 2027 | CV and cover letter, phone interview, onsite interviews in London, final interviews ending with the CEO | Not stated | 13 Dec |
+| [Wayve](companies/wayve-london.md) | Research Scientist Intern - GAIA World Models | London | 🟢 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 13 Dec |
+| [Wayve](companies/wayve-london.md) | Research Scientist Intern - Reward Models & Reinforcement Learning | London | 🟢 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 13 Dec |
+| [Wayve](companies/wayve-london.md) | Intern, FORGE | London | 🟢 | – | Recruiter call, programming interview, domain interview, values interview | Not stated | 13 Dec |
 
-72 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+75 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
@@ -659,8 +667,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-munich.md) | RF & Embedded Software Intern | Munich | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Tape-Out Engineering | Dresden | 🟢 | As soon as possible | Not stated | Not stated | 11 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Digital Design & Microelectronics | Dresden | 🟢 | From 1 Feb 2027 | Not stated | Not stated | 11 Dec |
+| [Snowflake](companies/snowflake-berlin.md) | Software Engineer Intern - Berlin (2027) | Berlin | 🟢 | February 2027 or later, flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Enpal](companies/enpal-berlin.md) | Venture Development \| AI Engineering - Internship | Berlin | 🟢 | – | Recruiter call, deep dive, panel interview, final feedback | Not stated | 13 Dec |
 
-34 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+36 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="switzerland"></a>
 ## 🇨🇭 Switzerland
@@ -737,8 +747,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [CERN](companies/cern-geneva.md) | Short Term Internship 2027 - Data Science, AI & Analytics | Geneva | 🟢 | – | See the company page | CERN's tips page says “You’re welcome to reapply.” For the summer programmes you are not eligible if you already took part in the Summer Student Programme or worked at CERN for more than 3 months under another status. | 25 Nov |
 | [ABB](companies/abb-baden-dattwil.md) | Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) | Baden-Dättwil | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Hewlett Packard Enterprise](companies/hpe-wallisellen.md) | OpenCLIC GPU Engineer - Phd Intern | Wallisellen, near Zurich | 🟢 | – | Not stated | Not stated | 12 Dec |
+| [Snowflake](companies/snowflake-zurich.md) | Software Engineer Intern - Zurich (2027) | Zurich | 🟢 | January 2027 or later, flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 
-23 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+24 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="ireland"></a>
 ## 🇮🇪 Ireland
@@ -1104,8 +1115,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Ericsson](companies/ericsson-jorvas.md) | New Graduate Developer | Jorvas | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [ABB](companies/abb-vaasa.md) | Data Analyst Trainee | Vaasa | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Qualcomm](companies/qualcomm-espoo.md) | FY27 Intern - Radio Unit System Design and Verification Intern - 6 months, Espoo | Espoo | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 25 Nov |
+| [Scandit](companies/scandit-tampere.md) | Software Engineering Internship - Tampere 2027 | Tampere | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
+| [Scandit](companies/scandit-tampere.md) | Associate, Product Engineer (working student) | Tampere | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-5 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="norway"></a>
 ## 🇳🇴 Norway
@@ -1167,8 +1180,12 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Airbus](companies/airbus-spain.md) | #Discover II 2026-2027 Internship in Service Data Integration | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Celonis](companies/celonis-madrid.md) | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 4 Dec |
 | [Celonis](companies/celonis-madrid.md) | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 29 Nov |
+| [ICEYE](companies/iceye-valencia.md) | Engineering Intern - HAPS | Valencia | 🟢 | – | Talent call, hiring manager, task or case study for technical roles, team, leadership | Not stated | 13 Dec |
+| [Nexthink](companies/nexthink-madrid.md) | Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
+| [Nexthink](companies/nexthink-madrid.md) | Java Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
+| [Fever](companies/fever-madrid.md) | Graduate Software Engineer | Madrid | 🟢 | – | Apply online, interview, case study or technical challenge, offer | Not stated | 13 Dec |
 
-16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+19 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
@@ -1260,8 +1277,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship in AI Application Team (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-warsaw.md) | Paid Internship – Java Development (f/m) | Warsaw | 🔴 | – | Not stated | Not stated | 1 Dec |
 | [Graphcore](companies/graphcore-gdansk.md) | Cloud Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 3 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineer Intern AI/ML - Warsaw (2027) | Warsaw | 🟢 | – | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 
-17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="austria"></a>
 ## 🇦🇹 Austria
@@ -1313,8 +1333,13 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-belgium.md) | Internship – Management Consulting: AI & Data – as of February 2027 | Brussels | 🟢 | February 2027 | Not stated | Not stated | 5 Dec |
 | [Accenture](companies/accenture-belgium.md) | Internship – Digital Core Architect (Cloud) – as of February 2027 | Brussels | 🟢 | February 2027 | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
 | [Accenture](companies/accenture-belgium.md) | Internship – Data&AI Tech – as of February 2027 | Brussels | 🟢 | February 2027 | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
+| [Keyrock](companies/keyrock-brussels.md) | Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
+| [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Research Intern (Digital Assets Market Making) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
+| [Keyrock](companies/keyrock-brussels.md) | Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
+| [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Trader Intern (Credit) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
+| [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
 
-7 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+8 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="italy"></a>
 ## 🇮🇹 Italy
@@ -1368,8 +1393,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-italy.md) | Junior Data Engineer – Internship | Naples | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-italy.md) | Cloud Transformation Internship | Milan | 🟢 | – | See the company page | Yes. Accenture Italy’s hiring page says “Certo, puoi presentare nuovamente la tua candidatura” (yes, you can apply again), and each role needs a new application. | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-italy.md) | Stage ambito Testing del Software | Rome | 🟢 | – | Not stated | Not stated | 29 Nov |
+| [Enpal](companies/enpal-milan.md) | Automation & Software Developer Intern (f/m/x) | Milan | 🟢 | – | Recruiter call, deep dive, panel interview, final feedback | Not stated | 13 Dec |
 
-16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->
 
 <a id="how-to-read-this"></a>

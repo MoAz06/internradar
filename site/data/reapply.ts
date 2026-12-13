@@ -249,6 +249,16 @@ export const reapplyRules: ReapplyRule[] = [
     checked: day,
   },
   {
+    company: "Snowflake",
+    slug: "snowflake-zurich",
+    group: "season",
+    rule: "Not hired for an internship? Apply again in the next seasonal internship programme.",
+    quote: "It’s required that you wait until the next seasonal internship program to apply again.",
+    url: "https://careers.snowflake.com/us/en/blogarticle/snowflake-internship-faqs",
+    checked: "2026-12-13",
+    only: "Internship",
+  },
+  {
     company: "UBS",
     slug: "ubs-zurich",
     group: "season",
