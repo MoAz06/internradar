@@ -167,6 +167,7 @@ export const payRules: Record<string, Rule[]> = {
     { kind: "Graduate", pay: { label: "PLN 148,675 a year", short: "PLN 148.7k/yr", ...paid("YEAR", "PLN", 148675) } },
   ],
   "shift-technology-paris": [{ kind: "Internship", pay: { label: "€2,000 a month gross", short: "€2,000/mo", ...paid("MONTH", "EUR", 2000) } }],
+  "musixmatch-bologna": [{ kind: "Internship", pay: { label: "€800 a month", short: "€800/mo", ...paid("MONTH", "EUR", 800) } }],
 };
 
 const symbol: Record<keyof typeof rates, string> = { EUR: "€", GBP: "£", CHF: "CHF ", PLN: "PLN " };

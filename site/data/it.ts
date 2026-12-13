@@ -1082,4 +1082,47 @@ export const it: Company[] = [
       "The Italian postings are in Italian. The Rome testing internship is paid and meant to lead to a permanent hire.",
     ],
   },
+  {
+    slug: "musixmatch-bologna",
+    name: "Musixmatch",
+    country: "IT",
+    city: "Bologna",
+    careersUrl: "https://about.musixmatch.com/people",
+    roles: [
+      {
+        title: "Frontend Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Basic web development and APIs; AI coding tools; interest in machine learning; Git; English. Python and SQL or NoSQL databases are a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "The posting doesn't describe the process.",
+      "Musixmatch says it can't answer every applicant, and will contact you if you are selected to move forward.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: “a monthly reimbursement of €800”.",
+      "It is an extracurricular internship (tirocinio extracurriculare), on site in Bologna.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753", checked: "2026-12-13" },
+      { url: "https://jobs.lever.co/musixmatch", checked: "2026-12-13" },
+      { url: "https://about.musixmatch.com/people", checked: "2026-12-13" },
+    ],
+    notes: [
+      "Musixmatch runs a large lyrics and music metadata catalogue used by streaming services.",
+      "The intern joins the AI team and builds web and mobile front ends, with some backend work: REST APIs in Python and FastAPI, PostgreSQL and Redis.",
+      "The posting was first published in September 2026 and is still open. Start date not stated.",
+    ],
+  },
 ];
