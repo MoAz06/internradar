@@ -122,7 +122,7 @@ export function fieldOf(title: string): Field {
   if (/\b(data|machine learning|ml|ai|intelligence artificielle|deep learning|analytics|llm|computer vision|research scientist|mlops|nlp|datenanaly\w*|bildverarbeitung|image processing|donn[ée]es)\b/i.test(title) || /\bIA\b|\bKI\b/.test(title))
     return "Data and AI";
   if (
-    /\b(software|softwareentwickl\w*|developer|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|javascript|typescript|kubernetes|devops|sysops|sre|site reliability|linux|kernel|cloud|security|cyber\w*|platform|compiler|programming|programmier\w*|engineer\w*|it|d[ée]veloppement|webanwendung\w*|webentwicklung|web development|ing[ée]nieur\w*|syst[èe]me\w*|network\w*|ipv6|t[ée]l[ée]phonie|automated driving)\b/i.test(
+    /\b(software|softwareentwickl\w*|developer|d[ée]veloppeu\w*|d[ée]veloppement (applicati\w*|d['’]applications?)|logiciel\w*|backend|back[- ]end|front[- ]?end|full[- ]?stack|react|javascript|typescript|kubernetes|devops|sysops|sre|site reliability|linux|kernel|cloud|security|cyber\w*|platform|compilers?|programming|programmier\w*|engineer\w*|it|d[ée]veloppement|webanwendung\w*|webentwicklung|web development|ing[ée]nieur\w*|syst[èe]me\w*|network\w*|ipv6|t[ée]l[ée]phonie|automated driving)\b/i.test(
       title,
     )
   )

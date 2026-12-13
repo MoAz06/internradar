@@ -12,7 +12,7 @@ import { early, jobId, lastNightFirst, postingKey, techTitle, type Found } from 
 import { addSkip, addSource, editRole, insertEntry, removeRole } from "../lib/dataFile.ts";
 import { autoRole, morningIssue, postingLanguage, tickedIn } from "../lib/autoRole.ts";
 import { placeOf, titlePlace } from "../lib/places.ts";
-import { workdayPathPlace } from "../lib/readBoard.ts";
+import { greenhouseTitle, workdayPathPlace } from "../lib/readBoard.ts";
 import { jobRefs, srLink } from "../lib/sameJob.ts";
 import { checkRole, datesIn, draftsFor, entryInCountry, fieldOf, htmlToText, kindOf, matchCompanies, pickNew, readPosting, readRoleIssue } from "../lib/roleDraft.ts";
 
@@ -171,6 +171,37 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Stage - Consultant(e) Développement durable",
   ])
     assert.equal(techTitle(t), false, t);
+});
+
+test("tech titles: SW for software and compilers in the plural", () => {
+  // STMicroelectronics in Italy, and Jane Street's tools and compilers internship
+  for (const t of [
+    "Internship - SW Application Engineer",
+    "Internship - Secure Sw Designer",
+    "Internship - SW-based gadgets for protected PQC",
+    "Tools & Compilers Research and Development, Summer Internship",
+  ])
+    assert.equal(techTitle(t), true, t);
+  // only SW as a word of its own
+  for (const t of ["Swiss Graduate Programme - Marketing", "Sweden Sales Internship", "Stage - Swap & Trading Desk Assistant"]) assert.equal(techTitle(t), false, t);
+  assert.equal(fieldOf("Tools & Compilers Research and Development, Summer Internship"), "Software");
+});
+
+test("Greenhouse titles: the employment type goes after a title that doesn't say intern or grad", () => {
+  const type = (value: string) => [{ name: "Duration", value: "Permanent" }, { name: "Employment Type", value }];
+  // Jane Street writes only the job in the title
+  assert.equal(greenhouseTitle("Linux Engineer", type("Summer Internship")), "Linux Engineer, Summer Internship");
+  assert.equal(greenhouseTitle("Linux Engineer", type("Full-Time: New Grad")), "Linux Engineer, Full-Time New Grad");
+  // the way the list already has its roles, so they still match by title
+  assert.equal(greenhouseTitle("Software Engineer", type("Summer Internship")), "Software Engineer, Summer Internship");
+  assert.equal(greenhouseTitle("Hardware Engineer (FPGA/ASIC)", type("Full-Time: New Grad")), "Hardware Engineer (FPGA/ASIC), Full-Time New Grad");
+  // experienced jobs, titles that say it already and boards without the field stay as they are
+  assert.equal(greenhouseTitle("Linux Engineer", type("Full-Time: Experienced")), "Linux Engineer");
+  assert.equal(greenhouseTitle("Linux Engineer", type("Internal Transfer")), "Linux Engineer");
+  assert.equal(greenhouseTitle("Software Engineering Intern", type("Summer Internship")), "Software Engineering Intern");
+  assert.equal(greenhouseTitle("Linux Engineer", null), "Linux Engineer");
+  assert.equal(greenhouseTitle("Linux Engineer", undefined), "Linux Engineer");
+  assert.ok(early.test(greenhouseTitle("Quantitative Trader", type("Full-Time: New Grad"))));
 });
 
 test("early titles: grads in the plural", () => {
