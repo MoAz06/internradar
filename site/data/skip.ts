@@ -37,4 +37,7 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd", why: "London copy of Keyrock's Brussels posting, same internship (keyrock-brussels)" },
   { url: "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03", why: "London copy of Keyrock's Brussels posting, same internship (keyrock-brussels)" },
   { url: "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1", why: "London copy of Keyrock's Brussels posting, same internship (keyrock-brussels)" },
+  { url: "https://jobs.ashbyhq.com/enpal/fdb35915-85a7-4616-bc78-c7db06e2411f", why: "No-code and low-code automation for business informatics students, not a software role" },
+  { url: "https://jobs.ashbyhq.com/enpal/9a7314e8-4669-4491-b401-a66ed2854d0b", why: "No-code and low-code automation for business informatics students, not a software role" },
+  { url: "https://jobs.ashbyhq.com/enpal/92a4b0d6-3eeb-414d-b609-7aa2d796734c", why: "No-code and low-code automation for business informatics students, not a software role" },
 ];

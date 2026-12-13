@@ -3791,4 +3791,48 @@ export const de: Company[] = [
       "The Berlin posting names database internals, distributed systems, compilers, query execution and streaming as what you learn, in C++ and Java.",
     ],
   },
+  {
+    slug: "enpal-berlin",
+    name: "Enpal",
+    country: "DE",
+    city: "Berlin",
+    careersUrl: "https://www.jobs.enpal.com/",
+    roles: [
+      {
+        title: "Venture Development | AI Engineering - Internship",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Enrolled in or finished a technical degree such as engineering, maths or computer science; hands-on experience building and evaluating agentic tools; the basics behind modern AI, such as attention.",
+        process: "Recruiter call, deep dive, panel interview, final feedback",
+        reapply: "Not stated",
+        source: "https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "Enpal's interview page lists four steps: a recruiter call by phone or video; a deep dive into the role with your potential manager and the team; a panel interview with your future team; then final feedback and, if it fits, an offer.",
+      "Enpal says the details vary by position.",
+      "No online test is named.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure given.",
+      "Relocation: not mentioned.",
+      "Visa: not mentioned.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1", checked: "2026-12-13" },
+      { url: "https://jobs.ashbyhq.com/enpal", checked: "2026-12-13" },
+      { url: "https://www.jobs.enpal.com/interview", checked: "2026-12-13" },
+    ],
+    notes: [
+      "The Berlin intern works for Omniwatt, Enpal's electricity business, building AI for customer service tickets: automated answers, smart routing and help for agents.",
+      "Enpal's other Berlin internships with AI or automation in the title use no-code and low-code tools and are aimed at business informatics students, so they are not on this list.",
+      "Enpal works hybrid.",
+    ],
+  },
 ];
