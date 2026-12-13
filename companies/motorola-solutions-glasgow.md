@@ -7,6 +7,7 @@ Careers page: https://www.motorolasolutions.com/en_xu/about/careers.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | Open, no deadline listed |  | 12 months |  | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593) | 2026-12-13 |
 | Graduate Software Engineer (July 2027 Intake) | Open, no deadline listed | July 2027 | Not stated | Minimum 2:1 in BSc Computing Science, BSc Software Engineering, MSc Software Engineering or similar; some Java; 3 years UK residency required for a security check. | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R70939) | 2026-11-20 |
 | Graduate Software Engineer | Open, no deadline listed | January 2027 | Not stated | Minimum 2:1 in BSc Computing Science, BSc Software Engineering, MSc Software Engineering or similar; some Java; 3 years UK residency required for a security check. | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006) | 2026-11-20 |
 

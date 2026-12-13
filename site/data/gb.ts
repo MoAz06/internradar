@@ -4487,6 +4487,22 @@ export const gb: Company[] = [
     careersUrl: "https://www.motorolasolutions.com/en_xu/about/careers.html",
     roles: [
       {
+        title: "Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "12 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593",
+        checked: "2026-12-13",
+        city: "London",
+        auto: true,
+      },
+      {
         title: "Graduate Software Engineer (July 2027 Intake)",
         kind: "Graduate",
         field: "Software",

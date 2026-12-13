@@ -10,6 +10,20 @@ export const pl: Company[] = [
     careersUrl: "https://intel.wd1.myworkdayjobs.com/External",
     roles: [
       {
+        title: "Linux Kernel Engineering Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698",
+        checked: "2026-12-13",
+        auto: true,
+      },
+      {
         title: "Compiler Development Intern",
         kind: "Internship",
         field: "Software",

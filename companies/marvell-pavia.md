@@ -7,6 +7,8 @@ Careers page: https://www.marvell.com/company/careers/university-recruiting.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Digital IC Design Engineer, Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Digital-IC-Design-Engineer--Intern_2604105) | 2026-12-13 |
+| Analog IC Design Engineer, Intern | Open, no deadline listed |  | 6 months |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779) | 2026-12-13 |
 | Firmware Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Firmware-Engineering-Intern_2603916-1) | 2026-11-24 |
 
 ## Process, as the company describes it

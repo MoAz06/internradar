@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1196-blue) ![checked](https://img.shields.io/badge/last%20checked-12%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1201-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -416,6 +416,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough | Farnborough | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - Formal Verification Engineering Internship - 6 months, Cambridge | Cambridge | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 20 Nov |
 | [NVIDIA](companies/nvidia-uk.md) | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Reading | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | London | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer (July 2027 Intake) | Glasgow | 🟢 | July 2027 | Recruiting for this intake starts in February 2027 | Not stated | 20 Nov |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer | Glasgow | 🟢 | January 2027 | See the company page | Not stated | 20 Nov |
 | [Shell](companies/shell-uk.md) | Shell Assessed Internship Programme 2027 – United Kingdom | London | 🟢 until 31 Jan | 15 June 2027 | Virtual Job Tryout and recorded interview, then a virtual case study with two Shell staff | Repeat applications within 10 months follow the first result | 20 Nov |
@@ -624,6 +625,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) Embedded Software Development | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) for Edge AI Technology Scouting and Evaluation | Munich | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [Cadence Design Systems](companies/cadence-munich.md) | Intern Agentic AI Workflow Development & Validation for Digital Design (f/m/d) | Feldkirchen | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Intel](companies/intel-munich.md) | Research Scientist Intern - Graphics, ML (m/f/d) | Munich | 🟢 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 13 Dec |
 | [Intel](companies/intel-munich.md) | MLIR Compiler Engineering Undergraduate Intern (f/m/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 26 Nov |
 | [Intel](companies/intel-munich.md) | Middleware Software Engineering Intern (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 5 Dec |
 | [Intel](companies/intel-munich.md) | Software Design Engineer Intern for Physical Design (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 5 Dec |
@@ -1205,6 +1207,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Intel](companies/intel-gdansk.md) | Linux Kernel Engineering Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Intel](companies/intel-gdansk.md) | Compiler Development Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Intel](companies/intel-gdansk.md) | Intern C++ Developer - Graphics Compute Driver (AI, HPC) | Gdańsk | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | AI Software Engineering - Workloads Validation Intern | Gdańsk | 🔴 | – | See the company page | Not stated | 20 Nov |
@@ -1356,6 +1359,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | Intern Master Tech | Bolzano Vicentino | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | Data Analytics Intern – Channel Team | Milan | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | DevOps Intern (Undergraduate) | Bolzano Vicentino | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Marvell Technology](companies/marvell-pavia.md) | Digital IC Design Engineer, Intern | Pavia | 🟢 | – | See the company page | Not stated | 13 Dec |
+| [Marvell Technology](companies/marvell-pavia.md) | Analog IC Design Engineer, Intern | Pavia | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Marvell Technology](companies/marvell-pavia.md) | Firmware Engineering Intern | Pavia | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Accenture](companies/accenture-italy.md) | Junior Data Engineer – Internship | Naples | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-italy.md) | Cloud Transformation Internship | Milan | 🟢 | – | See the company page | Yes. Accenture Italy’s hiring page says “Certo, puoi presentare nuovamente la tua candidatura” (yes, you can apply again), and each role needs a new application. | 25 Nov |

@@ -3019,6 +3019,20 @@ export const de: Company[] = [
     careersUrl: "https://intel.wd1.myworkdayjobs.com/External",
     roles: [
       {
+        title: "Research Scientist Intern - Graphics, ML (m/f/d)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481",
+        checked: "2026-12-13",
+        auto: true,
+      },
+      {
         title: "MLIR Compiler Engineering Undergraduate Intern (f/m/d)",
         kind: "Internship",
         field: "Software",

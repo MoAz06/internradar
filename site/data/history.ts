@@ -1225,7 +1225,12 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "infineon|Working Student - AI Program Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972537042":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Rome-Roma-Italy/Intern_1214495":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
   "hpe-italy|Internship – Networking Systems Engineer|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milan-Milano-Italy/Intern_1214496":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
-  "qualcomm-munich|FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy|https://careers.qualcomm.com/careers/job/446722069611":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]}
+  "qualcomm-munich|FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy|https://careers.qualcomm.com/careers/job/446722069611":{"added":"2026-12-12","statuses":[["2026-12-12","open"]]},
+  "motorola-solutions-glasgow|Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
+  "intel-munich|Research Scientist Intern - Graphics, ML (m/f/d)|https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
+  "intel-gdansk|Linux Kernel Engineering Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
+  "marvell-pavia|Digital IC Design Engineer, Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Digital-IC-Design-Engineer--Intern_2604105":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
+  "marvell-pavia|Analog IC Design Engineer, Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]}
 };
 
 /** Per company slug: the day it was added. */
