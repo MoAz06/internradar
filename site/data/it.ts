@@ -1125,4 +1125,44 @@ export const it: Company[] = [
       "The posting was first published in September 2026 and is still open. Start date not stated.",
     ],
   },
+  {
+    slug: "prima-milan",
+    name: "Prima",
+    country: "IT",
+    city: "Milan",
+    careersUrl: "https://jobs.eu.lever.co/prima",
+    roles: [
+      {
+        title: "Math, Physics & Engineering Graduates",
+        kind: "Graduate",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Strong academic background in maths, physics, engineering, data science, computer science or statistics; statistics and probability; fluent English. Python and machine learning are nice to have.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.eu.lever.co/prima/d341a739-5627-4eec-9680-1812cf2fa9f9",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "The posting doesn't describe the process.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: a salary “ranging from €60k for graduates” up to €85k for people with 2 to 3 years of experience; Lever shows “€60,000 - €85,000 a year”.",
+      "Work from home, the office or a mix, and from anywhere for up to 30 days a year.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.eu.lever.co/prima/d341a739-5627-4eec-9680-1812cf2fa9f9", checked: "2026-12-13" },
+      { url: "https://jobs.eu.lever.co/prima", checked: "2026-12-13" },
+    ],
+    notes: [
+      "Prima is an online motor insurer. It says it is the number one online motor insurance provider in Italy, and is expanding in the UK and Spain.",
+      "This is a Data Scientist job in Pricing & Underwriting Italy: risk and pricing models with machine learning. Prima says it is “the same position” as its Data Scientist posting, under a title meant to reach STEM students and graduates.",
+      "A permanent job. Start date not stated.",
+    ],
+  },
 ];

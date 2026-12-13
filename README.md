@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-200-blue) ![roles](https://img.shields.io/badge/roles-1218-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-201-blue) ![roles](https://img.shields.io/badge/roles-1222-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -468,8 +468,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Digital (Digital & Data) Analyst - London | London | 🔴 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 11 Dec |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | London | 🟢 until 30 Nov | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
 | [Infineon Technologies](companies/infineon-bristol.md) | Design/Verification Engineering Trainee (f/m/div) | Bristol | 🟢 | – | Apply with your CV in English. | Not stated. You may apply to more than one position at the same time. | 3 Dec |
+| [Prima](companies/prima-london.md) | Math, Physics & Engineering Graduates | London | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Prima](companies/prima-london.md) | Junior Software Engineer | London | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-72 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+73 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
@@ -1178,8 +1180,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Airbus](companies/airbus-spain.md) | #Discover II 2026-2027 Internship in Service Data Integration | Getafe | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Celonis](companies/celonis-madrid.md) | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 4 Dec |
 | [Celonis](companies/celonis-madrid.md) | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 29 Nov |
+| [Prima](companies/prima-madrid.md) | Math, Physics & Engineering Graduates | Madrid | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
@@ -1382,8 +1385,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-italy.md) | Cloud Transformation Internship | Milan | 🟢 | – | See the company page | Yes. Accenture Italy’s hiring page says “Certo, puoi presentare nuovamente la tua candidatura” (yes, you can apply again), and each role needs a new application. | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-italy.md) | Stage ambito Testing del Software | Rome | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Musixmatch](companies/musixmatch-bologna.md) | Frontend Intern | Bologna | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Prima](companies/prima-milan.md) | Math, Physics & Engineering Graduates | Milan | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->
 
 <a id="how-to-read-this"></a>
