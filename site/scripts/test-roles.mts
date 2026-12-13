@@ -78,6 +78,38 @@ test("titles: early-career words, not Internal or International", () => {
   assert.equal(jobId("https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/175426"), "175426");
 });
 
+test("titles: Dutch and German compounds count as early-career", () => {
+  for (const t of [
+    "Afstudeerstage Data & AI",
+    "Afstudeeropdracht Embedded Software",
+    "Afstudeerder Software Engineering",
+    "Meewerkstage Software Developer",
+    "Onderzoeksstage Machine Learning",
+    "Stageopdracht Data Engineering",
+    "Scriptieonderzoek Cyber Security",
+    "Masterproef: AI voor predictief onderhoud",
+    "Graduation Assignment Embedded Software",
+    "Graduation: Software for autonomous vehicles",
+    "Pflichtpraktikum Softwareentwicklung (m/w/d)",
+    "Praxissemester Embedded Systems",
+    "Bachelorarbeit im Bereich Machine Learning",
+    "Abschlussarbeiten Softwareentwicklung",
+    "Werkstudierende Data Engineering (m/w/d)",
+  ])
+    assert.ok(early.test(t), t);
+  for (const t of [
+    "Backstage Engineer",
+    "Multistage Amplifier Design Engineer",
+    "Senior Software Engineer",
+    "Upstage Platform Developer",
+    "Stagecoach Data Analyst",
+  ])
+    assert.ok(!early.test(t), t);
+  // the tech check still decides after that
+  assert.ok(techTitle("Afstudeerstage Data & AI"));
+  assert.ok(techTitle("Meewerkstage Software Developer"));
+});
+
 test("tech titles: a loose tech word next to another field is not a draft", () => {
   // closed drafts from November 2026
   for (const t of [

@@ -80,8 +80,12 @@ export function jobId(url: string): string | null {
   return m ? m[1].toLowerCase() : null;
 }
 
+/** Dutch and German compounds have no \b before "stage" or "praktikum", so they're named here: "Afstudeerstage",
+ * "Meewerkstage", "Pflichtpraktikum", "Bachelorarbeit". Not a loose \w*stage, which would take "Backstage" and
+ * "Multistage Amplifier" too. "Graduation" is the English for "afstuderen": Vanderlande's "Graduation: ..." and
+ * "Graduation Assignment" elsewhere. */
 export const early =
-  /\b(intern|interns|internship|internships|graduate|graduates|grad|new grad|student|students|trainee|traineeship|placement|thesis|praktik\w*|praktikum|werkstudent\w*|working student|stagiair\w*|stage|stagiaire|alternance|alternant|tirocinio|tirocinante|pr[aá]cticas|becari[oa]|summer analyst|summer associate|early careers?|apprentice\w*|ausbildung|duales studium|masterarbeit|abschlussarbeit|exjobb|harjoittelija|trainee\w*)\b/i;
+  /\b(intern|interns|internship|internships|graduate|graduates|grad|new grad|student|students|trainee|traineeship|placement|thesis|praktik\w*|praktikum|\w+praktik\w*|praxissemester|werkstudent\w*|werkstudier\w*|working student|stagiair\w*|stage|stagiaire|afstudeer\w*|(meewerk|onderzoeks|snuffel|eind|bachelor|master|minor)stages?|stage(opdracht|plek|plaats)\w*|scriptie\w*|(bachelor|master)proef\w*|graduation|alternance|alternant|tirocinio|tirocinante|pr[aá]cticas|becari[oa]|summer analyst|summer associate|early careers?|apprentice\w*|ausbildung|duales studium|(bachelor|master)arbeit\w*|abschlussarbeit\w*|exjobb|harjoittelija|trainee\w*)\b/i;
 /** A tech word in the title. "e?lectroni" finds "électronique" too: \b doesn't take the é for a letter, so the word is
  * found from its l. */
 export const tech =
