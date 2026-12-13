@@ -136,6 +136,10 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Ingénieur Localisation IR-UWB — Radar & ToF - Stage (H/F)",
     "Core Network Engineer Intern",
     "Internet Measurement Research Intern - BGP Research Team",
+    // chip layout, signal integrity and integration platforms, left out on the night of 13 December 2026
+    "Analog Layout Intern",
+    "Electro-optical Signal Integrity Intern",
+    "System Integration (Mulesoft) Internship Program (He/She/They)",
     "Praktikum - Optoelektronik & digitale Signalverarbeitung",
     "Praktikum - System-Test bzw. System-Integration von High Performance Computern",
     "Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI",
