@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1203-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-192-blue) ![roles](https://img.shields.io/badge/roles-1204-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1209,6 +1209,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Intel](companies/intel-gdansk.md) | Linux Graphics Virtualization (SR-IOV) Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Intel](companies/intel-gdansk.md) | Linux Kernel Engineering Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Intel](companies/intel-gdansk.md) | Compiler Development Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Intel](companies/intel-gdansk.md) | Intern C++ Developer - Graphics Compute Driver (AI, HPC) | Gdańsk | 🟢 | – | See the company page | Not stated | 19 Nov |

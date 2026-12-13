@@ -7,6 +7,7 @@ Careers page: https://intel.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Linux Graphics Virtualization (SR-IOV) Intern | Open, no deadline listed | Not stated | Not stated | Student in computer science, electronics, computer engineering or similar, enrolled for the whole internship; C, basic Linux, Git; good English. | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479) | 2026-12-13 |
 | Linux Kernel Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) | 2026-12-13 |
 | Compiler Development Intern | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478) | 2026-11-24 |
 | Intern C++ Developer - Graphics Compute Driver (AI, HPC) | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Intern-C---Developer---Graphics-Compute-Driver--AI--HPC-_JR0287886) | 2026-11-19 |
@@ -55,5 +56,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.intel.com/content/www/us/en/support/articles/000059971/programs.html checked 2026-11-19
 - https://www.intel.com/content/www/us/en/support/articles/000060132/programs/jobs-at-intel.html checked 2026-11-19
 - https://www.intel.com/content/www/us/en/support/articles/000088098/programs/jobs-at-intel.html checked 2026-11-19
+- https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479 checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

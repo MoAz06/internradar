@@ -10,6 +10,20 @@ export const pl: Company[] = [
     careersUrl: "https://intel.wd1.myworkdayjobs.com/External",
     roles: [
       {
+        title: "Linux Graphics Virtualization (SR-IOV) Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student in computer science, electronics, computer engineering or similar, enrolled for the whole internship; C, basic Linux, Git; good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479",
+        checked: "2026-12-13",
+      },
+      {
         title: "Linux Kernel Engineering Intern",
         kind: "Internship",
         field: "Software",
@@ -210,6 +224,7 @@ export const pl: Company[] = [
       { url: "https://www.intel.com/content/www/us/en/support/articles/000059971/programs.html", checked: "2026-11-19" },
       { url: "https://www.intel.com/content/www/us/en/support/articles/000060132/programs/jobs-at-intel.html", checked: "2026-11-19" },
       { url: "https://www.intel.com/content/www/us/en/support/articles/000088098/programs/jobs-at-intel.html", checked: "2026-11-19" },
+      { url: "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479", checked: "2026-12-13" },
     ],
   },
   {
