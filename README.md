@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-196-blue) ![roles](https://img.shields.io/badge/roles-1219-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-197-blue) ![roles](https://img.shields.io/badge/roles-1222-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -473,8 +473,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Graviton Research Capital](companies/graviton-london.md) | Quantitative Researcher - 2027 Graduates | London | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
 | [Graviton Research Capital](companies/graviton-london.md) | Quantitative Researcher PhD - 2027 Internship | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
 | [Quadrature Capital](companies/quadrature-london.md) | Internships | London | 🟢 | Summer 2027 | CV and cover letter, phone interview, onsite interviews in London, final interviews ending with the CEO | Not stated | 13 Dec |
+| [Wayve](companies/wayve-london.md) | Research Scientist Intern - GAIA World Models | London | 🟢 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 13 Dec |
+| [Wayve](companies/wayve-london.md) | Research Scientist Intern - Reward Models & Reinforcement Learning | London | 🟢 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 13 Dec |
+| [Wayve](companies/wayve-london.md) | Intern, FORGE | London | 🟢 | – | Recruiter call, programming interview, domain interview, values interview | Not stated | 13 Dec |
 
-74 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+75 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
