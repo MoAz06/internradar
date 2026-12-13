@@ -4543,4 +4543,48 @@ export const fr: Company[] = [
       "The posting mentions the chance to join full time on a permanent contract after the internship. Pennylane also has engineering teams in Bordeaux and Lyon.",
     ],
   },
+  {
+    slug: "shift-technology-paris",
+    name: "Shift Technology",
+    country: "FR",
+    city: "Paris",
+    careersUrl: "https://www.shift-technology.com/careers",
+    roles: [
+      {
+        title: "Data Scientist Internship (6 months)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "February or March 2027",
+        duration: "6 months",
+        eligibility: "Master's student in mathematics, statistics, computer science, machine learning or big data; a signed 6-month internship agreement; object-oriented programming; fluent French and English.",
+        process: "Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min)",
+        reapply: "Not stated",
+        source: "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003",
+        checked: "2026-12-13",
+      },
+    ],
+    process: [
+      "The posting lists four interviews: Talent Acquisition (30 min), a first technical interview (60 min), a second technical interview (60 min) and the hiring manager (60 min).",
+      "Shift says the process can take 2 to 3 weeks, depending on the interviewers' availability. If you have no update 10 days after applying, it asks you to email them.",
+      "The posting says AI tools help review applications, and links a notice on how to ask for a human review.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: “2000€ gross monthly gratification”.",
+      "Hybrid work. Shift says interns may get some of its employee benefits and to ask the recruiter.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003", checked: "2026-12-13" },
+      { url: "https://job-boards.greenhouse.io/shifttechnology", checked: "2026-12-13" },
+      { url: "https://www.shift-technology.com/careers", checked: "2026-12-13" },
+    ],
+    notes: [
+      "Shift builds AI for insurers: fraud detection, anti-money laundering and claims automation.",
+      "The intern sets up data pipelines, calibrates fraud detection models, does R&D (machine learning, NLP, image analysis), and joins client meetings and sales demos.",
+      "French is mandatory at a fluent level. The posting mentions a “high conversion rate” to a full-time job.",
+    ],
+  },
 ];
