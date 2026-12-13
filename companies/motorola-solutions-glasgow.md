@@ -7,6 +7,7 @@ Careers page: https://www.motorolasolutions.com/en_xu/about/careers.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Network Security - Intern Placement 12 Months - Summer 27 | Open, no deadline listed | Summer 2027 | 12 months | Studying computer science, cybersecurity, electrical engineering or another technical subject. Undergraduate on a degree with an industrial placement year, returning to university afterwards; permanent right to work in the UK (no visa sponsorship); in the Victoria office Tuesday to Thursday. | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289) | 2026-12-13 |
 | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | Open, no deadline listed |  | 12 months |  | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593) | 2026-12-13 |
 | Graduate Software Engineer (July 2027 Intake) | Open, no deadline listed | July 2027 | Not stated | Minimum 2:1 in BSc Computing Science, BSc Software Engineering, MSc Software Engineering or similar; some Java; 3 years UK residency required for a security check. | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R70939) | 2026-11-20 |
 | Graduate Software Engineer | Open, no deadline listed | January 2027 | Not stated | Minimum 2:1 in BSc Computing Science, BSc Software Engineering, MSc Software Engineering or similar; some Java; 3 years UK residency required for a security check. | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006) | 2026-11-20 |
@@ -38,5 +39,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.motorolasolutions.com/en_xu/about/careers.html checked 2026-11-20
 - https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006 checked 2026-11-20
 - https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R70939 checked 2026-11-20
+- https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289 checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

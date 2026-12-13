@@ -4487,6 +4487,21 @@ export const gb: Company[] = [
     careersUrl: "https://www.motorolasolutions.com/en_xu/about/careers.html",
     roles: [
       {
+        title: "Network Security - Intern Placement 12 Months - Summer 27",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Summer 2027",
+        duration: "12 months",
+        eligibility: "Studying computer science, cybersecurity, electrical engineering or another technical subject. Undergraduate on a degree with an industrial placement year, returning to university afterwards; permanent right to work in the UK (no visa sponsorship); in the Victoria office Tuesday to Thursday.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289",
+        checked: "2026-12-13",
+        city: "London",
+      },
+      {
         title: "Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27",
         kind: "Internship",
         field: "Data and AI",
@@ -4549,6 +4564,7 @@ export const gb: Company[] = [
       { url: "https://www.motorolasolutions.com/en_xu/about/careers.html", checked: "2026-11-20" },
       { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006", checked: "2026-11-20" },
       { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R70939", checked: "2026-11-20" },
+      { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289", checked: "2026-12-13" },
     ],
   },
   {

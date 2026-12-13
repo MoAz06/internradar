@@ -1230,7 +1230,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "intel-munich|Research Scientist Intern - Graphics, ML (m/f/d)|https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
   "intel-gdansk|Linux Kernel Engineering Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
   "marvell-pavia|Digital IC Design Engineer, Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Digital-IC-Design-Engineer--Intern_2604105":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
-  "marvell-pavia|Analog IC Design Engineer, Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]}
+  "marvell-pavia|Analog IC Design Engineer, Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
+  "motorola-solutions-glasgow|Network Security - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]}
 };
 
 /** Per company slug: the day it was added. */
