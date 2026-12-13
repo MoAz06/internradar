@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-193-blue) ![roles](https://img.shields.io/badge/roles-1209-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-194-blue) ![roles](https://img.shields.io/badge/roles-1213-blue) ![checked](https://img.shields.io/badge/last%20checked-13%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -187,8 +187,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TomTom](companies/tomtom-amsterdam.md) | Platform Engineering Internship - Observability | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern in the field of RISC-V System-Level Verification & Validation | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [GlobalFoundries](companies/globalfoundries-eindhoven.md) | Intern ASIC Digital Design - System IP Verification | Eindhoven | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Graviton Research Capital](companies/graviton-amsterdam.md) | Quantitative Researcher - 2027 Graduates | AMS | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
+| [Graviton Research Capital](companies/graviton-amsterdam.md) | Quantitative Researcher PhD - 2027 Internship | AMS | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
 
-43 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+44 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="united-kingdom"></a>
 ## 🇬🇧 United Kingdom
@@ -468,8 +470,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Digital (Digital & Data) Analyst - London | London | 🔴 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 11 Dec |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | London | 🟢 until 30 Nov | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
 | [Infineon Technologies](companies/infineon-bristol.md) | Design/Verification Engineering Trainee (f/m/div) | Bristol | 🟢 | – | Apply with your CV in English. | Not stated. You may apply to more than one position at the same time. | 3 Dec |
+| [Graviton Research Capital](companies/graviton-london.md) | Quantitative Researcher - 2027 Graduates | London | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
+| [Graviton Research Capital](companies/graviton-london.md) | Quantitative Researcher PhD - 2027 Internship | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
 
-72 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+73 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
