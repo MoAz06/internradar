@@ -1233,7 +1233,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "marvell-pavia|Analog IC Design Engineer, Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
   "motorola-solutions-glasgow|Network Security - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
   "motorola-solutions-glasgow|Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Solutions---Infrastructure-Architect-Intern-----Intern-Placement-12-Months---Summer-27_R69908-1":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
-  "intel-gdansk|Linux Graphics Virtualization (SR-IOV) Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]}
+  "intel-gdansk|Linux Graphics Virtualization (SR-IOV) Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
+  "globalfoundries-eindhoven|Intern - AI Runtime Software|https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008":{"added":"2026-12-14","statuses":[["2026-12-14","open"]]}
 };
 
 /** Per company slug: the day it was added. */
