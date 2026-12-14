@@ -51,5 +51,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.gresearch.com/vacancies/data-science-internship/ checked 2026-11-16
 - https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/ checked 2026-11-16
 - https://www.gresearch.com/vacancies/quantitative-researcher-postgraduate/ checked 2026-11-16
+- https://gresearch.wd103.myworkdayjobs.com/G-Research checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

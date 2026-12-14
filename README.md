@@ -480,7 +480,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Prima](companies/prima-london.md) | Math, Physics & Engineering Graduates | London | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Prima](companies/prima-london.md) | Junior Software Engineer | London | 🟢 | – | Not stated | Not stated | 13 Dec |
 
-76 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+77 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="germany"></a>
 ## 🇩🇪 Germany
@@ -1037,7 +1037,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
 
-43 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+44 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden

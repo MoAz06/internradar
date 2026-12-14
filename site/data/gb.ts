@@ -162,6 +162,7 @@ export const gb: Company[] = [
       { url: "https://www.janestreet.com/join-jane-street/position/8576931002/", checked: "2026-11-16" },
       { url: "https://www.janestreet.com/join-jane-street/position/8651323002/", checked: "2026-11-16" },
       { url: "https://www.janestreet.com/join-jane-street/position/8651405002/", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/janestreet", checked: "2026-12-13" },
     ],
   },
   {
@@ -290,6 +291,7 @@ export const gb: Company[] = [
       { url: "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122", checked: "2026-11-16" },
       { url: "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052050", checked: "2026-11-16" },
       { url: "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/wehrtyou", checked: "2026-12-13" },
     ],
   },
   {
@@ -346,6 +348,7 @@ export const gb: Company[] = [
       { url: "https://www.optiver.com/join-us/jobs/8713435002/", checked: "2026-11-16" },
       { url: "https://www.optiver.com/join-us/jobs/8585609002/", checked: "2026-11-16" },
       { url: "https://www.optiver.com/join-us/stories/optiver-europe-recruitment-faq/", checked: "2026-11-16" },
+      { url: "https://job-boards.greenhouse.io/optiverus", checked: "2026-12-13" },
     ],
   },
   {
@@ -982,6 +985,7 @@ export const gb: Company[] = [
       { url: "https://www.gresearch.com/vacancies/data-science-internship/", checked: "2026-11-16" },
       { url: "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/", checked: "2026-11-16" },
       { url: "https://www.gresearch.com/vacancies/quantitative-researcher-postgraduate/", checked: "2026-11-16" },
+      { url: "https://gresearch.wd103.myworkdayjobs.com/G-Research", checked: "2026-12-13" },
     ],
   },
   {
@@ -6405,6 +6409,29 @@ export const gb: Company[] = [
       "Math, Physics & Engineering Graduates is a Data Scientist job in Pricing & Underwriting: risk and pricing models with machine learning. Prima says it is “the same position” as its Data Scientist posting, under a title meant to reach STEM students and graduates.",
       "Junior Software Engineer: ML services, data pipelines and microservices, in an engineering team of over 350. The posting has been open since February 2026.",
       "Both are permanent jobs. Neither states a start date.",
+    ],
+  },
+  {
+    slug: "stmicroelectronics-edinburgh",
+    name: "STMicroelectronics",
+    country: "GB",
+    city: "Edinburgh",
+    careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
+    roles: [],
+    process: [
+      "Not stated. ST's Edinburgh internship postings describe the work and who can apply, not the steps after you apply.",
+      "Two postings are internships of 6 to 7 months for students on a Master's or MEng course; another is open to Bachelor's, Master's and MEng students.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: not stated in the Edinburgh postings.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://stmicroelectronics.eightfold.ai/careers", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173820266", checked: "2026-12-13" },
     ],
   },
 ];

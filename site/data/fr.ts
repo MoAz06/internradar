@@ -4701,4 +4701,28 @@ export const fr: Company[] = [
       "Ashby lists both as full time; the titles say Internship. Neither states a start date or duration.",
     ],
   },
+  {
+    slug: "stmicroelectronics-france",
+    name: "STMicroelectronics",
+    country: "FR",
+    city: "Crolles, Grenoble, Rousset and Le Mans",
+    careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
+    roles: [],
+    process: [
+      "Not stated. ST's French internship postings describe the work and who can apply, not the steps after you apply.",
+      "Most are internships of about 6 months for students in the last years of an engineering school or a Master's; some last 3 months.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: not stated in the French postings.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://stmicroelectronics.eightfold.ai/careers", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173604640", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173607161", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173708023", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173707452", checked: "2026-12-13" },
+    ],
+  },
 ];

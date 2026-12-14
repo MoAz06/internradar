@@ -1,7 +1,7 @@
 // Every posting on one job board, from the board's own public API. null when the board doesn't answer.
 // Used by the nightly discover run, and to see how many roles a company not on the list yet would bring.
 
-import type { Board } from "./boards.ts";
+import { early, type Board } from "./boards.ts";
 import { countries } from "../data/companies.ts";
 import { json } from "./fetchGently.ts";
 import { placeOf } from "./places.ts";
@@ -19,15 +19,33 @@ function workdayPosted(text: string | undefined): string {
 
 export type Listed = { title: string; url: string; location: string; ref: string; posted: string };
 
+type GreenhouseField = { name?: string; value?: unknown };
+
+/** A Greenhouse title with the board's own "Employment Type" after it, when that says internship or new grad and the
+ * title itself doesn't. Jane Street's titles are only the job ("Linux Engineer"); the field says "Summer Internship"
+ * or "Full-Time: New Grad". The result is written the way the list writes those roles: "Linux Engineer, Summer
+ * Internship", "Linux Engineer, Full-Time New Grad". */
+export function greenhouseTitle(title: string, metadata: GreenhouseField[] | null | undefined): string {
+  const type = (metadata ?? []).find((m) => m.name === "Employment Type")?.value;
+  if (typeof type !== "string" || !/\b(intern|internship|new grad|graduate)\b/i.test(type) || early.test(title)) return title;
+  return `${title.trim()}, ${type.replace(/\s*:\s*/, " ").trim()}`;
+}
+
 // ---------- reading each board ----------
 
 export async function readBoard(b: Board): Promise<Listed[] | null> {
   if (b.ats === "greenhouse") {
-    const d = await json<{ jobs: { id: number; title: string; absolute_url: string; first_published?: string; location?: { name?: string } }[] }>(
-      `https://boards-api.greenhouse.io/v1/boards/${b.board}/jobs`,
-    );
+    const d = await json<{
+      jobs: { id: number; title: string; absolute_url: string; first_published?: string; location?: { name?: string }; metadata?: GreenhouseField[] | null }[];
+    }>(`https://boards-api.greenhouse.io/v1/boards/${b.board}/jobs`);
     return d
-      ? d.jobs.map((j) => ({ title: j.title, url: j.absolute_url, location: j.location?.name ?? "", ref: String(j.id), posted: day(new Date(j.first_published ?? "")) }))
+      ? d.jobs.map((j) => ({
+          title: greenhouseTitle(j.title, j.metadata),
+          url: j.absolute_url,
+          location: j.location?.name ?? "",
+          ref: String(j.id),
+          posted: day(new Date(j.first_published ?? "")),
+        }))
       : null;
   }
   if (b.ats === "lever") {

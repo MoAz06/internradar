@@ -56,5 +56,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.janestreet.com/join-jane-street/position/8576931002/ checked 2026-11-16
 - https://www.janestreet.com/join-jane-street/position/8651323002/ checked 2026-11-16
 - https://www.janestreet.com/join-jane-street/position/8651405002/ checked 2026-11-16
+- https://job-boards.greenhouse.io/janestreet checked 2026-12-13
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
