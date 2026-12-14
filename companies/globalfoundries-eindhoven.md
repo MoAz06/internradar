@@ -7,6 +7,7 @@ Careers page: https://gf.com/careers/early-career/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Intern - AI Runtime Software | Open, no deadline listed |  | Not stated |  | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008) | 2026-12-14 |
 | Intern in the field of RISC-V System-Level Verification & Validation | Open, no deadline listed |  | Not stated |  | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern-in-the-field-of-RISC-V-System-Level-Verification---Validation_JR-2604011) | 2026-11-25 |
 | Intern ASIC Digital Design - System IP Verification | Open, no deadline listed |  | Not stated |  | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern-ASIC-Digital-Design---System-IP-Verification_JR-2604015) | 2026-11-25 |
 

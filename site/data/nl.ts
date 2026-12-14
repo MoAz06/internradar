@@ -3283,6 +3283,20 @@ export const nl: Company[] = [
     careersUrl: "https://gf.com/careers/early-career/",
     roles: [
       {
+        title: "Intern - AI Runtime Software",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008",
+        checked: "2026-12-14",
+        auto: true,
+      },
+      {
         title: "Intern in the field of RISC-V System-Level Verification & Validation",
         kind: "Internship",
         field: "Hardware and embedded",
