@@ -1053,7 +1053,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Volvo Group](companies/volvo-group-gothenburg.md) | Volvo Group Graduate Program 2027 - Automation Engineer | Gothenburg | 🟢 until 22 Nov | August 2027 | Application review with the hiring manager; shortlisted candidates are contacted about next steps | Not stated | 17 Nov |
 | [Volvo Group](companies/volvo-group-gothenburg.md) | Volvo Group Graduate Program 2027 - Power Electronics Engineer | Gothenburg | 🟢 until 22 Nov | August 2027 | Application review with the hiring manager; shortlisted candidates are contacted about next steps | Not stated | 17 Nov |
 | [Bosch](companies/bosch-sweden.md) | Master Thesis - AgentOPS frameworks and infrastructure | Lund | 🔴 | – | Application review, then an interview at Bosch | Not stated | 4 Dec |
-| [Bosch](companies/bosch-sweden.md) | Master Thesis - Benchmarking AI on Resource-Constrained Micro Drones | Lund | 🟢 | – | Application review, then an interview at Bosch | Not stated | 20 Nov |
+| [Bosch](companies/bosch-sweden.md) | Master Thesis - Benchmarking AI on Resource-Constrained Micro Drones | Lund | 🔴 | – | Application review, then an interview at Bosch | Not stated | 14 Dec |
 | [Bosch](companies/bosch-sweden.md) | Internship in Software Engineering | Tranås | 🟢 | March 2027 (preferred) | Application review, then an interview at Bosch | Not stated | 20 Nov |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Summer Intern - Computer Vision Data Operations - June-Aug 2027, Linköping, Sweden | Linkoping | 🟢 | June 2027 | Applications are read from January 2027; shortlisted candidates are contacted after that. | Not stated | 4 Dec |
 | [Qualcomm](companies/qualcomm-stockholm.md) | FY27 Summer Intern - Build Tools and Data Solutions for Smarter Vehicles - Linkoping, Sweden | Linkoping | 🟢 | – | See the company page | Not stated | 24 Nov |
@@ -1303,7 +1303,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Barco](companies/barco-kortrijk.md) | Internship - Software Quality & Test Automation | Kortrijk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Barco](companies/barco-kortrijk.md) | Internship - Computer Vision & Image Analysis | Kortrijk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Barco](companies/barco-kortrijk.md) | Internship - Self-supervised learning and pathology foundation models | Kortrijk | 🟢 | – | Not stated | Not stated | 17 Nov |
-| [KBC](companies/kbc-vlaams-brabant.md) | Stage Software Engineer Testautomatisatie | Vlaams-Brabant | 🟢 | “Januari-Juni” period, year not stated | Not stated | Not stated | 17 Nov |
+| [KBC](companies/kbc-vlaams-brabant.md) | Stage Software Engineer Testautomatisatie | Vlaams-Brabant | 🔴 | “Januari-Juni” period, year not stated | Not stated | Not stated | 14 Dec |
 | [KBC](companies/kbc-vlaams-brabant.md) | Stage Analist/Developer & Data Documentatie | Vlaams-Brabant | 🔴 | “Januari-Juni” period, year not stated | Not stated | Not stated | 4 Dec |
 | [KBC](companies/kbc-vlaams-brabant.md) | Stage Analist/Software engineer - Pensioenprocessen | Vlaams-Brabant | 🔴 | “Januari-Juni” period, year not stated | Not stated | Not stated | 26 Nov |
 | [KBC](companies/kbc-vlaams-brabant.md) | Traineeship IT | Vlaams-Brabant | 🟡 A new IT traineeship launches in spring 2027 | – | Not stated | Not stated | 17 Nov |
