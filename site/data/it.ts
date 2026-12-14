@@ -1216,4 +1216,48 @@ export const it: Company[] = [
       "A permanent job. Start date not stated.",
     ],
   },
+  {
+    slug: "nxp-milan",
+    name: "NXP Semiconductors",
+    country: "IT",
+    city: "Milan",
+    careersUrl: "https://nxp.myworkdayjobs.com/careers",
+    roles: [
+      {
+        title: "Internship - Electromagnetic Modelling and Analog/RF Circuit Design for Galvanically Isolated Communication",
+        kind: "Thesis",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's student in electronic, electrical or telecommunications engineering, microelectronics or similar; analog electronics and circuit theory, basic RF; FEM simulation is a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Milan/Internship---Electromagnetic-Modelling-and-Analog-RF-Circuit-Design-for-Galvanically-Isolated-Communication_R-10067714",
+        checked: "2026-12-14",
+      },
+    ],
+    process: [
+      "You apply online with your CV and get a confirmation email. You can apply to more than one role at a time with the same candidate profile.",
+      "NXP's general steps: a phone interview with a recruiter first, then one or more virtual or in-person interviews, now and then with a panel.",
+      "NXP aims to get back to you within two weeks of an interview. It doesn't give interview feedback.",
+    ],
+    reapply: "No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy.",
+    pay: [
+      "Pay: no figure given in the Milan posting.",
+      "Housing and travel: NXP doesn't provide housing, relocation or transport during the internship. “If you have to relocate, there might be a small support (depending on the job location).”",
+      "Visa: “Work visa sponsorship depends on the position requirements and each individual's qualifications.”",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Milan/Internship---Electromagnetic-Modelling-and-Analog-RF-Circuit-Design-for-Galvanically-Isolated-Communication_R-10067714", checked: "2026-12-14" },
+      { url: "https://www.nxp.com/company/about-nxp/careers/getting-hired:GETTING-HIRED", checked: "2026-11-19" },
+      { url: "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ", checked: "2026-11-30" },
+      { url: "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT", checked: "2026-11-19" },
+    ],
+    notes: [
+      "The Milan internship is a master's thesis at NXP's R&D centre there.",
+    ],
+  },
 ];

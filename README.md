@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1250-blue) ![checked](https://img.shields.io/badge/last%20checked-14%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1251-blue) ![checked](https://img.shields.io/badge/last%20checked-14%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1414,8 +1414,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Enpal](companies/enpal-milan.md) | Automation & Software Developer Intern (f/m/x) | Milan | 🟢 | – | Recruiter call, deep dive, panel interview, final feedback | Not stated | 13 Dec |
 | [Musixmatch](companies/musixmatch-bologna.md) | Frontend Intern | Bologna | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Prima](companies/prima-milan.md) | Math, Physics & Engineering Graduates | Milan | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [NXP Semiconductors](companies/nxp-milan.md) | Internship - Electromagnetic Modelling and Analog/RF Circuit Design for Galvanically Isolated Communication | Milan | 🟢 | – | Not stated | Not stated | 14 Dec |
 
-19 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+20 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->
 
 <a id="how-to-read-this"></a>
