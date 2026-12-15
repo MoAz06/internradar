@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung | Open, no deadline listed | Not stated | 6 months | Studying computer science, physics, mechanical or electrical engineering, mechatronics or similar, well into the degree; Python and/or C# (C++ or C a plus); very good German and English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166937959) | 2026-12-15 |
 | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166968449) | 2026-12-15 |
 | Praktikum im Bereich Manufacturing IT / AI | Open, no deadline listed | From March 2027 | 6 months | Studying computer science, business informatics, software engineering, engineering or a related subject. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166422634) | 2026-12-11 |
 | Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) | Open, no deadline listed | By arrangement | 6 months, 10 hours a week, can be extended | Studying business informatics, computer science or a related subject, enrolled at a university. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164245939) | 2026-12-11 |
@@ -88,5 +89,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000165165199 checked 2026-12-05
 - https://jobs.smartrecruiters.com/BoschGroup/744000164245939 checked 2026-12-11
 - https://jobs.smartrecruiters.com/BoschGroup/744000166422634 checked 2026-12-11
+- https://jobs.smartrecruiters.com/BoschGroup/744000166937959 checked 2026-12-15
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

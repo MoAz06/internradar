@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Studying computer science, physics, mechanical or electrical engineering, mechatronics or similar, well into the degree; Python and/or C# (C++ or C a plus); very good German and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000166937959",
+        checked: "2026-12-15",
+        city: "Stuttgart",
+      },
+      {
         title: "Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python",
         kind: "Internship",
         field: "Software",
@@ -1118,6 +1133,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000165165199", checked: "2026-12-05" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164245939", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166422634", checked: "2026-12-11" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166937959", checked: "2026-12-15" },
     ],
   },
   {

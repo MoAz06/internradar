@@ -1284,7 +1284,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "point72-london|Macro Data Analyst Internship|https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
   "bosch|Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python|https://jobs.smartrecruiters.com/BoschGroup/744000166942229":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
   "bosch|Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python|https://jobs.smartrecruiters.com/BoschGroup/744000166968449":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
-  "amazon-zurich|Electronics Engineer Intern, RIVR|https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
+  "amazon-zurich|Electronics Engineer Intern, RIVR|https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
+  "bosch|Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung|https://jobs.smartrecruiters.com/BoschGroup/744000166937959":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
 };
 
 /** Per company slug: the day it was added. */
