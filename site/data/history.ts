@@ -1286,7 +1286,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch|Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python|https://jobs.smartrecruiters.com/BoschGroup/744000166968449":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
   "amazon-zurich|Electronics Engineer Intern, RIVR|https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
   "bosch|Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung|https://jobs.smartrecruiters.com/BoschGroup/744000166937959":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
-  "marvell-pavia|Analog Layout Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
+  "marvell-pavia|Analog Layout Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
+  "marvell-zurich|Electro-optical Signal Integrity Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
 };
 
 /** Per company slug: the day it was added. */

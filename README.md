@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1256-blue) ![checked](https://img.shields.io/badge/last%20checked-15%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1257-blue) ![checked](https://img.shields.io/badge/last%20checked-15%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -741,6 +741,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Amazon](companies/amazon-zurich.md) | SLAM / Computer Vision Intern, RIVR | Zurich | 🟢 | – | Rolling review; you are matched to a team before the interviews | Not stated | 20 Nov |
 | [Amazon](companies/amazon-zurich.md) | Applied Scientist Intern - VLA and DATA, RIVR | Zurich | 🟢 | – | Online assessment, then interviews | Not stated | 20 Nov |
 | [Adobe](companies/adobe-basel.md) | 2027 Intern- Software Engineer | Basel | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |
+| [Marvell Technology](companies/marvell-zurich.md) | Electro-optical Signal Integrity Intern | Adliswil | 🟢 | – | Not stated | Not stated | 15 Dec |
 | [Marvell Technology](companies/marvell-zurich.md) | Silicon Photonics Test & Characterisation Intern | Adliswil | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Marvell Technology](companies/marvell-zurich.md) | Silicon Photonic Design Intern | Adliswil | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Pinterest](companies/pinterest-zurich.md) | Software Engineering Intern 2027 (Zurich) | Zurich | 🟢 | – | See the company page | Not stated | 25 Nov |

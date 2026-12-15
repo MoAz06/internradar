@@ -1324,6 +1324,20 @@ export const ch: Company[] = [
     careersUrl: "https://www.marvell.com/company/careers/university-recruiting.html",
     roles: [
       {
+        title: "Electro-optical Signal Integrity Intern",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's or PhD student in electrical engineering, photonics, physics or similar, graduating after the internship.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622",
+        checked: "2026-12-15",
+      },
+      {
         title: "Silicon Photonics Test & Characterisation Intern",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1366,6 +1380,7 @@ export const ch: Company[] = [
       { url: "https://www.marvell.com/company/careers/university-recruiting.html", checked: "2026-11-24" },
       { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294", checked: "2026-11-24" },
       { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers", checked: "2026-11-24" },
+      { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622", checked: "2026-12-15" },
     ],
     notes: [
       "The Adliswil internships are in silicon photonics, for master's students or PhD students in their final year, graduating after the internship ends.",

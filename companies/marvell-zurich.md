@@ -7,6 +7,7 @@ Careers page: https://www.marvell.com/company/careers/university-recruiting.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Electro-optical Signal Integrity Intern | Open, no deadline listed | Not stated | Not stated | Master's or PhD student in electrical engineering, photonics, physics or similar, graduating after the internship. | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622) | 2026-12-15 |
 | Silicon Photonics Test & Characterisation Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240) | 2026-11-24 |
 | Silicon Photonic Design Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294) | 2026-11-24 |
 
@@ -37,5 +38,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.marvell.com/company/careers/university-recruiting.html checked 2026-11-24
 - https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294 checked 2026-11-24
 - https://marvell.wd1.myworkdayjobs.com/MarvellCareers checked 2026-11-24
+- https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622 checked 2026-12-15
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
