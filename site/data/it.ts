@@ -921,6 +921,20 @@ export const it: Company[] = [
     careersUrl: "https://www.marvell.com/company/careers/university-recruiting.html",
     roles: [
       {
+        title: "Analog Layout Intern",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Up to 6 months",
+        eligibility: "Electronics student at an Italian university, or a bachelor's or master's graduate; analog design or layout coursework helps; English and enough Italian.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073",
+        checked: "2026-12-15",
+      },
+      {
         title: "Digital IC Design Engineer, Intern",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -983,6 +997,7 @@ export const it: Company[] = [
       { url: "https://www.marvell.com/company/careers/recruitment-fraud-protection.html", checked: "2026-11-24" },
       { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Firmware-Engineering-Intern_2603916-1", checked: "2026-11-24" },
       { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers", checked: "2026-11-24" },
+      { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073", checked: "2026-12-15" },
     ],
     notes: [
       "Most Pavia internships last about 5 or 6 months and can host an industrial master's thesis.",

@@ -1285,7 +1285,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch|Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python|https://jobs.smartrecruiters.com/BoschGroup/744000166942229":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
   "bosch|Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python|https://jobs.smartrecruiters.com/BoschGroup/744000166968449":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
   "amazon-zurich|Electronics Engineer Intern, RIVR|https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
-  "bosch|Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung|https://jobs.smartrecruiters.com/BoschGroup/744000166937959":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
+  "bosch|Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung|https://jobs.smartrecruiters.com/BoschGroup/744000166937959":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
+  "marvell-pavia|Analog Layout Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
 };
 
 /** Per company slug: the day it was added. */

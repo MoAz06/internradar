@@ -7,6 +7,7 @@ Careers page: https://www.marvell.com/company/careers/university-recruiting.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Analog Layout Intern | Open, no deadline listed | Not stated | Up to 6 months | Electronics student at an Italian university, or a bachelor's or master's graduate; analog design or layout coursework helps; English and enough Italian. | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073) | 2026-12-15 |
 | Digital IC Design Engineer, Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Digital-IC-Design-Engineer--Intern_2604105) | 2026-12-13 |
 | Analog IC Design Engineer, Intern | Open, no deadline listed |  | 6 months |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779) | 2026-12-13 |
 | Firmware Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Firmware-Engineering-Intern_2603916-1) | 2026-11-24 |
@@ -42,5 +43,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.marvell.com/company/careers/recruitment-fraud-protection.html checked 2026-11-24
 - https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Firmware-Engineering-Intern_2603916-1 checked 2026-11-24
 - https://marvell.wd1.myworkdayjobs.com/MarvellCareers checked 2026-11-24
+- https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073 checked 2026-12-15
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
