@@ -1234,7 +1234,11 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "motorola-solutions-glasgow|Network Security - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Network-Security---Intern-Placement-12-Months---Summer-27_R70289":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
   "motorola-solutions-glasgow|Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Solutions---Infrastructure-Architect-Intern-----Intern-Placement-12-Months---Summer-27_R69908-1":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
   "intel-gdansk|Linux Graphics Virtualization (SR-IOV) Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479":{"added":"2026-12-13","statuses":[["2026-12-13","open"]]},
-  "globalfoundries-eindhoven|Intern - AI Runtime Software|https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008":{"added":"2026-12-14","statuses":[["2026-12-14","open"]]}
+  "globalfoundries-eindhoven|Intern - AI Runtime Software|https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008":{"added":"2026-12-14","statuses":[["2026-12-14","open"]]},
+  "point72-london|Macro Data Analyst Internship|https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
+  "bosch|Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python|https://jobs.smartrecruiters.com/BoschGroup/744000166942229":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
+  "bosch|Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python|https://jobs.smartrecruiters.com/BoschGroup/744000166968449":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]},
+  "amazon-zurich|Electronics Engineer Intern, RIVR|https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr":{"added":"2026-12-15","statuses":[["2026-12-15","open"]]}
 };
 
 /** Per company slug: the day it was added. */

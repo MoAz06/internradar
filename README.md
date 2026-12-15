@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1251-blue) ![checked](https://img.shields.io/badge/last%20checked-14%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1255-blue) ![checked](https://img.shields.io/badge/last%20checked-15%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -432,6 +432,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Adobe](companies/adobe-london.md) | 2027 Intern - Research Scientist | London | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |
 | [Cisco](companies/cisco-uk.md) | Software Engineer - Intern | Harpenden | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [HP](companies/hp-uk.md) | Browser Software Engineer Intern | Cambridge | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Point72](companies/point72-london.md) | Macro Data Analyst Internship | London | 🟢 | – | See the company page | Not stated | 15 Dec |
 | [Point72](companies/point72-london.md) | Quantitative Researcher - Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Mako](companies/mako-london.md) | Graduate Software Engineer, London | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Schonfeld](companies/schonfeld-london.md) | 2027 PhD Quantitative Research Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -504,6 +505,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🟢 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 16 Nov |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python | Stuttgart | 🟢 | – | See the company page | Not stated | 15 Dec |
+| [Bosch](companies/bosch.md) | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python | Stuttgart | 🟢 | – | See the company page | Not stated | 15 Dec |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich Manufacturing IT / AI | Stuttgart | 🟢 | From March 2027 | Not stated | Not stated | 11 Dec |
 | [Bosch](companies/bosch.md) | Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) | Reutlingen | 🟢 | By arrangement | Not stated | Not stated | 11 Dec |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Reutlingen | 🟢 | – | See the company page | Not stated | 11 Dec |
@@ -733,6 +736,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Huawei Zurich](companies/huawei-zurich.md) | Junior Technical Engineer- Fresh Graduates Program | Zurich | 🟢 | December 2026/January 2027 | Not stated | Not stated | 17 Nov |
 | [Huawei Zurich](companies/huawei-zurich.md) | Huawei Research Centre – Competition Talent Program | Zurich | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Swiss Post (Die Post)](companies/swiss-post-bern.md) | Hochschulpraktikum | Bern | 🟢 rolling | Any time | Not stated | Not stated | 17 Nov |
+| [Amazon](companies/amazon-zurich.md) | Electronics Engineer Intern, RIVR | Zurich | 🟢 | – | See the company page | Not stated | 15 Dec |
 | [Amazon](companies/amazon-zurich.md) | Hardware Development Intern, RIVR | Zurich | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Amazon](companies/amazon-zurich.md) | SLAM / Computer Vision Intern, RIVR | Zurich | 🟢 | – | Rolling review; you are matched to a team before the interviews | Not stated | 20 Nov |
 | [Amazon](companies/amazon-zurich.md) | Applied Scientist Intern - VLA and DATA, RIVR | Zurich | 🟢 | – | Online assessment, then interviews | Not stated | 20 Nov |
