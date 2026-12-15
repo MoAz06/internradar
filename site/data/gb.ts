@@ -4920,6 +4920,7 @@ export const gb: Company[] = [
         source: "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002",
         checked: "2026-12-15",
         auto: true,
+        reviewed: "2026-12-15",
       },
       {
         title: "Quantitative Researcher - Intern",

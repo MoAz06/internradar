@@ -423,23 +423,6 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
-        title: "Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python",
-        kind: "Internship",
-        field: "Software",
-        status: "open",
-        applications: "Open, no deadline listed",
-        start: "",
-        duration: "6 months",
-        eligibility: "",
-        process: "",
-        reapply: "",
-        source: "https://jobs.smartrecruiters.com/BoschGroup/744000166942229",
-        checked: "2026-12-15",
-        city: "Stuttgart",
-        language: "German",
-        auto: true,
-      },
-      {
         title: "Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python",
         kind: "Internship",
         field: "Software",
@@ -455,6 +438,7 @@ export const de: Company[] = [
         city: "Stuttgart",
         language: "German",
         auto: true,
+        reviewed: "2026-12-15",
       },
       {
         title: "Praktikum im Bereich Manufacturing IT / AI",
