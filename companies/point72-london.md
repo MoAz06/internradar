@@ -7,6 +7,7 @@ Careers page: https://careers.point72.com/?experience=internships
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Macro Data Analyst Internship | Open, no deadline listed |  | 10 weeks |  | [link](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | 2026-12-15 |
 | Quantitative Researcher - Intern | Open, no deadline listed |  |  |  | [link](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | 2026-11-25 |
 
 ## Process, as the company describes it

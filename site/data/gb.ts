@@ -4877,6 +4877,21 @@ export const gb: Company[] = [
     careersUrl: "https://careers.point72.com/?experience=internships",
     roles: [
       {
+        title: "Macro Data Analyst Internship",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "10 weeks",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002",
+        checked: "2026-12-15",
+        auto: true,
+      },
+      {
         title: "Quantitative Researcher - Intern",
         kind: "Internship",
         field: "Quant",

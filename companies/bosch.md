@@ -7,6 +7,8 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum in der Full Stack Entwicklung für Laserprototyp mit C#, XAML, Python | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166942229) | 2026-12-15 |
+| Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166968449) | 2026-12-15 |
 | Praktikum im Bereich Manufacturing IT / AI | Open, no deadline listed | From March 2027 | 6 months | Studying computer science, business informatics, software engineering, engineering or a related subject. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166422634) | 2026-12-11 |
 | Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) | Open, no deadline listed | By arrangement | 6 months, 10 hours a week, can be extended | Studying business informatics, computer science or a related subject, enrolled at a university. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164245939) | 2026-12-11 |
 | Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000165748197) | 2026-12-11 |
