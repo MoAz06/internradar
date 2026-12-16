@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE – Service de base de connaissances pour systèmes d’IA – F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Master 2 or engineering school student in AI, data engineering, computer science or software engineering; Python; French and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733452",
+        checked: "2026-12-16",
+        city: "Paris",
+      },
+      {
         title: "STAGE - Automatisation de flots de simulation en Python - F/H",
         kind: "Internship",
         field: "Software",
@@ -5183,6 +5198,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173611126", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605043", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733528", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733452", checked: "2026-12-16" },
     ],
   },
   {
