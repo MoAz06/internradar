@@ -1343,7 +1343,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Optimisation par simulation TCAD d'un pixel de type HDR GS-F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173611126":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-france|STAGE - Agent IA Integrateur System / Testeur F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173605043":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-france|STAGE - Automatisation de flots de simulation en Python - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733528":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "stmicroelectronics-france|STAGE – Service de base de connaissances pour systèmes d’IA – F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733452":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "stmicroelectronics-france|STAGE – Service de base de connaissances pour systèmes d’IA – F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733452":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "stmicroelectronics-france|STAGE - IA agentique pour la conception analogique F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733472":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */

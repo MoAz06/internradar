@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - IA agentique pour la conception analogique F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student with programming basics, ideally Python, and an interest in agentic systems and LLMs.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733472",
+        checked: "2026-12-16",
+        city: "Crolles",
+      },
+      {
         title: "STAGE – Service de base de connaissances pour systèmes d’IA – F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5199,6 +5214,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605043", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733528", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733452", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733472", checked: "2026-12-16" },
     ],
   },
   {
