@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Pflichtpraktikum im Bereich Full-Stack Developer",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From March 2027",
+        duration: "6 months",
+        eligibility: "A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science or similar; web development with JavaScript, TypeScript or React, some SQL; negotiation-level German and very good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000159903541",
+        checked: "2026-12-16",
+        city: "Stuttgart",
+      },
+      {
         title: "Pflichtpraktikum Data Management Fertigung",
         kind: "Internship",
         field: "Data and AI",
@@ -1249,6 +1264,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000162486754", checked: "2026-12-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000161222374", checked: "2026-12-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000161223230", checked: "2026-12-16" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000159903541", checked: "2026-12-16" },
     ],
   },
   {

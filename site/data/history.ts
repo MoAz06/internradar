@@ -1351,7 +1351,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch|Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung|https://jobs.smartrecruiters.com/BoschGroup/744000163258085":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "bosch|Pflichtpraktikum Data Science im Qualitätsmanagement|https://jobs.smartrecruiters.com/BoschGroup/744000162486754":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161222374":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161223230":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161223230":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "bosch|Pflichtpraktikum im Bereich Full-Stack Developer|https://jobs.smartrecruiters.com/BoschGroup/744000159903541":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */

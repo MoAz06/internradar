@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Pflichtpraktikum im Bereich Full-Stack Developer | Open, no deadline listed | From March 2027 | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science or similar; web development with JavaScript, TypeScript or React, some SQL; negotiation-level German and very good English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000159903541) | 2026-12-16 |
 | Pflichtpraktikum Data Management Fertigung | Open, no deadline listed | Not stated | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science, business informatics, data science or similar; some SQL, M, DAX or Python and Power BI; negotiation-level German and very good English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161223230) | 2026-12-16 |
 | Pflichtpraktikum Data Management Fertigung | Open, no deadline listed | Not stated | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science, business informatics, data science or similar; some SQL, M, DAX or Python and Power BI; negotiation-level German and very good English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161222374) | 2026-12-16 |
 | Pflichtpraktikum Data Science im Qualitätsmanagement | Open, no deadline listed | Not stated | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying IT, data science or similar, well into the degree; Python and Git, basic data science and machine learning; very good German and English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000162486754) | 2026-12-16 |
@@ -102,5 +103,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000162486754 checked 2026-12-16
 - https://jobs.smartrecruiters.com/BoschGroup/744000161222374 checked 2026-12-16
 - https://jobs.smartrecruiters.com/BoschGroup/744000161223230 checked 2026-12-16
+- https://jobs.smartrecruiters.com/BoschGroup/744000159903541 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
