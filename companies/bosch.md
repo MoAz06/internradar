@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung | Open, no deadline listed | From March 2027 | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; bachelor's student in mechatronics, electronics or electrical engineering; good German. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000163258085) | 2026-12-16 |
 | Pflichtpraktikum Fertigungsausführung KI-Entwicklung | Open, no deadline listed | Not stated | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science, electrical engineering, mechatronics or similar; very good Python and AI agents; negotiation-level German and very good English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166613781) | 2026-12-16 |
 | Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167218499) | 2026-12-16 |
 | Internship IoT, Software & GenAI | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) | 2026-12-16 |
@@ -94,5 +95,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/BoschGroup/744000166422634 checked 2026-12-11
 - https://jobs.smartrecruiters.com/BoschGroup/744000166937959 checked 2026-12-15
 - https://jobs.smartrecruiters.com/BoschGroup/744000166613781 checked 2026-12-16
+- https://jobs.smartrecruiters.com/BoschGroup/744000163258085 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

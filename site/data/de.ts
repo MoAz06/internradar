@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From March 2027",
+        duration: "6 months",
+        eligibility: "A compulsory internship (Pflichtpraktikum) under the study rules only; bachelor's student in mechatronics, electronics or electrical engineering; good German.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000163258085",
+        checked: "2026-12-16",
+        city: "Reutlingen",
+      },
+      {
         title: "Pflichtpraktikum Fertigungsausführung KI-Entwicklung",
         kind: "Internship",
         field: "Data and AI",
@@ -1185,6 +1200,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166422634", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166937959", checked: "2026-12-15" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166613781", checked: "2026-12-16" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163258085", checked: "2026-12-16" },
     ],
   },
   {
