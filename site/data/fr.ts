@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Automatisation de flots de simulation en Python - F/H",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering school or Master 2 student in computer science or electronics; Python and object-oriented programming; English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733528",
+        checked: "2026-12-16",
+        city: "Crolles",
+      },
+      {
         title: "STAGE - Agent IA Integrateur System / Testeur F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5167,6 +5182,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173738106", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173611126", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605043", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733528", checked: "2026-12-16" },
     ],
   },
   {
