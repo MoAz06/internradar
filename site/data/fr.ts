@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE – Développement d'un ordonnanceur en Python – F/H",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's student in software engineering, electronics or similar; good Python, Unix/Linux basics (processes, signals, file descriptors).",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173489733",
+        checked: "2026-12-16",
+        city: "Crolles",
+      },
+      {
         title: "STAGE- Méthodologie d’investigation système pour STM32MPU sous Linux / Zephyr - F/H",
         kind: "Internship",
         field: "Software",
@@ -5055,6 +5070,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173607161", checked: "2026-12-13" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173708023", checked: "2026-12-13" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173707452", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173489733", checked: "2026-12-16" },
     ],
   },
   {

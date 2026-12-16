@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE – Développement d'un ordonnanceur en Python – F/H | Open, no deadline listed | Not stated | Not stated | Master's student in software engineering, electronics or similar; good Python, Unix/Linux basics (processes, signals, file descriptors). | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173489733) | 2026-12-16 |
 | STAGE- Méthodologie d’investigation système pour STM32MPU sous Linux / Zephyr - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173712404) | 2026-12-16 |
 | STAGE - Calibration de circuit RF beamforming pour constellations satellites F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173641690) | 2026-12-16 |
 | Stage, IA générative pour la conception de circuits électroniques F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173712030) | 2026-12-16 |
@@ -50,5 +51,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173607161 checked 2026-12-13
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173708023 checked 2026-12-13
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173707452 checked 2026-12-13
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173489733 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

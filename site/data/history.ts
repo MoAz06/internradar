@@ -1333,7 +1333,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-italy|Internship - SW Application Engineer|https://stmicroelectronics.eightfold.ai/careers/job/563637173847867":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "ericsson-massy|Security Intern|https://jobs.ericsson.com/careers/job/563121777769087":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "infineon|Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)|https://jobs.infineon.com/careers/job/563808972561572":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "bosch|Pflichtpraktikum Fertigungsausführung KI-Entwicklung|https://jobs.smartrecruiters.com/BoschGroup/744000166613781":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "bosch|Pflichtpraktikum Fertigungsausführung KI-Entwicklung|https://jobs.smartrecruiters.com/BoschGroup/744000166613781":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "stmicroelectronics-france|STAGE – Développement d'un ordonnanceur en Python – F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173489733":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */
