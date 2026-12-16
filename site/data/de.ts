@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Pflichtpraktikum Data Science im Qualitätsmanagement",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "A compulsory internship (Pflichtpraktikum) under the study rules only; studying IT, data science or similar, well into the degree; Python and Git, basic data science and machine learning; very good German and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000162486754",
+        checked: "2026-12-16",
+        city: "Stuttgart",
+      },
+      {
         title: "Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1201,6 +1216,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166937959", checked: "2026-12-15" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166613781", checked: "2026-12-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163258085", checked: "2026-12-16" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000162486754", checked: "2026-12-16" },
     ],
   },
   {
