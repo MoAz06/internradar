@@ -2808,6 +2808,21 @@ export const de: Company[] = [
     careersUrl: "https://jobs.smartrecruiters.com/Aumovio",
     roles: [
       {
+        title: "Pflichtpraktikum – Production IT und Cybersecurity",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "March 2027",
+        duration: "6 months",
+        eligibility: "Compulsory internship (at least 12 weeks of it); studying computer science, business informatics or similar; fluent German and good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/Aumovio/744000137620141",
+        checked: "2026-12-16",
+        city: "Villingen-Schwenningen",
+      },
+      {
         title: "Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -3010,6 +3025,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000153757619-praktikum-softwareentwicklung-mit-net-web-mobile-client-", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000156531809", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000145463874", checked: "2026-12-16" },
+      { url: "https://jobs.smartrecruiters.com/Aumovio/744000137620141", checked: "2026-12-16" },
     ],
   },
   {

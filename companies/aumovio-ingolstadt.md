@@ -7,6 +7,7 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Pflichtpraktikum – Production IT und Cybersecurity | Open, no deadline listed | March 2027 | 6 months | Compulsory internship (at least 12 weeks of it); studying computer science, business informatics or similar; fluent German and good English. | [link](https://jobs.smartrecruiters.com/Aumovio/744000137620141) | 2026-12-16 |
 | Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme | Open, no deadline listed | March 2027 | 6 months | Compulsory internship; studying electrical engineering, vehicle engineering, computer science or similar; C/C++ and embedded software; very good German. | [link](https://jobs.smartrecruiters.com/Aumovio/744000145463874) | 2026-12-16 |
 | Praktikum - Datenanalyse / Innovationsmanagement | Open, no deadline listed | From February 2027 | About 6 months | Studying computer science, information science, business administration or a related subject. | [link](https://jobs.smartrecruiters.com/Aumovio/744000156531809) | 2026-12-11 |
 | Praktikum - System-Test bzw. System-Integration von High Performance Computern | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000150988164) | 2026-12-11 |
@@ -47,5 +48,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/Aumovio/744000153757619-praktikum-softwareentwicklung-mit-net-web-mobile-client- checked 2026-11-17
 - https://jobs.smartrecruiters.com/Aumovio/744000156531809 checked 2026-12-11
 - https://jobs.smartrecruiters.com/Aumovio/744000145463874 checked 2026-12-16
+- https://jobs.smartrecruiters.com/Aumovio/744000137620141 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

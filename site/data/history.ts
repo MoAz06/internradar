@@ -1355,7 +1355,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch|Pflichtpraktikum im Bereich Full-Stack Developer|https://jobs.smartrecruiters.com/BoschGroup/744000159903541":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "aumovio-ingolstadt|Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme|https://jobs.smartrecruiters.com/Aumovio/744000145463874":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "optiver|Graduate FPGA Engineer (2027 Start)|https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "jane-street-london|IT Operations Engineer, Summer Internship|https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "jane-street-london|IT Operations Engineer, Summer Internship|https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "aumovio-ingolstadt|Pflichtpraktikum – Production IT und Cybersecurity|https://jobs.smartrecruiters.com/Aumovio/744000137620141":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */
