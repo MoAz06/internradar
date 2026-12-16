@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Agent IA Integrateur System / Testeur F/H | Open, no deadline listed | Not stated | Not stated | Bac+4 or Bac+5 student; good spoken and written English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173605043) | 2026-12-16 |
 | STAGE - Optimisation par simulation TCAD d'un pixel de type HDR GS-F/H | Open, no deadline listed | Not stated | Not stated | Bac+5 engineering or Master 2 student in physics, microelectronics or materials; Python preferred; good scientific English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173611126) | 2026-12-16 |
 | STAGE – Simulation TCAD de transistors MOS verticaux pour applications eNVM - F/H | Open, no deadline listed | Not stated | Not stated | Student in microelectronics or device physics; TCAD simulation of MOS transistors, basic programming and data processing (Python appreciated). | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173738106) | 2026-12-16 |
 | STAGE - Génération automatisée de documentation technique assistée par l’IA - F/H | Open, no deadline listed | Not stated | Not stated | Bac+5 engineering school or university student; software development, mainly Python; very good French and English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173755902) | 2026-12-16 |
@@ -62,5 +63,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173755902 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173738106 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173611126 checked 2026-12-16
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173605043 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

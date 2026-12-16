@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Agent IA Integrateur System / Testeur F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bac+4 or Bac+5 student; good spoken and written English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605043",
+        checked: "2026-12-16",
+        city: "Le Mans",
+      },
+      {
         title: "STAGE - Optimisation par simulation TCAD d'un pixel de type HDR GS-F/H",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -5151,6 +5166,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173755902", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173738106", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173611126", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605043", checked: "2026-12-16" },
     ],
   },
   {
