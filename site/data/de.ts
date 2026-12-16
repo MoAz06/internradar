@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Pflichtpraktikum Data Management Fertigung",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science, business informatics, data science or similar; some SQL, M, DAX or Python and Power BI; negotiation-level German and very good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000161222374",
+        checked: "2026-12-16",
+        city: "Immenstadt im Allgäu",
+      },
+      {
         title: "Pflichtpraktikum Data Science im Qualitätsmanagement",
         kind: "Internship",
         field: "Data and AI",
@@ -1217,6 +1232,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166613781", checked: "2026-12-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000163258085", checked: "2026-12-16" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000162486754", checked: "2026-12-16" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000161222374", checked: "2026-12-16" },
     ],
   },
   {
