@@ -7,6 +7,7 @@ Careers page: https://www.janestreet.com/join-jane-street/internships/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| IT Operations Engineer, Summer Internship | Open, no deadline listed | Summer 2027 | Not stated | Not stated | [link](https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002) | 2026-12-16 |
 | Tools & Compilers Research and Development, Summer Internship | Open, no deadline listed |  | 10-12 weeks |  | [link](https://www.janestreet.com/join-jane-street/apply/5866838002?gh_jid=5866838002) | 2026-12-16 |
 | Quantitative Trader, Summer Internship | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8474407002?gh_jid=8474407002) | 2026-12-16 |
 | Quantitative Trader, Full-Time New Grad | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002) | 2026-12-16 |
@@ -63,5 +64,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.janestreet.com/join-jane-street/position/8651323002/ checked 2026-11-16
 - https://www.janestreet.com/join-jane-street/position/8651405002/ checked 2026-11-16
 - https://job-boards.greenhouse.io/janestreet checked 2026-12-13
+- https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1322-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1323-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -201,6 +201,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Jane Street](companies/jane-street-london.md) | IT Operations Engineer, Summer Internship | London | 🟢 | Summer 2027 | Not stated | Not stated | 16 Dec |
 | [Jane Street](companies/jane-street-london.md) | Tools & Compilers Research and Development, Summer Internship | London | 🟢 | – | See the company page | You can reinterview after a rejection. For current students Jane Street “usually recommend waiting to reapply for at least a year”, and says this is a guideline, not a hard rule. | 16 Dec |
 | [Jane Street](companies/jane-street-london.md) | Quantitative Trader, Summer Internship | London | 🟢 | – | See the company page | You can reinterview after a rejection. For current students Jane Street “usually recommend waiting to reapply for at least a year”, and says this is a guideline, not a hard rule. | 16 Dec |
 | [Jane Street](companies/jane-street-london.md) | Quantitative Trader, Full-Time New Grad | London | 🟢 | – | See the company page | You can reinterview after a rejection. For current students Jane Street “usually recommend waiting to reapply for at least a year”, and says this is a guideline, not a hard rule. | 16 Dec |

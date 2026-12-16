@@ -10,6 +10,20 @@ export const gb: Company[] = [
     careersUrl: "https://www.janestreet.com/join-jane-street/internships/",
     roles: [
       {
+        title: "IT Operations Engineer, Summer Internship",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Summer 2027",
+        duration: "Not stated",
+        eligibility: "Not stated",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002",
+        checked: "2026-12-16",
+      },
+      {
         title: "Tools & Compilers Research and Development, Summer Internship",
         kind: "Internship",
         field: "Software",
@@ -254,6 +268,7 @@ export const gb: Company[] = [
       { url: "https://www.janestreet.com/join-jane-street/position/8651323002/", checked: "2026-11-16" },
       { url: "https://www.janestreet.com/join-jane-street/position/8651405002/", checked: "2026-11-16" },
       { url: "https://job-boards.greenhouse.io/janestreet", checked: "2026-12-13" },
+      { url: "https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002", checked: "2026-12-16" },
     ],
   },
   {
