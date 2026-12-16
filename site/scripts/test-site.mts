@@ -1428,7 +1428,7 @@ test("offline: the tabs and the list work with everything they need, and a newer
 test("pages: each has its own address for search engines, with the RSS feed", () => {
   const pages = sources.filter((s) => s.file.endsWith("/page.tsx"));
   assert.ok(pages.length > 30);
-  for (const { file, text } of pages) assert.ok(/\b(?:og|alternates|fieldPlaceMetadata|localMetadata)\(/.test(text), file);
+  for (const { file, text } of pages) assert.ok(/\b(?:og|alternates|fieldPlaceMetadata|localMetadata|movedMetadata)\(/.test(text), file);
   // written out by hand, one of the two would be lost; the layout has only the feed
   for (const { file, text } of sources) if (file !== "app/layout.tsx") assert.ok(!text.includes("alternates: {"), file);
   const feed = { "application/rss+xml": "/feed.xml" };
