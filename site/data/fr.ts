@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Génération automatisée de documentation technique assistée par l’IA - F/H",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bac+5 engineering school or university student; software development, mainly Python; very good French and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173755902",
+        checked: "2026-12-16",
+        city: "Le Bourget-Du-Lac",
+      },
+      {
         title: "STAGE - Cryptanalyse assistée par canaux auxiliaires sur réseaux euclidien H/F",
         kind: "Internship",
         field: "Other tech",
@@ -5103,6 +5118,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173489733", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173684319", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605342", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173755902", checked: "2026-12-16" },
     ],
   },
   {
