@@ -1179,6 +1179,21 @@ export const de: Company[] = [
     careersUrl: "https://www.infineon.com/careers/students-graduates/students",
     roles: [
       {
+        title: "Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Studying computer science, electrical engineering, physics, mathematics or similar; Python and SQL, ideally data modelling, visualisation or machine learning; good English, German a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.infineon.com/careers/job/563808972561572",
+        checked: "2026-12-16",
+        city: "Munich",
+      },
+      {
         title: "Working Student - AI Program Management (f/m/div)",
         kind: "Internship",
         field: "Data and AI",
@@ -1660,6 +1675,7 @@ export const de: Company[] = [
       { url: "https://jobs.infineon.com/careers/job/563808972434636", checked: "2026-12-04" },
       { url: "https://jobs.infineon.com/careers/job/563808972447235", checked: "2026-12-05" },
       { url: "https://jobs.infineon.com/careers/job/563808972537042", checked: "2026-12-12" },
+      { url: "https://jobs.infineon.com/careers/job/563808972561572", checked: "2026-12-16" },
     ],
   },
   {

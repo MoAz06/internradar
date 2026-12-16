@@ -1330,7 +1330,9 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-italy|Intern – AI Agent Developer|https://stmicroelectronics.eightfold.ai/careers/job/563637171891879":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-italy|Internship - Product & Test Engineer - AI Data Analysis|https://stmicroelectronics.eightfold.ai/careers/job/563637173797862":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-italy|Internship - Product & Test Engineer - AI Computer Vision|https://stmicroelectronics.eightfold.ai/careers/job/563637173797864":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "stmicroelectronics-italy|Internship - SW Application Engineer|https://stmicroelectronics.eightfold.ai/careers/job/563637173847867":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "stmicroelectronics-italy|Internship - SW Application Engineer|https://stmicroelectronics.eightfold.ai/careers/job/563637173847867":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "ericsson-massy|Security Intern|https://jobs.ericsson.com/careers/job/563121777769087":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "infineon|Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)|https://jobs.infineon.com/careers/job/563808972561572":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1682,5 +1684,6 @@ export const companyAdded: Record<string, string> = {
   "enpal-milan": "2026-12-13",
   "stmicroelectronics-edinburgh": "2026-12-13",
   "stmicroelectronics-france": "2026-12-13",
-  "nxp-milan": "2026-12-14"
+  "nxp-milan": "2026-12-14",
+  "ericsson-massy": "2026-12-16"
 };
