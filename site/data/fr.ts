@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE R&D - Optimisation de l’implémentation physique d’un design STM32 par des agents IA -F/H",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Between January and end of March 2027",
+        duration: "5 to 6 months",
+        eligibility: "4th or 5th-year engineering school student in computer science, electrical engineering or electronics; master's students also considered.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733476",
+        checked: "2026-12-16",
+        city: "Rousset",
+      },
+      {
         title: "STAGE - IA agentique pour la conception analogique F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5215,6 +5230,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733528", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733452", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733472", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733476", checked: "2026-12-16" },
     ],
   },
   {
