@@ -1291,7 +1291,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-gdansk.md) | AI Software Engineering - Workloads Validation Intern | Gdańsk | 🔴 | – | See the company page | Not stated | 20 Nov |
 | [Intel](companies/intel-gdansk.md) | Intern Software QA Test Engineer | Gdańsk | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | DevOps Software Engineering Intern | Gdańsk | 🔴 | – | See the company page | Not stated | 4 Dec |
-| [Intel](companies/intel-gdansk.md) | Automation Developer - Graphics Software Internship | Gdańsk | 🟢 | – | Not stated | Not stated | 18 Nov |
+| [Intel](companies/intel-gdansk.md) | Automation Developer - Graphics Software Internship | Gdańsk | 🔴 | – | Not stated | Not stated | 16 Dec |
 | [Intel](companies/intel-gdansk.md) | AI Software Development Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 18 Nov |
 | [Intel](companies/intel-gdansk.md) | Compiler Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Intel](companies/intel-gdansk.md) | GPU Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 28 Nov |
