@@ -7,6 +7,7 @@ Careers page: https://gf.com/careers/early-career/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent*in im Bereich TCAD – Machine Learning & KI | Open, no deadline listed |  | 12 months |  | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/Dresden/Werkstudent-in-im-Bereich-TCAD---Machine-Learning---KI_JR-2607068) | 2026-12-16 |
 | Werkstudent*in im Bereich Tape-Out Engineering | Open, no deadline listed | As soon as possible | At least 12 months, up to 20 hours a week in term and 40 in the breaks | Enrolled at a German university in electrical engineering, computer science, physics or chemistry; EDA tools, scripting in TCL, Python or Perl, Linux; English at C1. | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Tape-Out-Engineering_JR-2502945) | 2026-12-11 |
 | Werkstudent*in im Bereich Digital Design & Microelectronics | Open, no deadline listed | From 1 Feb 2027 | At least 12 months | A bachelor's, master's or Diplom student in electrical engineering, microelectronics, computer engineering or similar; digital logic, an HDL such as Verilog or VHDL, CMOS basics. | [link](https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Saxony---Dresden/Werkstudent-in-im-Bereich-Digital-Design---Microelectronics_JR-2604389) | 2026-12-11 |
 

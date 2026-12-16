@@ -7,6 +7,8 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167218499) | 2026-12-16 |
+| Internship IoT, Software & GenAI | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167179938) | 2026-12-16 |
 | Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung | Open, no deadline listed | Not stated | 6 months | Studying computer science, physics, mechanical or electrical engineering, mechatronics or similar, well into the degree; Python and/or C# (C++ or C a plus); very good German and English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166937959) | 2026-12-15 |
 | Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166968449) | 2026-12-15 |
 | Praktikum im Bereich Manufacturing IT / AI | Open, no deadline listed | From March 2027 | 6 months | Studying computer science, business informatics, software engineering, engineering or a related subject. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166422634) | 2026-12-11 |

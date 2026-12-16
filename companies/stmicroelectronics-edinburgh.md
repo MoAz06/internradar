@@ -7,6 +7,8 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Product Validation AI Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173820266) | 2026-12-16 |
+| Internship (6-7 month) – Hardware deployment, verification & security of ML/AI models | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173843234) | 2026-12-16 |
 
 ## Process, as the company describes it
 

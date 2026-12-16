@@ -7,6 +7,12 @@ Careers page: https://www.janestreet.com/join-jane-street/internships/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Tools & Compilers Research and Development, Summer Internship | Open, no deadline listed |  | 10-12 weeks |  | [link](https://www.janestreet.com/join-jane-street/apply/5866838002?gh_jid=5866838002) | 2026-12-16 |
+| Quantitative Trader, Summer Internship | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8474407002?gh_jid=8474407002) | 2026-12-16 |
+| Quantitative Trader, Full-Time New Grad | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002) | 2026-12-16 |
+| Linux Engineer, Summer Internship | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8626146002?gh_jid=8626146002) | 2026-12-16 |
+| Linux Engineer, Full-Time New Grad | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8651286002?gh_jid=8651286002) | 2026-12-16 |
+| Cybersecurity Engineer, Full-Time New Grad | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8842136002?gh_jid=8842136002) | 2026-12-16 |
 | Software Engineer, Summer Internship | Rolling review, no deadline | June (year not stated) | June-September | No degree or GPA requirement; no OCaml or finance needed | [link](https://www.janestreet.com/join-jane-street/position/8589868002/) | 2026-11-16 |
 | Software Engineer, Full-Time New Grad | Rolling review, no deadline | Not stated | Not stated | No degree or GPA requirement; no OCaml or finance needed | [link](https://www.janestreet.com/join-jane-street/position/8647260002/) | 2026-11-16 |
 | Quantitative Researcher, Summer Internship | Rolling review, no deadline | June (year not stated) | June-September | Most interns are current students; recent graduates also welcome | [link](https://www.janestreet.com/join-jane-street/position/8474416002/) | 2026-11-16 |

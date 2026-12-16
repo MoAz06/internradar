@@ -7,6 +7,24 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE- Méthodologie d’investigation système pour STM32MPU sous Linux / Zephyr - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173712404) | 2026-12-16 |
+| STAGE - Calibration de circuit RF beamforming pour constellations satellites F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173641690) | 2026-12-16 |
+| Stage, IA générative pour la conception de circuits électroniques F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173712030) | 2026-12-16 |
+| STAGE - Développeur Python / Application d'analyse de données et génération de rapport F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173717268) | 2026-12-16 |
+| STAGE - Développement de logiciel embarqué - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173712103) | 2026-12-16 |
+| STAGE - Vérification numérique / automatisation de flux de simulation EDA - F/H | Open, no deadline listed |  | 5 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173696313) | 2026-12-16 |
+| STAGE - Étude et intégration d’un mécanisme UWB Uplink TDOA dans un système de localisation RTLS - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173761131) | 2026-12-16 |
+| STAGE - Développement d'observateurs de fautes pour microcontrolleur HW/SW - F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173470517) | 2026-12-16 |
+| STAGE - Amélioration d’une application 3D de localisation UWB- F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173761129) | 2026-12-16 |
+| STAGE - Developpement Outil Logiciel - F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173624668) | 2026-12-16 |
+| STAGE- Solutions IA pour gestion de projets et livraisons logicielles F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173765403) | 2026-12-16 |
+| STAGE - Ingénieur Développement Logiciel F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173607161) | 2026-12-16 |
+| STAGE – Représentation mathématique pour IA aidant à la conception de design photonique et RF – F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173607240) | 2026-12-16 |
+| STAGE – Evaluation de composants et circuits RF cryogéniques – F/H. | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173736104) | 2026-12-16 |
+| STAGE - Ingénieur Pilotage de logiciels SPICE par Agent IA - F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173604640) | 2026-12-16 |
+| STAGE - Développeur outils d'analyse de résultats de test F/H | Open, no deadline listed |  | 3 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173707452) | 2026-12-16 |
+| STAGE - Développement logiciel, web et bases de données M/F | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173783387) | 2026-12-16 |
+| STAGE - Developpement logiciel au cœur des infrastructures cryptographiques sécurisées - F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733403) | 2026-12-16 |
 
 ## Process, as the company describes it
 
