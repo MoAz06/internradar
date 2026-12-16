@@ -423,6 +423,21 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Pflichtpraktikum Fertigungsausführung KI-Entwicklung",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science, electrical engineering, mechatronics or similar; very good Python and AI agents; negotiation-level German and very good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000166613781",
+        checked: "2026-12-16",
+        city: "Bühl",
+      },
+      {
         title: "Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung",
         kind: "Internship",
         field: "Data and AI",
@@ -1169,6 +1184,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164245939", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166422634", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166937959", checked: "2026-12-15" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000166613781", checked: "2026-12-16" },
     ],
   },
   {
