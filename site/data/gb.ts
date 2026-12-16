@@ -6541,6 +6541,20 @@ export const gb: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "Internship (6 - 7month) - ML&AI for Image Defect search and management",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 to 7 months",
+        eligibility: "C/C++, Python, Matlab/Simulink; right to work in the UK.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235",
+        checked: "2026-12-16",
+      },
+      {
         title: "Product Validation AI Engineering Intern",
         kind: "Internship",
         field: "Data and AI",

@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1302-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1303-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -489,6 +489,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Wayve](companies/wayve-london.md) | Intern, FORGE | London | 🟢 | – | Recruiter call, programming interview, domain interview, values interview | Not stated | 13 Dec |
 | [Prima](companies/prima-london.md) | Math, Physics & Engineering Graduates | London | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Prima](companies/prima-london.md) | Junior Software Engineer | London | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-edinburgh.md) | Internship (6 - 7month) - ML&AI for Image Defect search and management | Edinburgh | 🟢 | – | Not stated | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-edinburgh.md) | Product Validation AI Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-edinburgh.md) | Internship (6-7 month) – Hardware deployment, verification & security of ML/AI models | Edinburgh | 🟢 | – | See the company page | Not stated | 16 Dec |
 

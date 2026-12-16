@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship (6 - 7month) - ML&AI for Image Defect search and management | Open, no deadline listed | Not stated | 6 to 7 months | C/C++, Python, Matlab/Simulink; right to work in the UK. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173843235) | 2026-12-16 |
 | Product Validation AI Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173820266) | 2026-12-16 |
 | Internship (6-7 month) – Hardware deployment, verification & security of ML/AI models | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173843234) | 2026-12-16 |
 
