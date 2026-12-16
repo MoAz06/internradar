@@ -7,7 +7,7 @@ Careers page: https://scale.com/careers/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer - New Grad | Open, no deadline listed |  | Not stated |  | [link](https://job-boards.greenhouse.io/scaleai/jobs/4730862005) | 2026-11-25 |
+| Software Engineer - New Grad | The posting was taken down by 15 Dec 2026 |  | Not stated |  | [link](https://job-boards.greenhouse.io/scaleai/jobs/4730862005) | 2026-12-16 |
 
 ## Process, as the company describes it
 

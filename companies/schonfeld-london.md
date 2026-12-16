@@ -7,7 +7,7 @@ Careers page: https://www.schonfeld.com/careers/students-and-early-career/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027 PhD Quantitative Research Intern | Open, no deadline listed |  | 10 weeks |  | [link](https://job-boards.greenhouse.io/schonfeld/jobs/8400915) | 2026-11-25 |
+| 2027 PhD Quantitative Research Intern | The posting was taken down by 15 Dec 2026 |  | 10 weeks |  | [link](https://job-boards.greenhouse.io/schonfeld/jobs/8400915) | 2026-12-16 |
 
 ## Process, as the company describes it
 

@@ -7,7 +7,7 @@ Careers page: https://intel.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Research Scientist Intern - Graphics, ML (m/f/d) | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | 2026-12-13 |
+| Research Scientist Intern - Graphics, ML (m/f/d) | The posting was taken down by 15 Dec 2026 |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) | 2026-12-16 |
 | MLIR Compiler Engineering Undergraduate Intern (f/m/d) | The posting was taken down by 25 Nov 2026 |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/MLIR-Compiler-Engineering-Undergraduate-Intern--f-m-d-_JR0287942) | 2026-11-26 |
 | Middleware Software Engineering Intern (m/f/d) | The posting was taken down by 3 Dec 2026 |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Middleware-Software-Engineering-Intern--m-f-d-_JR0288635) | 2026-12-05 |
 | Software Design Engineer Intern for Physical Design (m/f/d) | The posting was taken down by 3 Dec 2026 |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937) | 2026-12-05 |
