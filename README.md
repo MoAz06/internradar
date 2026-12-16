@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1298-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1299-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1075,8 +1075,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développeur outils d'analyse de résultats de test F/H | Grenoble | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement logiciel, web et bases de données M/F | Grenoble | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Developpement logiciel au cœur des infrastructures cryptographiques sécurisées - F/H | Rousset | 🟢 | – | See the company page | Not stated | 16 Dec |
+| [Ericsson](companies/ericsson-massy.md) | Security Intern | Massy | 🟢 | 2027 | Not stated | Not stated | 16 Dec |
 
-44 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+45 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden

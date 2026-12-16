@@ -5057,4 +5057,46 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173707452", checked: "2026-12-13" },
     ],
   },
+  {
+    slug: "ericsson-massy",
+    name: "Ericsson",
+    country: "FR",
+    city: "Massy",
+    careersUrl: "https://jobs.ericsson.com/careers",
+    roles: [
+      {
+        title: "Security Intern",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "2027",
+        duration: "Not stated",
+        eligibility: "Strong background in wireless communication, signal processing and radar sensing; MATLAB, Python or C/C++; English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.ericsson.com/careers/job/563121777769087",
+        checked: "2026-12-16",
+      },
+    ],
+    process: [
+      "Ericsson's general process: after you apply, you typically have one or two shorter conversations over the phone or video, usually with a recruiter.",
+      "“Depending on the role, you will have between one to three interviews.” A case interview or assessment is used for certain positions only.",
+      "Then a reference check, an offer and a contract.",
+      "Ericsson uses Eightfold.AI's matching technology to score how closely an application fits the job requirements.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: no figure on the Massy posting.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://jobs.ericsson.com/careers/job/563121777769087", checked: "2026-12-16" },
+      { url: "https://www.ericsson.com/en/careers/hiring-process", checked: "2026-11-19" },
+      { url: "https://www.ericsson.com/en/careers/students-early-careers/faq", checked: "2026-11-19" },
+    ],
+    notes: [
+      "The Massy internship is in Ericsson France's R&D lab, in the AI & Technology Foresight unit, on the security of integrated sensing and communication (ISAC), for 2027.",
+    ],
+  },
 ];
