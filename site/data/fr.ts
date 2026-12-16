@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Developpement d'algorithmes machine learning pour ADC prédictif STM32 F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bac+5 student (engineering school or Master 2); Python and/or Matlab; FPGA or machine learning a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173708044",
+        checked: "2026-12-16",
+        city: "Grenoble",
+      },
+      {
         title: "STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5247,6 +5262,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733472", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733476", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173722757", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173708044", checked: "2026-12-16" },
     ],
   },
   {

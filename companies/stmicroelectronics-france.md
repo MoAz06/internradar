@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Developpement d'algorithmes machine learning pour ADC prédictif STM32 F/H | Open, no deadline listed | Not stated | Not stated | Bac+5 student (engineering school or Master 2); Python and/or Matlab; FPGA or machine learning a plus. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173708044) | 2026-12-16 |
 | STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H | Open, no deadline listed | Not stated | Not stated | Not stated | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173722757) | 2026-12-16 |
 | STAGE R&D - Optimisation de l’implémentation physique d’un design STM32 par des agents IA -F/H | Open, no deadline listed | Between January and end of March 2027 | 5 to 6 months | 4th or 5th-year engineering school student in computer science, electrical engineering or electronics; master's students also considered. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733476) | 2026-12-16 |
 | STAGE - IA agentique pour la conception analogique F/H | Open, no deadline listed | Not stated | Not stated | Student with programming basics, ideally Python, and an interest in agentic systems and LLMs. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733472) | 2026-12-16 |
@@ -74,5 +75,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173733472 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173733476 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173722757 checked 2026-12-16
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173708044 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
