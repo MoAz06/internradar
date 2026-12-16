@@ -1336,7 +1336,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch|Pflichtpraktikum Fertigungsausführung KI-Entwicklung|https://jobs.smartrecruiters.com/BoschGroup/744000166613781":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-france|STAGE – Développement d'un ordonnanceur en Python – F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173489733":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-edinburgh|Internship (6 - 7month) - ML&AI for Image Defect search and management|https://stmicroelectronics.eightfold.ai/careers/job/563637173843235":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "stmicroelectronics-france|STAGE - Combiner IA et Fuzzing - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173684319":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "stmicroelectronics-france|STAGE - Combiner IA et Fuzzing - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173684319":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "stmicroelectronics-france|STAGE - Cryptanalyse assistée par canaux auxiliaires sur réseaux euclidien H/F|https://stmicroelectronics.eightfold.ai/careers/job/563637173605342":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */

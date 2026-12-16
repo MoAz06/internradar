@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Cryptanalyse assistée par canaux auxiliaires sur réseaux euclidien H/F",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student in cryptography or security; Python (or SageMath) for side-channel simulation tools; good written English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605342",
+        checked: "2026-12-16",
+        city: "Grenoble",
+      },
+      {
         title: "STAGE - Combiner IA et Fuzzing - F/H",
         kind: "Internship",
         field: "Software",
@@ -5087,6 +5102,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173707452", checked: "2026-12-13" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173489733", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173684319", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605342", checked: "2026-12-16" },
     ],
   },
   {

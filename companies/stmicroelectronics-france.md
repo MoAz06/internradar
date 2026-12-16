@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Cryptanalyse assistée par canaux auxiliaires sur réseaux euclidien H/F | Open, no deadline listed | Not stated | Not stated | Student in cryptography or security; Python (or SageMath) for side-channel simulation tools; good written English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173605342) | 2026-12-16 |
 | STAGE - Combiner IA et Fuzzing - F/H | Open, no deadline listed | Not stated | Not stated | Final-year master's or engineering school student in computer science; tool development in C and Python; professional English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173684319) | 2026-12-16 |
 | STAGE – Développement d'un ordonnanceur en Python – F/H | Open, no deadline listed | Not stated | Not stated | Master's student in software engineering, electronics or similar; good Python, Unix/Linux basics (processes, signals, file descriptors). | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173489733) | 2026-12-16 |
 | STAGE- Méthodologie d’investigation système pour STM32MPU sous Linux / Zephyr - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173712404) | 2026-12-16 |
@@ -54,5 +55,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173707452 checked 2026-12-13
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173489733 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173684319 checked 2026-12-16
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173605342 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
