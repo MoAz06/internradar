@@ -171,6 +171,11 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Internet Measurement Research Intern - BGP Research Team",
     // chip layout, signal integrity and integration platforms, left out on the night of 13 December 2026
     "Analog Layout Intern",
+    // formal methods, microcontrollers, power IC design and MBSE, left out on the night of 16 December 2026
+    "Formal Methods Research and Development, Summer Internship",
+    "STAGE - Test et Development STM32 ADC F/H",
+    "Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor Converter",
+    "Pflichtpraktikum Model Based Systems Engineering",
     "Electro-optical Signal Integrity Intern",
     "System Integration (Mulesoft) Internship Program (He/She/They)",
     "Praktikum - Optoelektronik & digitale Signalverarbeitung",
