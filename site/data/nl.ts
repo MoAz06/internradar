@@ -10,6 +10,20 @@ export const nl: Company[] = [
     careersUrl: "https://optiver.com/working-at-optiver/career-opportunities/?location=amsterdam&level=internship",
     roles: [
       {
+        title: "Graduate FPGA Engineer (2027 Start)",
+        kind: "Graduate",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "2027",
+        duration: "Not stated",
+        eligibility: "Not stated",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002",
+        checked: "2026-12-16",
+      },
+      {
         title: "Software Engineer Internship (2027 Start)",
         kind: "Internship",
         field: "Software",
@@ -71,6 +85,7 @@ export const nl: Company[] = [
       { url: "https://optiver.com/join-us/jobs/quantitative-research-and-machine-learning/amsterdam/quantitative-research-internship-2027-start/", checked: "2026-11-16" },
       { url: "https://optiver.com/join-us/jobs/technology/amsterdam/fpga-internship-2027-start/", checked: "2026-11-16" },
       { url: "https://job-boards.greenhouse.io/optiverus", checked: "2026-12-13" },
+      { url: "https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002", checked: "2026-12-16" },
     ],
   },
   {
