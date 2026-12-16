@@ -1350,7 +1350,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Developpement d'algorithmes machine learning pour ADC prédictif STM32 F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173708044":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "bosch|Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung|https://jobs.smartrecruiters.com/BoschGroup/744000163258085":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "bosch|Pflichtpraktikum Data Science im Qualitätsmanagement|https://jobs.smartrecruiters.com/BoschGroup/744000162486754":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161222374":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161222374":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161223230":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */
