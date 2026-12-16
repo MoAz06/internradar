@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Not stated",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173722757",
+        checked: "2026-12-16",
+        city: "Crolles",
+      },
+      {
         title: "STAGE R&D - Optimisation de l’implémentation physique d’un design STM32 par des agents IA -F/H",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -5231,6 +5246,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733452", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733472", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733476", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173722757", checked: "2026-12-16" },
     ],
   },
   {

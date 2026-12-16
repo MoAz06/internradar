@@ -1345,7 +1345,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Automatisation de flots de simulation en Python - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733528":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-france|STAGE – Service de base de connaissances pour systèmes d’IA – F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733452":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "stmicroelectronics-france|STAGE - IA agentique pour la conception analogique F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733472":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "stmicroelectronics-france|STAGE R&D - Optimisation de l’implémentation physique d’un design STM32 par des agents IA -F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733476":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "stmicroelectronics-france|STAGE R&D - Optimisation de l’implémentation physique d’un design STM32 par des agents IA -F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733476":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "stmicroelectronics-france|STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173722757":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */
