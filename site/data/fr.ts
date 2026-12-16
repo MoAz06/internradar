@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Optimisation par simulation TCAD d'un pixel de type HDR GS-F/H",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bac+5 engineering or Master 2 student in physics, microelectronics or materials; Python preferred; good scientific English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173611126",
+        checked: "2026-12-16",
+        city: "Crolles",
+      },
+      {
         title: "STAGE – Simulation TCAD de transistors MOS verticaux pour applications eNVM - F/H",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -5135,6 +5150,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605342", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173755902", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173738106", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173611126", checked: "2026-12-16" },
     ],
   },
   {
