@@ -4726,6 +4726,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE – Simulation TCAD de transistors MOS verticaux pour applications eNVM - F/H",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student in microelectronics or device physics; TCAD simulation of MOS transistors, basic programming and data processing (Python appreciated).",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173738106",
+        checked: "2026-12-16",
+        city: "Rousset",
+      },
+      {
         title: "STAGE - Génération automatisée de documentation technique assistée par l’IA - F/H",
         kind: "Internship",
         field: "Software",
@@ -5119,6 +5134,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173684319", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173605342", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173755902", checked: "2026-12-16" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173738106", checked: "2026-12-16" },
     ],
   },
   {

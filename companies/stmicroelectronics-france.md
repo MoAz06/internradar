@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE – Simulation TCAD de transistors MOS verticaux pour applications eNVM - F/H | Open, no deadline listed | Not stated | Not stated | Student in microelectronics or device physics; TCAD simulation of MOS transistors, basic programming and data processing (Python appreciated). | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173738106) | 2026-12-16 |
 | STAGE - Génération automatisée de documentation technique assistée par l’IA - F/H | Open, no deadline listed | Not stated | Not stated | Bac+5 engineering school or university student; software development, mainly Python; very good French and English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173755902) | 2026-12-16 |
 | STAGE - Cryptanalyse assistée par canaux auxiliaires sur réseaux euclidien H/F | Open, no deadline listed | Not stated | Not stated | Student in cryptography or security; Python (or SageMath) for side-channel simulation tools; good written English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173605342) | 2026-12-16 |
 | STAGE - Combiner IA et Fuzzing - F/H | Open, no deadline listed | Not stated | Not stated | Final-year master's or engineering school student in computer science; tool development in C and Python; professional English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173684319) | 2026-12-16 |
@@ -58,5 +59,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173684319 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173605342 checked 2026-12-16
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173755902 checked 2026-12-16
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173738106 checked 2026-12-16
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
