@@ -2388,6 +2388,7 @@ export const fr: Company[] = [
         city: "Le Mans",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis",
@@ -4739,6 +4740,7 @@ export const fr: Company[] = [
         city: "Le Mans",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Calibration de circuit RF beamforming pour constellations satellites F/H",
@@ -4755,6 +4757,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Stage, IA générative pour la conception de circuits électroniques F/H",
@@ -4771,6 +4774,7 @@ export const fr: Company[] = [
         city: "Crolles",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Développeur Python / Application d'analyse de données et génération de rapport F/H",
@@ -4787,6 +4791,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Développement de logiciel embarqué - F/H",
@@ -4803,6 +4808,7 @@ export const fr: Company[] = [
         city: "Rennes",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Vérification numérique / automatisation de flux de simulation EDA - F/H",
@@ -4820,6 +4826,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Étude et intégration d’un mécanisme UWB Uplink TDOA dans un système de localisation RTLS - F/H",
@@ -4836,6 +4843,7 @@ export const fr: Company[] = [
         city: "Le Bourget-Du-Lac",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Développement d'observateurs de fautes pour microcontrolleur HW/SW - F/H",
@@ -4853,6 +4861,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Amélioration d’une application 3D de localisation UWB- F/H",
@@ -4869,6 +4878,7 @@ export const fr: Company[] = [
         city: "Le Bourget-Du-Lac",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Developpement Outil Logiciel - F/H",
@@ -4886,6 +4896,7 @@ export const fr: Company[] = [
         city: "Crolles",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE- Solutions IA pour gestion de projets et livraisons logicielles F/H",
@@ -4902,6 +4913,7 @@ export const fr: Company[] = [
         city: "Le Mans",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Ingénieur Développement Logiciel F/H",
@@ -4919,6 +4931,7 @@ export const fr: Company[] = [
         city: "Rousset",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE – Représentation mathématique pour IA aidant à la conception de design photonique et RF – F/H",
@@ -4935,6 +4948,7 @@ export const fr: Company[] = [
         city: "Crolles",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE – Evaluation de composants et circuits RF cryogéniques – F/H.",
@@ -4951,6 +4965,7 @@ export const fr: Company[] = [
         city: "Crolles",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Ingénieur Pilotage de logiciels SPICE par Agent IA - F/H",
@@ -4968,6 +4983,7 @@ export const fr: Company[] = [
         city: "Crolles",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Développeur outils d'analyse de résultats de test F/H",
@@ -4985,6 +5001,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Développement logiciel, web et bases de données M/F",
@@ -5002,6 +5019,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "STAGE - Developpement logiciel au cœur des infrastructures cryptographiques sécurisées - F/H",
@@ -5019,6 +5037,7 @@ export const fr: Company[] = [
         city: "Rousset",
         language: "French",
         auto: true,
+        reviewed: "2026-12-16",
       },
     ],
     process: [

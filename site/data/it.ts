@@ -176,6 +176,7 @@ export const it: Company[] = [
         checked: "2026-12-16",
         city: "Pisa",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Intern – AI Agent Developer",
@@ -191,6 +192,7 @@ export const it: Company[] = [
         checked: "2026-12-16",
         city: "Cornaredo",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Internship - Product & Test Engineer - AI Data Analysis",
@@ -207,6 +209,7 @@ export const it: Company[] = [
         city: "Catania",
         language: "Italian",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Internship - Product & Test Engineer - AI Computer Vision",
@@ -223,6 +226,7 @@ export const it: Company[] = [
         city: "Catania",
         language: "Italian",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Internship - SW Application Engineer",
@@ -238,6 +242,7 @@ export const it: Company[] = [
         checked: "2026-12-16",
         city: "Catania",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Internship - SW-based gadgets for protected PQC",

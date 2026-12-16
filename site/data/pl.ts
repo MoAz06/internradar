@@ -250,6 +250,7 @@ export const pl: Company[] = [
         source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R70757",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Intern Software Developer",
@@ -1003,6 +1004,7 @@ export const pl: Company[] = [
         source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/System-Integration--Mulesoft--Internship-Program--He-She-They-_R00373028",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "KMP Developer Internship Program (She/He/They)",
@@ -1247,6 +1249,7 @@ export const pl: Company[] = [
         source: "https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Software Engineer Intern AI/ML - Warsaw (2027)",

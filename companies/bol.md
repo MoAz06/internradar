@@ -7,8 +7,6 @@ Careers page: https://careers.bol.com/en/early-careers/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stage Data & E-commerce \| Lifestyle & FMCG | Open, no deadline listed |  | Not stated |  | [link](https://banen.bol.com/vacature/8929703002/?gh_jid=8929703002) | 2026-12-16 |
-| Stage Data & E-commerce \| Electronics, Leisure & DIY | Open, no deadline listed |  | Not stated |  | [link](https://banen.bol.com/vacature/8929709002/?gh_jid=8929709002) | 2026-12-16 |
 | Tech Young Professional | Closed; opens first week of November and first week of May | 1 March or 1 September | 2 years | Not stated | [link](https://careers.bol.com/en/early-careers/young-professional/) | 2026-11-16 |
 | Stage AI-innovatie & creatieve technologie | Open, no deadline listed | 1 February 2027 | At least 5 months, full time | HBO or WO students, enrolled during the internship; posting is in Dutch | [link](https://careers.bol.com/nl/vacatures/stage-ai-innovatie-en-creatieve-technologie/8905222002/) | 2026-11-16 |
 

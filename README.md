@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1300-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1298-blue) ![checked](https://img.shields.io/badge/last%20checked-16%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -67,8 +67,6 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ASML](companies/asml.md) | Data Science \| Computer Science internship: Measurement analysis framework | Veldhoven | 🔴 | February 2027, earlier possible | CV and motivation letter, HireVue video interview, then an interview | Not stated | 23 Nov |
 | [Picnic](companies/picnic.md) | Tech Academy: Java Graduate program | AMS | 🟢 | February 2027 | CV screening, phone screening, interviews, assessment day, offer | 1 year recommended | 16 Nov |
 | [Picnic](companies/picnic.md) | Analytics - Future Leaders Graduate Program | AMS | 🟢 rolling | Spring Edition 2027: February or March | CV screening, online test, phone screening, interviews, assessment day, closing interview, offer | 1 year recommended | 16 Nov |
-| [bol](companies/bol.md) | Stage Data & E-commerce \| Lifestyle & FMCG | Utrecht | 🟢 | – | See the company page | Not stated | 16 Dec |
-| [bol](companies/bol.md) | Stage Data & E-commerce \| Electronics, Leisure & DIY | Utrecht | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [bol](companies/bol.md) | Tech Young Professional | Utrecht | 🔴 | 1 March or 1 September | Resume review, informal chat, online HR assessment and coding assessment, online interview with an Engineering Manager, final interview | Not stated | 16 Nov |
 | [bol](companies/bol.md) | Stage AI-innovatie & creatieve technologie | Utrecht | 🟢 | 1 February 2027 | Not stated on the posting; general bol process is two interviews with an online assessment | Not stated | 16 Nov |
 | [Philips](companies/philips.md) | Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis) | Eindhoven | 🟢 | February 2027 | Not stated | Not stated | 5 Dec |

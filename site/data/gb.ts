@@ -23,6 +23,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/5866838002?gh_jid=5866838002",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Quantitative Trader, Summer Internship",
@@ -37,6 +38,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/8474407002?gh_jid=8474407002",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Quantitative Trader, Full-Time New Grad",
@@ -51,6 +53,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Linux Engineer, Summer Internship",
@@ -65,6 +68,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/8626146002?gh_jid=8626146002",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Linux Engineer, Full-Time New Grad",
@@ -79,6 +83,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/8651286002?gh_jid=8651286002",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Cybersecurity Engineer, Full-Time New Grad",
@@ -93,6 +98,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/8842136002?gh_jid=8842136002",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Software Engineer, Summer Internship",
@@ -4613,6 +4619,7 @@ export const gb: Company[] = [
         source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Delivery---Test-Engineer--Intern-----Intern-Placement-12-Months---Summer-27_R71595",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27",
@@ -6546,6 +6553,7 @@ export const gb: Company[] = [
         source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173820266",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Internship (6-7 month) – Hardware deployment, verification & security of ML/AI models",
@@ -6561,6 +6569,7 @@ export const gb: Company[] = [
         checked: "2026-12-16",
         workRights: true,
         auto: true,
+        reviewed: "2026-12-16",
       },
     ],
     process: [

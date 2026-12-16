@@ -438,6 +438,7 @@ export const de: Company[] = [
         city: "Reutlingen",
         language: "German",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Internship IoT, Software & GenAI",
@@ -454,6 +455,7 @@ export const de: Company[] = [
         checked: "2026-12-16",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Praktikum Lasertechnik – Neuronale Netze zur Simulation eines Flüssigkristalls zur Laserstrahlformung",
@@ -3010,6 +3012,7 @@ export const de: Company[] = [
         source: "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Intern--f-m-d--AI-Driven-Data-Analysis-for-Non-Volatile-Memory-Design_R-10066893",
         checked: "2026-12-16",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Werkstudent:in (w/m/d) RF-Messtechnik und Laborautomatisierung",
@@ -3840,6 +3843,7 @@ export const de: Company[] = [
         checked: "2026-12-16",
         language: "German",
         auto: true,
+        reviewed: "2026-12-16",
       },
       {
         title: "Werkstudent*in im Bereich Tape-Out Engineering",
