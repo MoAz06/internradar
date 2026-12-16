@@ -1352,7 +1352,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "bosch|Pflichtpraktikum Data Science im Qualitätsmanagement|https://jobs.smartrecruiters.com/BoschGroup/744000162486754":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161222374":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "bosch|Pflichtpraktikum Data Management Fertigung|https://jobs.smartrecruiters.com/BoschGroup/744000161223230":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "bosch|Pflichtpraktikum im Bereich Full-Stack Developer|https://jobs.smartrecruiters.com/BoschGroup/744000159903541":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "bosch|Pflichtpraktikum im Bereich Full-Stack Developer|https://jobs.smartrecruiters.com/BoschGroup/744000159903541":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "aumovio-ingolstadt|Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme|https://jobs.smartrecruiters.com/Aumovio/744000145463874":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
 };
 
 /** Per company slug: the day it was added. */

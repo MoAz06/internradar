@@ -2808,6 +2808,21 @@ export const de: Company[] = [
     careersUrl: "https://jobs.smartrecruiters.com/Aumovio",
     roles: [
       {
+        title: "Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "March 2027",
+        duration: "6 months",
+        eligibility: "Compulsory internship; studying electrical engineering, vehicle engineering, computer science or similar; C/C++ and embedded software; very good German.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/Aumovio/744000145463874",
+        checked: "2026-12-16",
+        city: "Villingen-Schwenningen",
+      },
+      {
         title: "Praktikum - Datenanalyse / Innovationsmanagement",
         kind: "Internship",
         field: "Data and AI",
@@ -2994,6 +3009,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000158219039-pflichtpraktikum-embedded-linux-entwicklung-adas-testsysteme", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000153757619-praktikum-softwareentwicklung-mit-net-web-mobile-client-", checked: "2026-11-17" },
       { url: "https://jobs.smartrecruiters.com/Aumovio/744000156531809", checked: "2026-12-11" },
+      { url: "https://jobs.smartrecruiters.com/Aumovio/744000145463874", checked: "2026-12-16" },
     ],
   },
   {
