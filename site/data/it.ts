@@ -163,6 +163,21 @@ export const it: Company[] = [
     careersUrl: "https://www.st.com/content/st_com/en/about/careers/students-and-graduates.html",
     roles: [
       {
+        title: "Internship - Secure Sw Designer",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Finishing a master's in engineering, computer science, physics or IT; C or C++, plus Java or Python.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637169409367",
+        checked: "2026-12-16",
+        city: "Marcianise",
+      },
+      {
         title: "Internship: Analog Design Engineer",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -308,6 +323,7 @@ export const it: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173320107", checked: "2026-11-17" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637170372948", checked: "2026-11-17" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637170237956", checked: "2026-11-17" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637169409367", checked: "2026-12-16" },
     ],
   },
   {
