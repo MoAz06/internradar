@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1339-blue) ![checked](https://img.shields.io/badge/last%20checked-17%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1346-blue) ![checked](https://img.shields.io/badge/last%20checked-17%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -838,8 +838,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Engineer | Dublin | 🔴 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 17 Dec |
 | [TD Securities](companies/td-securities-dublin.md) | 2027 Technology Graduate Programme - AI-Native Data Platform Engineering | Dublin | 🟢 until 13 Dec | – | Not stated | Not stated | 29 Nov |
 | [Intel](companies/intel-leixlip.md) | Software Solutions Eng Intern | Leixlip | 🟢 | – | Not stated | Not stated | 4 Dec |
+| [Hudson River Trading](companies/hudson-river-trading-dublin.md) | Electronic Trading Operations Engineer - 2026/2027 Grads | Dublin | 🟢 | 2026 or 2027 | Not stated | Not stated | 17 Dec |
 
-16 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="france"></a>
 ## 🇫🇷 France
@@ -1076,6 +1077,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H | Sophia Antipolis, Rousset or Grenoble | 🟢 | – | Not stated | Not stated | 17 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H | Sophia Antipolis, Rousset or Grenoble | 🟢 | – | Not stated | Not stated | 17 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Acquisition et analyse de traces de debug STM32 MPU - F/H | Le Mans | 🟢 | – | See the company page | Not stated | 17 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Validation des contraintes de timing pour les STM32 - F/H | Grenoble | 🟢 | – | See the company page | Not stated | 17 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Test et Development STM32 ADC F/H | Grenoble | 🟢 | – | See the company page | Not stated | 17 Dec |
@@ -1402,8 +1405,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sentry](companies/sentry-vienna.md) | Software Engineer, New Grad (2027) | Vienna | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Sentry](companies/sentry-vienna.md) | Software Engineer, Intern (Summer 2027) | Vienna | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Bosch](companies/bosch-vienna.md) | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) | Vienna | 🟢 | By arrangement | Not stated | Not stated | 11 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-graz.md) | NFC Software Validation Trainee | Graz | 🟢 | January 2027 | Not stated | Not stated | 17 Dec |
 
-5 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="belgium"></a>
 ## 🇧🇪 Belgium
@@ -1437,8 +1441,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Keyrock](companies/keyrock-brussels.md) | Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
 | [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Trader Intern (Credit) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
 | [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-zaventem.md) | Internship M/F: Analysis and Implementation of Post-Quantum Cryptographic Schemes | Zaventem | 🟢 | – | Not stated | Not stated | 17 Dec |
+| [Nokia](companies/nokia-antwerp.md) | Internship on AI-based signal processing in passive optical networks | Antwerp | 🟢 | – | Not stated | Not stated | 17 Dec |
 
-8 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+10 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="italy"></a>
 ## 🇮🇹 Italy
@@ -1503,8 +1509,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Musixmatch](companies/musixmatch-bologna.md) | Frontend Intern | Bologna | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Prima](companies/prima-milan.md) | Math, Physics & Engineering Graduates | Milan | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [NXP Semiconductors](companies/nxp-milan.md) | Internship - Electromagnetic Modelling and Analog/RF Circuit Design for Galvanically Isolated Communication | Milan | 🟢 | – | Not stated | Not stated | 14 Dec |
+| [Nokia](companies/nokia-vimercate.md) | Electronics & Telecommunications Engineering Intern | Vimercate | 🟢 | As soon as possible | Not stated | Not stated | 17 Dec |
 
-20 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+21 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->
 
 <a id="how-to-read-this"></a>

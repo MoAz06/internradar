@@ -365,4 +365,40 @@ export const at: Company[] = [
       "The Vienna internship is in German and runs at least 12 months, from 20 hours a week, next to your studies.",
     ],
   },
+  {
+    slug: "stmicroelectronics-graz",
+    name: "STMicroelectronics",
+    country: "AT",
+    city: "Graz",
+    careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
+    roles: [
+      {
+        title: "NFC Software Validation Trainee",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "January 2027",
+        duration: "6 months",
+        eligibility: "Bachelor's or master's student in computer science, electronics or similar; C#, C++ or Python, basic Unix and Jenkins.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173782550",
+        checked: "2026-12-17",
+      },
+    ],
+    process: [
+      "Not stated. ST's Graz posting describes the work and who can apply, not the steps after you apply.",
+      "The Graz internship is full time for 6 months from January 2027, for students on a Bachelor's or Master's, and can be taken further as a master's thesis.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: “€ 2,781.95 gross per month for a full-time position”, in line with the collective agreement (Verwendungsgruppe III).",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://stmicroelectronics.eightfold.ai/careers", checked: "2026-12-13" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173782550", checked: "2026-12-17" },
+    ],
+  },
 ];

@@ -176,6 +176,8 @@ export const payRules: Record<string, Rule[]> = {
   "prima-madrid": [{ kind: "Graduate", pay: { label: "€50,000 to €100,000 a year (the posting says salaries start from €50k)", short: "€50–100k/yr", ...paid("YEAR", "EUR", 50000, 100000) } }],
   "prima-milan": [{ kind: "Graduate", pay: { label: "€60,000 a year for graduates, up to €85,000 with 2 to 3 years of experience", short: "€60–85k/yr", ...paid("YEAR", "EUR", 60000, 85000) } }],
   "exact-delft": [{ kind: "Internship", pay: { label: "€500 internship allowance (period not stated)", short: "€500" } }],
+  "stmicroelectronics-graz": [{ kind: "Internship", pay: { label: "€2,781.95 a month gross (full time)", short: "€2,782/mo", ...paid("MONTH", "EUR", 2781.95) } }],
+  "hudson-river-trading-dublin": [{ kind: "Graduate", pay: { label: "$100,000 to $150,000 a year base (or local equivalent), plus bonuses", short: "$100–150k/yr" } }],
 };
 
 const symbol: Record<keyof typeof rates, string> = { EUR: "€", GBP: "£", CHF: "CHF ", PLN: "PLN " };
