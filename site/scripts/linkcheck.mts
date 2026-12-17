@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
 import { stopAfter, timeIsUp, workdayStatus } from "../lib/fetchGently.ts";
 import { closedNote } from "../lib/closedPosting.ts";
+import { boardOf } from "../lib/boards.ts";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..");
 const UA = "internradar-linkcheck (+https://internradar.eu)";
@@ -57,6 +58,28 @@ async function get(url: string, accept = "text/html,application/json;q=0.9,*/*;q
     if (!timeIsUp()) await sleep(5000 * (attempt + 1));
   }
   return last;
+}
+
+const hostOf = (url: string) => {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return "";
+  }
+};
+
+/** The Greenhouse boards in the sources of the companies whose roles link to this host. */
+function greenhouseBoardsOf(host: string): string[] {
+  const out = new Set<string>();
+  for (const c of companies) {
+    const urls = [...c.roles.map((r) => r.source), ...c.sources.map((s) => s.url)];
+    if (!urls.some((x) => hostOf(x) === host)) continue;
+    for (const x of urls) {
+      const b = boardOf(x);
+      if (b?.ats === "greenhouse") out.add(b.board);
+    }
+  }
+  return [...out];
 }
 
 function byStatus(res: Response | null, what: string): Result {
@@ -103,12 +126,20 @@ async function check(url: string): Promise<Result> {
     return byStatus(res, "SmartRecruiters");
   }
 
-  // a Greenhouse job on the company's own site (?gh_jid=): ask the board named after the site, if there is one
+  // a Greenhouse job on the company's own site (?gh_jid=): ask the board named after the site and the boards in the
+  // company's sources. Optiver has two, and its Amsterdam graduate roles are on optiverus, not optiver, so asking
+  // only the first called a live posting gone. It is gone only when every board that exists says so.
   const ghj = u.searchParams.get("gh_jid");
   if (ghj && /^\d+$/.test(ghj)) {
-    const board = u.hostname.replace(/^www\./, "").split(".")[0];
-    const exists = await get(`https://boards-api.greenhouse.io/v1/boards/${board}`, "application/json");
-    if (exists?.ok) return byStatus(await get(`https://boards-api.greenhouse.io/v1/boards/${board}/jobs/${ghj}`, "application/json"), "Greenhouse");
+    let gone: Result | null = null;
+    for (const board of new Set([u.hostname.replace(/^www\./, "").split(".")[0], ...greenhouseBoardsOf(u.hostname)])) {
+      const exists = await get(`https://boards-api.greenhouse.io/v1/boards/${board}`, "application/json");
+      if (!exists?.ok) continue;
+      const r = byStatus(await get(`https://boards-api.greenhouse.io/v1/boards/${board}/jobs/${ghj}`, "application/json"), "Greenhouse");
+      if (r.state !== "gone") return r;
+      gone = r;
+    }
+    if (gone) return gone;
   }
 
   // Lever
