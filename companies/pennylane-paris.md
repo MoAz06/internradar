@@ -7,7 +7,7 @@ Careers page: https://www.pennylane.com/fr/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineering Internship (CI, AI Security & Engineering Factory) | Open, no deadline listed | March or April 2027 | 5 to 6 months (final-year internship) | Final year of a Master's or engineering school in computer science or a related field; strong coding fundamentals and projects you have built; no accounting knowledge needed. | [link](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) | 2026-12-13 |
+| Software Engineering Internship (CI, AI Security & Engineering Factory) | The posting was taken down by 16 Dec 2026 | March or April 2027 | 5 to 6 months (final-year internship) | Final year of a Master's or engineering school in computer science or a related field; strong coding fundamentals and projects you have built; no accounting knowledge needed. | [link](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) | 2026-12-17 |
 
 ## Process, as the company describes it
 

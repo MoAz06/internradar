@@ -7,7 +7,7 @@ Careers page: https://www.morganstanley.com/people-opportunities/students-gradua
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2027 Quantitative Finance Off-Cycle Internship (London) | Open, no deadline on the posting | Not stated | 6 to 9 months | Master's or PhD level, graduated in 2026 or graduating in 2027; maths, statistics, engineering, CS or related; for students who must do a long internship or have graduated | [link](https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21636) | 2026-11-17 |
+| 2027 Quantitative Finance Off-Cycle Internship (London) | The posting was taken down by 16 Dec 2026 | Not stated | 6 to 9 months | Master's or PhD level, graduated in 2026 or graduating in 2027; maths, statistics, engineering, CS or related; for students who must do a long internship or have graduated | [link](https://morganstanley.tal.net/vx/candidate/so/pm/1/pl/1/opp/21636) | 2026-12-17 |
 
 ## Process, as the company describes it
 

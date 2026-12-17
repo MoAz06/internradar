@@ -7,7 +7,7 @@ Careers page: https://careers.snowflake.com/us/en/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer Intern - Zurich (2027) | Open, no deadline listed | January 2027 or later, flexible | 4 to 12 months (6 recommended) | Enrolled during the internship, with a completed bachelor's and a master's or PhD in progress in CS, computer or electrical engineering, physics, maths or similar; C++ or Go. | [link](https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b) | 2026-12-13 |
+| Software Engineer Intern - Zurich (2027) | The posting was taken down by 16 Dec 2026 | January 2027 or later, flexible | 4 to 12 months (6 recommended) | Enrolled during the internship, with a completed bachelor's and a master's or PhD in progress in CS, computer or electrical engineering, physics, maths or similar; C++ or Go. | [link](https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b) | 2026-12-17 |
 
 ## Process, as the company describes it
 

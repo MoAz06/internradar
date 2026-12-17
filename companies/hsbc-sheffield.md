@@ -7,8 +7,8 @@ Careers page: https://apply.careers.hsbc.com/emergingtalent/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Engineering - Graduate | Opened 5 Oct 2026, closes 29 Nov 2026; rolling review, may close early | 26 July 2027 | 2 years | 2:1 or above (achieved or expected), studies done before July 2027, fluent English, Sheffield office 3 days a week, UK work rights without sponsorship | [link](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Engineering-Graduate-S1-4NB/1373794457/) | 2026-11-17 |
-| Data Analyst - Quantitative Finance - Internship | Opened 1 Oct 2026, closes 4 Dec 2026; rolling review, may close early | 21 June 2027 | 12 weeks | Studying for an MSc or PhD; 2:1 or higher (achieved or expected); one object-oriented programming language | [link](https://apply.careers.hsbc.com/emergingtalent/job/London-Data-Analyst-Quantitative-Finance-Internship-E14-5HQ/1373585957/) | 2026-11-17 |
+| Engineering - Graduate | The posting was taken down by 16 Dec 2026 | 26 July 2027 | 2 years | 2:1 or above (achieved or expected), studies done before July 2027, fluent English, Sheffield office 3 days a week, UK work rights without sponsorship | [link](https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Engineering-Graduate-S1-4NB/1373794457/) | 2026-12-17 |
+| Data Analyst - Quantitative Finance - Internship | The posting was taken down by 16 Dec 2026 | 21 June 2027 | 12 weeks | Studying for an MSc or PhD; 2:1 or higher (achieved or expected); one object-oriented programming language | [link](https://apply.careers.hsbc.com/emergingtalent/job/London-Data-Analyst-Quantitative-Finance-Internship-E14-5HQ/1373585957/) | 2026-12-17 |
 
 ## Process, as the company describes it
 

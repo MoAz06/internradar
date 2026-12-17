@@ -7,9 +7,9 @@ Careers page: https://www.werkenbijachmea.nl/vacatures
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| IT Management Trainee | Open, no deadline listed | March 2027 | 2 years | WO level with a clear interest in IT; fluent Dutch | [link](https://www.werkenbijachmea.nl/vacatures/it-management-trainee-apeldoorn-a0wqs00000dyhyriaj) | 2026-11-20 |
-| Hbo Meewerkstagiair Software Testing & Quality Assurance | Open, no deadline listed | February 2027, earlier by agreement | Not stated | HBO students only, e.g. ICT or software engineering | [link](https://www.werkenbijachmea.nl/vacatures/hbo-meewerkstagiair-software-testing-quality-assurance-tilburg-a0wqs00000e55jliab) | 2026-11-20 |
-| Hbo/wo Meewerkstagiair Datagovernance & Dataproducten | Open, no deadline listed | February 2027 | Not stated | HBO or WO students in data, IT or business informatics | [link](https://www.werkenbijachmea.nl/vacatures/hbo-wo-meewerkstagiair-datagovernance-dataproducten-apeldoorn-a0wqs00000e4nogiaj) | 2026-11-20 |
+| IT Management Trainee | The posting was taken down by 16 Dec 2026 | March 2027 | 2 years | WO level with a clear interest in IT; fluent Dutch | [link](https://www.werkenbijachmea.nl/vacatures/it-management-trainee-apeldoorn-a0wqs00000dyhyriaj) | 2026-12-17 |
+| Hbo Meewerkstagiair Software Testing & Quality Assurance | The posting was taken down by 16 Dec 2026 | February 2027, earlier by agreement | Not stated | HBO students only, e.g. ICT or software engineering | [link](https://www.werkenbijachmea.nl/vacatures/hbo-meewerkstagiair-software-testing-quality-assurance-tilburg-a0wqs00000e55jliab) | 2026-12-17 |
+| Hbo/wo Meewerkstagiair Datagovernance & Dataproducten | The posting was taken down by 16 Dec 2026 | February 2027 | Not stated | HBO or WO students in data, IT or business informatics | [link](https://www.werkenbijachmea.nl/vacatures/hbo-wo-meewerkstagiair-datagovernance-dataproducten-apeldoorn-a0wqs00000e4nogiaj) | 2026-12-17 |
 
 ## Process, as the company describes it
 

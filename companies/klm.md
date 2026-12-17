@@ -7,7 +7,7 @@ Careers page: https://vacancy.klm.com/KLM/search/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Internship Computer Science | Closes 23 Nov 2026 | From 1 February 2027 | Not stated, 40 hours a week | Third or fourth year HBO or WO student in computer science or a related field | [link](https://vacancy.klm.com/KLM/job/Schiphol-Oost-Internship-Computer-Science/1377065357/) | 2026-11-20 |
+| Internship Computer Science | The posting was taken down by 16 Dec 2026 | From 1 February 2027 | Not stated, 40 hours a week | Third or fourth year HBO or WO student in computer science or a related field | [link](https://vacancy.klm.com/KLM/job/Schiphol-Oost-Internship-Computer-Science/1377065357/) | 2026-12-17 |
 
 ## Process, as the company describes it
 

@@ -8,7 +8,7 @@ Careers page: https://www.optiver.com/join-us/
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Software Engineer Internship (2027 Start) | Open, no deadline listed | Summer 2027 | 10 weeks | Penultimate-year CS student graduating 2028; UK right to work needed | [link](https://www.optiver.com/join-us/jobs/8713435002/) | 2026-11-16 |
-| Graduate Quantitative Researcher (2027 Start) | Open, no deadline listed | 2027 (month not stated) | Not stated | Degree in a quantitative field; any programming language | [link](https://www.optiver.com/join-us/jobs/8585609002/) | 2026-11-16 |
+| Graduate Quantitative Researcher (2027 Start) | The posting was taken down by 16 Dec 2026 | 2027 (month not stated) | Not stated | Degree in a quantitative field; any programming language | [link](https://www.optiver.com/join-us/jobs/8585609002/) | 2026-12-17 |
 
 ## Process, as the company describes it
 

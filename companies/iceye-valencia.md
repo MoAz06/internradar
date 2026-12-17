@@ -7,7 +7,7 @@ Careers page: https://www.iceye.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Engineering Intern - HAPS | Open, no deadline listed | Not stated | Not stated | Bachelor's student from the 3rd year, or master's student, in electronic or electrical engineering (Electronics track) or mechanical or aerospace engineering; eligible to work in Spain, no relocation; on site. | [link](https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61) | 2026-12-13 |
+| Engineering Intern - HAPS | The posting was taken down by 16 Dec 2026 | Not stated | Not stated | Bachelor's student from the 3rd year, or master's student, in electronic or electrical engineering (Electronics track) or mechanical or aerospace engineering; eligible to work in Spain, no relocation; on site. | [link](https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61) | 2026-12-17 |
 
 ## Process, as the company describes it
 

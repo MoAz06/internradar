@@ -7,8 +7,8 @@ Careers page: https://jobs.telefonica.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tech_Beca Cloud | Open, no deadline listed | February | 6 + 6 months, 25 hours a week, mornings | Final-year students or recent graduates in Computer Engineering, Telecoms or related, a tech master's, vocational training or 42; English B2 or higher | [link](https://jobs.telefonica.com/job/Tech_Beca-Cloud/1454849733/) | 2026-11-17 |
-| Tech_Beca Ciberseguridad | Open, no deadline listed | From February | 6 + 6 months, 25 hours a week, mornings | Final-year students or recent graduates in Computer Engineering, Telecoms or related, a cybersecurity master's, vocational training or 42; English B2 or higher | [link](https://jobs.telefonica.com/job/Tech_Beca-Ciberseguridad/1454852833/) | 2026-11-17 |
+| Tech_Beca Cloud | The posting was taken down by 16 Dec 2026 | February | 6 + 6 months, 25 hours a week, mornings | Final-year students or recent graduates in Computer Engineering, Telecoms or related, a tech master's, vocational training or 42; English B2 or higher | [link](https://jobs.telefonica.com/job/Tech_Beca-Cloud/1454849733/) | 2026-12-17 |
+| Tech_Beca Ciberseguridad | The posting was taken down by 16 Dec 2026 | From February | 6 + 6 months, 25 hours a week, mornings | Final-year students or recent graduates in Computer Engineering, Telecoms or related, a cybersecurity master's, vocational training or 42; English B2 or higher | [link](https://jobs.telefonica.com/job/Tech_Beca-Ciberseguridad/1454852833/) | 2026-12-17 |
 
 ## Process, as the company describes it
 

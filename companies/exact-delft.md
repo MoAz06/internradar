@@ -7,7 +7,7 @@ Careers page: https://www.exact.com/careers/vacancies
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Meewerkstage Technology | Open, no deadline listed | February 2027 | About 4 to 6 months | HBO student in computer science, software engineering, ICT or similar, preferably in the 4th year; basic knowledge of REST APIs, databases, cloud and software development. | [link](https://www.exact.com/careers/vacancies/a0tc100000hYGuSAAW-meewerkstage-technology) | 2026-12-13 |
+| Meewerkstage Technology | The posting was taken down by 16 Dec 2026 | February 2027 | About 4 to 6 months | HBO student in computer science, software engineering, ICT or similar, preferably in the 4th year; basic knowledge of REST APIs, databases, cloud and software development. | [link](https://www.exact.com/careers/vacancies/a0tc100000hYGuSAAW-meewerkstage-technology) | 2026-12-17 |
 
 ## Process, as the company describes it
 

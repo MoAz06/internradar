@@ -7,7 +7,7 @@ Careers page: https://akerbp.com/en/career
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sommerstudent 2027 - Subsurface Data Science | Open until 29 Nov 2026 | Not stated | 6 to 8 weeks | Master's student in physics, maths, data science, computer engineering, statistics or similar, in year 4; programming experience; good English | [link](https://careers.akerbp.com/job/Lysaker-Sommerstudent-2027-Subsurface-Data-Science-1366/1451231533/) | 2026-11-17 |
+| Sommerstudent 2027 - Subsurface Data Science | The posting was taken down by 16 Dec 2026 | Not stated | 6 to 8 weeks | Master's student in physics, maths, data science, computer engineering, statistics or similar, in year 4; programming experience; good English | [link](https://careers.akerbp.com/job/Lysaker-Sommerstudent-2027-Subsurface-Data-Science-1366/1451231533/) | 2026-12-17 |
 
 ## Process, as the company describes it
 
