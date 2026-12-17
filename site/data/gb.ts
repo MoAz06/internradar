@@ -22,6 +22,7 @@ export const gb: Company[] = [
         source: "https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002",
         checked: "2026-12-17",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "IT Operations Engineer, Summer Internship",

@@ -7,7 +7,6 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Internship - Digital Business Transformation (AI & Analytics) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/Aumovio/744000167376199) | 2026-12-17 |
 | Pflichtpraktikum – Production IT und Cybersecurity | Open, no deadline listed | March 2027 | 6 months | Compulsory internship (at least 12 weeks of it); studying computer science, business informatics or similar; fluent German and good English. | [link](https://jobs.smartrecruiters.com/Aumovio/744000137620141) | 2026-12-16 |
 | Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme | Open, no deadline listed | March 2027 | 6 months | Compulsory internship; studying electrical engineering, vehicle engineering, computer science or similar; C/C++ and embedded software; very good German. | [link](https://jobs.smartrecruiters.com/Aumovio/744000145463874) | 2026-12-16 |
 | Praktikum - Datenanalyse / Innovationsmanagement | Open, no deadline listed | From February 2027 | About 6 months | Studying computer science, information science, business administration or a related subject. | [link](https://jobs.smartrecruiters.com/Aumovio/744000156531809) | 2026-12-11 |

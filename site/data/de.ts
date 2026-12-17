@@ -437,6 +437,7 @@ export const de: Company[] = [
         checked: "2026-12-17",
         city: "Wernau",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Pflichtpraktikum im Bereich Full-Stack Developer",
@@ -1304,6 +1305,7 @@ export const de: Company[] = [
         checked: "2026-12-17",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div)",
@@ -2839,22 +2841,6 @@ export const de: Company[] = [
     careersUrl: "https://jobs.smartrecruiters.com/Aumovio",
     roles: [
       {
-        title: "Internship - Digital Business Transformation (AI & Analytics)",
-        kind: "Internship",
-        field: "Data and AI",
-        status: "open",
-        applications: "Open, no deadline listed",
-        start: "",
-        duration: "6 months",
-        eligibility: "",
-        process: "",
-        reapply: "",
-        source: "https://jobs.smartrecruiters.com/Aumovio/744000167376199",
-        checked: "2026-12-17",
-        city: "Frankfurt",
-        auto: true,
-      },
-      {
         title: "Pflichtpraktikum – Production IT und Cybersecurity",
         kind: "Internship",
         field: "Software",
@@ -3203,6 +3189,7 @@ export const de: Company[] = [
         source: "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--Robotics-Networking_R-10068541",
         checked: "2026-12-17",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Intern (f/m/d) AI-Driven Data Analysis for Non-Volatile Memory Design",

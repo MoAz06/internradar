@@ -125,6 +125,7 @@ export const at: Company[] = [
         source: "https://jobs.infineon.com/careers/job/563808972543737",
         checked: "2026-12-17",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div)",

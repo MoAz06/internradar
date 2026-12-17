@@ -2388,6 +2388,7 @@ export const fr: Company[] = [
         city: "Aix-en-Provence",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Stage - Ingénieur(e) études et développement Big Data - Transport - Nantes",
@@ -2404,6 +2405,7 @@ export const fr: Company[] = [
         city: "Nantes",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon",
@@ -2420,6 +2422,7 @@ export const fr: Company[] = [
         city: "Lyon",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "Stage - Développeur(se) Java Fullstack – Services Financiers – Le Mans",
@@ -4788,6 +4791,7 @@ export const fr: Company[] = [
         city: "Le Mans",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "STAGE - Validation des contraintes de timing pour les STM32 - F/H",
@@ -4804,6 +4808,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "STAGE - Test et Development STM32 ADC F/H",
@@ -4820,6 +4825,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "STAGE - Methodes analytiques et AI pour melange d'images de haute dynamique F/H",
@@ -4836,6 +4842,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "STAGE - Ingénieur en Vérification Numérique pour Capteurs d'Image F/H",
@@ -4852,6 +4859,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "STAGE - Distillation de connaissances inter-architectures pour réseaux de neurones embarqués -F/H",
@@ -4868,6 +4876,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-17",
       },
       {
         title: "STAGE - Developpement d'algorithmes machine learning pour ADC prédictif STM32 F/H",
