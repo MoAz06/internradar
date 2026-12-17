@@ -1357,7 +1357,22 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "optiver|Graduate FPGA Engineer (2027 Start)|https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "jane-street-london|IT Operations Engineer, Summer Internship|https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
   "aumovio-ingolstadt|Pflichtpraktikum – Production IT und Cybersecurity|https://jobs.smartrecruiters.com/Aumovio/744000137620141":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
-  "stmicroelectronics-italy|Internship - Secure Sw Designer|https://stmicroelectronics.eightfold.ai/careers/job/563637169409367":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]}
+  "stmicroelectronics-italy|Internship - Secure Sw Designer|https://stmicroelectronics.eightfold.ai/careers/job/563637169409367":{"added":"2026-12-16","statuses":[["2026-12-16","open"]]},
+  "jane-street-london|Formal Methods Research and Development, Summer Internship|https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "bosch|Mandatory Internship Model Based Systems Engineering|https://jobs.smartrecruiters.com/BoschGroup/744000149868802":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "infineon|Working Student - Software Testing Engineering (f/m/div)|https://jobs.infineon.com/careers/job/563808972548553":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "aumovio-ingolstadt|Internship - Digital Business Transformation (AI & Analytics)|https://jobs.smartrecruiters.com/Aumovio/744000167376199":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "nxp-hamburg|Working Student (f/m/d) Robotics Networking|https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--Robotics-Networking_R-10068541":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "sopra-steria-france|Stage Ingénieur/e Développement – évolution des logiciels d’un récepteur GNSS - Défense & Sécurité - Aix-en-Provence|https://jobs.smartrecruiters.com/SopraSteria1/744000167370784":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "sopra-steria-france|Stage - Ingénieur(e) études et développement Big Data - Transport - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000167425819":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "sopra-steria-france|Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon|https://jobs.smartrecruiters.com/SopraSteria1/744000167406667":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Acquisition et analyse de traces de debug STM32 MPU - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173737161":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Validation des contraintes de timing pour les STM32 - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733458":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Test et Development STM32 ADC F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173781600":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Methodes analytiques et AI pour melange d'images de haute dynamique F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853281":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Ingénieur en Vérification Numérique pour Capteurs d'Image F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853267":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Distillation de connaissances inter-architectures pour réseaux de neurones embarqués -F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853265":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "infineon-villach|Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div)|https://jobs.infineon.com/careers/job/563808972543737":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]}
 };
 
 /** Per company slug: the day it was added. */

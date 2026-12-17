@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student (f/m/d) Robotics Networking | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--Robotics-Networking_R-10068541) | 2026-12-17 |
 | Intern (f/m/d) AI-Driven Data Analysis for Non-Volatile Memory Design | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Hamburg/Intern--f-m-d--AI-Driven-Data-Analysis-for-Non-Volatile-Memory-Design_R-10066893) | 2026-12-16 |
 | Werkstudent:in (w/m/d) RF-Messtechnik und Laborautomatisierung | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--RF-Validation-and-Lab-Automation_R-10066629) | 2026-12-11 |
 | Working Student (f/m/d) LLM Wiki & Agentic AI Knowledge Systems | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--AI-Enabled-Knowledge-and-Work-Systems_R-10064063) | 2026-11-19 |

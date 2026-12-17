@@ -7,6 +7,7 @@ Careers page: https://jobs.infineon.com/careers?location=Austria
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972543737) | 2026-12-17 |
 | Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.infineon.com/careers/job/563808971118853) | 2026-12-11 |
 | Internship - AMS System-Level Simulation and AI Automation (f/m/div) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.infineon.com/careers/job/563808972409303) | 2026-11-25 |
 | Internship - Lab Verification Engineer in the AMS Lab of the Development Center Villach (f/m/div) | Open, no deadline listed |  | 6 months |  | [link](https://jobs.infineon.com/careers/job/563808971620732) | 2026-11-19 |

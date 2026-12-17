@@ -7,6 +7,12 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Acquisition et analyse de traces de debug STM32 MPU - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173737161) | 2026-12-17 |
+| STAGE - Validation des contraintes de timing pour les STM32 - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733458) | 2026-12-17 |
+| STAGE - Test et Development STM32 ADC F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173781600) | 2026-12-17 |
+| STAGE - Methodes analytiques et AI pour melange d'images de haute dynamique F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173853281) | 2026-12-17 |
+| STAGE - Ingénieur en Vérification Numérique pour Capteurs d'Image F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173853267) | 2026-12-17 |
+| STAGE - Distillation de connaissances inter-architectures pour réseaux de neurones embarqués -F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173853265) | 2026-12-17 |
 | STAGE - Developpement d'algorithmes machine learning pour ADC prédictif STM32 F/H | Open, no deadline listed | Not stated | Not stated | Bac+5 student (engineering school or Master 2); Python and/or Matlab; FPGA or machine learning a plus. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173708044) | 2026-12-16 |
 | STAGE - Cohérence et accessibilité de données pour des indicateurs de performances - F/H | Open, no deadline listed | Not stated | Not stated | Not stated | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173722757) | 2026-12-16 |
 | STAGE R&D - Optimisation de l’implémentation physique d’un design STM32 par des agents IA -F/H | Open, no deadline listed | Between January and end of March 2027 | 5 to 6 months | 4th or 5th-year engineering school student in computer science, electrical engineering or electronics; master's students also considered. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733476) | 2026-12-16 |

@@ -113,6 +113,20 @@ export const at: Company[] = [
     careersUrl: "https://jobs.infineon.com/careers?location=Austria",
     roles: [
       {
+        title: "Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div)",
+        kind: "Thesis",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.infineon.com/careers/job/563808972543737",
+        checked: "2026-12-17",
+        auto: true,
+      },
+      {
         title: "Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div)",
         kind: "Internship",
         field: "Hardware and embedded",

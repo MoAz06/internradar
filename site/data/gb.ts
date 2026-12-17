@@ -10,6 +10,20 @@ export const gb: Company[] = [
     careersUrl: "https://www.janestreet.com/join-jane-street/internships/",
     roles: [
       {
+        title: "Formal Methods Research and Development, Summer Internship",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002",
+        checked: "2026-12-17",
+        auto: true,
+      },
+      {
         title: "IT Operations Engineer, Summer Internship",
         kind: "Internship",
         field: "Other tech",

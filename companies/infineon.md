@@ -7,6 +7,7 @@ Careers page: https://www.infineon.com/careers/students-graduates/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student - Software Testing Engineering (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972548553) | 2026-12-17 |
 | Working Student – External Wafer Manufacturing Data Analysis and Visualization (f/m/div) | Open, no deadline listed | Not stated | Not stated | Studying computer science, electrical engineering, physics, mathematics or similar; Python and SQL, ideally data modelling, visualisation or machine learning; good English, German a plus. | [link](https://jobs.infineon.com/careers/job/563808972561572) | 2026-12-16 |
 | Working Student - AI Program Management (f/m/div) | Open, no deadline listed | Not stated | Not stated | Enrolled in computer science, business informatics, data science or similar; hands-on with AI coding tools, basic Python or web programming, first experience with Git; very good English. | [link](https://jobs.infineon.com/careers/job/563808972537042) | 2026-12-12 |
 | Working Student – Post-Silicon Validation (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972545109) | 2026-12-12 |

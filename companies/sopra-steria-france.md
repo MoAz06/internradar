@@ -7,6 +7,9 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage Ingénieur/e Développement – évolution des logiciels d’un récepteur GNSS - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167370784) | 2026-12-17 |
+| Stage - Ingénieur(e) études et développement Big Data - Transport - Nantes | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167425819) | 2026-12-17 |
+| Stage - Consultant/e Power Platform, IA et Data - Business Line Développement Régional - Lyon | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167406667) | 2026-12-17 |
 | Stage - Développeur(se) Java Fullstack – Services Financiers – Le Mans | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167232474) | 2026-12-16 |
 | Stage - Ingénieur/e Cybersécurité - Le Plessis-Robinson / Rungis | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166680119) | 2026-12-12 |
 | Stage - Développeur/se - Java - Business Line Développement Régional - Clermont-Ferrand | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000166599173) | 2026-12-12 |
