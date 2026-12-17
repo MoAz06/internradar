@@ -83,7 +83,14 @@ export function companyText(c: Company, mine: Item[]): string {
       : `Nothing on the list is open ${at} right now.`;
   const has = only(namesSteps(c) && "the hiring steps", mine.some((x) => x.pay) && "the pay it names", reapplyOn(c) && "what it says about applying again after a rejection");
   if (has.length) return `${now} Read ${list(has)}, from the company's own pages, with the date checked.`;
-  return open.length || soon.length ? `${now} With ${link(open.length || soon.length)}.` : now;
+  // without steps, pay or a rule the description was too short to say anything, so it names the alerts, and the
+  // roles too while that stays under the 160 characters search engines show
+  const name = companyOf(c.name);
+  if (!open.length && !soon.length) return `${now} Get an alert when ${name} posts a new tech internship or graduate role.`;
+  const end = ` With ${link(open.length || soon.length)} and alerts for new roles at ${name}.`;
+  const titles = [...new Set((open.length ? open : soon).map((x) => x.title))];
+  const named = ` ${titles.length > 2 ? `Among them: ${list(titles.slice(0, 2))}` : list(titles)}.`;
+  return `${now}${named}${end}`.length <= 160 ? `${now}${named}${end}` : `${now}${end}`;
 }
 
 /** What a company's page has that the page of one of its roles doesn't. The sources and the alerts are always there. */
@@ -111,7 +118,7 @@ export function roleText(x: Item, c: Company, process: string | undefined): stri
   const place = x.city.includes(x.countryName) ? x.city : `${x.city}, ${x.countryName}`;
   const has = only(namesSteps(c) && `how ${name} hires`, x.reapply && "its rule on applying again");
   const own = process ? ` Process: ${process.replace(/[.\s]+$/, "")}.` : " The posting doesn't describe the process.";
-  const more = has.length ? ` Also on the page: ${list(has)}.` : "";
+  const more = has.length ? ` Also on the page: ${list(has)}.` : " With the link to the posting.";
   return `${x.when}. ${x.title} at ${name}, ${place}.${x.auto ? more : own}`;
 }
 

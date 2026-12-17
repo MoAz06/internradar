@@ -133,10 +133,12 @@ jobs:
         uses: actions/deploy-pages@v4
 
   # tells the search engines on IndexNow which pages changed tonight, so they come back within hours instead of
-  # weeks. The script does nothing without its secret.
+  # weeks. The script does nothing without its secret. Only the night's run pings: a deploy per published role sent
+  # the same 300 pages a dozen times a day, which Bing flags. Roles published in the day go with the next night,
+  # since the script sends every role of the last two days.
   notify:
     needs: deploy
-    if: ${{ !cancelled() && needs.deploy.result == 'success' }}
+    if: ${{ !cancelled() && needs.deploy.result == 'success' && github.event_name != 'push' }}
     runs-on: ubuntu-latest
     defaults:
       run:
