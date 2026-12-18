@@ -1390,7 +1390,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "hp-barcelona|Data Analytics & Automation Intern|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "qualcomm-amsterdam|FY27 Intern - Product Security - 6 months, Germany|https://careers.qualcomm.com/careers/job/446722784045":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "motorola-solutions-krakow|Intern Frontend Developer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
-  "stmicroelectronics-france|STAGE - Développement d'une application Android NFC wallet F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173604984":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
+  "stmicroelectronics-france|STAGE - Développement d'une application Android NFC wallet F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173604984":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "sopra-steria-france|Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000167646628":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
 };
 
 /** Per company slug: the day it was added. */
