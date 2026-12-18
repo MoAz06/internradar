@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1354-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1355-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1344,6 +1344,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-gdansk.md) | Middleware Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 10 Dec |
 | [Intel](companies/intel-gdansk.md) | Media AI Software Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | System Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 17 Dec |
+| [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Frontend Developer | Kraków | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Linux Platform Engineer | Kraków | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (React/JS) | Kraków | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer | Kraków | 🔴 | – | Not stated | Not stated | 4 Dec |

@@ -237,6 +237,20 @@ export const pl: Company[] = [
     careersUrl: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
     roles: [
       {
+        title: "Intern Frontend Developer",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Practical Angular, RxJS and NgRx, willing to work with C#/.NET; good English; full time or 32 hours a week.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621",
+        checked: "2026-12-18",
+      },
+      {
         title: "Intern Linux Platform Engineer",
         kind: "Internship",
         field: "Software",
@@ -344,6 +358,7 @@ export const pl: Company[] = [
       { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490", checked: "2026-11-17" },
       { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887", checked: "2026-11-17" },
       { url: "https://www.motorolasolutions.com/en_xu/about/careers.html", checked: "2026-11-19" },
+      { url: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621", checked: "2026-12-18" },
     ],
   },
   {

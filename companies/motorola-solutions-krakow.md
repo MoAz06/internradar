@@ -7,6 +7,7 @@ Careers page: https://motorolasolutions.wd5.myworkdayjobs.com/Careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Intern Frontend Developer | Open, no deadline listed | Not stated | Not stated | Practical Angular, RxJS and NgRx, willing to work with C#/.NET; good English; full time or 32 hours a week. | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621) | 2026-12-18 |
 | Intern Linux Platform Engineer | Open, no deadline listed |  | Not stated |  | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531) | 2026-12-18 |
 | Intern Software Developer (React/JS) | Open, no deadline listed |  | 15 months |  | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R70757) | 2026-12-16 |
 | Intern Software Developer | The posting was taken down by 3 Dec 2026 | Not stated | 15 months | English B1+; C/C++ development experience; at least 32 hours a week; 2 days a week in the Kraków office | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--C-C---_R70024) | 2026-12-04 |
@@ -43,5 +44,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490 checked 2026-11-17
 - https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887 checked 2026-11-17
 - https://www.motorolasolutions.com/en_xu/about/careers.html checked 2026-11-19
+- https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621 checked 2026-12-18
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
