@@ -178,6 +178,7 @@ export const payRules: Record<string, Rule[]> = {
   "exact-delft": [{ kind: "Internship", pay: { label: "€500 internship allowance (period not stated)", short: "€500" } }],
   "stmicroelectronics-graz": [{ kind: "Internship", pay: { label: "€2,781.95 a month gross (full time)", short: "€2,782/mo", ...paid("MONTH", "EUR", 2781.95) } }],
   "hudson-river-trading-dublin": [{ kind: "Graduate", pay: { label: "$100,000 to $150,000 a year base (or local equivalent), plus bonuses", short: "$100–150k/yr" } }],
+  "nvidia-germany": [{ kind: "Internship", title: /^Software Engineering Intern - 2027$/, pay: { label: "€52,800 to €91,520 a year (expected annual rate, pro-rated for the internship)", short: "€52.8–91.5k/yr", ...paid("YEAR", "EUR", 52800, 91520) } }],
 };
 
 const symbol: Record<keyof typeof rates, string> = { EUR: "€", GBP: "£", CHF: "CHF ", PLN: "PLN " };

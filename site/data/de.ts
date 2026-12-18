@@ -3454,6 +3454,20 @@ export const de: Company[] = [
     careersUrl: "https://www.nvidia.com/de-de/about-nvidia/careers/university-recruiting/",
     roles: [
       {
+        title: "Software Engineering Intern - 2027",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "2027",
+        duration: "Not stated",
+        eligibility: "Bachelor's or master's student in computer science, engineering, AI, data science or similar; Python or TypeScript.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184",
+        checked: "2026-12-18",
+      },
+      {
         title: "Developer Technology Intern, AI SoC Performance - 2027",
         kind: "Internship",
         field: "Data and AI",
@@ -3552,6 +3566,7 @@ export const de: Company[] = [
     reapply: "Not stated",
     pay: [
       "Pay: the postings give an expected annual rate, pro-rated for the internship: “Germany: 47,850 EUR – 82,940 EUR.”",
+      "The Software Engineering Intern - 2027 posting in Munich gives a higher range: “The expected annual rate for this position is 52,800 EUR – 91,520 EUR.”",
       "Housing and visa: not stated.",
     ],
     reports: [],
@@ -3564,6 +3579,7 @@ export const de: Company[] = [
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859", checked: "2026-11-29" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593", checked: "2026-12-03" },
       { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1", checked: "2026-12-09" },
+      { url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184", checked: "2026-12-18" },
     ],
   },
   {

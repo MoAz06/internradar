@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1351-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1352-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -677,6 +677,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-munich.md) | Middleware Software Engineering Intern (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 5 Dec |
 | [Intel](companies/intel-munich.md) | Software Design Engineer Intern for Physical Design (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 5 Dec |
 | [Intel](companies/intel-munich.md) | Software Engineering Undergraduate Intern (f/m/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 20 Nov |
+| [NVIDIA](companies/nvidia-germany.md) | Software Engineering Intern - 2027 | Munich | 🟢 | 2027 | Not stated | Not stated | 18 Dec |
 | [NVIDIA](companies/nvidia-germany.md) | Developer Technology Intern, AI SoC Performance - 2027 | Würselen | 🟢 | – | Not stated | Not stated | 9 Dec |
 | [NVIDIA](companies/nvidia-germany.md) | Software Engineer Intern - Test Infrastructure | Würselen | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [NVIDIA](companies/nvidia-germany.md) | Developer Technology Intern - Video | Würselen | 🟢 | – | Not stated | Not stated | 29 Nov |

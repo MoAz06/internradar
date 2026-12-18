@@ -7,6 +7,7 @@ Careers page: https://www.nvidia.com/de-de/about-nvidia/careers/university-recru
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineering Intern - 2027 | Open, no deadline listed | 2027 | Not stated | Bachelor's or master's student in computer science, engineering, AI, data science or similar; Python or TypeScript. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184) | 2026-12-18 |
 | Developer Technology Intern, AI SoC Performance - 2027 | Open, no deadline listed | Not stated | Not stated | BSc or MSc student in computer science, electrical engineering or a related field; C/C++ and Python with debugging and profiling tools; Linux and/or Windows; ARM experience is a strong plus; English. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) | 2026-12-09 |
 | Software Engineer Intern - Test Infrastructure | Open, no deadline listed | Not stated | Not stated | BS or MS student in electrical engineering, computer science or software engineering; solid Python, C/C++ a plus; AI tools and agentic workflows; Linux or Windows; English. For the Workstation Automated Test Lab in Würselen near Aachen. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) | 2026-12-03 |
 | Developer Technology Intern - Video | Open, no deadline listed | Not stated | About 20 hours a week, part time | An active student looking for first experience, for the Developer Technology team in Würselen near Aachen; modern GPU APIs and video; English. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) | 2026-11-29 |
@@ -30,6 +31,7 @@ Not stated
 ## Pay, relocation, visa
 
 - Pay: the postings give an expected annual rate, pro-rated for the internship: “Germany: 47,850 EUR – 82,940 EUR.”
+- The Software Engineering Intern - 2027 posting in Munich gives a higher range: “The expected annual rate for this position is 52,800 EUR – 91,520 EUR.”
 - Housing and visa: not stated.
 
 ## Candidate reports
@@ -46,5 +48,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859 checked 2026-11-29
 - https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593 checked 2026-12-03
 - https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1 checked 2026-12-09
+- https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184 checked 2026-12-18
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
