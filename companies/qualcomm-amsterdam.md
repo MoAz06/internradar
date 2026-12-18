@@ -7,6 +7,7 @@ Careers page: https://www.qualcomm.com/company/careers/internships-and-early-in-
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - Product Security - 6 months, Germany | Open, no deadline listed | Not stated | 6 months | Student with research done in at least one area of device security (hardware, firmware, OS kernel, over-the-air stacks or applications). | [link](https://careers.qualcomm.com/careers/job/446722784045) | 2026-12-18 |
 | FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam | Open, no deadline listed | Between November 2026 and July 2027 | 4 months | PhD students only, enrolled for the whole internship, ideally in machine learning, computer vision or foundation models with publications; on site at the University of Amsterdam campus | [link](https://careers.qualcomm.com/careers/job/446721932621) | 2026-11-20 |
 
 ## Process, as the company describes it
@@ -40,5 +41,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.qualcomm.com/site/privacy/qualcomm-interview-policy checked 2026-11-20
 - https://www.qualcomm.com/company/careers checked 2026-11-20
 - https://careers.qualcomm.com/careers/job/446721932621 checked 2026-11-20
+- https://careers.qualcomm.com/careers/job/446722784045 checked 2026-12-18
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

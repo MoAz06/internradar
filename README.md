@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1353-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1354-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -128,6 +128,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Goldman Sachs](companies/goldman-sachs-the-hague.md) | 2027 \| EMEA \| The Hague \| Asset and Wealth Management Quantitative Strats \| Seasonal/Off Cycle Internship | The Hague | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Amazon](companies/amazon-amsterdam.md) | 2027 Software Dev Engineer Intern - Netherlands | AMS | 🟢 | – | Online assessment, then a loop of interviews | Not stated | 20 Nov |
 | [Amazon](companies/amazon-amsterdam.md) | Associate Delivery Consultant Intern, Professional Services A2C Delivery 2027 | AMS | 🟢 | June 2027 | Applications are reviewed on a rolling basis | Not stated | 20 Nov |
+| [Qualcomm](companies/qualcomm-amsterdam.md) | FY27 Intern - Product Security - 6 months, Germany | AMS | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [Qualcomm](companies/qualcomm-amsterdam.md) | FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam | AMS | 🟢 | Between November 2026 and July 2027 | Talent team contacts you for an interview if you match | Not stated | 20 Nov |
 | [ESA ESTEC](companies/esa-estec.md) | Intern in the Electrical Department - Flight Software Section | Noordwijk | 🔴 | From February 2027, on the first working day of a month | CV and motivation letter, shortlist from December to February, interview, maybe tests | Not stated | 17 Dec |
 | [ESA ESTEC](companies/esa-estec.md) | Intern in the Electrical Department - Data Handling Systems Section | Noordwijk | 🔴 | From February 2027, on the first working day of a month | CV and motivation letter, shortlist from December to February, interview, maybe tests | Not stated | 17 Dec |

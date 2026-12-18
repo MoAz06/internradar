@@ -2129,6 +2129,20 @@ export const nl: Company[] = [
     careersUrl: "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/emea",
     roles: [
       {
+        title: "FY27 Intern - Product Security - 6 months, Germany",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Student with research done in at least one area of device security (hardware, firmware, OS kernel, over-the-air stacks or applications).",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://careers.qualcomm.com/careers/job/446722784045",
+        checked: "2026-12-18",
+      },
+      {
         title: "FY27 Intern - Deep Learning Researcher Internship - 4 months, Amsterdam",
         kind: "Internship",
         field: "Data and AI",
@@ -2165,6 +2179,7 @@ export const nl: Company[] = [
       { url: "https://www.qualcomm.com/site/privacy/qualcomm-interview-policy", checked: "2026-11-20" },
       { url: "https://www.qualcomm.com/company/careers", checked: "2026-11-20" },
       { url: "https://careers.qualcomm.com/careers/job/446721932621", checked: "2026-11-20" },
+      { url: "https://careers.qualcomm.com/careers/job/446722784045", checked: "2026-12-18" },
     ],
   },
   {
