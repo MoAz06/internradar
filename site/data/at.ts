@@ -113,6 +113,21 @@ export const at: Company[] = [
     careersUrl: "https://jobs.infineon.com/careers?location=Austria",
     roles: [
       {
+        title: "Internship - R&D Data Management (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 1 year, part time",
+        eligibility: "Student in electrical engineering, informatics, software development, microelectronics, physics or similar; Python and SQL, Git a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.infineon.com/careers/job/563808972452538",
+        checked: "2026-12-18",
+        city: "Graz",
+      },
+      {
         title: "Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div)",
         kind: "Thesis",
         field: "Other tech",
@@ -264,6 +279,7 @@ export const at: Company[] = [
       { url: "https://jobs.infineon.com/careers/job/563808972284015", checked: "2026-11-17" },
       { url: "https://jobs.infineon.com/careers/job/563808971991729", checked: "2026-11-17" },
       { url: "https://www.infineon.com/careers/how-to-apply/students", checked: "2026-11-17" },
+      { url: "https://jobs.infineon.com/careers/job/563808972452538", checked: "2026-12-18" },
     ],
   },
   {

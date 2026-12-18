@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1358-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1359-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1404,6 +1404,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bitpanda](companies/bitpanda-vienna.md) | Intern, Business Intelligence | Vienna | 🔴 | 1 February 2027 | Not stated | Not stated | 29 Nov |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Upper Austria | Linz and Vienna | 🔴 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Dec |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Vienna | Linz and Vienna | 🔴 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Dec |
+| [Infineon](companies/infineon-villach.md) | Internship - R&D Data Management (f/m/div) | Graz | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [Infineon](companies/infineon-villach.md) | Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 17 Dec |
 | [Infineon](companies/infineon-villach.md) | Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Infineon](companies/infineon-villach.md) | Internship - AMS System-Level Simulation and AI Automation (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 25 Nov |

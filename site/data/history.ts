@@ -1392,7 +1392,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "motorola-solutions-krakow|Intern Frontend Developer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "stmicroelectronics-france|STAGE - Développement d'une application Android NFC wallet F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173604984":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "sopra-steria-france|Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000167646628":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
-  "stmicroelectronics-france|STAGE - IA pour la calibration de modèles d’interconnexion - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173633662":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
+  "stmicroelectronics-france|STAGE - IA pour la calibration de modèles d’interconnexion - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173633662":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "infineon-villach|Internship - R&D Data Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972452538":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
 };
 
 /** Per company slug: the day it was added. */
