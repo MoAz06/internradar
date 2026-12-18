@@ -10,6 +10,21 @@ export const se: Company[] = [
     careersUrl: "https://www.ericsson.com/en/careers/students-early-careers/early-career-program",
     roles: [
       {
+        title: "AI & Data Engineer | Early Career Program",
+        kind: "Graduate",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.ericsson.com/careers/job/563121777668099",
+        checked: "2026-12-18",
+        city: "Stockholm",
+        auto: true,
+      },
+      {
         title: "AI Lead Engineer | Early Career Program",
         kind: "Graduate",
         field: "Data and AI",

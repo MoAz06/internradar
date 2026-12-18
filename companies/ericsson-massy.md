@@ -7,6 +7,7 @@ Careers page: https://jobs.ericsson.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Learning Coordination with Multi-Agent World Models for Physical AI - Internship | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ericsson.com/careers/job/563121777772826) | 2026-12-18 |
 | Security Intern | Open, no deadline listed | 2027 | Not stated | Strong background in wireless communication, signal processing and radar sensing; MATLAB, Python or C/C++; English. | [link](https://jobs.ericsson.com/careers/job/563121777769087) | 2026-12-16 |
 
 ## Process, as the company describes it

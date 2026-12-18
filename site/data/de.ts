@@ -1974,6 +1974,21 @@ export const de: Company[] = [
     careersUrl: "https://www.amazon.jobs/en/search?base_query=intern&country=DEU",
     roles: [
       {
+        title: "Software Dev Engineer Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern",
+        checked: "2026-12-18",
+        city: "Berlin",
+        auto: true,
+      },
+      {
         title: "2027 Software Dev Engineer Internship, AWS EC2",
         kind: "Internship",
         field: "Software",

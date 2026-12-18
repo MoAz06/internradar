@@ -237,6 +237,20 @@ export const pl: Company[] = [
     careersUrl: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
     roles: [
       {
+        title: "Intern Linux Platform Engineer",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531",
+        checked: "2026-12-18",
+        auto: true,
+      },
+      {
         title: "Intern Software Developer (React/JS)",
         kind: "Internship",
         field: "Software",

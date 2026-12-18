@@ -7,6 +7,7 @@ Careers page: https://motorolasolutions.wd5.myworkdayjobs.com/Careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Intern Linux Platform Engineer | Open, no deadline listed |  | Not stated |  | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531) | 2026-12-18 |
 | Intern Software Developer (React/JS) | Open, no deadline listed |  | 15 months |  | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R70757) | 2026-12-16 |
 | Intern Software Developer | The posting was taken down by 3 Dec 2026 | Not stated | 15 months | English B1+; C/C++ development experience; at least 32 hours a week; 2 days a week in the Kraków office | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--C-C---_R70024) | 2026-12-04 |
 | Intern Software Developer (Java) | The posting was taken down by 1 Dec 2026 | Not stated | At least one year | Modern Java (21+) with Spring; at least 32 hours a week; 2 days a week in the Kraków office | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--C---_R69047) | 2026-12-03 |

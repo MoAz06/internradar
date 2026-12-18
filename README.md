@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1346-blue) ![checked](https://img.shields.io/badge/last%20checked-17%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1352-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -442,6 +442,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Stripe](companies/stripe-london.md) | Software Engineer, Intern | London | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Adobe](companies/adobe-london.md) | 2027 Intern - Research Scientist | London | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |
 | [Cisco](companies/cisco-uk.md) | Software Engineer - Intern | Harpenden | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Hewlett Packard Enterprise](companies/hpe-uk.md) | Hybrid Cloud Intern (Placement Year) | Winnersh | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [HP](companies/hp-uk.md) | Browser Software Engineer Intern | Cambridge | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Point72](companies/point72-london.md) | Macro Data Analyst Internship | London | 🟢 | – | See the company page | Not stated | 15 Dec |
 | [Point72](companies/point72-london.md) | Quantitative Researcher - Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -607,6 +608,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Mercedes-Benz](companies/mercedes-benz.md) | Praktikant*in KI-gestütztes Testing & Connected Car | Stuttgart area (Sindelfingen, Immendingen) | 🔴 | 1 Mar 2027 | Not stated on posting | Not stated | 17 Dec |
 | [Google (Munich)](companies/google-munich.md) | Research Scientist PhD Intern, 2027 | Munich | 🟢 until 14 Dec | May, June or July 2027 | Not stated | Not stated | 16 Nov |
 | [Google (Munich)](companies/google-munich.md) | Student Researcher, 2027 | Munich | 🟢 until 13 Dec | – | Not stated | Not stated | 16 Nov |
+| [Amazon / AWS (Germany)](companies/amazon-germany.md) | Software Dev Engineer Intern | Berlin | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin | 🟢 | – | See the company page | Not stated | 27 Nov |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | 2027 Software Dev Engineer Intern - Germany | Berlin, Munich, Tübingen, Aachen | 🟢 | – | Online assessment (coding + work styles), then interviews | Not stated | 16 Nov |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | 2027 Applied Scientist Internship – PhD, Amazon University Talent Acquisition | Berlin, Munich, Tübingen, Aachen | 🟢 rolling | Throughout the year | Online assessment (coding + work styles), team match, interviews | Not stated | 16 Nov |
@@ -1116,6 +1118,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développeur outils d'analyse de résultats de test F/H | Grenoble | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement logiciel, web et bases de données M/F | Grenoble | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Developpement logiciel au cœur des infrastructures cryptographiques sécurisées - F/H | Rousset | 🟢 | – | See the company page | Not stated | 16 Dec |
+| [Ericsson](companies/ericsson-massy.md) | Learning Coordination with Multi-Agent World Models for Physical AI - Internship | Massy | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Ericsson](companies/ericsson-massy.md) | Security Intern | Massy | 🟢 | 2027 | Not stated | Not stated | 16 Dec |
 
 45 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
@@ -1125,6 +1128,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Ericsson](companies/ericsson-stockholm.md) | AI & Data Engineer \| Early Career Program | Stockholm | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Ericsson](companies/ericsson-stockholm.md) | AI Lead Engineer \| Early Career Program | Linkoping | 🟢 | – | Not stated | Not stated | 5 Dec |
 | [Ericsson](companies/ericsson-stockholm.md) | Internship: Test Automation & Integration Testing (CPI Automation Portal) | Stockholm | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Ericsson](companies/ericsson-stockholm.md) | AI intern | Stockholm | 🟢 | – | See the company page | Not stated | 19 Nov |
@@ -1338,6 +1342,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-gdansk.md) | Middleware Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 10 Dec |
 | [Intel](companies/intel-gdansk.md) | Media AI Software Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | System Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 17 Dec |
+| [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Linux Platform Engineer | Kraków | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (React/JS) | Kraków | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer | Kraków | 🔴 | – | Not stated | Not stated | 4 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (Java) | Kraków | 🔴 | – | Not stated | Not stated | 3 Dec |
@@ -1458,6 +1463,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bending Spoons](companies/bending-spoons-milan.md) | Graduate data scientist | Milan | 🟢 | – | Resume screening, tests, then interviews | Wait at least one year after an application without an offer | 17 Nov |
 | [Amazon](companies/amazon-italy.md) | 2027 Software Dev Engineer Intern - Italy | Turin and Milan | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Amazon](companies/amazon-italy.md) | Business Intelligence Intern Italy | Turin and Milan | 🟢 | Start dates vary through the year | Not stated | Not stated | 17 Nov |
+| [STMicroelectronics](companies/stmicroelectronics-italy.md) | Data Scientist (Intern) | Catania | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-italy.md) | Internship - Secure Sw Designer | Marcianise | 🟢 | – | Not stated | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-italy.md) | Internship: Analog Design Engineer | Pisa | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-italy.md) | Intern – AI Agent Developer | Cornaredo | 🟢 | – | See the company page | Not stated | 16 Dec |

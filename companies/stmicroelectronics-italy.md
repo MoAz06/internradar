@@ -7,6 +7,7 @@ Careers page: https://www.st.com/content/st_com/en/about/careers/students-and-gr
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Data Scientist (Intern) | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173879198) | 2026-12-18 |
 | Internship - Secure Sw Designer | Open, no deadline listed | Not stated | Not stated | Finishing a master's in engineering, computer science, physics or IT; C or C++, plus Java or Python. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637169409367) | 2026-12-16 |
 | Internship: Analog Design Engineer | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173565547) | 2026-12-16 |
 | Intern – AI Agent Developer | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637171891879) | 2026-12-16 |

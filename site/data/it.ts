@@ -163,6 +163,21 @@ export const it: Company[] = [
     careersUrl: "https://www.st.com/content/st_com/en/about/careers/students-and-graduates.html",
     roles: [
       {
+        title: "Data Scientist (Intern)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173879198",
+        checked: "2026-12-18",
+        city: "Catania",
+        auto: true,
+      },
+      {
         title: "Internship - Secure Sw Designer",
         kind: "Internship",
         field: "Software",

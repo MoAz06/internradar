@@ -1372,7 +1372,20 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Methodes analytiques et AI pour melange d'images de haute dynamique F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853281":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
   "stmicroelectronics-france|STAGE - Ingénieur en Vérification Numérique pour Capteurs d'Image F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853267":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
   "stmicroelectronics-france|STAGE - Distillation de connaissances inter-architectures pour réseaux de neurones embarqués -F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853265":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
-  "infineon-villach|Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div)|https://jobs.infineon.com/careers/job/563808972543737":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]}
+  "infineon-villach|Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div)|https://jobs.infineon.com/careers/job/563808972543737":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "hudson-river-trading-dublin|Electronic Trading Operations Engineer - 2026/2027 Grads|https://www.hudsonrivertrading.com/careers/job/?gh_jid=8159996":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173733455":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-france|STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173707465":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-graz|NFC Software Validation Trainee|https://stmicroelectronics.eightfold.ai/careers/job/563637173782550":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "stmicroelectronics-zaventem|Internship M/F: Analysis and Implementation of Post-Quantum Cryptographic Schemes|https://stmicroelectronics.eightfold.ai/careers/job/563637173735962":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "nokia-antwerp|Internship on AI-based signal processing in passive optical networks|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42546":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "nokia-vimercate|Electronics & Telecommunications Engineering Intern|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41103":{"added":"2026-12-17","statuses":[["2026-12-17","open"]]},
+  "hpe-uk|Hybrid Cloud Intern (Placement Year)|https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "amazon-germany|Software Dev Engineer Intern|https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "ericsson-massy|Learning Coordination with Multi-Agent World Models for Physical AI - Internship|https://jobs.ericsson.com/careers/job/563121777772826":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "ericsson-stockholm|AI & Data Engineer | Early Career Program|https://jobs.ericsson.com/careers/job/563121777668099":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "motorola-solutions-krakow|Intern Linux Platform Engineer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "stmicroelectronics-italy|Data Scientist (Intern)|https://stmicroelectronics.eightfold.ai/careers/job/563637173879198":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1725,5 +1738,10 @@ export const companyAdded: Record<string, string> = {
   "stmicroelectronics-edinburgh": "2026-12-13",
   "stmicroelectronics-france": "2026-12-13",
   "nxp-milan": "2026-12-14",
-  "ericsson-massy": "2026-12-16"
+  "ericsson-massy": "2026-12-16",
+  "hudson-river-trading-dublin": "2026-12-17",
+  "stmicroelectronics-graz": "2026-12-17",
+  "stmicroelectronics-zaventem": "2026-12-17",
+  "nokia-antwerp": "2026-12-17",
+  "nokia-vimercate": "2026-12-17"
 };

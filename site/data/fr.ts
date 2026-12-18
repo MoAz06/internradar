@@ -5458,6 +5458,20 @@ export const fr: Company[] = [
     careersUrl: "https://jobs.ericsson.com/careers",
     roles: [
       {
+        title: "Learning Coordination with Multi-Agent World Models for Physical AI - Internship",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.ericsson.com/careers/job/563121777772826",
+        checked: "2026-12-18",
+        auto: true,
+      },
+      {
         title: "Security Intern",
         kind: "Internship",
         field: "Other tech",
