@@ -762,6 +762,20 @@ export const es: Company[] = [
     careersUrl: "https://jobs.hp.com/",
     roles: [
       {
+        title: "Data Analytics & Automation Intern",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "4 to 12 months",
+        eligibility: "Enrolled at a university in Spain until the end of the internship; engineering, data analytics, computer science, business or similar; basic SQL, Python, VBA or Power Automate; good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2",
+        checked: "2026-12-18",
+      },
+      {
         title: "Data & AI Intern - Intelligent Operations",
         kind: "Internship",
         field: "Data and AI",
@@ -808,6 +822,7 @@ export const es: Company[] = [
       { url: "https://www.hp.com/us-en/jobs/barcelona.html", checked: "2026-11-24" },
       { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite", checked: "2026-11-24" },
       { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1", checked: "2026-11-29" },
+      { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2", checked: "2026-12-18" },
     ],
     notes: [
       "The Sant Cugat internships start in February 2027 and last 4 to 12 months.",

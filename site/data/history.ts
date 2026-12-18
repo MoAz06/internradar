@@ -1385,7 +1385,9 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "ericsson-massy|Learning Coordination with Multi-Agent World Models for Physical AI - Internship|https://jobs.ericsson.com/careers/job/563121777772826":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "ericsson-stockholm|AI & Data Engineer | Early Career Program|https://jobs.ericsson.com/careers/job/563121777668099":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "motorola-solutions-krakow|Intern Linux Platform Engineer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
-  "stmicroelectronics-italy|Data Scientist (Intern)|https://stmicroelectronics.eightfold.ai/careers/job/563637173879198":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
+  "stmicroelectronics-italy|Data Scientist (Intern)|https://stmicroelectronics.eightfold.ai/careers/job/563637173879198":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "nvidia-germany|Software Engineering Intern - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "hp-barcelona|Data Analytics & Automation Intern|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
 };
 
 /** Per company slug: the day it was added. */

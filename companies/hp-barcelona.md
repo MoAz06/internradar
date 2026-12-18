@@ -7,6 +7,7 @@ Careers page: https://jobs.hp.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Data Analytics & Automation Intern | Open, no deadline listed | Not stated | 4 to 12 months | Enrolled at a university in Spain until the end of the internship; engineering, data analytics, computer science, business or similar; basic SQL, Python, VBA or Power Automate; good English. | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2) | 2026-12-18 |
 | Data & AI Intern - Intelligent Operations | Open, no deadline listed | Not stated | 4 to 12 months, part time (4 hours a day) or full time | Enrolled at a university in Spain for the whole internship and able to sign an internship agreement; student in data engineering, AI, computer engineering or data science. Paid, and a route into the HP Graduate Program. | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1) | 2026-11-29 |
 | Data Science Intern | Open, no deadline listed |  | 4-12 months |  | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-2) | 2026-11-24 |
 
@@ -41,5 +42,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.hp.com/us-en/jobs/barcelona.html checked 2026-11-24
 - https://hp.wd5.myworkdayjobs.com/ExternalCareerSite checked 2026-11-24
 - https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1 checked 2026-11-29
+- https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2 checked 2026-12-18
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
