@@ -249,6 +249,7 @@ export const pl: Company[] = [
         source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531",
         checked: "2026-12-18",
         auto: true,
+        reviewed: "2026-12-18",
       },
       {
         title: "Intern Software Developer (React/JS)",

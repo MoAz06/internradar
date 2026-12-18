@@ -5470,6 +5470,7 @@ export const fr: Company[] = [
         source: "https://jobs.ericsson.com/careers/job/563121777772826",
         checked: "2026-12-18",
         auto: true,
+        reviewed: "2026-12-18",
       },
       {
         title: "Security Intern",

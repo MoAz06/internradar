@@ -176,6 +176,7 @@ export const it: Company[] = [
         checked: "2026-12-18",
         city: "Catania",
         auto: true,
+        reviewed: "2026-12-18",
       },
       {
         title: "Internship - Secure Sw Designer",

@@ -1987,6 +1987,7 @@ export const de: Company[] = [
         checked: "2026-12-18",
         city: "Berlin",
         auto: true,
+        reviewed: "2026-12-18",
       },
       {
         title: "2027 Software Dev Engineer Internship, AWS EC2",

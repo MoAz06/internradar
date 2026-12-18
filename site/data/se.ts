@@ -23,6 +23,7 @@ export const se: Company[] = [
         checked: "2026-12-18",
         city: "Stockholm",
         auto: true,
+        reviewed: "2026-12-18",
       },
       {
         title: "AI Lead Engineer | Early Career Program",

@@ -7,7 +7,6 @@ Careers page: https://careers.hpe.com/us/en/students
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hybrid Cloud Intern (Placement Year) | Open, no deadline listed |  | 13 months |  | [link](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768) | 2026-12-18 |
 
 ## Process, as the company describes it
 
