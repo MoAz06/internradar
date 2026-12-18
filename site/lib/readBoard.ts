@@ -1,7 +1,7 @@
 // Every posting on one job board, from the board's own public API. null when the board doesn't answer.
 // Used by the nightly discover run, and to see how many roles a company not on the list yet would bring.
 
-import { early, type Board } from "./boards.ts";
+import { early, inEurope, type Board } from "./boards.ts";
 import { countries } from "../data/companies.ts";
 import { json } from "./fetchGently.ts";
 import { placeOf } from "./places.ts";
@@ -16,6 +16,9 @@ function workdayPosted(text: string | undefined): string {
   const n = text.match(/(\d+)\s+days?\s+ago/i);
   return n && !/\+/.test(text) ? day(new Date(Date.now() - Number(n[1]) * 86_400_000)) : "";
 }
+
+/** Workday list requests made so far, for the night's log. */
+export let workdayRequests = 0;
 
 export type Listed = { title: string; url: string; location: string; ref: string; posted: string };
 
@@ -168,19 +171,23 @@ export async function readBoard(b: Board): Promise<Listed[] | null> {
     }
     return out;
   }
-  // Workday: search a few words, page by page
+  // Workday: a few words, page by page, inside the board's own filter for countries in Europe when it has one. One
+  // request first for the filters. Without the filter "intern" matched all 2000 jobs on Airbus's and Accenture's
+  // boards, so the 10 pages read held few European internships (none at Accenture), and the postings in "3 Locations"
+  // outside Europe each cost one more request to place. With it a night asks about 40% less of Workday, whose 429s
+  // left boards like Airbus and Shell unread for a week (10 to 17 December 2026), and finds more.
   const out: Listed[] = [];
   const api = `${b.origin}/wday/cxs/${b.tenant}/${b.site}/jobs`;
+  workdayRequests++;
+  const first = await json<WorkdayPage>(api, { appliedFacets: {}, limit: 1, offset: 0, searchText: "" });
+  if (!first) return null;
+  const appliedFacets = workdayEurope(first.facets ?? []);
   for (const q of ["intern", "graduate", "student", "trainee"]) {
     // Workday gives the total on the first page only
     let total = 0;
     for (let offset = 0; offset < 200; offset += 20) {
-      const d = await json<{ total: number; jobPostings?: { title?: string; externalPath?: string; locationsText?: string; postedOn?: string }[] }>(api, {
-        appliedFacets: {},
-        limit: 20,
-        offset,
-        searchText: q,
-      });
+      workdayRequests++;
+      const d = await json<WorkdayPage>(api, { appliedFacets, limit: 20, offset, searchText: q });
       if (!d) return out.length ? out : null;
       if (offset === 0) total = d.total;
       const postings = d.jobPostings ?? [];
@@ -193,6 +200,36 @@ export async function readBoard(b: Board): Promise<Listed[] | null> {
     }
   }
   return out;
+}
+
+type WorkdayPage = { total: number; facets?: WorkdayFacet[]; jobPostings?: { title?: string; externalPath?: string; locationsText?: string; postedOn?: string }[] };
+type WorkdayFacet = { facetParameter?: string; descriptor?: string; id?: string; count?: number; values?: WorkdayFacet[] };
+
+/** The board's filter values for the countries in Europe, as Workday's appliedFacets wants them: from its country
+ * filter, or else from the place filter with the most jobs in Europe. Nothing when the board has neither (Cisco, HPE,
+ * Intel), and then the words are searched everywhere, as before. */
+export function workdayEurope(facets: WorkdayFacet[]): Record<string, string[]> {
+  const groups = new Map<string, WorkdayFacet[]>();
+  // country filters sit inside a group ("locationMainGroup" holds "locationCountry"), with their own name
+  const walk = (f: WorkdayFacet, param: string) => {
+    for (const v of f.values ?? []) {
+      if (v.values) walk(v, v.facetParameter ?? param);
+      else if (v.id && v.descriptor) groups.set(param, [...(groups.get(param) ?? []), v]);
+    }
+  };
+  for (const f of facets) if (f.facetParameter) walk(f, f.facetParameter);
+  const best = (param: RegExp) => {
+    let top: [string, string[], number] | null = null;
+    for (const [name, values] of groups) {
+      if (!param.test(name)) continue;
+      const hit = values.filter((v) => inEurope(v.descriptor!));
+      const n = hit.reduce((s, v) => s + (v.count ?? 0), 0);
+      if (hit.length && (!top || n > top[2])) top = [name, hit.map((v) => v.id!), n];
+    }
+    return top ? { [top[0]]: top[1] } : null;
+  };
+  // a country filter first: a list of cities can be cut short
+  return best(/country/i) ?? best(/location|city|region/i) ?? {};
 }
 
 /** Some Workday boards list a posting with no place at all, but put it in the link: "/job/Warsaw/…",

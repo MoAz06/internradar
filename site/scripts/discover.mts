@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 import { companies, countries } from "../data/companies.ts";
 import { skip } from "../data/skip.ts";
 import { boardKey, boardOf, early, inEurope, jobId, lastNightFirst, normTitle, techTitle, type Board, type BoardCompany, type Found } from "../lib/boards.ts";
-import { readBoard, workdayPlaces, type Listed } from "../lib/readBoard.ts";
+import { readBoard, workdayPlaces, workdayRequests, type Listed } from "../lib/readBoard.ts";
 import { sleep, stopAfter, timeIsUp } from "../lib/fetchGently.ts";
 import { titlePlace } from "../lib/places.ts";
 
@@ -189,6 +189,8 @@ for (let i = 0; i < again.length; i++) {
 // which boards take longest, so a slow night shows where the time went
 const slowest = [...took].sort((a, b) => b[1] - a[1]).slice(0, 5);
 console.log(`Slowest boards: ${slowest.map(([k, s]) => `${k} ${(s / 60).toFixed(1)} min`).join(", ")}`);
+// how much was asked of Workday, whose 429s are what cuts a night short
+console.log(`Workday: ${workdayRequests} list requests, ${placesRead} postings placed`);
 const outOfTime = unread.length ? `, ${unread.length} not read, out of time after ${minutes} minutes: ${unread.join(", ")}` : "";
 
 found.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
