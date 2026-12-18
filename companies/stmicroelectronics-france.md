@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - IA pour la calibration de modèles d’interconnexion - F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student; Python with PyTorch or TensorFlow; good technical English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173633662) | 2026-12-18 |
 | STAGE - Développement d'une application Android NFC wallet F/H | Open, no deadline listed | Not stated | Not stated | Android app development in Java, with a rich user interface; fluent English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173604984) | 2026-12-18 |
 | STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H | Open, no deadline listed | Not stated | Not stated | Engineering school or Master 2 student in computer science, electronics or embedded systems; good Python and digital design and verification; SystemVerilog and UVM a plus. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733455) | 2026-12-17 |
 | STAGE - Développement d’automatisation et d’IA pour l’activité de documentation technique - F/H | Open, no deadline listed | Not stated | At least 6 months | Student with Python, interested in generative AI, LLMs, RAG and agents; able to work in English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173707465) | 2026-12-17 |
@@ -88,5 +89,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173707465 checked 2026-12-17
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173733455 checked 2026-12-17
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173604984 checked 2026-12-18
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173633662 checked 2026-12-18
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

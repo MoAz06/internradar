@@ -4793,6 +4793,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - IA pour la calibration de modèles d’interconnexion - F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering school student; Python with PyTorch or TensorFlow; good technical English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173633662",
+        checked: "2026-12-18",
+        city: "Crolles",
+      },
+      {
         title: "STAGE - Développement d'une application Android NFC wallet F/H",
         kind: "Internship",
         field: "Software",
@@ -5480,6 +5495,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173707465", checked: "2026-12-17" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733455", checked: "2026-12-17" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173604984", checked: "2026-12-18" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173633662", checked: "2026-12-18" },
     ],
   },
   {

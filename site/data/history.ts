@@ -1391,7 +1391,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "qualcomm-amsterdam|FY27 Intern - Product Security - 6 months, Germany|https://careers.qualcomm.com/careers/job/446722784045":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "motorola-solutions-krakow|Intern Frontend Developer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Frontend-Developer_R71621":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "stmicroelectronics-france|STAGE - Développement d'une application Android NFC wallet F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173604984":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
-  "sopra-steria-france|Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000167646628":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
+  "sopra-steria-france|Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000167646628":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "stmicroelectronics-france|STAGE - IA pour la calibration de modèles d’interconnexion - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173633662":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
 };
 
 /** Per company slug: the day it was added. */
