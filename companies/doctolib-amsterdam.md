@@ -7,7 +7,7 @@ Careers page: https://careers.doctolib.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer Intern - Fullstack (x/f/m) - Amsterdam | Open, no deadline listed | March 2027 | 6 months | Final year of a degree in software engineering, CS or a related field; fluent in English | [link](https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c) | 2026-11-18 |
+| Software Engineer Intern - Fullstack (x/f/m) - Amsterdam | The posting was taken down by 17 Dec 2026 | March 2027 | 6 months | Final year of a degree in software engineering, CS or a related field; fluent in English | [link](https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c) | 2026-12-18 |
 
 ## Process, as the company describes it
 
