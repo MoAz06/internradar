@@ -4777,6 +4777,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Développement d'une application Android NFC wallet F/H",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Android app development in Java, with a rich user interface; fluent English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173604984",
+        checked: "2026-12-18",
+        city: "Sophia Antipolis",
+      },
+      {
         title: "STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -5448,6 +5463,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173708044", checked: "2026-12-16" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173707465", checked: "2026-12-17" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733455", checked: "2026-12-17" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173604984", checked: "2026-12-18" },
     ],
   },
   {
