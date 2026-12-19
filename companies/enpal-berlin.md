@@ -7,7 +7,7 @@ Careers page: https://www.jobs.enpal.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Venture Development \| AI Engineering - Internship | Open, no deadline listed | Not stated | Not stated | Enrolled in or finished a technical degree such as engineering, maths or computer science; hands-on experience building and evaluating agentic tools; the basics behind modern AI, such as attention. | [link](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1) | 2026-12-13 |
+| Venture Development \| AI Engineering - Internship | The posting was taken down by 17 Dec 2026 | Not stated | Not stated | Enrolled in or finished a technical degree such as engineering, maths or computer science; hands-on experience building and evaluating agentic tools; the basics behind modern AI, such as attention. | [link](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1) | 2026-12-19 |
 
 ## Process, as the company describes it
 

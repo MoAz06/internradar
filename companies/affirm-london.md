@@ -7,7 +7,7 @@ Careers page: https://www.affirm.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Engineer I, Early Career (London) | Open, no deadline listed |  | Not stated |  | [link](https://job-boards.greenhouse.io/affirm/jobs/8011718003) | 2026-11-25 |
+| Software Engineer I, Early Career (London) | The posting was taken down by 17 Dec 2026 |  | Not stated |  | [link](https://job-boards.greenhouse.io/affirm/jobs/8011718003) | 2026-12-19 |
 
 ## Process, as the company describes it
 
