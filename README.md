@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1359-blue) ![checked](https://img.shields.io/badge/last%20checked-18%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1359-blue) ![checked](https://img.shields.io/badge/last%20checked-19%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -673,7 +673,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) Embedded Software Development | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) for Edge AI Technology Scouting and Evaluation | Munich | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
 | [Cadence Design Systems](companies/cadence-munich.md) | Intern Agentic AI Workflow Development & Validation for Digital Design (f/m/d) | Feldkirchen | 🟢 | – | See the company page | Not stated | 19 Nov |
-| [Intel](companies/intel-munich.md) | Research Scientist Intern - Graphics, ML (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 16 Dec |
+| [Intel](companies/intel-munich.md) | Research Scientist Intern - Graphics, ML (m/f/d) | Munich | 🟢 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 19 Dec |
 | [Intel](companies/intel-munich.md) | MLIR Compiler Engineering Undergraduate Intern (f/m/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 26 Nov |
 | [Intel](companies/intel-munich.md) | Middleware Software Engineering Intern (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 5 Dec |
 | [Intel](companies/intel-munich.md) | Software Design Engineer Intern for Physical Design (m/f/d) | Munich | 🔴 | – | See the company page | Not stated after a rejection. If a role is filled, Intel keeps your application and encourages you to “continue applying for positions that interest you.” | 5 Dec |
@@ -838,7 +838,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Pinterest](companies/pinterest-dublin.md) | Software Engineering Intern 2027 (Dublin) | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pinterest](companies/pinterest-dublin.md) | Machine Learning Intern 2027 (Dublin) | Dublin | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Development in Test | Dublin | 🟢 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 25 Nov |
-| [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Engineer | Dublin | 🔴 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 17 Dec |
+| [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Engineer | Dublin | 🟢 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 19 Dec |
 | [TD Securities](companies/td-securities-dublin.md) | 2027 Technology Graduate Programme - AI-Native Data Platform Engineering | Dublin | 🟢 until 13 Dec | – | Not stated | Not stated | 29 Nov |
 | [Intel](companies/intel-leixlip.md) | Software Solutions Eng Intern | Leixlip | 🟢 | – | Not stated | Not stated | 4 Dec |
 | [Hudson River Trading](companies/hudson-river-trading-dublin.md) | Electronic Trading Operations Engineer - 2026/2027 Grads | Dublin | 🟢 | 2026 or 2027 | Not stated | Not stated | 17 Dec |
