@@ -970,6 +970,20 @@ export const gb: Company[] = [
     careersUrl: "https://www.gresearch.com/students-graduates/graduates/",
     roles: [
       {
+        title: "Architecture and Innovation Software Engineering Internship",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+        checked: "2026-12-19",
+        auto: true,
+      },
+      {
         title: "Software Engineering Internship",
         kind: "Internship",
         field: "Software",

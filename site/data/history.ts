@@ -1393,7 +1393,15 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Développement d'une application Android NFC wallet F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173604984":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "sopra-steria-france|Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000167646628":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
   "stmicroelectronics-france|STAGE - IA pour la calibration de modèles d’interconnexion - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173633662":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
-  "infineon-villach|Internship - R&D Data Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972452538":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]}
+  "infineon-villach|Internship - R&D Data Management (f/m/div)|https://jobs.infineon.com/careers/job/563808972452538":{"added":"2026-12-18","statuses":[["2026-12-18","open"]]},
+  "qualcomm-amsterdam|FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam|https://careers.qualcomm.com/careers/job/446722813260":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "g-research|Architecture and Innovation Software Engineering Internship|https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "amazon-germany|Software Dev Engineer Internship, Amazon Linux|https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "amazon-zurich|Hardware Development Intern - Testing, RIVR|https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "sopra-steria-france|Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000167884187":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "bosch-braga|Extracurricular Internship: Hardware Test Intern (f/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000167843212":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "intel-gdansk|Software Engineering Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "abb-krakow|Master Data Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]}
 };
 
 /** Per company slug: the day it was added. */

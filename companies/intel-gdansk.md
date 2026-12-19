@@ -7,6 +7,7 @@ Careers page: https://intel.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982) | 2026-12-19 |
 | Linux Graphics Virtualization (SR-IOV) Intern | Open, no deadline listed | Not stated | Not stated | Student in computer science, electronics, computer engineering or similar, enrolled for the whole internship; C, basic Linux, Git; good English. | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479) | 2026-12-13 |
 | Linux Kernel Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) | 2026-12-13 |
 | Compiler Development Intern | Open, no deadline listed |  | Not stated |  | [link](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478) | 2026-11-24 |

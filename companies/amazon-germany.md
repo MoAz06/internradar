@@ -7,6 +7,7 @@ Careers page: https://www.amazon.jobs/en/search?base_query=intern&country=DEU
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Software Dev Engineer Internship, Amazon Linux | Open, no deadline listed |  | 5-6 months |  | [link](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) | 2026-12-19 |
 | Software Dev Engineer Intern | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern) | 2026-12-18 |
 | 2027 Software Dev Engineer Internship, AWS EC2 | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) | 2026-11-27 |
 | 2027 Software Dev Engineer Intern - Germany | Posted 21 Sep 2026, no deadline listed | Not stated | Not stated | Bachelor's or above in CS or related STEM; one general-purpose language; at least one term left after the internship | [link](https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany) | 2026-11-16 |

@@ -7,6 +7,7 @@ Careers page: https://careers.abb/poland/pl/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Master Data Intern | Open, no deadline listed |  | 12 months |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651) | 2026-12-19 |
 | Student Internship - Cloud & Hosting Technology Operations Intern | Closes 11 Dec 2026 | Not stated | Not stated; at least 30 hours a week | Student status, good written and spoken English, and at least 30 hours a week available. Cloud and hosting technology operations. | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Cloud---Hosting-Technology-Operations-Intern_JR00054005) | 2026-11-29 |
 | Student Internship - Front-End Software Development | Open, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Internship---FrontEnd-Software-Engineer_JR00034867) | 2026-11-28 |
 | Student Internship - Master Data Cross Domain Service | Open, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Master-Data-Cross-Domain-Service_JR00054282) | 2026-11-24 |

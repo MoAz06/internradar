@@ -10,6 +10,20 @@ export const pl: Company[] = [
     careersUrl: "https://intel.wd1.myworkdayjobs.com/External",
     roles: [
       {
+        title: "Software Engineering Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982",
+        checked: "2026-12-19",
+        auto: true,
+      },
+      {
         title: "Linux Graphics Virtualization (SR-IOV) Intern",
         kind: "Internship",
         field: "Software",
@@ -884,6 +898,21 @@ export const pl: Company[] = [
     city: "Kraków",
     careersUrl: "https://careers.abb/poland/pl/",
     roles: [
+      {
+        title: "Master Data Intern",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "12 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651",
+        checked: "2026-12-19",
+        auto: true,
+      },
       {
         title: "Student Internship - Cloud & Hosting Technology Operations Intern",
         kind: "Internship",

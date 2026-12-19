@@ -2374,6 +2374,22 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000167884187",
+        checked: "2026-12-19",
+        city: "Le Plessis-Robinson",
+        language: "French",
+        auto: true,
+      },
+      {
         title: "Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse",
         kind: "Internship",
         field: "Software",

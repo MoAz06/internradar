@@ -1188,6 +1188,20 @@ export const ch: Company[] = [
     careersUrl: "https://www.amazon.jobs/content/en/career-programs/university",
     roles: [
       {
+        title: "Hardware Development Intern - Testing, RIVR",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
+        checked: "2026-12-19",
+        auto: true,
+      },
+      {
         title: "Electronics Engineer Intern, RIVR",
         kind: "Internship",
         field: "Hardware and embedded",

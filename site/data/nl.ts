@@ -2129,6 +2129,20 @@ export const nl: Company[] = [
     careersUrl: "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/emea",
     roles: [
       {
+        title: "FY27 Research Intern: Deep Learning & Computer Vision - 6 months, Amsterdam",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://careers.qualcomm.com/careers/job/446722813260",
+        checked: "2026-12-19",
+        auto: true,
+      },
+      {
         title: "FY27 Intern - Product Security - 6 months, Germany",
         kind: "Internship",
         field: "Software",

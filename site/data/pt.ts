@@ -46,6 +46,21 @@ export const pt: Company[] = [
     careersUrl: "https://careers.smartrecruiters.com/BoschGroup",
     roles: [
       {
+        title: "Extracurricular Internship: Hardware Test Intern (f/m/div.)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000167843212",
+        checked: "2026-12-19",
+        city: "Ovar",
+        auto: true,
+      },
+      {
         title: "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",
         kind: "Internship",
         field: "Software",
