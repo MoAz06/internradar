@@ -8,7 +8,7 @@ Careers page: https://careers.datadoghq.com/early-careers/
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Software Engineering Intern | Open, no deadline listed | February, March, April, May or June 2027 | 6 months | Pursuing a degree in CS, software engineering or a related field (or equivalent experience), targeting a 2027 full-time start | [link](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) | 2026-11-17 |
-| Applied Science Intern | Open, no deadline listed | February, March, April, May or June 2027 | 6 months | Graduating in 2027 in ML, AI, statistics, CS or a related field | [link](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | 2026-11-17 |
+| Applied Science Intern | The posting was taken down by 19 Dec 2026 | February, March, April, May or June 2027 | 6 months | Graduating in 2027 in ML, AI, statistics, CS or a related field | [link](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440) | 2026-12-20 |
 
 ## Process, as the company describes it
 

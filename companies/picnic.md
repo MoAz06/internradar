@@ -7,7 +7,7 @@ Careers page: https://jobs.picnic.app/en/graduate-programs
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tech Academy: Java Graduate program | Open, no deadline listed | February 2027 | 6-month academy, then a regular Java backend role | Bachelor's or master's (or soon) in CS, AI, IT, computer engineering; up to 1 year experience | [link](https://jobs.picnic.app/en/vacancies/JVAGVQP4/graduate-programs/tech-academy-java-graduate-program/amsterdam/north-holland/netherlands) | 2026-11-16 |
+| Tech Academy: Java Graduate program | The posting was taken down by 19 Dec 2026 | February 2027 | 6-month academy, then a regular Java backend role | Bachelor's or master's (or soon) in CS, AI, IT, computer engineering; up to 1 year experience | [link](https://jobs.picnic.app/en/vacancies/JVAGVQP4/graduate-programs/tech-academy-java-graduate-program/amsterdam/north-holland/netherlands) | 2026-12-20 |
 | Analytics - Future Leaders Graduate Program | No deadline, monthly onboarding | Spring Edition 2027: February or March | 2 years | About to finish or recently finished a master's in a quantitative field | [link](https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands) | 2026-11-16 |
 
 ## Process, as the company describes it

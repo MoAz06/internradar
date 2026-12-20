@@ -66,7 +66,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ASML](companies/asml.md) | Computer Science \| Artificial Intelligence internship: ai-assisted diagnostics platform | Veldhoven | 🔴 | February 2027 | CV and motivation letter, HireVue video interview, then an interview | Not stated | 19 Nov |
 | [ASML](companies/asml.md) | Computer Science \| Engineering internship: performance data platform | Veldhoven | 🔴 | February or March 2027 | CV and motivation letter, HireVue video interview, then an interview | Not stated | 20 Nov |
 | [ASML](companies/asml.md) | Data Science \| Computer Science internship: Measurement analysis framework | Veldhoven | 🔴 | February 2027, earlier possible | CV and motivation letter, HireVue video interview, then an interview | Not stated | 23 Nov |
-| [Picnic](companies/picnic.md) | Tech Academy: Java Graduate program | AMS | 🟢 | February 2027 | CV screening, phone screening, interviews, assessment day, offer | 1 year recommended | 16 Nov |
+| [Picnic](companies/picnic.md) | Tech Academy: Java Graduate program | AMS | 🔴 | February 2027 | CV screening, phone screening, interviews, assessment day, offer | 1 year recommended | 20 Dec |
 | [Picnic](companies/picnic.md) | Analytics - Future Leaders Graduate Program | AMS | 🟢 rolling | Spring Edition 2027: February or March | CV screening, online test, phone screening, interviews, assessment day, closing interview, offer | 1 year recommended | 16 Nov |
 | [bol](companies/bol.md) | Tech Young Professional | Utrecht | 🔴 | 1 March or 1 September | Resume review, informal chat, online HR assessment and coding assessment, online interview with an Engineering Manager, final interview | Not stated | 16 Nov |
 | [bol](companies/bol.md) | Stage AI-innovatie & creatieve technologie | Utrecht | 🟢 | 1 February 2027 | Not stated on the posting; general bol process is two interviews with an online assessment | Not stated | 16 Nov |
@@ -269,7 +269,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Arm](companies/arm.md) | Graduate Quality Analytics and Automation Engineer | Cambridge | 🔴 | – | HireVue or phone interview, then deeper interviews with team | Yes, re-apply next year | 28 Nov |
 | [Google DeepMind](companies/google-deepmind.md) | Student Researcher, 2027 | London | 🟢 until 13 Dec | – | Not stated on the posting | Not stated | 16 Nov |
 | [Squarepoint Capital](companies/squarepoint-capital-london.md) | Intern Software Developer - London - 2027 | London | 🟢 | You pick a start month; the internship runs throughout the year | Not stated | Not stated | 17 Nov |
-| [Squarepoint Capital](companies/squarepoint-capital-london.md) | Intern Quant Researcher | London | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Squarepoint Capital](companies/squarepoint-capital-london.md) | Intern Quant Researcher | London | 🔴 | – | Not stated | Not stated | 20 Dec |
 | [Squarepoint Capital](companies/squarepoint-capital-london.md) | Graduate Software Developer | London | 🟢 | – | You pick one or more tracks (Python, C++, Front-End) when applying | Not stated | 17 Nov |
 | [Squarepoint Capital](companies/squarepoint-capital-london.md) | Graduate Quant Developer | London | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Squarepoint Capital](companies/squarepoint-capital-london.md) | Trading Infrastructure Specialist – Graduate Program | London | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -334,11 +334,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Revolut](companies/revolut-london.md) | Graduate Programme 2027: Applied AI Engineer | London | 🟢 rolling | March or September 2027 | Not stated | Not stated | 17 Nov |
 | [Revolut](companies/revolut-london.md) | Internship Programme 2027: Information Security Engineer (Appsec) | London | 🟢 rolling | June / July 2027 | Not stated | Not stated | 17 Nov |
 | [Revolut](companies/revolut-london.md) | Graduate Programme 2027: Software Engineer (Android) | London | 🟢 rolling | March or September 2027 | Not stated | Not stated | 17 Nov |
-| [Ocado Technology](companies/ocado-technology-hatfield.md) | Hardware Engineering Graduate - Robotics & Automation 2027 | Hatfield | 🟢 | Early September 2027 | Not stated | Not stated | 18 Nov |
-| [Ocado Technology](companies/ocado-technology-hatfield.md) | Software Engineering Graduate 2027 | Hatfield | 🟢 | Early September 2027 | Online application, video interview, online tests, assessment centre | Not stated | 17 Nov |
-| [Tower Research Capital](companies/tower-research-capital-london.md) | Quantitative Trader/Researcher Graduate Programme 2027 | London | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Ocado Technology](companies/ocado-technology-hatfield.md) | Hardware Engineering Graduate - Robotics & Automation 2027 | Hatfield | 🔴 | Early September 2027 | Not stated | Not stated | 20 Dec |
+| [Ocado Technology](companies/ocado-technology-hatfield.md) | Software Engineering Graduate 2027 | Hatfield | 🔴 | Early September 2027 | Online application, video interview, online tests, assessment centre | Not stated | 20 Dec |
+| [Tower Research Capital](companies/tower-research-capital-london.md) | Quantitative Trader/Researcher Graduate Programme 2027 | London | 🔴 | – | Not stated | Not stated | 20 Dec |
 | [Tower Research Capital](companies/tower-research-capital-london.md) | Quantitative Trader/Researcher Summer Internship 2027 | London | 🔴 | Summer 2027 | Not stated | Not stated | 5 Dec |
-| [Tower Research Capital](companies/tower-research-capital-london.md) | Quantitative Research Internship - 6 Months, Central Execution Research | London | 🟢 | When it suits you, preferably within 6 months | Not stated | Not stated | 18 Nov |
+| [Tower Research Capital](companies/tower-research-capital-london.md) | Quantitative Research Internship - 6 Months, Central Execution Research | London | 🔴 | When it suits you, preferably within 6 months | Not stated | Not stated | 20 Dec |
 | [Deliveroo](companies/deliveroo-london.md) | Software Engineering Summer Internship 2027 (London) | London | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Deliveroo](companies/deliveroo-london.md) | Software Engineer, New Grad | London | 🟢 | – | Typically 3-4 interview stages | Not stated | 17 Nov |
 | [Graphcore](companies/graphcore-bristol.md) | Graduate Infrastructure Solutions Engineer 2027 | Bristol | 🔴 | September 2027 | Application questions, CV and cover letter, a technical assessment, then in-person final assessments in early spring | Not stated | 3 Dec |
@@ -856,7 +856,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Datadog](companies/datadog-paris.md) | Software Engineering Intern | Paris | 🟢 | February, March, April, May or June 2027 | Not stated | Not stated | 17 Nov |
-| [Datadog](companies/datadog-paris.md) | Applied Science Intern | Paris | 🟢 | February, March, April, May or June 2027 | Not stated | Not stated | 17 Nov |
+| [Datadog](companies/datadog-paris.md) | Applied Science Intern | Paris | 🔴 | February, March, April, May or June 2027 | Not stated | Not stated | 20 Dec |
 | [Criteo](companies/criteo-paris.md) | Software Engineer Intern - Backend or Fullstack | Paris and Grenoble | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Criteo](companies/criteo-paris.md) | Software Engineer Intern - Front-End or Fullstack | Paris and Grenoble | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Criteo](companies/criteo-paris.md) | Machine Learning Engineer Intern | Paris and Grenoble | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -899,7 +899,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 – Graduate or Internship, Infrastructure Engineer | Paris | 🟢 rolling | – | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 - Internship, Quantitative Research and Trading | Paris | 🟢 rolling | 2027 | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 Internship – Security Engineer | Paris | 🟢 rolling | 2027 | Technical interview with the team, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
-| [Squarepoint Capital](companies/squarepoint-capital-paris.md) | Intern Quant Researcher | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Squarepoint Capital](companies/squarepoint-capital-paris.md) | Intern Quant Researcher | Paris | 🔴 | – | Not stated | Not stated | 20 Dec |
 | [Squarepoint Capital](companies/squarepoint-capital-paris.md) | Junior Quant Researcher | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Jump Trading](companies/jump-trading-paris.md) | Campus Quantitative Researcher (M1/M2 Intern) | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Citadel](companies/citadel-paris.md) | Quantitative Research Analyst Intern – BS/MS (Europe) | Paris | 🟢 | June to August (signature programme); other times sometimes possible | Remote first round, onsite second round, final review, offer | Not stated | 17 Nov |
@@ -974,7 +974,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Intégration et valorisation de données temps réel dans Crimson pour la gestion des opérations de sécurité civile - Défense & Sécurité - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🔴 | – | Not stated | Not stated | 16 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes | Cesson-Sévigné | 🟢 | – | Not stated | Not stated | 11 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🟢 | – | Not stated | Not stated | 11 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🔴 | – | Not stated | Not stated | 20 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur(e) Urbanisation SI - DSI - Annecy | Annecy | 🟢 | – | See the company page | Not stated | 11 Dec |
@@ -1007,7 +1007,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur Full Stack - Services Financiers - Brest | Guipavas | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement Applicatif Scientifique - Nucléaire - Lyon | Lyon | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Concepteur(trice) / Développeur(se) GMAO Maximo - Business Line Solutions et Expertises - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 9 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage Développement Logiciel d’un outil de statistique - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Développement Logiciel d’un outil de statistique - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🔴 | – | See the company page | Not stated | 20 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot | Biot | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Sécurisation d'une plateforme de traitement de données Kubernetes - Spatial - Toulouse | Toulouse | 🔴 | – | See the company page | Not stated | 16 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Étude et mise en place d'une solution de système de fichiers partagé pour un cluster Kubernetes - Spatial - Toulouse | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
@@ -1082,7 +1082,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Brevo](companies/brevo-paris.md) | Forward Deployed Engineer Intern | Paris | 🟢 | – | Talent acquisition call (30 min), interview with the RevOps manager, take-home assignment and debrief | Not stated | 13 Dec |
 | [Doctrine](companies/doctrine-paris.md) | STAGE - Junior Fullstack Engineer - Productivity | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
 | [Doctrine](companies/doctrine-paris.md) | STAGE - Junior SRE (Foundation squad) | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
-| [Ledger](companies/ledger-paris.md) | Products Analytics Engineer - Internship | Paris | 🟢 | – | Talent acquisition interview (30 min), technical or skills assessment, final interview(s) | Not stated | 13 Dec |
+| [Ledger](companies/ledger-paris.md) | Products Analytics Engineer - Internship | Paris | 🔴 | – | Talent acquisition interview (30 min), technical or skills assessment, final interview(s) | Not stated | 20 Dec |
 | [Pennylane](companies/pennylane-paris.md) | Software Engineering Internship (CI, AI Security & Engineering Factory) | Paris | 🔴 | March or April 2027 | Not stated | Not stated | 17 Dec |
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
@@ -1438,7 +1438,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Odoo](companies/odoo-grand-rosiere.md) | Software Development Intern | Grand-Rosière | 🟢 | – | Test, call, interview, offer | Not stated | 17 Nov |
 | [imec](companies/imec-leuven.md) | Development of an interactive platform for analysing the environmental impacts of semiconductor systems | Leuven | 🟢 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 17 Nov |
-| [imec](companies/imec-leuven.md) | Runtime-Integrated Simulation of Accelerator Memory Behaviour for Distributed LLM Deployment | Leuven | 🟢 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 17 Nov |
+| [imec](companies/imec-leuven.md) | Runtime-Integrated Simulation of Accelerator Memory Behaviour for Distributed LLM Deployment | Leuven | 🔴 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 20 Dec |
 | [imec](companies/imec-leuven.md) | Token-Efficient AI-Agent Design for an Operational Knowledge Hub | Leuven | 🔴 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 4 Dec |
 | [imec](companies/imec-leuven.md) | Design and Implementation of a Test Protocol Description Language for IEEE Std 1838 Flexible Parallel Ports | Leuven | 🟢 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 17 Nov |
 | [imec](companies/imec-leuven.md) | Data Analytics for Next-Generation 2D Semiconductor Devices | Leuven | 🟢 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 17 Nov |

@@ -7,7 +7,7 @@ Careers page: https://careers.ledger.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Products Analytics Engineer - Internship | Open, no deadline listed | Not stated | 4 to 6 months (Ledger's FAQ, for all internships) | Final-year student in engineering, computer science, data science or a related field, looking for an end-of-studies internship; SQL, Python and data modelling; A/B testing; English. | [link](https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2) | 2026-12-13 |
+| Products Analytics Engineer - Internship | The posting was taken down by 19 Dec 2026 | Not stated | 4 to 6 months (Ledger's FAQ, for all internships) | Final-year student in engineering, computer science, data science or a related field, looking for an end-of-studies internship; SQL, Python and data modelling; A/B testing; English. | [link](https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2) | 2026-12-20 |
 
 ## Process, as the company describes it
 

@@ -7,7 +7,7 @@ Careers page: https://www.squarepoint-capital.com/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Intern Quant Researcher | Open, no deadline listed; apply to one job only | Not stated | At least 3 months | Usually penultimate-year students in a Bachelor, Master or PhD in fields such as mathematics, physics or statistics; programming in at least one major language | [link](https://boards.greenhouse.io/embed/job_app?for=squarepointcapital&token=243853) | 2026-11-17 |
+| Intern Quant Researcher | The posting was taken down by 19 Dec 2026 | Not stated | At least 3 months | Usually penultimate-year students in a Bachelor, Master or PhD in fields such as mathematics, physics or statistics; programming in at least one major language | [link](https://boards.greenhouse.io/embed/job_app?for=squarepointcapital&token=243853) | 2026-12-20 |
 | Junior Quant Researcher | Open, no deadline listed; apply to one job only | Not stated | Not stated | Recent graduates or people with a few years of experience; quantitative degree such as mathematics, statistics, computer science or physics | [link](https://boards.greenhouse.io/embed/job_app?for=squarepointcapital&token=239376) | 2026-11-17 |
 
 ## Process, as the company describes it
