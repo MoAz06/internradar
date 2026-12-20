@@ -7,6 +7,7 @@ Careers page: https://www.nvidia.com/pl-pl/about-nvidia/careers/university-recru
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Deep Learning Algorithm Engineering Intern - 2027 | Open, no deadline listed |  | Not stated |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1) | 2026-12-20 |
 | Image and Data Processing Libraries Intern | Open, no deadline listed |  | Not stated | Pursuing a degree in Computer Science, Artificial Intelligence, Applied Math or related; C/C++, Python, parallel or GPU programming, image coding or compression experience. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517) | 2026-11-20 |
 | Developer Tools DevOps Engineering Intern - 2027 | Open, no deadline listed |  | Not stated | Student pursuing a BS or MS in Computer Science or equivalent; Python, build systems (CMake, Bazel, MSBuild), CI systems. | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Developer-Tools-DevOps-Engineering-Intern---2027_JR2027826) | 2026-11-20 |
 

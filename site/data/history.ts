@@ -1401,7 +1401,9 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis|https://jobs.smartrecruiters.com/SopraSteria1/744000167884187":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
   "bosch-braga|Extracurricular Internship: Hardware Test Intern (f/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000167843212":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
   "intel-gdansk|Software Engineering Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
-  "abb-krakow|Master Data Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]}
+  "abb-krakow|Master Data Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
+  "motorola-solutions-glasgow|Intern C# Developer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]},
+  "nvidia-warsaw|Deep Learning Algorithm Engineering Intern - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]}
 };
 
 /** Per company slug: the day it was added. */

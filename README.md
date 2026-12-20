@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1367-blue) ![checked](https://img.shields.io/badge/last%20checked-19%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1369-blue) ![checked](https://img.shields.io/badge/last%20checked-20%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -433,6 +433,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - RF Systems / Software Engineering - 6 months, Farnborough | Farnborough | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - Formal Verification Engineering Internship - 6 months, Cambridge | Cambridge | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 20 Nov |
 | [NVIDIA](companies/nvidia-uk.md) | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Reading | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Intern C# Developer | Glasgow | 🟢 | – | See the company page | Not stated | 20 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27 | Glasgow | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27 | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Network Security - Intern Placement 12 Months - Summer 27 | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
@@ -1375,6 +1376,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Logitech](companies/logitech-krakow.md) | Software QA Intern, Engineering (3-month contract) | Kraków | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Logitech](companies/logitech-krakow.md) | Software Engineer Intern (3-month contract) | Kraków | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Logitech](companies/logitech-krakow.md) | C++ Software Developer Intern (3-month contract) | Kraków | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [NVIDIA](companies/nvidia-warsaw.md) | Deep Learning Algorithm Engineering Intern - 2027 | Warsaw | 🟢 | – | See the company page | Not stated | 20 Dec |
 | [NVIDIA](companies/nvidia-warsaw.md) | Image and Data Processing Libraries Intern | Warsaw | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
 | [NVIDIA](companies/nvidia-warsaw.md) | Developer Tools DevOps Engineering Intern - 2027 | Warsaw | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
 | [Amazon](companies/amazon-gdansk.md) | 2027 Software Dev Engineer Intern - Poland | Gdańsk | 🟢 | – | Online assessment, then a loop of interviews | Not stated | 20 Nov |

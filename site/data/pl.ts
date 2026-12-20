@@ -752,6 +752,20 @@ export const pl: Company[] = [
     careersUrl: "https://www.nvidia.com/pl-pl/about-nvidia/careers/university-recruiting/",
     roles: [
       {
+        title: "Deep Learning Algorithm Engineering Intern - 2027",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
+        checked: "2026-12-20",
+        auto: true,
+      },
+      {
         title: "Image and Data Processing Libraries Intern",
         kind: "Internship",
         field: "Software",

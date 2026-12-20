@@ -4651,6 +4651,22 @@ export const gb: Company[] = [
     careersUrl: "https://www.motorolasolutions.com/en_xu/about/careers.html",
     roles: [
       {
+        title: "Intern C# Developer",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "12 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
+        checked: "2026-12-20",
+        workRights: true,
+        auto: true,
+      },
+      {
         title: "Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27",
         kind: "Internship",
         field: "Software",
