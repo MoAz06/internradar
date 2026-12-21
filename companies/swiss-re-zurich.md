@@ -7,7 +7,7 @@ Careers page: https://www.swissre.com/careers/early-talent.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Actuarial Data Analyst - Graduate | Open until 21 December 2026 | 1 September 2027 | 18 months | Bachelor's, Master's or PhD in a quantitative subject, up to 3 years of experience; Python, R or SQL | [link](https://www.swissre.com/careers/job/Actuarial-Data-Analyst-Graduate/1454736933) | 2026-11-16 |
+| Actuarial Data Analyst - Graduate | The posting was taken down by 19 Dec 2026 | 1 September 2027 | 18 months | Bachelor's, Master's or PhD in a quantitative subject, up to 3 years of experience; Python, R or SQL | [link](https://www.swissre.com/careers/job/Actuarial-Data-Analyst-Graduate/1454736933) | 2026-12-21 |
 | Finance AI Transformation - Graduate | Open until 21 December 2026 | 1 September 2027 | 18 months | Bachelor's, Master's or PhD in actuarial science, data science, data engineering, finance or similar, up to 3 years of experience | [link](https://www.swissre.com/careers/job/Finance-AI-Transformation-Graduate/1456614533) | 2026-11-16 |
 
 ## Process, as the company describes it
