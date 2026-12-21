@@ -765,6 +765,7 @@ export const pl: Company[] = [
         source: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
         checked: "2026-12-20",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Image and Data Processing Libraries Intern",

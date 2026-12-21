@@ -4666,6 +4666,7 @@ export const gb: Company[] = [
         checked: "2026-12-20",
         workRights: true,
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27",
