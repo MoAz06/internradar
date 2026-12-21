@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1369-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1380-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -915,6 +915,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Data Scientist - F/M | Paris | 🟢 | January 2027 | Not stated | Not stated | 17 Nov |
 | [Murex](companies/murex-paris.md) | INTERNSHIP 2027 - Software Engineer Java | Paris | 🟢 | – | Online test, then a first chat interview and usually one or more further interviews | Not stated | 17 Nov |
 | [Palantir](companies/palantir-paris.md) | Forward Deployed Software Engineer, Internship | Paris | 🟢 | – | 1-2 phone interviews, then onsite round | Not stated | 18 Nov |
+| [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Internship: Silicon Validation / Automation Engineer (F/M) | Sophia Antipolis | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage d’ingénieur : Automatisation des tâches de sûreté de fonctionnement (Functional Safety) (F/H) | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage ingénieur : Conception circuits analogiques: Etude du buffer pour une référence de tension ultra précise et invariable dans le temps (F/M) | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications | Grenoble | 🟢 | – | Not stated | Not stated | 11 Dec |
@@ -1087,6 +1088,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H | Crolles, Grenoble, Rousset and Le Mans | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - IA pour la calibration de modèles d’interconnexion - F/H | Crolles | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d'une application Android NFC wallet F/H | Sophia Antipolis | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H | Sophia Antipolis, Rousset or Grenoble | 🟢 | – | Not stated | Not stated | 17 Dec |
@@ -1277,6 +1279,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Stripe](companies/stripe-barcelona.md) | Software Engineer, New Grad - Frontend | Barcelona | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Datadog](companies/datadog-madrid.md) | Software Engineering Intern | Madrid | 🟢 | February 2027 | Not stated | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-madrid.md) | AI and Data Intern | Las Rozas, Madrid | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [HP](companies/hp-barcelona.md) | Graduate Software Robotics Engineer | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [HP](companies/hp-barcelona.md) | Data Analytics & Automation Intern | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [HP](companies/hp-barcelona.md) | Data & AI Intern - Intelligent Operations | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [HP](companies/hp-barcelona.md) | Data Science Intern | Sant Cugat del Vallès | 🟢 | – | See the company page | Not stated | 24 Nov |
@@ -1295,8 +1298,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Nexthink](companies/nexthink-madrid.md) | Java Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
 | [Fever](companies/fever-madrid.md) | Graduate Software Engineer | Madrid | 🟢 | – | Apply online, interview, case study or technical challenge, offer | Not stated | 13 Dec |
 | [Prima](companies/prima-madrid.md) | Math, Physics & Engineering Graduates | Madrid | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Marvell Technology](companies/marvell-madrid.md) | Software Engineer Intern | Madrid | 🟢 | – | Not stated | Not stated | 21 Dec |
 
-20 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+21 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
@@ -1427,8 +1431,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sentry](companies/sentry-vienna.md) | Software Engineer, Intern (Summer 2027) | Vienna | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Bosch](companies/bosch-vienna.md) | Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.) | Vienna | 🟢 | By arrangement | Not stated | Not stated | 11 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-graz.md) | NFC Software Validation Trainee | Graz | 🟢 | January 2027 | Not stated | Not stated | 17 Dec |
+| [Qualcomm](companies/qualcomm-salzburg.md) | FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg | Salzburg | 🟢 | – | Not stated | Not stated | 21 Dec |
 
-6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+7 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="belgium"></a>
 ## 🇧🇪 Belgium
@@ -1463,6 +1468,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Trader Intern (Credit) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
 | [Keyrock](companies/keyrock-brussels.md) | DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels | Brussels | 🟢 until 18 Dec | 1 March 2027 | Talent Acquisition interview, hiring manager interview, recruitment challenge | Not stated | 13 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-zaventem.md) | Internship M/F: Analysis and Implementation of Post-Quantum Cryptographic Schemes | Zaventem | 🟢 | – | Not stated | Not stated | 17 Dec |
+| [Nokia](companies/nokia-antwerp.md) | PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE) | Antwerp | 🟢 | – | Not stated | Not stated | 21 Dec |
+| [Nokia](companies/nokia-antwerp.md) | PhD Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms for optical communications | Antwerp | 🟢 | – | Not stated | Not stated | 21 Dec |
+| [Nokia](companies/nokia-antwerp.md) | Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms | Antwerp | 🟢 | – | Not stated | Not stated | 21 Dec |
+| [Nokia](companies/nokia-antwerp.md) | Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing | Antwerp | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [Nokia](companies/nokia-antwerp.md) | Internship on AI-based signal processing in passive optical networks | Antwerp | 🟢 | – | Not stated | Not stated | 17 Dec |
 
 10 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
@@ -1533,8 +1542,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Prima](companies/prima-milan.md) | Math, Physics & Engineering Graduates | Milan | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [NXP Semiconductors](companies/nxp-milan.md) | Internship - Electromagnetic Modelling and Analog/RF Circuit Design for Galvanically Isolated Communication | Milan | 🟢 | – | Not stated | Not stated | 14 Dec |
 | [Nokia](companies/nokia-vimercate.md) | Electronics & Telecommunications Engineering Intern | Vimercate | 🟢 | As soon as possible | Not stated | Not stated | 17 Dec |
+| [ABB](companies/abb-frosinone.md) | Internship - Process Cyber Security Specialist | Frosinone | 🟢 | – | Not stated | Not stated | 21 Dec |
+| [ABB](companies/abb-frosinone.md) | Internship - AI Specialist | Frosinone | 🟢 | – | Not stated | Not stated | 21 Dec |
 
-21 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+22 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 <!-- /gen:list -->
 
 <a id="how-to-read-this"></a>

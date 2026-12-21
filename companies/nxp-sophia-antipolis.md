@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship: Silicon Validation / Automation Engineer (F/M) | Open, no deadline listed | Not stated | Not stated | Engineering student in electronics, embedded systems, computer science or similar; Python or Java; basic electronics and digital systems; interest in AI and automation. | [link](https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Internship--Silicon-Validation---Automation-Engineer--F-M-_R-10068700) | 2026-12-21 |
 | Stage d’ingénieur : Automatisation des tâches de sûreté de fonctionnement (Functional Safety) (F/H) | Open, no deadline listed | Not stated | 6 months | Final-year engineering or master's student; familiar with AI tools such as Copilot; good English. | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-d-ingnieur---Automatisation-des-tches-de-sret-de-fonctionnement--Functional-Safety---F-H-_R-10066949) | 2026-12-11 |
 | Stage ingénieur : Conception circuits analogiques: Etude du buffer pour une référence de tension ultra précise et invariable dans le temps (F/M) | Open, no deadline listed | Not stated | Not stated | Not stated | [link](https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998) | 2026-12-11 |
 | Graduate RF/mmWave IC Design Engineer (PhD Entry Level) for Radar applications | Open, no deadline listed | Not stated | Not stated | A recent PhD graduate in RF, analog, microwave or mmWave IC design. | [link](https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1) | 2026-12-11 |
@@ -57,5 +58,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1 checked 2026-12-11
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998 checked 2026-12-11
 - https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-d-ingnieur---Automatisation-des-tches-de-sret-de-fonctionnement--Functional-Safety---F-H-_R-10066949 checked 2026-12-11
+- https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Internship--Silicon-Validation---Automation-Engineer--F-M-_R-10068700 checked 2026-12-21
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

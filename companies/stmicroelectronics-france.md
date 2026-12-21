@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or master's student in computer science or embedded systems; Python or C++; interest in AI agents for software testing. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173781622) | 2026-12-21 |
 | STAGE - IA pour la calibration de modèles d’interconnexion - F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student; Python with PyTorch or TensorFlow; good technical English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173633662) | 2026-12-18 |
 | STAGE - Développement d'une application Android NFC wallet F/H | Open, no deadline listed | Not stated | Not stated | Android app development in Java, with a rich user interface; fluent English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173604984) | 2026-12-18 |
 | STAGE - Modélisation PSS assistée par IA pour la vérification SoC F/H | Open, no deadline listed | Not stated | Not stated | Engineering school or Master 2 student in computer science, electronics or embedded systems; good Python and digital design and verification; SystemVerilog and UVM a plus. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173733455) | 2026-12-17 |
@@ -90,5 +91,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173733455 checked 2026-12-17
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173604984 checked 2026-12-18
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173633662 checked 2026-12-18
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173781622 checked 2026-12-21
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

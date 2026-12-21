@@ -1406,6 +1406,20 @@ export const fr: Company[] = [
     careersUrl: "https://nxp.myworkdayjobs.com/careers",
     roles: [
       {
+        title: "Internship: Silicon Validation / Automation Engineer (F/M)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Engineering student in electronics, embedded systems, computer science or similar; Python or Java; basic electronics and digital systems; interest in AI and automation.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Internship--Silicon-Validation---Automation-Engineer--F-M-_R-10068700",
+        checked: "2026-12-21",
+      },
+      {
         title: "Stage d’ingénieur : Automatisation des tâches de sûreté de fonctionnement (Functional Safety) (F/H)",
         kind: "Internship",
         field: "Software",
@@ -1632,6 +1646,7 @@ export const fr: Company[] = [
       { url: "https://nxp.myworkdayjobs.com/careers/job/Grenoble/Graduate-RF-mmWave-IC-Design-Engineer--PhD-Entry-Level--for-Radar-applications_R-10067454-1", checked: "2026-12-11" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Conception-circuits-analogiques--Etude-du-buffer-pour-une-rfrence-de-tension-ultra-prcise-et-invariable-dans-le-temps--F-M-_R-10066998", checked: "2026-12-11" },
       { url: "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-d-ingnieur---Automatisation-des-tches-de-sret-de-fonctionnement--Functional-Safety---F-H-_R-10066949", checked: "2026-12-11" },
+      { url: "https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Internship--Silicon-Validation---Automation-Engineer--F-M-_R-10068700", checked: "2026-12-21" },
     ],
   },
   {
@@ -4810,6 +4825,20 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering school or master's student in computer science or embedded systems; Python or C++; interest in AI agents for software testing.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781622",
+        checked: "2026-12-21",
+      },
+      {
         title: "STAGE - IA pour la calibration de modèles d’interconnexion - F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5513,6 +5542,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173733455", checked: "2026-12-17" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173604984", checked: "2026-12-18" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173633662", checked: "2026-12-18" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781622", checked: "2026-12-21" },
     ],
   },
   {

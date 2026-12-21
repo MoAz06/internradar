@@ -762,6 +762,20 @@ export const es: Company[] = [
     careersUrl: "https://jobs.hp.com/",
     roles: [
       {
+        title: "Graduate Software Robotics Engineer",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bachelor's or master's in robotics, computer science, electronics, automation or similar, graduated within the last 12 months; Python and C++, ROS and Linux; good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670",
+        checked: "2026-12-21",
+      },
+      {
         title: "Data Analytics & Automation Intern",
         kind: "Internship",
         field: "Data and AI",
@@ -814,6 +828,7 @@ export const es: Company[] = [
       "Pay: “Paid internship”, no figure given.",
       "Hours: part time (4 hours a day) or full time (8 hours a day).",
       "Food: “Lunch at reduced prices at our canteen”.",
+      "Graduate Software Robotics Engineer: “The base pay range for this role is 33.550 EUR to 38.600 EUR annually”, plus an annual cash bonus.",
     ],
     reports: [],
     sources: [
@@ -823,6 +838,7 @@ export const es: Company[] = [
       { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite", checked: "2026-11-24" },
       { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519-1", checked: "2026-11-29" },
       { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2", checked: "2026-12-18" },
+      { url: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670", checked: "2026-12-21" },
     ],
     notes: [
       "The Sant Cugat internships start in February 2027 and last 4 to 12 months.",
@@ -1234,6 +1250,49 @@ export const es: Company[] = [
       "Prima is an online motor insurer that started in Italy and is expanding in Spain and the UK.",
       "This is a Data Scientist job in Pricing & Underwriting Spain: risk and pricing models with machine learning. Prima says it is “the same position” as its Data Scientist posting, under a title meant to reach STEM students and graduates.",
       "A permanent job. Start date not stated.",
+    ],
+  },
+  {
+    slug: "marvell-madrid",
+    name: "Marvell Technology",
+    country: "ES",
+    city: "Madrid",
+    careersUrl: "https://www.marvell.com/company/careers/university-recruiting.html",
+    roles: [
+      {
+        title: "Software Engineer Intern",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master's student in computer science, electronics or telecommunications engineering at a Spanish university; basic C/C++; interest in embedded and firmware; good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Madrid/Software-Engineer-Intern_2604258",
+        checked: "2026-12-21",
+      },
+    ],
+    process: [
+      "Marvell says its process “always includes virtual and/or in-person interviews”; the number of rounds is not stated.",
+      "The postings say using AI tools during interviews leads to disqualification.",
+      "An export-control review may apply to candidates who are not US persons.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: the Madrid posting gives an “Expected Base Pay Range” of “11-16 EUR per hour”.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Madrid/Software-Engineer-Intern_2604258", checked: "2026-12-21" },
+      { url: "https://www.marvell.com/company/careers/university-recruiting.html", checked: "2026-11-24" },
+      { url: "https://www.marvell.com/company/careers/recruitment-fraud-protection.html", checked: "2026-11-24" },
+      { url: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers", checked: "2026-12-21" },
+    ],
+    notes: [
+      "The Madrid internship is in Marvell's Virtual Platforms team, which builds functional simulations of system-on-chip designs.",
+      "It is for master's students in computer science, electronics or telecommunications engineering at a Spanish university.",
     ],
   },
 ];
