@@ -1200,6 +1200,7 @@ export const ch: Company[] = [
         source: "https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr",
         checked: "2026-12-19",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Electronics Engineer Intern, RIVR",

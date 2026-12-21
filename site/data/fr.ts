@@ -2388,6 +2388,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse",

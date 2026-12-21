@@ -982,6 +982,7 @@ export const gb: Company[] = [
         source: "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
         checked: "2026-12-19",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Software Engineering Internship",

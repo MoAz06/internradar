@@ -59,6 +59,7 @@ export const pt: Company[] = [
         checked: "2026-12-19",
         city: "Ovar",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",

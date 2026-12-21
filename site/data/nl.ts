@@ -2141,6 +2141,7 @@ export const nl: Company[] = [
         source: "https://careers.qualcomm.com/careers/job/446722813260",
         checked: "2026-12-19",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "FY27 Intern - Product Security - 6 months, Germany",
