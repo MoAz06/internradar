@@ -1188,6 +1188,20 @@ export const ch: Company[] = [
     careersUrl: "https://www.amazon.jobs/content/en/career-programs/university",
     roles: [
       {
+        title: "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Enrolled in a PhD in computer science, machine learning, engineering or similar; Java, C++, Python or similar; fluent English. Robotics or computer vision a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
+        checked: "2026-12-21",
+      },
+      {
         title: "Hardware Development Intern - Testing, RIVR",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1282,6 +1296,7 @@ export const ch: Company[] = [
       { url: "https://www.amazon.jobs/content/en/how-we-hire/interview-loop", checked: "2026-11-20" },
       { url: "https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr", checked: "2026-11-20" },
       { url: "https://www.amazon.jobs/en/jobs/10595274/slam-computer-vision-intern-rivr", checked: "2026-11-20" },
+      { url: "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition", checked: "2026-12-21" },
     ],
   },
   {

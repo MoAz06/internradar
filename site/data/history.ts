@@ -1404,7 +1404,19 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "abb-krakow|Master Data Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
   "motorola-solutions-glasgow|Intern C# Developer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]},
   "nvidia-warsaw|Deep Learning Algorithm Engineering Intern - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]},
-  "marvell-pavia|DSP System Engineering Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/DSP-System-Engineering-Intern---PhD_2600300":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
+  "marvell-pavia|DSP System Engineering Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/DSP-System-Engineering-Intern---PhD_2600300":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "nxp-sophia-antipolis|Internship: Silicon Validation / Automation Engineer (F/M)|https://nxp.myworkdayjobs.com/careers/job/Sophia-Antipolis-Valbonne/Internship--Silicon-Validation---Automation-Engineer--F-M-_R-10068700":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "stmicroelectronics-france|STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173781622":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "hp-barcelona|Graduate Software Robotics Engineer|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "marvell-madrid|Software Engineer Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Madrid/Software-Engineer-Intern_2604258":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "qualcomm-salzburg|FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg|https://careers.qualcomm.com/careers/job/446722788318":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "nokia-antwerp|PhD Internship Programmable Hardware Acceleration for Fully Homomorphic Encryption (FHE)|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42816":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "nokia-antwerp|PhD Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms for optical communications|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42817":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "nokia-antwerp|Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42819":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "nokia-antwerp|Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "abb-frosinone|Internship - Process Cyber Security Specialist|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Frosinone-Frosinone-Italy/Internship---Process-Cyber-Security-Specialist_JR00055012":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "abb-frosinone|Internship - AI Specialist|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "amazon-zurich|2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition|https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1762,5 +1774,8 @@ export const companyAdded: Record<string, string> = {
   "stmicroelectronics-graz": "2026-12-17",
   "stmicroelectronics-zaventem": "2026-12-17",
   "nokia-antwerp": "2026-12-17",
-  "nokia-vimercate": "2026-12-17"
+  "nokia-vimercate": "2026-12-17",
+  "marvell-madrid": "2026-12-21",
+  "qualcomm-salzburg": "2026-12-21",
+  "abb-frosinone": "2026-12-21"
 };

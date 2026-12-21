@@ -7,6 +7,7 @@ Careers page: https://www.amazon.jobs/content/en/career-programs/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition | Open, no deadline listed | Not stated | Not stated | Enrolled in a PhD in computer science, machine learning, engineering or similar; Java, C++, Python or similar; fluent English. Robotics or computer vision a plus. | [link](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) | 2026-12-21 |
 | Hardware Development Intern - Testing, RIVR | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr) | 2026-12-19 |
 | Electronics Engineer Intern, RIVR | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr) | 2026-12-15 |
 | Hardware Development Intern, RIVR | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10623039/hardware-development-intern-rivr) | 2026-12-09 |
@@ -44,5 +45,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.amazon.jobs/content/en/how-we-hire/interview-loop checked 2026-11-20
 - https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr checked 2026-11-20
 - https://www.amazon.jobs/en/jobs/10595274/slam-computer-vision-intern-rivr checked 2026-11-20
+- https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition checked 2026-12-21
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

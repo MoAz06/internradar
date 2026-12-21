@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1380-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1381-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -773,6 +773,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Huawei Zurich](companies/huawei-zurich.md) | Junior Technical Engineer- Fresh Graduates Program | Zurich | 🟢 | December 2026/January 2027 | Not stated | Not stated | 17 Nov |
 | [Huawei Zurich](companies/huawei-zurich.md) | Huawei Research Centre – Competition Talent Program | Zurich | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Swiss Post (Die Post)](companies/swiss-post-bern.md) | Hochschulpraktikum | Bern | 🟢 rolling | Any time | Not stated | Not stated | 17 Nov |
+| [Amazon](companies/amazon-zurich.md) | 2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition | Zurich | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [Amazon](companies/amazon-zurich.md) | Hardware Development Intern - Testing, RIVR | Zurich | 🟢 | – | See the company page | Not stated | 19 Dec |
 | [Amazon](companies/amazon-zurich.md) | Electronics Engineer Intern, RIVR | Zurich | 🟢 | – | See the company page | Not stated | 15 Dec |
 | [Amazon](companies/amazon-zurich.md) | Hardware Development Intern, RIVR | Zurich | 🟢 | – | See the company page | Not stated | 9 Dec |
