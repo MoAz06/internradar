@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1384-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1385-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -258,6 +258,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Citadel Securities](companies/citadel-securities-london.md) | Quantitative Research Analyst - University Graduate (Europe) | London | 🟢 | – | 45-60 min remote round (CoderPad), onsite 3-5 x 60 min, team review | Not stated | 16 Nov |
 | [Citadel Securities](companies/citadel-securities-london.md) | Quantitative Researcher - PhD Graduate (Europe) | London | 🟢 | – | 45-60 min remote round (CoderPad), onsite 3-5 x 60 min, team review | Not stated | 16 Nov |
 | [Citadel Securities](companies/citadel-securities-london.md) | Machine Learning Researcher - PhD Graduate (Europe) | London | 🟢 | – | 45-60 min remote round (CoderPad), onsite 3-5 x 60 min, team review | Not stated | 16 Nov |
+| [G-Research](companies/g-research.md) | Infrastructure Software Engineering Internship | London | 🟢 | 30 March or 28 June 2027 | Online technical assessment, assessment centre, final interviews. | Not stated | 21 Dec |
 | [G-Research](companies/g-research.md) | Architecture and Innovation Software Engineering Internship | London | 🟢 | – | See the company page | Not stated | 19 Dec |
 | [G-Research](companies/g-research.md) | Software Engineering Internship | London | 🟢 | 28 June 2027 (or 30 March 2027) | HackerRank OA, tech screen with 2 engineers, onsite assessment centre, senior manager interview | Not stated | 16 Nov |
 | [G-Research](companies/g-research.md) | Machine Learning Engineer Internship | London | 🟢 | 28 June 2027 | HackerRank OA, tech screen with 2 engineers, onsite assessment centre, senior manager interview | Not stated | 16 Nov |

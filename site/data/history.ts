@@ -1419,7 +1419,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "amazon-zurich|2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition|https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
   "optiver|Graduate ASIC Front-End Design Engineer|https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
   "optiver|Graduate ASIC Physical Design Engineer|https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
-  "abb-krakow|Student Internship: Data & Process Analyst Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
+  "abb-krakow|Student Internship: Data & Process Analyst Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "g-research|Infrastructure Software Engineering Internship|https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
 };
 
 /** Per company slug: the day it was added. */

@@ -7,6 +7,7 @@ Careers page: https://www.gresearch.com/students-graduates/graduates/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Infrastructure Software Engineering Internship | Open, no deadline listed | 30 March or 28 June 2027 | 24 or 12 weeks | Penultimate-year student graduating in 2028, on track for a 2:1 or better in computer science or similar; Python or another language; Linux; Ansible or Terraform. | [link](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883) | 2026-12-21 |
 | Architecture and Innovation Software Engineering Internship | Open, no deadline listed |  | Not stated |  | [link](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891) | 2026-12-19 |
 | Software Engineering Internship | Open, no deadline listed | 28 June 2027 (or 30 March 2027) | 12 weeks | Penultimate year, graduating 2028, studying towards a 2:1 or above in CS or a closely related subject | [link](https://www.gresearch.com/vacancies/software-engineering-intern/) | 2026-11-16 |
 | Machine Learning Engineer Internship | Open, no deadline listed | 28 June 2027 | 12 weeks, to 17 Sep 2027 | Undergraduate, master's or PhD student in ML or related | [link](https://www.gresearch.com/vacancies/machine-learning-engineer-intern/) | 2026-11-16 |
@@ -53,5 +54,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/ checked 2026-11-16
 - https://www.gresearch.com/vacancies/quantitative-researcher-postgraduate/ checked 2026-11-16
 - https://gresearch.wd103.myworkdayjobs.com/G-Research checked 2026-12-13
+- https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883 checked 2026-12-21
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

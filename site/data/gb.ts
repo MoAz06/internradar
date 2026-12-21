@@ -970,6 +970,20 @@ export const gb: Company[] = [
     careersUrl: "https://www.gresearch.com/students-graduates/graduates/",
     roles: [
       {
+        title: "Infrastructure Software Engineering Internship",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "30 March or 28 June 2027",
+        duration: "24 or 12 weeks",
+        eligibility: "Penultimate-year student graduating in 2028, on track for a 2:1 or better in computer science or similar; Python or another language; Linux; Ansible or Terraform.",
+        process: "Online technical assessment, assessment centre, final interviews.",
+        reapply: "Not stated",
+        source: "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883",
+        checked: "2026-12-21",
+      },
+      {
         title: "Architecture and Innovation Software Engineering Internship",
         kind: "Internship",
         field: "Software",
@@ -1122,6 +1136,7 @@ export const gb: Company[] = [
       { url: "https://www.gresearch.com/vacancies/graduate-machine-learning-engineer/", checked: "2026-11-16" },
       { url: "https://www.gresearch.com/vacancies/quantitative-researcher-postgraduate/", checked: "2026-11-16" },
       { url: "https://gresearch.wd103.myworkdayjobs.com/G-Research", checked: "2026-12-13" },
+      { url: "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883", checked: "2026-12-21" },
     ],
   },
   {
