@@ -10,6 +10,20 @@ export const nl: Company[] = [
     careersUrl: "https://optiver.com/working-at-optiver/career-opportunities/?location=amsterdam&level=internship",
     roles: [
       {
+        title: "Graduate ASIC Physical Design Engineer",
+        kind: "Graduate",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Degree in electrical engineering, microelectronics, computer engineering or similar, graduating between August 2024 and August 2027; digital logic, CMOS and VLSI; Verilog or VHDL; Python or TCL.",
+        process: "Online assessments, to be taken within 7 days of the invite.",
+        reapply: "8-month wait after an online assessment or interview, for any Optiver tech graduate or intern role at any location.",
+        source: "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002",
+        checked: "2026-12-21",
+      },
+      {
         title: "Graduate ASIC Front-End Design Engineer",
         kind: "Graduate",
         field: "Hardware and embedded",
@@ -101,6 +115,7 @@ export const nl: Company[] = [
       { url: "https://job-boards.greenhouse.io/optiverus", checked: "2026-12-13" },
       { url: "https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002", checked: "2026-12-16" },
       { url: "https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002", checked: "2026-12-21" },
+      { url: "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002", checked: "2026-12-21" },
     ],
   },
   {

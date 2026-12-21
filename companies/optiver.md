@@ -7,6 +7,7 @@ Careers page: https://optiver.com/working-at-optiver/career-opportunities/?locat
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate ASIC Physical Design Engineer | Open, no deadline listed | Not stated | Not stated | Degree in electrical engineering, microelectronics, computer engineering or similar, graduating between August 2024 and August 2027; digital logic, CMOS and VLSI; Verilog or VHDL; Python or TCL. | [link](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) | 2026-12-21 |
 | Graduate ASIC Front-End Design Engineer | Open, no deadline listed | Not stated | Not stated | Degree in electrical or computer engineering, graduating between August 2024 and August 2027, at most 3 years of work experience; digital ASIC design; VHDL, Verilog or SystemVerilog. | [link](https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002) | 2026-12-21 |
 | Graduate FPGA Engineer (2027 Start) | Open, no deadline listed | 2027 | Not stated | Not stated | [link](https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002) | 2026-12-16 |
 | Software Engineer Internship (2027 Start) | Open, no deadline listed | 2027 | 10 weeks | Penultimate-year student in Computer Science, Computer Engineering or equivalent, able to work full time after graduating in 2028 | [link](https://optiver.com/join-us/jobs/technology/amsterdam/software-engineer-internship-2027-start/) | 2026-11-16 |
@@ -43,5 +44,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://job-boards.greenhouse.io/optiverus checked 2026-12-13
 - https://www.optiver.com/join-us/jobs/8713898002/?gh_jid=8713898002 checked 2026-12-16
 - https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002 checked 2026-12-21
+- https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002 checked 2026-12-21
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
