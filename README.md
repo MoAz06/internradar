@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1381-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1382-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -44,6 +44,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Optiver](companies/optiver.md) | Graduate ASIC Front-End Design Engineer | AMS | 🟢 | – | Online assessments, to be taken within 7 days of the invite. | 8-month wait after an online assessment or interview, for any Optiver tech graduate or intern role at any location. | 21 Dec |
 | [Optiver](companies/optiver.md) | Graduate FPGA Engineer (2027 Start) | AMS | 🟢 | 2027 | Not stated | Not stated | 16 Dec |
 | [Optiver](companies/optiver.md) | Software Engineer Internship (2027 Start) | AMS | 🟢 | 2027 | Online assessments if selected; you confirm you can take them within 7 days | 8 months, any office | 16 Nov |
 | [Optiver](companies/optiver.md) | Quantitative Research Internship (2027 Start) | AMS | 🔴 | 2027 | Not stated on the posting | 8 months, any office | 9 Dec |

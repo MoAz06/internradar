@@ -1416,7 +1416,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "nokia-antwerp|Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42818":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
   "abb-frosinone|Internship - Process Cyber Security Specialist|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Frosinone-Frosinone-Italy/Internship---Process-Cyber-Security-Specialist_JR00055012":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
   "abb-frosinone|Internship - AI Specialist|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Frosinone-Frosinone-Italy/Internship---AI-Specialist_JR00055011":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
-  "amazon-zurich|2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition|https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
+  "amazon-zurich|2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition|https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "optiver|Graduate ASIC Front-End Design Engineer|https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
 };
 
 /** Per company slug: the day it was added. */
