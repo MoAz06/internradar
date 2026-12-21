@@ -915,6 +915,20 @@ export const pl: Company[] = [
     careersUrl: "https://careers.abb/poland/pl/",
     roles: [
       {
+        title: "Student Internship: Data & Process Analyst Intern",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "As soon as possible",
+        duration: "Not stated",
+        eligibility: "Student of computer science, data science, IT, business analytics or similar; SQL, data modelling and Python (Pandas or NumPy); Polish and English at B2 or higher; 30 to 40 hours a week.",
+        process: "Not stated",
+        reapply: "If ABB can't match you to an internship within 6 months, your application is rejected; you are welcome to apply again.",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528",
+        checked: "2026-12-21",
+      },
+      {
         title: "Student Internship - Cloud & Hosting Technology Operations Intern",
         kind: "Internship",
         field: "Software",
@@ -976,6 +990,7 @@ export const pl: Company[] = [
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/ABB-Krakw-Student-Internship-Talent-Pool---Leave-Your-CV_JR00042570", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page", checked: "2026-11-24" },
       { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Student-Internship---Cloud---Hosting-Technology-Operations-Intern_JR00054005", checked: "2026-11-29" },
+      { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528", checked: "2026-12-21" },
     ],
     notes: [
       "You need to stay a student for the whole internship, work at least 20 hours a week and speak English at B2 level or above.",
