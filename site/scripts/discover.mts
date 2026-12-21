@@ -7,8 +7,10 @@
 // --only nxp,thales reads only the boards of companies whose slug starts with, or whose name is, one of those
 // words, and writes .discover-only.json instead (auto-roles --found reads it). The full report stays as it was.
 // A role that was looked at and is not for the list goes in data/skip.ts, so it doesn't come back.
+// DISCOVER_PART=2/4 reads only that part of the boards and writes .discover-part.json; --merge <folder> puts the
+// parts in that folder together into the full report, as one reading would have written it.
 
-import { existsSync, readFileSync, writeFileSync, rmSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies, countries } from "../data/companies.ts";
@@ -25,6 +27,11 @@ const args = process.argv.slice(2);
 const only = args.includes("--only") ? (args[args.indexOf("--only") + 1] ?? "").toLowerCase().split(",").map((w) => w.trim()).filter(Boolean) : [];
 if (args.includes("--only") && !only.length) throw new Error("--only needs company words, like --only nxp,thales");
 const picked = (c: { slug: string; name: string }) => only.some((w) => c.slug.startsWith(w) || c.name.toLowerCase() === w);
+const mergeDir = args.includes("--merge") ? (args[args.indexOf("--merge") + 1] ?? "") : "";
+if (args.includes("--merge") && !mergeDir) throw new Error("--merge needs the folder with the parts");
+const partSpec = /^(\d+)\/(\d+)$/.exec(process.env.DISCOVER_PART ?? "");
+const [partNo, parts] = partSpec ? [Number(partSpec[1]), Number(partSpec[2])] : [0, 1];
+if (partNo >= parts) throw new Error(`DISCOVER_PART ${process.env.DISCOVER_PART}: no such part`);
 
 // ---------- run ----------
 
@@ -79,7 +86,7 @@ const took = new Map<string, number>();
 /** Boards the last night didn't read: out of time, or no answer on both tries. */
 const notReadLast: string[] = [];
 const last = process.env.DISCOVER_LAST;
-if (last && existsSync(last)) {
+if (last && existsSync(last) && !mergeDir) {
   // a reading that can't be used costs only the order, not the night
   try {
     const d = JSON.parse(readFileSync(last, "utf8")) as { unread?: string[]; failed?: string[] };
@@ -92,9 +99,16 @@ if (last && existsSync(last)) {
 const turned = [...boards.entries()];
 if (Math.floor(Date.now() / 86_400_000) % 2) turned.push(...turned.splice(0, Math.floor(turned.length / 2)));
 const all = lastNightFirst(turned, notReadLast);
+// The nightly deploy reads the boards in parts at once, each part on a runner of its own (DISCOVER_PART). Workday
+// rate-limits per address: with the Europe filter one runner still asked only 60 to 92 times a night before every
+// request got a 429, and 25 to 28 boards went unread each night from 19 to 21 December 2026. A part takes every
+// n-th Workday board and every n-th other board, in tonight's order, so what the last night missed still goes first.
+const mine = <T,>(list: T[]) => list.filter((_, j) => j % parts === partNo);
+const workday = ([, e]: (typeof all)[number]) => e.board.ats === "workday";
+const assigned = mergeDir ? [] : [...mine(all.filter(workday)), ...mine(all.filter((b) => !workday(b)))];
 // Workday answers 429 when several of its boards are read at once, so those go one by one in a lane of their own
-const rest = all.filter(([, e]) => e.board.ats !== "workday");
-const lanes = [all.filter(([, e]) => e.board.ats === "workday"), ...[0, 1, 2, 3].map((i) => rest.filter((_, j) => j % 4 === i))];
+const rest = assigned.filter((b) => !workday(b));
+const lanes = [assigned.filter(workday), ...[0, 1, 2, 3].map((i) => rest.filter((_, j) => j % 4 === i))];
 /** One board's postings: new ones into found, known ones into the posting dates and the still-listed set. */
 async function take(key: string, e: (typeof all)[number][1], jobs: Listed[]) {
   const seen = new Set<string>();
@@ -186,12 +200,70 @@ for (let i = 0; i < again.length; i++) {
   else failed.push(key);
   if (i + 1 < again.length && e.board.ats === "workday" && !timeIsUp()) await sleep(5_000);
 }
+/** What one part read, in .discover-part.json; --merge adds the parts up. */
+type Part = {
+  part: string;
+  assigned: string[];
+  failed: string[];
+  unread: string[];
+  found: Found[];
+  postedOn: Record<string, string>;
+  listed: string[];
+  placesRead: number;
+  placesUnread: number;
+  workdayRequests: number;
+  took: [string, number][];
+};
+let workdayAsked = workdayRequests;
+if (mergeDir) {
+  const files = (readdirSync(mergeDir, { recursive: true }) as string[]).filter((f) => f.endsWith(".discover-part.json"));
+  // no part at all: no report, so the inbox reads the boards itself, as it does when the deploy leaves no reading
+  if (!files.length) throw new Error(`No .discover-part.json in ${mergeDir}`);
+  const inAPart = new Set<string>();
+  for (const f of files) {
+    const p = JSON.parse(readFileSync(join(mergeDir, f), "utf8")) as Part;
+    found.push(...p.found);
+    failed.push(...p.failed);
+    unread.push(...p.unread);
+    Object.assign(postedOn, p.postedOn);
+    for (const u of p.listed) listed.add(u);
+    placesRead += p.placesRead;
+    placesUnread += p.placesUnread;
+    workdayAsked += p.workdayRequests;
+    for (const [k, s] of p.took) took.set(k, s);
+    for (const k of p.assigned) inAPart.add(k);
+    console.log(`Part ${p.part}: ${p.assigned.length} boards, ${p.found.length} new, ${p.unread.length} not read, ${p.workdayRequests} Workday list requests`);
+  }
+  // a part whose job didn't finish leaves its boards out; they count as not read, so the next night reads them first
+  const missing = [...boards.keys()].filter((k) => !inAPart.has(k));
+  unread.push(...missing);
+  console.log(`Put together ${files.length} parts${missing.length ? `; ${missing.length} boards were in no part and count as not read` : ""}`);
+}
 // which boards take longest, so a slow night shows where the time went
 const slowest = [...took].sort((a, b) => b[1] - a[1]).slice(0, 5);
 console.log(`Slowest boards: ${slowest.map(([k, s]) => `${k} ${(s / 60).toFixed(1)} min`).join(", ")}`);
 // how much was asked of Workday, whose 429s are what cuts a night short
-console.log(`Workday: ${workdayRequests} list requests, ${placesRead} postings placed`);
+console.log(`Workday: ${workdayAsked} list requests, ${placesRead} postings placed`);
 const outOfTime = unread.length ? `, ${unread.length} not read, out of time after ${minutes} minutes: ${unread.join(", ")}` : "";
+if (partSpec && !mergeDir && !only.length) {
+  const part: Part = {
+    part: `${partNo}/${parts}`,
+    assigned: assigned.map(([k]) => k),
+    failed,
+    unread,
+    found,
+    postedOn,
+    listed: [...listed].sort(),
+    placesRead,
+    placesUnread,
+    workdayRequests,
+    took: [...took],
+  };
+  writeFileSync(join(site, ".discover-part.json"), JSON.stringify(part, null, 1));
+  console.log(`Part ${part.part}: ${assigned.length} of ${boards.size} boards, ${found.length} new (${found.filter((f) => f.tech).length} tech), ${failed.length} failed${failed.length ? ": " + failed.join(", ") : ""}, places read for ${placesRead} "N Locations" postings, ${placesUnread} left for a next night${outOfTime}`);
+  console.log("Wrote .discover-part.json; --merge puts the parts together.");
+  process.exit(0);
+}
 
 found.sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
 const checkedAt = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(new Date());

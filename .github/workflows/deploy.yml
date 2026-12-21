@@ -165,11 +165,17 @@ jobs:
   # enough for it. The Worker starts this workflow at 03:30 UTC and the inbox at 04:15, so the reading stops after
   # 45 minutes; the boards it didn't get to are read first the next night. Without this reading the inbox reads the
   # boards itself.
+  # Four parts at once, each on a runner of its own, because Workday rate-limits per address: one runner left 25 to
+  # 28 boards unread every night (19 to 21 December 2026). The job boards-merge puts the parts together.
   boards:
     needs: spare
     if: ${{ !cancelled() && needs.spare.outputs.skip != 'true' && github.event_name != 'push' }}
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
     defaults:
       run:
         working-directory: site
@@ -197,6 +203,37 @@ jobs:
         env:
           DISCOVER_MINUTES: "45"
           DISCOVER_LAST: ${{ runner.temp }}/last/.discover.json
+          DISCOVER_PART: ${{ matrix.part }}/4
+      - name: Keep this part
+        uses: actions/upload-artifact@v4
+        with:
+          name: boards-part-${{ matrix.part }}
+          path: site/.discover-part.json
+          include-hidden-files: true
+          retention-days: 1
+
+  # the four parts as one reading, under the name the inbox and the next night look for
+  boards-merge:
+    needs: boards
+    if: ${{ !cancelled() && needs.boards.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      # the script uses only Node itself and the site's own files, so nothing is installed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: boards-part-*
+          path: ${{ runner.temp }}/parts
+      - name: Put the parts together
+        run: npm run -s discover -- --merge "$RUNNER_TEMP/parts"
+        env:
+          DISCOVER_MINUTES: "45"
       - name: Hand the reading to the inbox
         uses: actions/upload-artifact@v4
         with:
