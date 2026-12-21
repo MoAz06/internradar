@@ -1047,6 +1047,7 @@ export const it: Company[] = [
         source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/DSP-System-Engineering-Intern---PhD_2600300",
         checked: "2026-12-21",
         auto: true,
+        reviewed: "2026-12-21",
       },
       {
         title: "Analog Layout Intern",
