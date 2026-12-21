@@ -1403,7 +1403,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "intel-gdansk|Software Engineering Intern|https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
   "abb-krakow|Master Data Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651":{"added":"2026-12-19","statuses":[["2026-12-19","open"]]},
   "motorola-solutions-glasgow|Intern C# Developer|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]},
-  "nvidia-warsaw|Deep Learning Algorithm Engineering Intern - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]}
+  "nvidia-warsaw|Deep Learning Algorithm Engineering Intern - 2027|https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1":{"added":"2026-12-20","statuses":[["2026-12-20","open"]]},
+  "marvell-pavia|DSP System Engineering Intern|https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/DSP-System-Engineering-Intern---PhD_2600300":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
 };
 
 /** Per company slug: the day it was added. */

@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1369-blue) ![checked](https://img.shields.io/badge/last%20checked-20%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1370-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1521,6 +1521,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | Intern Master Tech | Bolzano Vicentino | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | Data Analytics Intern – Channel Team | Milan | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-italy.md) | DevOps Intern (Undergraduate) | Bolzano Vicentino | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Marvell Technology](companies/marvell-pavia.md) | DSP System Engineering Intern | Pavia | 🟢 | – | See the company page | Not stated | 21 Dec |
 | [Marvell Technology](companies/marvell-pavia.md) | Analog Layout Intern | Pavia | 🟢 | – | Not stated | Not stated | 15 Dec |
 | [Marvell Technology](companies/marvell-pavia.md) | Digital IC Design Engineer, Intern | Pavia | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Marvell Technology](companies/marvell-pavia.md) | Analog IC Design Engineer, Intern | Pavia | 🟢 | – | See the company page | Not stated | 13 Dec |

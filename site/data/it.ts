@@ -1035,6 +1035,20 @@ export const it: Company[] = [
     careersUrl: "https://www.marvell.com/company/careers/university-recruiting.html",
     roles: [
       {
+        title: "DSP System Engineering Intern",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/DSP-System-Engineering-Intern---PhD_2600300",
+        checked: "2026-12-21",
+        auto: true,
+      },
+      {
         title: "Analog Layout Intern",
         kind: "Internship",
         field: "Hardware and embedded",

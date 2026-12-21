@@ -7,6 +7,7 @@ Careers page: https://www.marvell.com/company/careers/university-recruiting.html
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| DSP System Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/DSP-System-Engineering-Intern---PhD_2600300) | 2026-12-21 |
 | Analog Layout Intern | Open, no deadline listed | Not stated | Up to 6 months | Electronics student at an Italian university, or a bachelor's or master's graduate; analog design or layout coursework helps; English and enough Italian. | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-Layout-Intern_2604073) | 2026-12-15 |
 | Digital IC Design Engineer, Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Digital-IC-Design-Engineer--Intern_2604105) | 2026-12-13 |
 | Analog IC Design Engineer, Intern | Open, no deadline listed |  | 6 months |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Pavia-Italy/Analog-IC-Design-Engineer--Intern_2603779) | 2026-12-13 |
