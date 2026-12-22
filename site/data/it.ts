@@ -1412,6 +1412,20 @@ export const it: Company[] = [
     careersUrl: "https://www.nokia.com/careers/",
     roles: [
       {
+        title: "R&D SW Trainee",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bachelor's degree in software engineering or similar; C/C++; using AI to support software development; fluent English, Italian a plus. No work experience needed.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36671",
+        checked: "2026-12-22",
+      },
+      {
         title: "Electronics & Telecommunications Engineering Intern",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1439,6 +1453,7 @@ export const it: Company[] = [
     sources: [
       { url: "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41103", checked: "2026-12-17" },
       { url: "https://www.nokia.com/careers/", checked: "2026-11-17" },
+      { url: "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36671", checked: "2026-12-22" },
     ],
     notes: [
       "The Vimercate internship debugs hardware field failures with the hardware development engineers, for electronics students, and asks for fluent Italian.",

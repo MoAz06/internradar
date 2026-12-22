@@ -7,6 +7,7 @@ Careers page: https://www.nokia.com/careers/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| R&D SW Trainee | Open, no deadline listed | Not stated | Not stated | Bachelor's degree in software engineering or similar; C/C++; using AI to support software development; fluent English, Italian a plus. No work experience needed. | [link](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36671) | 2026-12-22 |
 | Electronics & Telecommunications Engineering Intern | Open, no deadline listed | As soon as possible | Not stated | Bachelor's or master's student in electronics engineering, not yet graduated; circuit design and analysis, C/C#/.NET and Python; fluent Italian and English. | [link](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41103) | 2026-12-17 |
 
 ## Process, as the company describes it
@@ -38,5 +39,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 
 - https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41103 checked 2026-12-17
 - https://www.nokia.com/careers/ checked 2026-11-17
+- https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36671 checked 2026-12-22
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
