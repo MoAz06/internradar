@@ -1066,6 +1066,20 @@ export const pl: Company[] = [
     careersUrl: "https://www.accenture.com/pl-en/careers/life-at-accenture/internships-students",
     roles: [
       {
+        title: "iOS Developer Internship Program (She/He/They)",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 3 months",
+        eligibility: "Student with good Swift and SwiftUI; app architecture (Clean Architecture, MVVM) and UIKit a plus; English and Polish.",
+        process: "Not stated",
+        reapply: "Yes, you can reapply; after a failed online test you wait at least 90 days to take it again, even for another role.",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594",
+        checked: "2026-12-22",
+      },
+      {
         title: "Cloud Infrastructure & DevOps Internship Program (He/She/They)",
         kind: "Internship",
         field: "Software",
@@ -1238,6 +1252,7 @@ export const pl: Company[] = [
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers", checked: "2026-11-25" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786", checked: "2026-11-29" },
       { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816", checked: "2026-12-22" },
+      { url: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594", checked: "2026-12-22" },
     ],
     notes: [
       "Three open intern roles: AI/MLOps Internship Program (Warsaw, also Kraków), LLM Engineer Internship Program (Warsaw) and Software Testing Internship Program (Łódź, also Katowice).",

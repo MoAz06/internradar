@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/pl-en/careers/life-at-accenture/internsh
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| iOS Developer Internship Program (She/He/They) | Open, no deadline listed | Not stated | At least 3 months | Student with good Swift and SwiftUI; app architecture (Clean Architecture, MVVM) and UIKit a plus; English and Polish. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594) | 2026-12-22 |
 | Cloud Infrastructure & DevOps Internship Program (He/She/They) | Open, no deadline listed | Not stated | At least 3 months | Student or technical graduate, at least 30 hours a week; Bash, Python or JavaScript scripting; Linux command line; networking basics; English and Polish. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816) | 2026-12-22 |
 | Java Developer Internship Program (She/He/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587) | 2026-12-22 |
 | System Integration (Mulesoft) Internship Program (He/She/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/System-Integration--Mulesoft--Internship-Program--He-She-They-_R00373028) | 2026-12-16 |
@@ -55,5 +56,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers checked 2026-11-25
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Data-Engineer---Data-Analyst-Internship-Program--She-He-They-_R00287786 checked 2026-11-29
 - https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816 checked 2026-12-22
+- https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594 checked 2026-12-22
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

@@ -1430,7 +1430,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "glovo-barcelona|Brand Ads Data Analyst Intern Spain|https://jobs.smartrecruiters.com/DeliveryHero/744000168270379":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
   "accenture-poland|Java Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
   "sopra-steria-france|Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000168197818":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
-  "accenture-poland|Cloud Infrastructure & DevOps Internship Program (He/She/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]}
+  "accenture-poland|Cloud Infrastructure & DevOps Internship Program (He/She/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "accenture-poland|iOS Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]}
 };
 
 /** Per company slug: the day it was added. */
