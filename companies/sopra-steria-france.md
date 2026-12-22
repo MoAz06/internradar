@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes | Open, no deadline listed | Not stated | Not stated | Final-year student at an engineering school or in a Master 2 in computer science or similar; programming; turning Python research prototypes into tested, maintainable modules. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168197818) | 2026-12-22 |
 | Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167884187) | 2026-12-19 |
 | Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse | Open, no deadline listed | Not stated | Not stated | Bac+5 engineering school or equivalent student; Linux; Java, Spring Boot, React and TypeScript on the project. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167646628) | 2026-12-18 |
 | Stage Ingénieur/e Développement – évolution des logiciels d’un récepteur GNSS - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167370784) | 2026-12-17 |
@@ -195,5 +196,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000156543346 checked 2026-12-11
 - https://jobs.smartrecruiters.com/SopraSteria1/744000158000474 checked 2026-12-11
 - https://jobs.smartrecruiters.com/SopraSteria1/744000167646628 checked 2026-12-18
+- https://jobs.smartrecruiters.com/SopraSteria1/744000168197818 checked 2026-12-22
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

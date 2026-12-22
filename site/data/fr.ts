@@ -2405,6 +2405,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year student at an engineering school or in a Master 2 in computer science or similar; programming; turning Python research prototypes into tested, maintainable modules.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000168197818",
+        checked: "2026-12-22",
+        city: "Nantes",
+      },
+      {
         title: "Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -4117,6 +4132,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000156543346", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158000474", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000167646628", checked: "2026-12-18" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168197818", checked: "2026-12-22" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",
