@@ -365,7 +365,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Graphcore](companies/graphcore-bristol.md) | Cloud Platform Summer Intern 2027 | Bristol | 🔴 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
 | [Graphcore](companies/graphcore-bristol.md) | Firmware Summer Intern 2027 | Bristol | 🔴 | June 2027 | CV and cover letter, outcome by early December, technical assessment, in-person final assessments in early spring | Not stated | 3 Dec |
 | [Marshall Wace](companies/marshall-wace-london.md) | Technology Intern - London - 2027 | London | 🟢 | 28 June 2027 | Reply within 10 days per round; rolling interviews; final stage in person | Not stated | 17 Nov |
-| [Marshall Wace](companies/marshall-wace-london.md) | Software/Infrastructure Graduate - 2027 - London | London | 🟢 | 6 September 2027 | Final stage in person | Not stated | 17 Nov |
+| [Marshall Wace](companies/marshall-wace-london.md) | Software/Infrastructure Graduate - 2027 - London | London | 🔴 | 6 September 2027 | Final stage in person | Not stated | 22 Dec |
 | [Marshall Wace](companies/marshall-wace-london.md) | Quant Developer - Quant Associate Programme - 2027 | London | 🟢 | Flexible between January and September 2027 | Not stated | Not stated | 17 Nov |
 | [Marshall Wace](companies/marshall-wace-london.md) | Quant Research Intern - London - 2027 | London | 🟢 | 28 June 2027 | Not stated | Not stated | 17 Nov |
 | [Five Rings](companies/five-rings-london.md) | Campus Full Time 2027 - Software Developer - London | London | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -1322,7 +1322,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Hardware Test Intern (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 19 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Ovar | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 1 Dec |
-| [Bosch](companies/bosch-braga.md) | Academic Internship in Computer Science (f/m/div.) | Braga | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Bosch](companies/bosch-braga.md) | Academic Internship in Computer Science (f/m/div.) | Braga | 🔴 | – | See the company page | Not stated | 22 Dec |
 | [Bosch](companies/bosch-braga.md) | DevOps Engineer - Internship (f/m/div.) | Ovar | 🔴 | – | See the company page | Not stated | 10 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI & Automation Development (f/m/div.) | Aveiro | 🔴 | – | See the company page | Not stated | 27 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: C# Developer (f/m/div.) | Ovar | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -1470,7 +1470,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [KBC](companies/kbc-vlaams-brabant.md) | Traineeship IT | Vlaams-Brabant | 🟡 A new IT traineeship launches in spring 2027 | – | Not stated | Not stated | 17 Nov |
 | [Proximus](companies/proximus-brussels.md) | Proximus Graduate Program | Brussels | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Bosch](companies/bosch-tienen.md) | Internship - Digitalization & AI for Wiper Blade Testing | Tienen | 🟢 | – | Application review, then an interview and maybe a tour of the plant | Not stated | 20 Nov |
-| [Bosch](companies/bosch-tienen.md) | Internship AI Lighthouse & Data engineering | Tienen | 🟢 | – | Application review, then an interview and maybe a tour of the plant | Not stated | 20 Nov |
+| [Bosch](companies/bosch-tienen.md) | Internship AI Lighthouse & Data engineering | Tienen | 🔴 | – | Application review, then an interview and maybe a tour of the plant | Not stated | 22 Dec |
 | [Accenture](companies/accenture-belgium.md) | Internship - Intelligent Infrastructure Services | Brussels | 🟢 | 1 February or 1 March 2027 | Not stated | Not stated | 9 Dec |
 | [Accenture](companies/accenture-belgium.md) | Internship – Management Consulting: AI & Data – as of February 2027 | Brussels | 🟢 | February 2027 | Not stated | Not stated | 5 Dec |
 | [Accenture](companies/accenture-belgium.md) | Internship – Digital Core Architect (Cloud) – as of February 2027 | Brussels | 🟢 | February 2027 | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 25 Nov |
@@ -1551,7 +1551,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-italy.md) | Cloud Transformation Internship | Milan | 🟢 | – | See the company page | Yes. Accenture Italy’s hiring page says “Certo, puoi presentare nuovamente la tua candidatura” (yes, you can apply again), and each role needs a new application. | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-italy.md) | Stage ambito Testing del Software | Rome | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Enpal](companies/enpal-milan.md) | Automation & Software Developer Intern (f/m/x) | Milan | 🟢 | – | Recruiter call, deep dive, panel interview, final feedback | Not stated | 13 Dec |
-| [Musixmatch](companies/musixmatch-bologna.md) | Frontend Intern | Bologna | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Musixmatch](companies/musixmatch-bologna.md) | Frontend Intern | Bologna | 🔴 | – | Not stated | Not stated | 22 Dec |
 | [Prima](companies/prima-milan.md) | Math, Physics & Engineering Graduates | Milan | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [NXP Semiconductors](companies/nxp-milan.md) | Internship - Electromagnetic Modelling and Analog/RF Circuit Design for Galvanically Isolated Communication | Milan | 🟢 | – | Not stated | Not stated | 14 Dec |
 | [Nokia](companies/nokia-vimercate.md) | Electronics & Telecommunications Engineering Intern | Vimercate | 🟢 | As soon as possible | Not stated | Not stated | 17 Dec |

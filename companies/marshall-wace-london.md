@@ -8,7 +8,7 @@ Careers page: https://www.mwam.com/technology-internship-programme/
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Technology Intern - London - 2027 | Rolling interviews, no deadline listed | 28 June 2027 | 28 June to 3 September 2027 | Penultimate-year students, unless there are exceptional circumstances; a CS degree is not required | [link](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002) | 2026-11-17 |
-| Software/Infrastructure Graduate - 2027 - London | Open for roles starting in 2027, no deadline listed | 6 September 2027 | 18-24 months | Final-year students or recent graduates; a CS degree is not required | [link](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002) | 2026-11-17 |
+| Software/Infrastructure Graduate - 2027 - London | The posting was taken down by 21 Dec 2026 | 6 September 2027 | 18-24 months | Final-year students or recent graduates; a CS degree is not required | [link](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8645263002) | 2026-12-22 |
 | Quant Developer - Quant Associate Programme - 2027 | Live on Marshall Wace's Greenhouse board, no deadline listed | Flexible between January and September 2027 | Not stated | Minimum of a Master's in a highly quantitative subject; advanced Python, C++ or similar | [link](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646947002) | 2026-11-17 |
 | Quant Research Intern - London - 2027 | Live on Marshall Wace's Greenhouse board, no deadline listed | 28 June 2027 | 28 June to 3 September 2027 | Penultimate year of a Master's or PhD in a STEM subject, finishing in 2028 | [link](https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002) | 2026-11-17 |
 

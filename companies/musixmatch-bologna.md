@@ -7,7 +7,7 @@ Careers page: https://about.musixmatch.com/people
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Frontend Intern | Open, no deadline listed | Not stated | 6 months | Basic web development and APIs; AI coding tools; interest in machine learning; Git; English. Python and SQL or NoSQL databases are a plus. | [link](https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753) | 2026-12-13 |
+| Frontend Intern | The posting was taken down by 20 Dec 2026 | Not stated | 6 months | Basic web development and APIs; AI coding tools; interest in machine learning; Git; English. Python and SQL or NoSQL databases are a plus. | [link](https://jobs.lever.co/musixmatch/0f23c905-8595-4a2e-b33a-d79723b4b753) | 2026-12-22 |
 
 ## Process, as the company describes it
 

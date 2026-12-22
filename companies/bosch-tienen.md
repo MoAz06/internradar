@@ -8,7 +8,7 @@ Careers page: https://www.bosch.be/nl/carriere/studenten-en-afgestudeerden/
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Internship - Digitalization & AI for Wiper Blade Testing | Open, no deadline listed |  | 6 months, full time | Bachelor or Master student with an engineering background (mechanical, automotive, electromechanical or industrial); “The internship requires that you have the nationality of a EU-country”; good English | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161264139) | 2026-11-20 |
-| Internship AI Lighthouse & Data engineering | Open, no deadline listed |  | 6 months | Bachelor or Master student in engineering, data science, IT or business engineering; Power BI; English | [link](https://jobs.smartrecruiters.com/BoschGroup/744000135674088) | 2026-11-20 |
+| Internship AI Lighthouse & Data engineering | The posting was taken down by 20 Dec 2026 |  | 6 months | Bachelor or Master student in engineering, data science, IT or business engineering; Power BI; English | [link](https://jobs.smartrecruiters.com/BoschGroup/744000135674088) | 2026-12-22 |
 
 ## Process, as the company describes it
 
