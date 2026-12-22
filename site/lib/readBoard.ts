@@ -20,6 +20,22 @@ function workdayPosted(text: string | undefined): string {
 /** Workday list requests made so far, for the night's log. */
 export let workdayRequests = 0;
 
+/** Workday pages that did come through, so a board that's asked again goes on where it stopped. */
+const pages = new Map<string, WorkdayPage>();
+async function workdayPage(api: string, body: { appliedFacets: Record<string, string[]>; limit: number; offset: number; searchText: string }) {
+  const key = `${api} ${JSON.stringify(body)}`;
+  const had = pages.get(key);
+  if (had) return had;
+  workdayRequests++;
+  // two tries, 20 seconds apart: after that lib/patientLane.ts leaves Workday alone for a while
+  const d = await json<WorkdayPage>(api, body, 2);
+  if (d) pages.set(key, d);
+  return d;
+}
+const cutShort = new WeakSet<Listed[]>();
+/** The board stopped answering halfway, so these are not all its postings. */
+export const isPart = (jobs: Listed[]) => cutShort.has(jobs);
+
 export type Listed = { title: string; url: string; location: string; ref: string; posted: string };
 
 type GreenhouseField = { name?: string; value?: unknown };
@@ -178,17 +194,19 @@ export async function readBoard(b: Board): Promise<Listed[] | null> {
   // left boards like Airbus and Shell unread for a week (10 to 17 December 2026), and finds more.
   const out: Listed[] = [];
   const api = `${b.origin}/wday/cxs/${b.tenant}/${b.site}/jobs`;
-  workdayRequests++;
-  const first = await json<WorkdayPage>(api, { appliedFacets: {}, limit: 1, offset: 0, searchText: "" });
+  const first = await workdayPage(api, { appliedFacets: {}, limit: 1, offset: 0, searchText: "" });
   if (!first) return null;
   const appliedFacets = workdayEurope(first.facets ?? []);
   for (const q of ["intern", "graduate", "student", "trainee"]) {
     // Workday gives the total on the first page only
     let total = 0;
     for (let offset = 0; offset < 200; offset += 20) {
-      workdayRequests++;
-      const d = await json<WorkdayPage>(api, { appliedFacets, limit: 20, offset, searchText: q });
-      if (!d) return out.length ? out : null;
+      const d = await workdayPage(api, { appliedFacets, limit: 20, offset, searchText: q });
+      if (!d) {
+        if (!out.length) return null;
+        cutShort.add(out);
+        return out;
+      }
       if (offset === 0) total = d.total;
       const postings = d.jobPostings ?? [];
       for (const j of postings) {

@@ -16,8 +16,9 @@ import { fileURLToPath } from "node:url";
 import { companies, countries } from "../data/companies.ts";
 import { skip } from "../data/skip.ts";
 import { boardKey, boardOf, early, inEurope, jobId, lastNightFirst, normTitle, techTitle, type Board, type BoardCompany, type Found } from "../lib/boards.ts";
-import { readBoard, workdayPlaces, workdayRequests, type Listed } from "../lib/readBoard.ts";
-import { sleep, stopAfter, timeIsUp } from "../lib/fetchGently.ts";
+import { isPart, readBoard, workdayPlaces, workdayRequests, type Listed } from "../lib/readBoard.ts";
+import { limit, sleep, stopAfter, timeIsUp, timeLeft } from "../lib/fetchGently.ts";
+import { patientLane } from "../lib/patientLane.ts";
 import { titlePlace } from "../lib/places.ts";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -63,6 +64,8 @@ if (only.length) {
 const skipIds = new Set(skip.map((s) => jobId(s.url) ?? s.url));
 const found: Found[] = [];
 const failed: string[] = [];
+/** Of the failed ones, the boards that stopped answering halfway. What they did give is in the report. */
+const partly: string[] = [];
 /** "3 Locations" postings whose places were read from the posting itself. */
 let placesRead = 0;
 /** "3 Locations" postings whose places couldn't be read tonight. They wait for a next night. */
@@ -108,10 +111,13 @@ const workday = ([, e]: (typeof all)[number]) => e.board.ats === "workday";
 const assigned = mergeDir ? [] : [...mine(all.filter(workday)), ...mine(all.filter((b) => !workday(b)))];
 // Workday answers 429 when several of its boards are read at once, so those go one by one in a lane of their own
 const rest = assigned.filter((b) => !workday(b));
-const lanes = [assigned.filter(workday), ...[0, 1, 2, 3].map((i) => rest.filter((_, j) => j % 4 === i))];
+const lanes = [0, 1, 2, 3].map((i) => rest.filter((_, j) => j % 4 === i));
+/** Postings already taken per board, so a board that's read again doesn't bring them in twice. */
+const taken = new Map<string, Set<string>>();
 /** One board's postings: new ones into found, known ones into the posting dates and the still-listed set. */
 async function take(key: string, e: (typeof all)[number][1], jobs: Listed[]) {
-  const seen = new Set<string>();
+  const seen = taken.get(key) ?? new Set<string>();
+  taken.set(key, seen);
   for (const j of jobs) {
     if (!j.title || !j.url) continue;
     const id = jobId(j.url) ?? j.url;
@@ -167,44 +173,67 @@ const readOne = async (key: string, board: Board) => {
   return jobs;
 };
 
-const again: (typeof all)[number][] = [];
-await Promise.all(
-  lanes.map(async (list) => {
-    for (let i = 0; i < list.length; i++) {
-      const [key, e] = list[i];
-      if (timeIsUp()) {
-        unread.push(key);
-        continue;
-      }
+/** The Workday boards, one by one. After a 429 the lane is quiet for a while; see lib/patientLane.ts. */
+async function readWorkday() {
+  const left = await patientLane(assigned.filter(workday), {
+    ask: async ([key, e]) => {
+      const start = Date.now();
       const jobs = await readOne(key, e.board);
-      // a board the time limit cut off halfway counts as not read, not as failed
-      if (jobs) await take(key, e, jobs);
-      else if (timeIsUp()) unread.push(key);
-      else again.push([key, e]);
-      // Workday boards share Cloudflare rate limits across tenants, so leave a breather between boards
-      if (i + 1 < list.length && e.board.ats === "workday" && !timeIsUp()) await sleep(jobs ? 5_000 : 15_000);
-    }
-  }),
-);
-// a board that didn't answer gets one more try at the end, after a minute: one bad moment shouldn't cost a night
-if (again.length && !timeIsUp()) await sleep(60_000);
-for (let i = 0; i < again.length; i++) {
-  const [key, e] = again[i];
-  if (timeIsUp()) {
-    unread.push(key);
-    continue;
-  }
-  const jobs = await readOne(key, e.board);
-  if (jobs) await take(key, e, jobs);
-  else if (timeIsUp()) unread.push(key);
-  else failed.push(key);
-  if (i + 1 < again.length && e.board.ats === "workday" && !timeIsUp()) await sleep(5_000);
+      const how = { limited: limit.at >= start, retryAfter: limit.retryAfter };
+      if (!jobs) return { got: "nothing", ...how };
+      const got = isPart(jobs) ? "part" : "all";
+      await take(key, e, jobs);
+      return { got, ...how };
+    },
+    sleep,
+    timeLeft,
+    log: (text) => console.log(`${new Date().toISOString().slice(11, 19)} Workday: ${text}`),
+  });
+  partly.push(...left.part.map(([k]) => k));
+  failed.push(...[...left.part, ...left.nothing].map(([k]) => k));
+  unread.push(...left.unread.map(([k]) => k));
 }
+
+/** All other boards, four at a time, and one more try for the ones that didn't answer. */
+async function readRest() {
+  const again: (typeof all)[number][] = [];
+  await Promise.all(
+    lanes.map(async (list) => {
+      for (let i = 0; i < list.length; i++) {
+        const [key, e] = list[i];
+        if (timeIsUp()) {
+          unread.push(key);
+          continue;
+        }
+        const jobs = await readOne(key, e.board);
+        // a board the time limit cut off halfway counts as not read, not as failed
+        if (jobs) await take(key, e, jobs);
+        else if (timeIsUp()) unread.push(key);
+        else again.push([key, e]);
+      }
+    }),
+  );
+  // a board that didn't answer gets one more try at the end, after a minute: one bad moment shouldn't cost a night
+  if (again.length && !timeIsUp()) await sleep(60_000);
+  for (let i = 0; i < again.length; i++) {
+    const [key, e] = again[i];
+    if (timeIsUp()) {
+      unread.push(key);
+      continue;
+    }
+    const jobs = await readOne(key, e.board);
+    if (jobs) await take(key, e, jobs);
+    else if (timeIsUp()) unread.push(key);
+    else failed.push(key);
+  }
+}
+await Promise.all([readWorkday(), readRest()]);
 /** What one part read, in .discover-part.json; --merge adds the parts up. */
 type Part = {
   part: string;
   assigned: string[];
   failed: string[];
+  partly: string[];
   unread: string[];
   found: Found[];
   postedOn: Record<string, string>;
@@ -224,6 +253,7 @@ if (mergeDir) {
     const p = JSON.parse(readFileSync(join(mergeDir, f), "utf8")) as Part;
     found.push(...p.found);
     failed.push(...p.failed);
+    partly.push(...p.partly);
     unread.push(...p.unread);
     Object.assign(postedOn, p.postedOn);
     for (const u of p.listed) listed.add(u);
@@ -232,7 +262,7 @@ if (mergeDir) {
     workdayAsked += p.workdayRequests;
     for (const [k, s] of p.took) took.set(k, s);
     for (const k of p.assigned) inAPart.add(k);
-    console.log(`Part ${p.part}: ${p.assigned.length} boards, ${p.found.length} new, ${p.unread.length} not read, ${p.workdayRequests} Workday list requests`);
+    console.log(`Part ${p.part}: ${p.assigned.length} boards, ${p.found.length} new, ${p.unread.length} not read, ${p.failed.length} failed (${p.partly.length} read partly), ${p.workdayRequests} Workday list requests`);
   }
   // a part whose job didn't finish leaves its boards out; they count as not read, so the next night reads them first
   const missing = [...boards.keys()].filter((k) => !inAPart.has(k));
@@ -244,12 +274,14 @@ const slowest = [...took].sort((a, b) => b[1] - a[1]).slice(0, 5);
 console.log(`Slowest boards: ${slowest.map(([k, s]) => `${k} ${(s / 60).toFixed(1)} min`).join(", ")}`);
 // how much was asked of Workday, whose 429s are what cuts a night short
 console.log(`Workday: ${workdayAsked} list requests, ${placesRead} postings placed`);
+if (partly.length) console.log(`Read partly, counted as failed: ${partly.join(", ")}`);
 const outOfTime = unread.length ? `, ${unread.length} not read, out of time after ${minutes} minutes: ${unread.join(", ")}` : "";
 if (partSpec && !mergeDir && !only.length) {
   const part: Part = {
     part: `${partNo}/${parts}`,
     assigned: assigned.map(([k]) => k),
     failed,
+    partly,
     unread,
     found,
     postedOn,

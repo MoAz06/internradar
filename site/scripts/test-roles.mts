@@ -4,6 +4,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { createServer } from "node:http";
+import type { AddressInfo } from "node:net";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { companies } from "../data/companies.ts";
@@ -12,7 +14,8 @@ import { early, jobId, lastNightFirst, postingKey, techTitle, type Found } from 
 import { addSkip, addSource, editRole, insertEntry, markReviewed, removeRole } from "../lib/dataFile.ts";
 import { autoRole, listedIn, morningIssue, postingLanguage, tickedIn } from "../lib/autoRole.ts";
 import { placeOf, titlePlace } from "../lib/places.ts";
-import { greenhouseTitle, workdayPathPlace } from "../lib/readBoard.ts";
+import { greenhouseTitle, isPart, readBoard, workdayPathPlace } from "../lib/readBoard.ts";
+import { patientLane, type Asked } from "../lib/patientLane.ts";
 import { jobRefs, srLink } from "../lib/sameJob.ts";
 import { closedNote } from "../lib/closedPosting.ts";
 import { checkRole, datesIn, draftsFor, entryInCountry, fieldOf, htmlToText, kindOf, matchCompanies, pickNew, readPosting, readRoleIssue } from "../lib/roleDraft.ts";
@@ -692,4 +695,89 @@ test("a posting page that says the job is gone, and one that doesn't", () => {
   );
   assert.equal(closedNote(`<h1>Praktikant*in Data Analytics &amp; AI</h1>`, "https://jobs.mercedes-benz.com/en/x"), null);
   assert.equal(closedNote("", "not a link"), null);
+});
+
+/** A lane on a clock of its own: asking takes 25 seconds, and `answer` says what a board gives at that minute. */
+async function lane(boards: string[], minutes: number, answer: (board: string, minute: number, time: number) => Asked) {
+  let now = 0;
+  const calls: [string, number][] = [];
+  const times = new Map<string, number>();
+  const left = await patientLane(boards, {
+    ask: async (b) => {
+      calls.push([b, now / 60_000]);
+      times.set(b, (times.get(b) ?? 0) + 1);
+      const a = answer(b, now / 60_000, times.get(b)!);
+      now += 25_000;
+      return a;
+    },
+    sleep: async (ms) => void (now += ms),
+    timeLeft: () => minutes * 60_000 - now,
+  });
+  return { left, calls, end: now / 60_000 };
+}
+const whole: Asked = { got: "all", limited: false };
+const shut: Asked = { got: "nothing", limited: true };
+
+test("Workday lane: quiet after a 429, and every board is read once the job board answers again", async () => {
+  const r = await lane(["a", "b", "c"], 45, (_, minute) => (minute < 9 ? shut : whole));
+  assert.deepEqual(r.left, { part: [], nothing: [], unread: [] });
+  // 1, 2, 4 and 4 minutes of nothing at all, instead of a request every 20 to 60 seconds
+  assert.deepEqual(r.calls.map(([b]) => b), ["a", "b", "c", "a", "b", "c", "a"].slice(0, r.calls.length));
+  assert.ok(r.calls.filter(([, m]) => m < 9).length <= 5, `${r.calls.length} asks`);
+});
+
+test("Workday lane: shut out all night, it stops in time and says which boards it never asked", async () => {
+  const boards = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o"];
+  const r = await lane(boards, 45, () => shut);
+  assert.ok(r.end <= 45, `ended at ${r.end}`);
+  assert.ok(r.calls.length <= 12, `${r.calls.length} asks`);
+  assert.deepEqual([...r.left.nothing, ...r.left.unread].sort(), boards);
+  assert.equal(r.left.nothing.length, r.calls.length);
+});
+
+test("Workday lane: a longer Retry-After wins, half a board is asked again, a broken board gets two tries", async () => {
+  const wait = await lane(["a"], 45, (_, __, time) => (time === 1 ? { ...shut, retryAfter: 600 } : whole));
+  assert.ok(wait.calls[1][1] >= 10, `asked again at ${wait.calls[1][1]}`);
+  const half = await lane(["a", "b"], 45, (b, _, time) => (b === "a" && time < 3 ? { got: "part", limited: true } : whole));
+  assert.deepEqual(half.calls.map(([b]) => b), ["a", "b", "a", "a"]);
+  assert.deepEqual(half.left, { part: [], nothing: [], unread: [] });
+  const still = await lane(["a"], 5, () => ({ got: "part", limited: true }));
+  assert.deepEqual(still.left, { part: ["a"], nothing: [], unread: [] });
+  const broken = await lane(["a", "b"], 45, (b) => (b === "a" ? { got: "nothing", limited: false } : whole));
+  assert.deepEqual(broken.calls.map(([b]) => b), ["a", "b", "a"]);
+  assert.deepEqual(broken.left.nothing, ["a"]);
+  assert.ok(broken.end < 3, `a broken board held up the lane until ${broken.end}`);
+});
+
+test("half a Workday board: marked as part, and asked again it goes on where it stopped", async () => {
+  const asked: string[] = [];
+  let open = false;
+  const server = createServer((req, res) => {
+    let body = "";
+    req.on("data", (d) => (body += d)).on("end", () => {
+      const q = JSON.parse(body) as { searchText: string; offset: number; limit: number };
+      const page = `${q.searchText}@${q.offset}`;
+      asked.push(page);
+      if (page === "intern@20" && !open) return res.writeHead(429).end();
+      const n = q.searchText === "intern" ? 25 : 0;
+      const jobPostings = Array.from({ length: Math.max(0, Math.min(q.limit, n - q.offset)) }, (_, i) => ({ title: `Intern ${q.offset + i}`, externalPath: `/job/Zurich/x_${q.offset + i}`, locationsText: "Zurich" }));
+      res.end(JSON.stringify({ total: n, jobPostings }));
+    });
+  });
+  await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
+  try {
+    const board = { ats: "workday", origin: `http://127.0.0.1:${(server.address() as AddressInfo).port}`, tenant: "t", site: "s" } as Parameters<typeof readBoard>[0];
+    const first = await readBoard(board);
+    assert.equal(first?.length, 20);
+    assert.ok(isPart(first!));
+    open = true;
+    asked.length = 0;
+    const second = await readBoard(board);
+    assert.equal(second?.length, 25);
+    assert.ok(!isPart(second!));
+    assert.deepEqual(asked, ["intern@20", "graduate@0", "student@0", "trainee@0"]);
+  } finally {
+    server.closeAllConnections();
+    server.close();
+  }
 });
