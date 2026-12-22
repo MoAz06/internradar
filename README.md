@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1385-blue) ![checked](https://img.shields.io/badge/last%20checked-21%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1385-blue) ![checked](https://img.shields.io/badge/last%20checked-22%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -288,7 +288,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London | 🟢 rolling | – | See the company page | Not stated | 9 Dec |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Business Data Analytics | London | 🟢 rolling | – | See the company page | Not stated | 20 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Software Engineering and Quantitative Development | London | 🟢 | 2027 | Coding challenge, then interviews at an assessment centre or on Microsoft Teams | Not stated | 17 Nov |
-| [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Data Engineering | London | 🔴 | 2027 | Coding challenge, then interviews on-site or on Microsoft Teams | Not stated | 17 Dec |
+| [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 - Internship, Data Engineering | London | 🟢 | 2027 | Coding challenge, then interviews on-site or on Microsoft Teams | Not stated | 22 Dec |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 – Internship or Graduate, FPGA Engineering | London | 🟢 | 2027 | Technical interview with the team, then interviews on-site or on Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 – Graduate or Internship, Infrastructure Engineer | London | 🟢 | – | Coding challenge, then interviews at an assessment centre or on Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-london.md) | 2027 Internship – Security Engineer | London | 🟢 | 2027 | Technical interview with the team, then interviews at an assessment centre or on Microsoft Teams | Not stated | 17 Nov |
@@ -899,7 +899,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Capital Fund Management (CFM)](companies/cfm-paris.md) | Memory-Augmented LLMs for Financial Text - Internship | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Capital Fund Management (CFM)](companies/cfm-paris.md) | Portfolio Engineering - Internship | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 - Internship, Software Engineering and Quantitative Development | Paris | 🟢 rolling | 2027 | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
-| [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 - Internship, Data Engineering | Paris | 🔴 | 2027 | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 17 Dec |
+| [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 - Internship, Data Engineering | Paris | 🟢 | 2027 | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 22 Dec |
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 – Graduate or Internship, Infrastructure Engineer | Paris | 🟢 rolling | – | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 - Internship, Quantitative Research and Trading | Paris | 🟢 rolling | 2027 | Coding challenge, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
 | [Qube Research & Technologies (QRT)](companies/qrt-paris.md) | 2027 Internship – Security Engineer | Paris | 🟢 rolling | 2027 | Technical interview with the team, then interviews on-site or via Microsoft Teams | Not stated | 17 Nov |
