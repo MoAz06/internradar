@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/pl-en/careers/life-at-accenture/internsh
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Java Developer Internship Program (She/He/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587) | 2026-12-22 |
 | System Integration (Mulesoft) Internship Program (He/She/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/System-Integration--Mulesoft--Internship-Program--He-She-They-_R00373028) | 2026-12-16 |
 | KMP Developer Internship Program (She/He/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714) | 2026-12-05 |
 | Software Engineer (C++) Internship Program (She/He/They) | Open, no deadline listed |  | 3 months |  | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1) | 2026-12-01 |

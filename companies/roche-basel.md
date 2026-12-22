@@ -7,6 +7,8 @@ Careers page: https://careers.roche.com/global/en/ch-faq
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship in Real World Data Insights (6 months in Basel) | Open, no deadline listed |  | 6 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Real-World-Data-Insights--6-months-in-Basel-_202612-132421) | 2026-12-22 |
+| Internship in Data Science | Open, no deadline listed |  | Not stated |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080) | 2026-12-22 |
 | AI Research Internship – Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel) | Open, no deadline listed |  | 6 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Research-Internship---Retrospective-Safety-Prediction-and-Evidence-Based-Validation--for-6-months-in-Basel-_202611-130530) | 2026-11-28 |
 | AI & Automation Intern, Data Access and Sharing (Basel, 6 months) | Open, no deadline listed |  | 6 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI---Automation-Intern--Data-Access-and-Sharing--Basel--6-months-_202610-127145) | 2026-11-25 |
 

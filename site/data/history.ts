@@ -1420,7 +1420,15 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "optiver|Graduate ASIC Front-End Design Engineer|https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
   "optiver|Graduate ASIC Physical Design Engineer|https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
   "abb-krakow|Student Internship: Data & Process Analyst Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
-  "g-research|Infrastructure Software Engineering Internship|https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]}
+  "g-research|Infrastructure Software Engineering Internship|https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883":{"added":"2026-12-21","statuses":[["2026-12-21","open"]]},
+  "bosch|Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.)|https://jobs.smartrecruiters.com/BoschGroup/744000168226769":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "roche-basel|Internship in Real World Data Insights (6 months in Basel)|https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Real-World-Data-Insights--6-months-in-Basel-_202612-132421":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "roche-basel|Internship in Data Science|https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "salesforce-paris|Data Analyst Interns|https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "sopra-steria-france|Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168253658":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "stmicroelectronics-france|STAGE - Stabilité numérique des réseaux de neurones OPC sur GPU - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173620170":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "glovo-barcelona|Brand Ads Data Analyst Intern Spain|https://jobs.smartrecruiters.com/DeliveryHero/744000168270379":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "accenture-poland|Java Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]}
 };
 
 /** Per company slug: the day it was added. */

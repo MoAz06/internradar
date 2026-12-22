@@ -10,6 +10,21 @@ export const es: Company[] = [
     careersUrl: "https://careers.glovoapp.com/jobs-at-glovo/",
     roles: [
       {
+        title: "Brand Ads Data Analyst Intern Spain",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/DeliveryHero/744000168270379",
+        checked: "2026-12-22",
+        city: "Madrid",
+        auto: true,
+      },
+      {
         title: "Tech Internship Program (They/She/He)",
         kind: "Internship",
         field: "Software",

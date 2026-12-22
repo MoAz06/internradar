@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1385-blue) ![checked](https://img.shields.io/badge/last%20checked-22%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1393-blue) ![checked](https://img.shields.io/badge/last%20checked-22%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -526,6 +526,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🔴 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 17 Dec |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.) | Lollar | 🟢 | – | See the company page | Not stated | 22 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship Model Based Systems Engineering | Wernau | 🟢 | – | See the company page | Not stated | 17 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum im Bereich Full-Stack Developer | Stuttgart | 🟢 | From March 2027 | Not stated | Not stated | 16 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Data Management Fertigung | Abstatt | 🟢 | – | Not stated | Not stated | 16 Dec |
@@ -788,6 +789,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Marvell Technology](companies/marvell-zurich.md) | Silicon Photonic Design Intern | Adliswil | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Pinterest](companies/pinterest-zurich.md) | Software Engineering Intern 2027 (Zurich) | Zurich | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pinterest](companies/pinterest-zurich.md) | Machine Learning Intern 2027 (Zurich) | Zurich | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Roche](companies/roche-basel.md) | Internship in Real World Data Insights (6 months in Basel) | Basel | 🟢 | – | See the company page | Not stated | 22 Dec |
+| [Roche](companies/roche-basel.md) | Internship in Data Science | Basel | 🟢 | – | See the company page | Not stated | 22 Dec |
 | [Roche](companies/roche-basel.md) | AI Research Internship – Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel) | Basel | 🟢 | – | See the company page | Not stated | 28 Nov |
 | [Roche](companies/roche-basel.md) | AI & Automation Intern, Data Access and Sharing (Basel, 6 months) | Basel | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [CERN](companies/cern-geneva.md) | Doctoral Student Programme 2027-2 | Geneva | 🟢 until 3 Mar | September 2027 (ideal start 1 Sep) | Apply with a CV; an academic reference letter and transcript are optional. | CERN's tips page says “You’re welcome to reapply.” | 10 Dec |
@@ -961,10 +964,12 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Airbus](companies/airbus-toulouse.md) | ATR – Internship 2027  - AI & Data Engineering - Automated Technical Knowledge Extraction | Toulouse | 🟢 | February or March 2027 | ATR role: CV review, then a technical interview with the manager | Not stated | 20 Nov |
 | [Airbus](companies/airbus-toulouse.md) | ATR – Internship 2027  - infra IA et deploiement de LLM | Toulouse | 🟢 | 4 January 2027 | ATR role: CV review, then a technical interview with the manager | Not stated | 20 Nov |
 | [Tower Research Capital](companies/tower-research-capital-paris.md) | Quantitative Developer Intern | Paris | 🟢 | February 2027 | See the company page | Not stated | 20 Nov |
+| [Salesforce](companies/salesforce-paris.md) | Data Analyst Interns | Paris | 🟢 | – | See the company page | Not stated. Salesforce suggests applying to at most 3 roles within 12 months. | 22 Dec |
 | [Salesforce](companies/salesforce-paris.md) | Data Science & Analytics Intern, Alliances & Channels - February 2027 | Paris | 🟢 | – | See the company page | Not stated. Salesforce suggests applying to at most 3 roles within 12 months. | 24 Nov |
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse | Colomiers | 🟢 | – | See the company page | Not stated | 22 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 19 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse | Colomiers | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur/e Développement – évolution des logiciels d’un récepteur GNSS - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | See the company page | Not stated | 17 Dec |
@@ -1092,6 +1097,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Stabilité numérique des réseaux de neurones OPC sur GPU - F/H | Crolles | 🟢 | – | See the company page | Not stated | 22 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H | Crolles, Grenoble, Rousset and Le Mans | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - IA pour la calibration de modèles d’interconnexion - F/H | Crolles | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d'une application Android NFC wallet F/H | Sophia Antipolis | 🟢 | – | Not stated | Not stated | 18 Dec |
@@ -1255,6 +1261,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Glovo](companies/glovo-barcelona.md) | Brand Ads Data Analyst Intern Spain | Madrid | 🟢 | – | See the company page | Not stated | 22 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Tech Internship Program (They/She/He) | Barcelona | 🔴 | Intakes in April and October; the posting still names 20 April 2026 as the kick-off | Not stated | Not stated | 16 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Data Intern | Barcelona | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Data Analyst Intern | Barcelona | 🔴 | – | Not stated | Not stated | 30 Nov |
@@ -1395,6 +1402,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-krakow.md) | Student Internship - Master Data Cross Domain Service | Kraków | 🟢 | – | See the company page | If ABB can't match you to an internship within 6 months, your application is rejected; you are welcome to apply again. | 24 Nov |
 | [Visa](companies/visa-warsaw.md) | Data Analytics Graduate | Warsaw | 🟢 | – | See the company page | Not stated | 4 Dec |
 | [Visa](companies/visa-warsaw.md) | Software Engineer Intern | Warsaw | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Accenture](companies/accenture-poland.md) | Java Developer Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 22 Dec |
 | [Accenture](companies/accenture-poland.md) | System Integration (Mulesoft) Internship Program (He/She/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 16 Dec |
 | [Accenture](companies/accenture-poland.md) | KMP Developer Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 5 Dec |
 | [Accenture](companies/accenture-poland.md) | Software Engineer (C++) Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 1 Dec |

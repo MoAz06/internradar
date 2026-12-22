@@ -423,6 +423,23 @@ export const de: Company[] = [
     careersUrl: "https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-studenten/praktikum/",
     roles: [
       {
+        title: "Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "12 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000168226769",
+        checked: "2026-12-22",
+        city: "Lollar",
+        language: "German",
+        auto: true,
+      },
+      {
         title: "Mandatory Internship Model Based Systems Engineering",
         kind: "Internship",
         field: "Software",

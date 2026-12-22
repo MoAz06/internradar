@@ -7,6 +7,7 @@ Careers page: https://www.bosch.de/karriere/dein-einstieg/studentinnen-und-stude
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000168226769) | 2026-12-22 |
 | Mandatory Internship Model Based Systems Engineering | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000149868802) | 2026-12-17 |
 | Pflichtpraktikum im Bereich Full-Stack Developer | Open, no deadline listed | From March 2027 | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science or similar; web development with JavaScript, TypeScript or React, some SQL; negotiation-level German and very good English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000159903541) | 2026-12-16 |
 | Pflichtpraktikum Data Management Fertigung | Open, no deadline listed | Not stated | 6 months | A compulsory internship (Pflichtpraktikum) under the study rules only; studying computer science, business informatics, data science or similar; some SQL, M, DAX or Python and Power BI; negotiation-level German and very good English. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000161223230) | 2026-12-16 |

@@ -7,6 +7,7 @@ Careers page: https://www.salesforce.com/company/careers/university/internships/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Data Analyst Interns | Open, no deadline listed |  | 6 months |  | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193) | 2026-12-22 |
 | Data Science & Analytics Intern, Alliances & Channels - February 2027 | Open, no deadline listed |  | 6 months |  | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1) | 2026-11-24 |
 
 ## Process, as the company describes it
