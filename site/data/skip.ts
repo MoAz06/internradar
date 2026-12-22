@@ -48,4 +48,6 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/Aumovio/744000167376199", why: "Taken off in the check of the roles added on 2026-12-17" },
   { url: "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768", why: "Taken off in the check of the roles added on 2026-12-18" },
   { url: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Master-Data-Intern_JR00031651", why: "Taken off in the check of the roles added on 2026-12-19" },
+  { url: "https://jobs.smartrecruiters.com/DeliveryHero/744000168270379", why: "Taken off in the check of the roles added on 2026-12-22" },
+  { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168253658", why: "Taken off in the check of the roles added on 2026-12-22" },
 ];

@@ -1504,6 +1504,7 @@ export const ch: Company[] = [
         source: "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Real-World-Data-Insights--6-months-in-Basel-_202612-132421",
         checked: "2026-12-22",
         auto: true,
+        reviewed: "2026-12-22",
       },
       {
         title: "Internship in Data Science",
@@ -1518,6 +1519,7 @@ export const ch: Company[] = [
         source: "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080",
         checked: "2026-12-22",
         auto: true,
+        reviewed: "2026-12-22",
       },
       {
         title: "AI Research Internship – Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel)",

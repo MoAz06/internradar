@@ -1079,6 +1079,7 @@ export const pl: Company[] = [
         source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Java-Developer-Internship-Program--She-He-They-_R00382587",
         checked: "2026-12-22",
         auto: true,
+        reviewed: "2026-12-22",
       },
       {
         title: "System Integration (Mulesoft) Internship Program (He/She/They)",

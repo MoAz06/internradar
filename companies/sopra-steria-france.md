@@ -7,7 +7,6 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse | Open, no deadline listed |  | 6 months |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168253658) | 2026-12-22 |
 | Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167884187) | 2026-12-19 |
 | Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse | Open, no deadline listed | Not stated | Not stated | Bac+5 engineering school or equivalent student; Linux; Java, Spring Boot, React and TypeScript on the project. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167646628) | 2026-12-18 |
 | Stage Ingénieur/e Développement – évolution des logiciels d’un récepteur GNSS - Défense & Sécurité - Aix-en-Provence | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000167370784) | 2026-12-17 |

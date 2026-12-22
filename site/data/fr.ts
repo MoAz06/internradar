@@ -2251,6 +2251,7 @@ export const fr: Company[] = [
         source: "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
         checked: "2026-12-22",
         auto: true,
+        reviewed: "2026-12-22",
       },
       {
         title: "Data Science & Analytics Intern, Alliances & Channels - February 2027",
@@ -2403,23 +2404,6 @@ export const fr: Company[] = [
     city: "Several cities in France",
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
-      {
-        title: "Stage - Analyste Threat Intelligence - Sciences Politiques - Cybersécurité - Toulouse",
-        kind: "Internship",
-        field: "Software",
-        status: "open",
-        applications: "Open, no deadline listed",
-        start: "",
-        duration: "6 months",
-        eligibility: "",
-        process: "",
-        reapply: "",
-        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000168253658",
-        checked: "2026-12-22",
-        city: "Colomiers",
-        language: "French",
-        auto: true,
-      },
       {
         title: "Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis",
         kind: "Internship",
@@ -4872,6 +4856,7 @@ export const fr: Company[] = [
         city: "Crolles",
         language: "French",
         auto: true,
+        reviewed: "2026-12-22",
       },
       {
         title: "STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H",

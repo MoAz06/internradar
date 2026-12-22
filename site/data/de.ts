@@ -438,6 +438,7 @@ export const de: Company[] = [
         city: "Lollar",
         language: "German",
         auto: true,
+        reviewed: "2026-12-22",
       },
       {
         title: "Mandatory Internship Model Based Systems Engineering",
