@@ -827,6 +827,22 @@ export const se: Company[] = [
     careersUrl: "https://careers.abb/sweden/se/early-careers",
     roles: [
       {
+        title: "Thesis Work on Vision based adaptive latency aware Cloud-Fog control",
+        kind: "Thesis",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "5 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Thesis-Work-on-Vision-based-adaptive-latency-aware-Cloud-Fog-contro_JR00057572",
+        checked: "2026-12-23",
+        auto: true,
+        reviewed: "2026-12-23",
+      },
+      {
         title: "Thesis Work -Active Vision for AI-based Robot Manipulation with a 2-DOF Movable Camera Head",
         kind: "Thesis",
         field: "Data and AI",

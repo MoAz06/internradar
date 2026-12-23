@@ -7,6 +7,9 @@ Careers page: https://careers.uk.leonardo.com/gb/en/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Industrial Placement Detector IC Design | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Southampton/Industrial-Placement-Detector-IC-Design_R0034267) | 2026-12-23 |
+| Graduate RF / Microwave Engineer | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-RF---Microwave-Engineer_R0034562) | 2026-12-23 |
+| Graduate Detector IC Design Engineer | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Southampton/Graduate-Detector-IC-Design-Engineer_R0034823) | 2026-12-23 |
 | Graduate Product Security Engineer | Open, no deadline listed |  | 12-month graduate programme, permanent contract | At least a 2:2 Bachelor's or integrated Master's (or MSc, PhD) in cyber security, information security, computer science or ethical hacking; right to work in the UK; SC vetting usually needs 5 years of UK residence; also Lincoln, Southampton, Basildon and Bristol | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Graduate-Product-Security-Engineer_R0034173) | 2026-11-20 |
 | Summer Placement Test Software Engineer | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Summer-Placement-Test-Software-Engineer_R0034209) | 2026-11-19 |
 | Summer Placement Software Engineer | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Summer-Placement-Software-Engineer_R0034282) | 2026-11-19 |
@@ -52,7 +55,7 @@ Not stated for graduates, placements or summer roles. For apprenticeships Leonar
 ## Pay, relocation, visa
 
 - Pay: graduates get “a starting salary of £34,000 per annum, plus a £1,000 welcome bonus”, and a £1,000 exit bonus when they finish the programme.
-- The Edinburgh industrial placement gives “a salary of £26,228” and the Edinburgh summer placement “(£25,000)”, both without naming the period. Other placement postings give no figure.
+- The Edinburgh industrial placement and the detector IC design one in Southampton give “a salary of £26,228” and the Edinburgh summer placement “(£25,000)”, both without naming the period. Other placement postings give no figure.
 - Housing: graduates “may be eligible for a Temporary Accommodation Allowance (TAA), subject to specific criteria.”
 - Visa: “Unfortunately we are unable to sponsor visa applications for any early careers vacancies.” You must be eligible for UK Security Clearance, normally SC, which “includes having a minimum of 5 years' permanent residency in the UK.”
 

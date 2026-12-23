@@ -51,4 +51,5 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://jobs.smartrecruiters.com/DeliveryHero/744000168270379", why: "Taken off in the check of the roles added on 2026-12-22" },
   { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168253658", why: "Taken off in the check of the roles added on 2026-12-22" },
   { url: "https://jobs.smartrecruiters.com/DeliveryHero/744000168499159", why: "Taken off in the check of the roles added on 2026-12-23" },
+  { url: "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369", why: "Change management for business and psychology students, not a tech role" },
 ];

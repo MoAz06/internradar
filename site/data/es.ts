@@ -853,6 +853,22 @@ export const es: Company[] = [
     careersUrl: "https://www.airbus.com/en/careers/students-and-graduates/graduates/graduates-programmes-in-spain",
     roles: [
       {
+        title: "#Discover I 2027-2028 High Energy Rigs SW Engineer Intern.",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "11 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-High-Energy-Rigs-SW-Engineer-Intern_JR10456636",
+        checked: "2026-12-23",
+        auto: true,
+        reviewed: "2026-12-23",
+      },
+      {
         title: "#Discover I 2027-2028 Data Analytics for SA Internship",
         kind: "Internship",
         field: "Data and AI",

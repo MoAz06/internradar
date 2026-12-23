@@ -7,6 +7,9 @@ Careers page: https://careers.roche.com/global/en/ch-faq
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship in Software Engineering (in Basel for 9-12 months) | Open, no deadline listed |  | 9-12 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429) | 2026-12-23 |
+| Intern in AI for Genomics and Drug Safety (Basel, 10-12 Months) | Open, no deadline listed |  | 10-12 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275) | 2026-12-23 |
+| Intern - Computational & Applied AI | Open, no deadline listed |  | 6 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern---Computational---Applied-AI_202612-132600) | 2026-12-23 |
 | Internship in Real World Data Insights (6 months in Basel) | Open, no deadline listed |  | 6 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Real-World-Data-Insights--6-months-in-Basel-_202612-132421) | 2026-12-22 |
 | Internship in Data Science | Open, no deadline listed |  | Not stated |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080) | 2026-12-22 |
 | AI Research Internship – Retrospective Safety Prediction and Evidence-Based Validation (for 6 months in Basel) | Open, no deadline listed |  | 6 months |  | [link](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Research-Internship---Retrospective-Safety-Prediction-and-Evidence-Based-Validation--for-6-months-in-Basel-_202611-130530) | 2026-11-28 |

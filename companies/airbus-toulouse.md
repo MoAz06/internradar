@@ -7,6 +7,8 @@ Careers page: https://www.airbus.com/en/careers/students-and-graduates/interns/i
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage 2027 – IA & Optimisation des Process en Développement Logiciel (H/F) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027---IA---Optimisation-des-Process-en-Dveloppement-Logiciel--H-F-_JR10445540) | 2026-12-23 |
+| STAGE 2027 - Stage en Observabilité & Health Checks sur Infrastructure Kubernetes (h/f) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Stage-en-Observabilit---Health-Checks-sur-Infrastructure-Kubernetes--h-f-_JR10441735) | 2026-12-23 |
 | STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Implmentation-d-un-rseau-de-neurone-sur-cible-FPGA_JR10445076) | 2026-12-01 |
 | ATR – Internship 2027 – AI and structural in -service repairs | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---AI-and-structural-in--service-repairs_JR10450722) | 2026-11-25 |
 | Stage 2027 - Cyber Lab Creator (All Gender) | Open, no deadline listed |  | 6 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027---Cyber-Lab-Creator--All-Gender-_JR10449625) | 2026-11-24 |

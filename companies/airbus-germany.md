@@ -7,6 +7,8 @@ Careers page: https://www.airbus.com/en/careers/students-and-graduates/interns/i
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Master Thesis - in the field of master of science with focus on AI | Open, no deadline listed |  | 9 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Finkenwerder/Master-Thesis---Abschlussarbeit-BCXNC_JR10460640-1) | 2026-12-23 |
+| Praktikum/Abschlussarbeit "Softwareentwicklung für Druckprüfstand" (d/m/w) | Open, no deadline listed |  | Not stated |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-Abschlussarbeit--Softwareentwicklung-fr-Druckprfstand---d-m-w-_JR10453675) | 2026-12-23 |
 | Working Student (d/f/m) – Data Analytics in Master Data Governance | Posting ends 10 Dec 2026 | Not stated | 18 hours a week with flexitime, at most 20 in term time | Full-time student with strong analytical skills, for data analytics and KPI tracking on master data quality at Satair, an Airbus subsidiary. Paid at least EUR 18.53 an hour. | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846) | 2026-11-29 |
 | Praktikum "AI Softwareentwicklung" (d/m/w) | Open, no deadline listed |  |  |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum--AI-Softwareentwicklung---d-m-w-_JR10460095) | 2026-11-25 |
 | Werkstudent (w/m/d) A320 Family FCO AI Implementation & Process Automation | Open, no deadline listed |  | 12 months |  | [link](https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Werkstudent---w-m-d--A320-Family-FCO-AI-Implementation---Process-Automation_JR10454297-1) | 2026-11-19 |
