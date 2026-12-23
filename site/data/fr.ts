@@ -2419,6 +2419,7 @@ export const fr: Company[] = [
         city: "Le Plessis-Robinson",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse",
@@ -2435,6 +2436,7 @@ export const fr: Company[] = [
         city: "Toulouse",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes",
@@ -4903,6 +4905,7 @@ export const fr: Company[] = [
         city: "Rousset",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "STAGE - Ingénieur software & Inteligence articielle F/H",
@@ -4920,6 +4923,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "STAGE - Ingénieur en développement de firmware embarqué et matériel F/H",
@@ -4936,6 +4940,7 @@ export const fr: Company[] = [
         city: "Grenoble",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "STAGE - Développement Logiciel Embarqué sur MCU - F/H",
@@ -4953,6 +4958,7 @@ export const fr: Company[] = [
         city: "Paris",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H",
@@ -4969,6 +4975,7 @@ export const fr: Company[] = [
         city: "Rousset",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "STAGE - Agent IA pour la génération de bist logiciel F/H",
@@ -4985,6 +4992,7 @@ export const fr: Company[] = [
         city: "Rousset",
         language: "French",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "STAGE - Stabilité numérique des réseaux de neurones OPC sur GPU - F/H",

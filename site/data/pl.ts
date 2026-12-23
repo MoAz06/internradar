@@ -927,6 +927,7 @@ export const pl: Company[] = [
         source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Snowflake-Data-Platform-Intern_JR00057482",
         checked: "2026-12-23",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Student Internship: Data & Process Analyst Intern",

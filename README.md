@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1411-blue) ![checked](https://img.shields.io/badge/last%20checked-23%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1410-blue) ![checked](https://img.shields.io/badge/last%20checked-23%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1275,7 +1275,6 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Glovo](companies/glovo-barcelona.md) | Brand Ads Data Analyst Intern Spain | Madrid | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Tech Internship Program (They/She/He) | Barcelona | 🔴 | Intakes in April and October; the posting still names 20 April 2026 as the kick-off | Not stated | Not stated | 16 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Data Intern | Barcelona | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Data Analyst Intern | Barcelona | 🔴 | – | Not stated | Not stated | 30 Nov |

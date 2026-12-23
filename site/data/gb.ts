@@ -4681,6 +4681,7 @@ export const gb: Company[] = [
         checked: "2026-12-23",
         workRights: true,
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Intern C# Developer",
@@ -5076,6 +5077,7 @@ export const gb: Company[] = [
         source: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Software-Security-Research-Intern_UNI3785-1",
         checked: "2026-12-23",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Browser Software Engineer Intern",

@@ -709,6 +709,7 @@ export const nl: Company[] = [
         source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226",
         checked: "2026-12-23",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)",

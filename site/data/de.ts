@@ -1323,6 +1323,7 @@ export const de: Company[] = [
         checked: "2026-12-23",
         city: "Dresden",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Working Student - Software Testing Engineering (f/m/div)",
@@ -2681,6 +2682,7 @@ export const de: Company[] = [
         checked: "2026-12-23",
         city: "Munich",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Internship - AI/ML Engineering (m/f/x), Munich",
@@ -3270,6 +3272,7 @@ export const de: Company[] = [
         source: "https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468",
         checked: "2026-12-23",
         auto: true,
+        reviewed: "2026-12-23",
       },
       {
         title: "Working Student (f/m/d) Robotics Networking",
