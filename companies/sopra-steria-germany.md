@@ -7,6 +7,7 @@ Careers page: https://www.soprasteria.de/karriere
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Werkstudent KI-Engineering im Public Sector (m/w/d) | Open, no deadline listed | Not stated | Not stated | Student of computer science, data science, maths, engineering or similar; Python or similar; German at B2 or higher and good English; LLM or RAG experience a plus. 10 to 20 hours a week in term time. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168556809) | 2026-12-23 |
 | Werkstudent GenAI & Agentic AI (m/w/d) | Open, no deadline listed | Not stated | 10 to 20 hours a week during the semester | End of a bachelor's or in a master's in computer science, data science, mathematics, engineering or similar. Solid Python and first software development experience; ideally theory of GenAI, RAG or agent systems; graph and vector databases, LangGraph, AutoGen, cloud or containers are a plus. Posting in German. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000161287429) | 2026-11-29 |
 | Graduate Program Cloud Computing | Open, no deadline listed | Not stated | 12 months | A completed degree in computer science, business informatics, mathematics or economics. Ideally first work or programming experience and cloud certificates. German and English at B2 or better. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000158566241) | 2026-11-29 |
 | Werkstudent Integration & Service – Schwerpunkt IT (m/w/d) | The posting was taken down by 1 Dec 2026 | Not stated | 10 to 20 hours a week during the semester | Enrolled in engineering, computer science, electrical engineering or similar, at least in the third bachelor's semester or in a master's. Ideally first experience with Linux, networks, virtualisation, clusters or cloud. German at B2 or better, plus English. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000138324560) | 2026-12-03 |
@@ -49,5 +50,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000138324560 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000158566241 checked 2026-11-29
 - https://jobs.smartrecruiters.com/SopraSteria1/744000161287429 checked 2026-11-29
+- https://jobs.smartrecruiters.com/SopraSteria1/744000168556809 checked 2026-12-23
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

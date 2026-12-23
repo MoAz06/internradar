@@ -3967,6 +3967,20 @@ export const de: Company[] = [
     careersUrl: "https://www.soprasteria.de/karriere",
     roles: [
       {
+        title: "Werkstudent KI-Engineering im Public Sector (m/w/d)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student of computer science, data science, maths, engineering or similar; Python or similar; German at B2 or higher and good English; LLM or RAG experience a plus. 10 to 20 hours a week in term time.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000168556809",
+        checked: "2026-12-23",
+      },
+      {
         title: "Werkstudent GenAI & Agentic AI (m/w/d)",
         kind: "Internship",
         field: "Data and AI",
@@ -4099,6 +4113,7 @@ export const de: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000138324560", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158566241", checked: "2026-11-29" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000161287429", checked: "2026-11-29" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168556809", checked: "2026-12-23" },
     ],
     notes: [
       "The German postings are in German and ask for German at B2 level or better, plus English.",

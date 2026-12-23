@@ -1465,7 +1465,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "airbus-spain|#Discover I 2027-2028 High Energy Rigs SW Engineer Intern.|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-High-Energy-Rigs-SW-Engineer-Intern_JR10456636":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "sopra-steria-france|Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486139":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "sopra-steria-france|Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168485584":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
-  "sopra-steria-france|Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486466":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]}
+  "sopra-steria-france|Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486466":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "sopra-steria-germany|Werkstudent KI-Engineering im Public Sector (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000168556809":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]}
 };
 
 /** Per company slug: the day it was added. */
