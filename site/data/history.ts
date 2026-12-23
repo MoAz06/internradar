@@ -1463,7 +1463,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "airbus-toulouse|STAGE 2027 - Stage en Observabilité & Health Checks sur Infrastructure Kubernetes (h/f)|https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027---Stage-en-Observabilit---Health-Checks-sur-Infrastructure-Kubernetes--h-f-_JR10441735":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "abb-vasteras|Thesis Work on Vision based adaptive latency aware Cloud-Fog control|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Vaesteras-Vastmanland-County-Sweden/Thesis-Work-on-Vision-based-adaptive-latency-aware-Cloud-Fog-contro_JR00057572":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "airbus-spain|#Discover I 2027-2028 High Energy Rigs SW Engineer Intern.|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-High-Energy-Rigs-SW-Engineer-Intern_JR10456636":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
-  "sopra-steria-france|Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486139":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]}
+  "sopra-steria-france|Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486139":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "sopra-steria-france|Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168485584":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]}
 };
 
 /** Per company slug: the day it was added. */

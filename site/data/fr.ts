@@ -2441,6 +2441,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year student (Bac+5) in robotics, AI, computer science or embedded systems; Python or C++; interest in AI for autonomous robots.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000168485584",
+        checked: "2026-12-23",
+        city: "Toulouse",
+      },
+      {
         title: "Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse",
         kind: "Internship",
         field: "Software",
@@ -4219,6 +4234,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000167646628", checked: "2026-12-18" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168197818", checked: "2026-12-22" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168486139", checked: "2026-12-23" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168485584", checked: "2026-12-23" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",

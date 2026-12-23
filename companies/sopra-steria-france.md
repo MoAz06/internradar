@@ -7,6 +7,7 @@ Careers page: https://careers.soprasteria.fr/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse | Open, no deadline listed | Not stated | Not stated | Final-year student (Bac+5) in robotics, AI, computer science or embedded systems; Python or C++; interest in AI for autonomous robots. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168485584) | 2026-12-23 |
 | Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse | Open, no deadline listed | Not stated | Not stated | Final-year student (Bac+5) in robotics, computer science, AI or embedded systems; Python or C++; ROS 2 and robot simulation a plus. | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168486139) | 2026-12-23 |
 | Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le Plessis Robinson | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168486101) | 2026-12-23 |
 | Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/SopraSteria1/744000168486579) | 2026-12-23 |
@@ -201,5 +202,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://jobs.smartrecruiters.com/SopraSteria1/744000167646628 checked 2026-12-18
 - https://jobs.smartrecruiters.com/SopraSteria1/744000168197818 checked 2026-12-22
 - https://jobs.smartrecruiters.com/SopraSteria1/744000168486139 checked 2026-12-23
+- https://jobs.smartrecruiters.com/SopraSteria1/744000168485584 checked 2026-12-23
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
