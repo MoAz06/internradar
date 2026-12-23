@@ -915,6 +915,20 @@ export const pl: Company[] = [
     careersUrl: "https://careers.abb/poland/pl/",
     roles: [
       {
+        title: "Snowflake Data Platform Intern",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Snowflake-Data-Platform-Intern_JR00057482",
+        checked: "2026-12-23",
+        auto: true,
+      },
+      {
         title: "Student Internship: Data & Process Analyst Intern",
         kind: "Internship",
         field: "Data and AI",

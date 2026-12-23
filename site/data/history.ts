@@ -1432,7 +1432,23 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes|https://jobs.smartrecruiters.com/SopraSteria1/744000168197818":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
   "accenture-poland|Cloud Infrastructure & DevOps Internship Program (He/She/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
   "accenture-poland|iOS Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
-  "nokia-vimercate|R&D SW Trainee|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36671":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]}
+  "nokia-vimercate|R&D SW Trainee|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36671":{"added":"2026-12-22","statuses":[["2026-12-22","open"]]},
+  "philips|From Idea to AI Agent: Engineering Internship (Master)|https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "motorola-solutions-glasgow|Front End Software Engineer - Intern Placement 12 Months - Summer 27|https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "hp-uk|Software Security Research Intern|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Software-Security-Research-Intern_UNI3785-1":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "infineon|Internship – Component Verification (f/m/div)|https://jobs.infineon.com/careers/job/563808972642787":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "scalable-capital-munich|Internship Quantitative Trading (Market Making) (m/f/x)|https://jobs.smartrecruiters.com/ScalableGmbH/744000168493524":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "nxp-hamburg|AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d)|https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "sopra-steria-france|Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le Plessis Robinson|https://jobs.smartrecruiters.com/SopraSteria1/744000168486101":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "sopra-steria-france|Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486579":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Validation of SW Toolbox F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173783394":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Ingénieur software & Inteligence articielle F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173850961":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Ingénieur en développement de firmware embarqué et matériel F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173781554":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Développement Logiciel Embarqué sur MCU - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853253":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173850919":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Agent IA pour la génération de bist logiciel F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173783401":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "glovo-barcelona|Brand Ads Data Analyst Intern Spain|https://jobs.smartrecruiters.com/DeliveryHero/744000168499159":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "abb-krakow|Snowflake Data Platform Intern|https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Snowflake-Data-Platform-Intern_JR00057482":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]}
 };
 
 /** Per company slug: the day it was added. */

@@ -7,6 +7,12 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Validation of SW Toolbox F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173783394) | 2026-12-23 |
+| STAGE - Ingénieur software & Inteligence articielle F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173850961) | 2026-12-23 |
+| STAGE - Ingénieur en développement de firmware embarqué et matériel F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173781554) | 2026-12-23 |
+| STAGE - Développement Logiciel Embarqué sur MCU - F/H | Open, no deadline listed |  | 4 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173853253) | 2026-12-23 |
+| STAGE - Agent IA pour la sécurité de la cryptographie embarquée - F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173850919) | 2026-12-23 |
+| STAGE - Agent IA pour la génération de bist logiciel F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173783401) | 2026-12-23 |
 | STAGE - Stabilité numérique des réseaux de neurones OPC sur GPU - F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173620170) | 2026-12-22 |
 | STAGE - Plateforme d’agents IA pour la validation des packs logiciels F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering school or master's student in computer science or embedded systems; Python or C++; interest in AI agents for software testing. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173781622) | 2026-12-21 |
 | STAGE - IA pour la calibration de modèles d’interconnexion - F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering school student; Python with PyTorch or TensorFlow; good technical English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173633662) | 2026-12-18 |

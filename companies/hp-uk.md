@@ -7,6 +7,7 @@ Careers page: https://jobs.hp.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Software Security Research Intern | Open, no deadline listed |  | 6 months |  | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Software-Security-Research-Intern_UNI3785-1) | 2026-12-23 |
 | Browser Software Engineer Intern | Open, no deadline listed |  | 12 months |  | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Cambridge-Cambridgeshire-United-Kingdom/Browser-Software-Engineer-Intern_3160410-1) | 2026-11-24 |
 
 ## Process, as the company describes it

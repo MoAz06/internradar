@@ -696,6 +696,21 @@ export const nl: Company[] = [
     careersUrl: "https://www.careers.philips.com/student/nl/en",
     roles: [
       {
+        title: "From Idea to AI Agent: Engineering Internship (Master)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "6 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/From-Idea-to-AI-Agent--Engineering-Internship--Master-_596226",
+        checked: "2026-12-23",
+        auto: true,
+      },
+      {
         title: "Internship: Data-Driven Process Improvement & Process Mining in Finance (non-thesis)",
         kind: "Internship",
         field: "Data and AI",
