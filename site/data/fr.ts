@@ -2441,6 +2441,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.soprasteria.fr/",
     roles: [
       {
+        title: "Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year student (Bac+5) in robotics, computer science, AI or embedded systems; Python or C++; ROS 2 and robot simulation a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/SopraSteria1/744000168486139",
+        checked: "2026-12-23",
+        city: "Toulouse",
+      },
+      {
         title: "Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le Plessis Robinson",
         kind: "Internship",
         field: "Data and AI",
@@ -4203,6 +4218,7 @@ export const fr: Company[] = [
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000158000474", checked: "2026-12-11" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000167646628", checked: "2026-12-18" },
       { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168197818", checked: "2026-12-22" },
+      { url: "https://jobs.smartrecruiters.com/SopraSteria1/744000168486139", checked: "2026-12-23" },
     ],
     notes: [
       "Most French internships are in the Toulouse area (Colomiers, Toulouse), Île-de-France (Courbevoie, Le Plessis-Robinson, Paris), Aix-en-Provence and Nantes.",
