@@ -1009,7 +1009,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage : Ingénieur/e Sécurisation de la téléphonie – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🔴 | – | Not stated | Not stated | 16 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Equipier(e) Agile dans un contexte multi-applications - Energie & Télécom - Rennes | Cesson-Sévigné | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage : Mise en œuvre d’un environnement de qualification système automatisé – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🔴 | – | Not stated | Not stated | 20 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 11 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) R&D : Automatisation du déploiement de traitements géospatiaux - Spatial - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 24 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’évolutions dans un Mantis customisé - Défense & Sécurité - Aix-en-Provence | Aix-en-Provence | 🟢 | – | Not stated | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur(e) Urbanisation SI - DSI - Annecy | Annecy | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 11 Dec |
@@ -1047,7 +1047,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage – Étude et mise en place d'une solution de système de fichiers partagé pour un cluster Kubernetes - Spatial - Toulouse | Toulouse | 🟢 | – | See the company page | Not stated | 9 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement Applicatif - Nucléaire - Lyon | Lyon | 🔴 | – | See the company page | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Intelligence Artificielle - IA Générative, Agents IA, LLM & RAG - Business Line Solutions & Expertises - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 19 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 9 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack - Energie & Télécom - Nantes | Nantes | 🔴 | – | See the company page | Not stated | 24 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Publics - Nantes | Nantes | 🔴 | – | See the company page | Not stated | 13 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Consultant(e) - Prevent_Audit - Cybersécurité - Île de France | Courbevoie | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage IA/DevOps Étude et mise en place d’un environnement d’intégration - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 3 Dec |
@@ -1072,10 +1072,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/euse Java - Aix-en-Provence | Aix-en-Provence | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) de Développement - Java - Défense & Sécurité - Rennes | Cesson-Sévigné | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) JAVA - Transport - Nantes | Nantes | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) de moyens de simulation numériques pour la Défense - Défense & Sécurité - Chartres-de-Bretagne | Chartres-de-Bretagne | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) de moyens de simulation numériques pour la Défense - Défense & Sécurité - Chartres-de-Bretagne | Chartres-de-Bretagne | 🔴 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 24 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java/J2EE - Justice & Réinsertion - Nantes | Nantes | 🔴 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 11 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Java/Angular - Services Publics - Toulouse | Colomiers | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de reconnaissance vocale des communications radio (Aéronautique) | Le Plessis-Robinson | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de reconnaissance vocale des communications radio (Aéronautique) | Le Plessis-Robinson | 🔴 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 24 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) études et développement Java / Angular - Services Publics - Nantes | Nantes | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur/se Java - Défense et Sécurité - Lille | Villeneuve-d'Ascq | 🔴 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 19 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack Java - Aeroline - Toulouse | Colomiers | 🟢 | – | The posting names no steps. The company page describes a five-step process for every candidate. | Not stated | 29 Nov |
@@ -1089,9 +1089,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur Fullstack – Défense & Sécurité – Île-de-France | Courbevoie | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Data Engineer - Services Financiers - Nantes | Nantes | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Développeur(euse) Full-stack – Défense et Sécurité - Tours | Tours | 🔴 | – | See the company page | Not stated | 18 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) Data/IA – Structuration et exploitation intelligente des données | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de suivi de clairance aéronautiques | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Exploration et prototypage de solutions de Machine Learning | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) Data/IA – Structuration et exploitation intelligente des données | Le Plessis-Robinson | 🔴 | – | See the company page | Not stated | 24 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Prototypage d’un modèle de suivi de clairance aéronautiques | Le Plessis-Robinson | 🔴 | – | See the company page | Not stated | 24 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage de fin d’étude – Ingénieur(e) IA/ML – Exploration et prototypage de solutions de Machine Learning | Le Plessis-Robinson | 🔴 | – | See the company page | Not stated | 24 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) EPP / EDR - Cybersécurité - Île-de-France | Courbevoie | 🔴 | – | See the company page | Not stated | 28 Nov |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Ingénieur(e) Cybersécurité - Architecture et IA - Protect by Design - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Front-end React.js - Cybersécurité - Toulouse | Colomiers | 🔴 | – | See the company page | Not stated | 10 Dec |
@@ -1120,7 +1120,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Pennylane](companies/pennylane-paris.md) | Software Engineering Internship (CI, AI Security & Engineering Factory) | Paris | 🔴 | March or April 2027 | Not stated | Not stated | 17 Dec |
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
-| [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 24 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Product Development Edge AI F/H | Toulon | 🟢 | – | See the company page | Not stated | 24 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Validation of SW Toolbox F/H | Rousset | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Ingénieur software & Inteligence articielle F/H | Grenoble | 🟢 | – | See the company page | Not stated | 23 Dec |
@@ -1269,7 +1269,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-vaasa.md) | Data Analyst Trainee | Vaasa | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Qualcomm](companies/qualcomm-espoo.md) | FY27 Intern - Radio Unit System Design and Verification Intern - 6 months, Espoo | Espoo | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 25 Nov |
 | [Scandit](companies/scandit-tampere.md) | Software Engineering Internship - Tampere 2027 | Tampere | 🟢 | 2027 (month not stated) | Not stated | Not stated | 13 Dec |
-| [Scandit](companies/scandit-tampere.md) | Associate, Product Engineer (working student) | Tampere | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Scandit](companies/scandit-tampere.md) | Associate, Product Engineer (working student) | Tampere | 🔴 | – | Not stated | Not stated | 24 Dec |
 
 6 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
@@ -1315,7 +1315,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-valencia.md) | Software QA Intern | Valencia | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-valencia.md) | Digital Design Engineering​ Intern | Valencia | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Back Market](companies/back-market-barcelona.md) | Data Analyst Intern | Barcelona | 🔴 | January 2027 | Skill-fit interview with a live case, a call with Talent Acquisition, then a culture-fit interview with the manager | Not stated | 29 Nov |
-| [Bitpanda](companies/bitpanda-barcelona.md) | Intern, Data Engineering | Barcelona | 🟢 | 1 February 2027 | Hiring starts in October 2026; the steps for interns are not stated | Not stated | 20 Nov |
+| [Bitpanda](companies/bitpanda-barcelona.md) | Intern, Data Engineering | Barcelona | 🔴 | 1 February 2027 | Hiring starts in October 2026; the steps for interns are not stated | Not stated | 24 Dec |
 | [Ericsson](companies/ericsson-malaga.md) | AI Adoption Developer Internship | Madrid | 🟢 | – | See the company page | Not stated | 26 Nov |
 | [Ericsson](companies/ericsson-malaga.md) | Ericsson Málaga Tech Internships - A Place for Impact | Málaga | 🟢 | – | Recruiter call, then one to three interviews | Not stated | 20 Nov |
 | [Stripe](companies/stripe-barcelona.md) | Software Engineer, New Grad - Frontend | Barcelona | 🟢 | – | See the company page | Not stated | 24 Nov |
@@ -1338,7 +1338,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Celonis](companies/celonis-madrid.md) | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid | 🟢 | January 2027 | Not stated | Not stated | 29 Nov |
 | [ICEYE](companies/iceye-valencia.md) | Engineering Intern - HAPS | Valencia | 🔴 | – | Talent call, hiring manager, task or case study for technical roles, team, leadership | Not stated | 17 Dec |
 | [Nexthink](companies/nexthink-madrid.md) | Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
-| [Nexthink](companies/nexthink-madrid.md) | Java Software Engineer (Intern) | Madrid | 🟢 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 13 Dec |
+| [Nexthink](companies/nexthink-madrid.md) | Java Software Engineer (Intern) | Madrid | 🔴 | – | Talent team call, hiring leader, team with live coding, technical interviews, offer | Not stated | 24 Dec |
 | [Fever](companies/fever-madrid.md) | Graduate Software Engineer | Madrid | 🟢 | – | Apply online, interview, case study or technical challenge, offer | Not stated | 13 Dec |
 | [Prima](companies/prima-madrid.md) | Math, Physics & Engineering Graduates | Madrid | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Marvell Technology](companies/marvell-madrid.md) | Software Engineer Intern | Madrid | 🟢 | – | Not stated | Not stated | 21 Dec |
@@ -1378,7 +1378,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-portugal.md) | Technology Graduate Programme - French Speaker | Coimbra | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [Accenture](companies/accenture-portugal.md) | Data & AI Graduate Programme '27 | Lisbon | 🟢 | – | See the company page | Yes. Accenture Portugal’s hiring page says “Sim, podes voltar a candidatar-te” (yes, you can apply again), and each role needs a new application. | 25 Nov |
 | [Voodoo](companies/voodoo-lisbon.md) | Game Developer - Midcore Games - Internship | Lisbon | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
-| [Voodoo](companies/voodoo-lisbon.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Lisbon | 🟢 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 13 Dec |
+| [Voodoo](companies/voodoo-lisbon.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Lisbon | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 24 Dec |
 
 7 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
@@ -1451,7 +1451,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Graphcore](companies/graphcore-gdansk.md) | Cloud Software Engineering Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Snowflake](companies/snowflake-warsaw.md) | Applied AI Intern - Warsaw 2027 | Warsaw | 🟢 | – | See the company page | Snowflake's internship FAQ: if you aren't hired for an internship, you wait until the next seasonal internship programme to apply again. | 16 Dec |
 | [Snowflake](companies/snowflake-warsaw.md) | Software Engineer Intern AI/ML - Warsaw (2027) | Warsaw | 🟢 | – | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
-| [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | Warsaw | 🔴 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 24 Dec |
 | [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 
 18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
@@ -1493,7 +1493,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [imec](companies/imec-leuven.md) | Runtime-Integrated Simulation of Accelerator Memory Behaviour for Distributed LLM Deployment | Leuven | 🔴 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 20 Dec |
 | [imec](companies/imec-leuven.md) | Token-Efficient AI-Agent Design for an Operational Knowledge Hub | Leuven | 🔴 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 4 Dec |
 | [imec](companies/imec-leuven.md) | Design and Implementation of a Test Protocol Description Language for IEEE Std 1838 Flexible Parallel Ports | Leuven | 🟢 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 17 Nov |
-| [imec](companies/imec-leuven.md) | Data Analytics for Next-Generation 2D Semiconductor Devices | Leuven | 🟢 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 17 Nov |
+| [imec](companies/imec-leuven.md) | Data Analytics for Next-Generation 2D Semiconductor Devices | Leuven | 🔴 | – | Apply with resume, motivation and current study; quote the reference code | Not stated | 24 Dec |
 | [Barco](companies/barco-kortrijk.md) | Internship - Software Engineering | Kortrijk | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Barco](companies/barco-kortrijk.md) | Internship - Build, Refactor, Test, and Improve the Barco CTRL UI | Kortrijk | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Barco](companies/barco-kortrijk.md) | Internship - Software Quality & Test Automation | Kortrijk | 🔴 | – | Not stated | Not stated | 17 Dec |

@@ -8,7 +8,7 @@ Careers page: https://www.scandit.com/careers/
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Software Engineering Internship - Tampere 2027 | Open, no deadline listed | 2027 (month not stated) | Not stated | Student or graduate who programs confidently in at least one language and has built something outside coursework; eligible to work in Finland for the whole internship. | [link](https://job-boards.greenhouse.io/scandit/jobs/8379482) | 2026-12-13 |
-| Associate, Product Engineer (working student) | Open, no deadline listed | Not stated | At least 12 months, one fixed weekday a week on site | Enrolled in computer science, engineering or similar (for example at TAU or TAMK); Python scripting; living within commuting distance of Tampere; eligible to work in Finland. | [link](https://job-boards.greenhouse.io/scandit/jobs/8405367) | 2026-12-13 |
+| Associate, Product Engineer (working student) | The posting was taken down by 22 Dec 2026 | Not stated | At least 12 months, one fixed weekday a week on site | Enrolled in computer science, engineering or similar (for example at TAU or TAMK); Python scripting; living within commuting distance of Tampere; eligible to work in Finland. | [link](https://job-boards.greenhouse.io/scandit/jobs/8405367) | 2026-12-24 |
 
 ## Process, as the company describes it
 

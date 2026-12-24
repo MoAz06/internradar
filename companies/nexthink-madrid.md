@@ -8,7 +8,7 @@ Careers page: https://nexthink.com/company/careers
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Software Engineer (Intern) | Open, no deadline listed | Not stated | 6 months | Bachelor's in computer or telecoms engineering or similar, with a master's in AI or a close field in progress or just finished; projects with RAG, search or databases for AI; SOLID principles. | [link](https://jobs.smartrecruiters.com/Nexthink/744000159632929) | 2026-12-13 |
-| Java Software Engineer (Intern) | Open, no deadline listed | Not stated | 6 months | Bachelor's in computer or telecoms engineering or similar, with a master's in the same or a close area in progress or just finished; Java, microservices, Kubernetes and distributed systems. | [link](https://jobs.smartrecruiters.com/Nexthink/744000159392102) | 2026-12-13 |
+| Java Software Engineer (Intern) | The posting was taken down by 22 Dec 2026 | Not stated | 6 months | Bachelor's in computer or telecoms engineering or similar, with a master's in the same or a close area in progress or just finished; Java, microservices, Kubernetes and distributed systems. | [link](https://jobs.smartrecruiters.com/Nexthink/744000159392102) | 2026-12-24 |
 
 ## Process, as the company describes it
 

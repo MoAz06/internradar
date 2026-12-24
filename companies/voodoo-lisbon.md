@@ -8,7 +8,7 @@ Careers page: https://voodoo.io/careers
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Game Developer - Midcore Games - Internship | The posting was taken down by 16 Dec 2026 | Not stated | Not stated | Graduate of a top engineering school; game development shown through an internship, apprenticeship or own project (Unity, Unreal or Godot); English. | [link](https://jobs.ashbyhq.com/voodoo/637d0e52-5ee7-49ec-90e4-9675a1ab6dce) | 2026-12-17 |
-| Product Data Analyst - Midcore & Puzzle Games - Internship | Open, no deadline listed | Not stated | Not stated | Gap-year or end-of-studies internship; top engineering or business school; turns business problems into analytics or statistics problems; uses AI daily; English. | [link](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) | 2026-12-13 |
+| Product Data Analyst - Midcore & Puzzle Games - Internship | The posting was taken down by 22 Dec 2026 | Not stated | Not stated | Gap-year or end-of-studies internship; top engineering or business school; turns business problems into analytics or statistics problems; uses AI daily; English. | [link](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) | 2026-12-24 |
 
 ## Process, as the company describes it
 

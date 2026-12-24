@@ -7,7 +7,7 @@ Careers page: https://group.bitpanda.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Intern, Data Engineering | Open, no deadline listed | 1 February 2027 | 6 months, full-time | Background in computer science or a data coding bootcamp; Python and SQL; some cloud (AWS preferred); fluent English | [link](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) | 2026-11-20 |
+| Intern, Data Engineering | The posting was taken down by 22 Dec 2026 | 1 February 2027 | 6 months, full-time | Background in computer science or a data coding bootcamp; Python and SQL; some cloud (AWS preferred); fluent English | [link](https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101) | 2026-12-24 |
 
 ## Process, as the company describes it
 
