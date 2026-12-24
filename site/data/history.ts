@@ -1466,7 +1466,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486139":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "sopra-steria-france|Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168485584":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "sopra-steria-france|Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486466":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
-  "sopra-steria-germany|Werkstudent KI-Engineering im Public Sector (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000168556809":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]}
+  "sopra-steria-germany|Werkstudent KI-Engineering im Public Sector (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000168556809":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
+  "stmicroelectronics-france|STAGE - Product Development Edge AI F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173708042":{"added":"2026-12-24","statuses":[["2026-12-24","open"]]}
 };
 
 /** Per company slug: the day it was added. */

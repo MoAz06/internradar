@@ -4975,6 +4975,23 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Product Development Edge AI F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "6 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173708042",
+        checked: "2026-12-24",
+        city: "Toulon",
+        language: "French",
+        auto: true,
+      },
+      {
         title: "STAGE - Validation of SW Toolbox F/H",
         kind: "Internship",
         field: "Other tech",

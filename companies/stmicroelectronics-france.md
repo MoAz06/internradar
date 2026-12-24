@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Product Development Edge AI F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173708042) | 2026-12-24 |
 | STAGE - Validation of SW Toolbox F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173783394) | 2026-12-23 |
 | STAGE - Ingénieur software & Inteligence articielle F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173850961) | 2026-12-23 |
 | STAGE - Ingénieur en développement de firmware embarqué et matériel F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173781554) | 2026-12-23 |
