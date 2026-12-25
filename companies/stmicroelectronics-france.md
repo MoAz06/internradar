@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Création d'outils automatisés pour l'analyse de données F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering student, web development, data analysis or application development; C++, Python and HTML; good English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173907019) | 2026-12-25 |
 | STAGE - Product Development Edge AI F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173708042) | 2026-12-24 |
 | STAGE - Validation of SW Toolbox F/H | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173783394) | 2026-12-23 |
 | STAGE - Ingénieur software & Inteligence articielle F/H | Open, no deadline listed |  | 6 months |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173850961) | 2026-12-23 |
@@ -100,5 +101,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173604984 checked 2026-12-18
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173633662 checked 2026-12-18
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173781622 checked 2026-12-21
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173907019 checked 2026-12-25
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

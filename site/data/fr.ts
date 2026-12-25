@@ -5023,6 +5023,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Création d'outils automatisés pour l'analyse de données F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Final-year engineering student, web development, data analysis or application development; C++, Python and HTML; good English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907019",
+        checked: "2026-12-25",
+        city: "Tours",
+      },
+      {
         title: "STAGE - Product Development Edge AI F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5881,6 +5896,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173604984", checked: "2026-12-18" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173633662", checked: "2026-12-18" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781622", checked: "2026-12-21" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907019", checked: "2026-12-25" },
     ],
   },
   {

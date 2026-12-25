@@ -1467,7 +1467,18 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "sopra-steria-france|Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168485584":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "sopra-steria-france|Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse|https://jobs.smartrecruiters.com/SopraSteria1/744000168486466":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
   "sopra-steria-germany|Werkstudent KI-Engineering im Public Sector (m/w/d)|https://jobs.smartrecruiters.com/SopraSteria1/744000168556809":{"added":"2026-12-23","statuses":[["2026-12-23","open"]]},
-  "stmicroelectronics-france|STAGE - Product Development Edge AI F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173708042":{"added":"2026-12-24","statuses":[["2026-12-24","open"]]}
+  "stmicroelectronics-france|STAGE - Product Development Edge AI F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173708042":{"added":"2026-12-24","statuses":[["2026-12-24","open"]]},
+  "lseg-london|Engineering Graduate Programme (Edinburgh)|https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-Edinburgh-5th-Floor-Exchange-Tower/Engineering-Graduate-Programme--Edinburgh-_R0126193":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "zeiss-germany|Werkstudent in Digital Operations – Data Analytics & Automation (m/w/x)|https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/Werkstudent-in-Digital-Operations---Data-Analytics---Automation--m-w-x-_JR_1055983":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "airbus-toulouse|STAGE 2027 Déploiement de l'Intelligence Artificielle sur un site de production|https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/STAGE-2027-Dploiement-de-l-Intelligence-Artificielle-sur-un-site-de-production_JR10443609":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "airbus-toulouse|Stage 2027 - Développement Digitalisation et industrie 4.0 (H/F)|https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027---Dveloppement-Digitalisation-et-industrie-40--H-F-_JR10444368":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "airbus-toulouse|Stage 2027 - Développement d’un outil de modélisation des risques industriels (All Gender)|https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027----Dveloppement-d-un-outil-de-modlisation-des-risques-industriels--All-Gender-_JR10450380":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "hp-barcelona|Business Intelligence & Data Analytics Intern|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "accenture-poland|Cloud Operations & Database Administration Intern (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Cloud-Operations---Database-Administration-Intern--She-He-They-_R00383772":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "accenture-poland|Rust Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Wroclaw-Dominikanski-Center/Rust-Developer-Internship-Program--She-He-They-_R00383723-1":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "cisco-krakow|Software Engineer Intern (Frontend)|https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "cisco-krakow|Software Engineer Intern (Backend)|https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "stmicroelectronics-france|STAGE - Création d'outils automatisés pour l'analyse de données F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173907019":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1828,5 +1839,6 @@ export const companyAdded: Record<string, string> = {
   "nokia-vimercate": "2026-12-17",
   "marvell-madrid": "2026-12-21",
   "qualcomm-salzburg": "2026-12-21",
-  "abb-frosinone": "2026-12-21"
+  "abb-frosinone": "2026-12-21",
+  "cisco-krakow": "2026-12-25"
 };
