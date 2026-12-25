@@ -1402,6 +1402,20 @@ export const pl: Company[] = [
     careersUrl: "https://careers.snowflake.com/us/en/university",
     roles: [
       {
+        title: "Software Engineer Intern - Warsaw Security",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+        checked: "2026-12-25",
+        auto: true,
+      },
+      {
         title: "Applied AI Intern - Warsaw 2027",
         kind: "Internship",
         field: "Data and AI",

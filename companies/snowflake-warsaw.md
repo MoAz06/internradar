@@ -7,6 +7,7 @@ Careers page: https://careers.snowflake.com/us/en/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer Intern - Warsaw Security | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) | 2026-12-25 |
 | Applied AI Intern - Warsaw 2027 | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | 2026-12-16 |
 | Software Engineer Intern AI/ML - Warsaw (2027) | Open, no deadline listed | Not stated | 4 months minimum, 6 recommended, up to 12 | Enrolled during the internship; Python, Go or Java; ML frameworks such as PyTorch or TensorFlow and data processing systems; full time in the office. | [link](https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215) | 2026-12-13 |
 | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | The posting was taken down by 22 Dec 2026 | Summer 2027, dates flexible | 3 to 6 months | Bachelor's or master's student in CS, software engineering or similar; Python, Java, Go, Rust or C++; Git. Hybrid. | [link](https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c) | 2026-12-24 |
