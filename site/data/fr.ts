@@ -5023,6 +5023,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Master 2 student or similar in physics, chemistry or materials; keen on data analysis, data science and AI; basic electronics.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173904140",
+        checked: "2026-12-25",
+        city: "Tours",
+      },
+      {
         title: "STAGE - Développement d'algorithmes prédictifs pour TPMs F/H",
         kind: "Internship",
         field: "Software",
@@ -5929,6 +5944,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907019", checked: "2026-12-25" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907153", checked: "2026-12-25" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173606119", checked: "2026-12-25" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173904140", checked: "2026-12-25" },
     ],
   },
   {

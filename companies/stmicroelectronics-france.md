@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H | Open, no deadline listed | Not stated | Not stated | Master 2 student or similar in physics, chemistry or materials; keen on data analysis, data science and AI; basic electronics. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173904140) | 2026-12-25 |
 | STAGE - Développement d'algorithmes prédictifs pour TPMs F/H | Open, no deadline listed | Not stated | About 4 months | Second-year engineering school student (Bac+4); C and Python; algorithms and machine learning; Git or SVN; embedded code basics. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173606119) | 2026-12-25 |
 | STAGE - Développement Banc de Test Intelligent - F/H | Open, no deadline listed | Not stated | 6 months | Bac+5 student in electronics with a good basis in AI; circuit design and layout (KiCad), Python and lab measurements. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173907153) | 2026-12-25 |
 | STAGE - Création d'outils automatisés pour l'analyse de données F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering student, web development, data analysis or application development; C++, Python and HTML; good English. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173907019) | 2026-12-25 |
@@ -106,5 +107,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173907019 checked 2026-12-25
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173907153 checked 2026-12-25
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173606119 checked 2026-12-25
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173904140 checked 2026-12-25
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1442-blue) ![checked](https://img.shields.io/badge/last%20checked-25%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1443-blue) ![checked](https://img.shields.io/badge/last%20checked-25%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1126,6 +1126,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 24 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H | Tours | 🟢 | – | Not stated | Not stated | 25 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d'algorithmes prédictifs pour TPMs F/H | Rennes | 🟢 | – | Not stated | Not stated | 25 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement Banc de Test Intelligent - F/H | Toulouse | 🟢 | – | Not stated | Not stated | 25 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Création d'outils automatisés pour l'analyse de données F/H | Tours | 🟢 | – | Not stated | Not stated | 25 Dec |
