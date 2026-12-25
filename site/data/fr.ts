@@ -5023,6 +5023,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Développement d'algorithmes prédictifs pour TPMs F/H",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "About 4 months",
+        eligibility: "Second-year engineering school student (Bac+4); C and Python; algorithms and machine learning; Git or SVN; embedded code basics.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173606119",
+        checked: "2026-12-25",
+        city: "Rennes",
+      },
+      {
         title: "STAGE - Développement Banc de Test Intelligent - F/H",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -5913,6 +5928,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781622", checked: "2026-12-21" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907019", checked: "2026-12-25" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907153", checked: "2026-12-25" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173606119", checked: "2026-12-25" },
     ],
   },
   {
