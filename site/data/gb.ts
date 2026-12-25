@@ -5801,6 +5801,21 @@ export const gb: Company[] = [
     careersUrl: "https://www.lseg.com/en/careers/graduate-internship-programmes",
     roles: [
       {
+        title: "Engineering Graduate Programme (Edinburgh)",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Rolling review. The page says applications closed 16 November 2026, but the posting is still open.",
+        start: "September 2027",
+        duration: "12 months",
+        eligibility: "Final-year student in computer science, engineering, IT or similar, finishing before August or September 2027, or a 2026 graduate; a strong interest in technology.",
+        process: "Application with CV, technical and coding assessment, immersive online assessment, strength-based video interview, then a half-day virtual assessment centre.",
+        reapply: "Only your first application is reviewed if you make more than one.",
+        source: "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/GBR-Edinburgh-5th-Floor-Exchange-Tower/Engineering-Graduate-Programme--Edinburgh-_R0126193",
+        checked: "2026-12-25",
+        city: "Edinburgh",
+      },
+      {
         title: "Engineering Summer Internship Programme",
         kind: "Internship",
         field: "Software",

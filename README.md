@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1429-blue) ![checked](https://img.shields.io/badge/last%20checked-24%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1439-blue) ![checked](https://img.shields.io/badge/last%20checked-25%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -474,6 +474,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [GSA Capital](companies/gsa-capital-london.md) | Software Developer - Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [GSA Capital](companies/gsa-capital-london.md) | Quantitative Researcher - Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Epic Games](companies/epic-games-london.md) | Machine Learning Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [LSEG](companies/lseg-london.md) | Engineering Graduate Programme (Edinburgh) | Edinburgh | 🟢 | September 2027 | Application with CV, technical and coding assessment, immersive online assessment, strength-based video interview, then a half-day virtual assessment centre. | Only your first application is reviewed if you make more than one. | 25 Dec |
 | [LSEG](companies/lseg-london.md) | Engineering Summer Internship Programme | Nottingham | 🟢 | Summer 2027 | Application with CV, an untimed immersive online assessment, then a strength-based video interview. | One application per recruitment cycle of 12 months. | 29 Nov |
 | [LSEG](companies/lseg-london.md) | Engineering Graduate Programme (Backend) | London | 🟢 | September 2027 | Application with CV, technical and coding assessment, immersive online assessment, strength-based video interview, then a half-day virtual assessment centre. | One application per recruitment cycle of 12 months. | 29 Nov |
 | [LSEG](companies/lseg-london.md) | Engineering Graduate Programme (Fullstack) | London | 🟢 | September 2027 | Application with CV, technical and coding assessment, immersive online assessment, strength-based video interview, then a half-day virtual assessment centre. | One application per recruitment cycle of 12 months. | 29 Nov |
@@ -639,6 +640,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Deutsche Bank](companies/deutsche-bank-germany.md) | Deutsche Bank Internship (f/m/x) in Technology, Data & Innovation 2027 - Berlin | Frankfurt am Main and Berlin | 🟢 | Agreed individually | Online assessment, then video or phone interviews | Not stated | 17 Nov |
 | [Deutsche Bank](companies/deutsche-bank-germany.md) | Deutsche Bank Graduate Programme (f/m/x) Technology, Data & Innovation 2027 | Frankfurt am Main and Berlin | 🟢 | July 2027 | Online assessment, then a selection day (Auswahltag) | Not stated | 17 Nov |
 | [Deutsche Bank](companies/deutsche-bank-germany.md) | Deutsche Bank Graduate Programme (f/m/x) in Berlin Technology Centre 2027 | Frankfurt am Main and Berlin | 🟢 | July 2027 | Online assessment, then a selection day (Auswahltag) | Not stated | 17 Nov |
+| [ZEISS](companies/zeiss-germany.md) | Werkstudent in Digital Operations – Data Analytics & Automation (m/w/x) | Munich | 🟢 | – | Not stated | Not stated | 25 Dec |
 | [ZEISS](companies/zeiss-germany.md) | Internship / Working Student – Physics Simulation for Medical Soft-Body Modeling (f/m/x) | Karlsruhe | 🟢 | – | Apply with CV and transcript | Not stated | 20 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Internship – Robotics for Medical Applications & Robot-Assisted Surgery (f/m/x) | Karlsruhe | 🟢 | – | Apply with CV and transcript | Not stated | 20 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Internship in EEG & fNIRS Data Acquisition and (Pre-)Processing (f/m/x) | Karlsruhe | 🟢 | – | See the company page | You can apply to as many roles as you like with the same candidate profile. After you withdraw an application you cannot apply again to that role with the same profile; the recruiting team has to reactivate it. | 19 Nov |
@@ -965,6 +967,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia | Sophia Antipolis | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| The Core Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| FICC and Equities (Sales and Trading) Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
+| [Airbus](companies/airbus-toulouse.md) | STAGE 2027 Déploiement de l'Intelligence Artificielle sur un site de production | Le Bourget | 🟢 | January 2027 | Not stated | Not stated | 25 Dec |
+| [Airbus](companies/airbus-toulouse.md) | Stage 2027 - Développement Digitalisation et industrie 4.0 (H/F) | Le Bourget | 🟢 | February 2027 | Not stated | Not stated | 25 Dec |
+| [Airbus](companies/airbus-toulouse.md) | Stage 2027 - Développement d’un outil de modélisation des risques industriels (All Gender) | Issy-les-Moulineaux | 🟢 | January 2027 | Technical interview and HR interview. | Not stated | 25 Dec |
 | [Airbus](companies/airbus-toulouse.md) | Stage 2027 – IA & Optimisation des Process en Développement Logiciel (H/F) | Élancourt | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Airbus](companies/airbus-toulouse.md) | STAGE 2027 - Stage en Observabilité & Health Checks sur Infrastructure Kubernetes (h/f) | Élancourt | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Airbus](companies/airbus-toulouse.md) | STAGE 2027 - Ingénieur(e) FPGA & IA Embarquée – Spatial (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 1 Dec |
@@ -1321,6 +1326,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Stripe](companies/stripe-barcelona.md) | Software Engineer, New Grad - Frontend | Barcelona | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Datadog](companies/datadog-madrid.md) | Software Engineering Intern | Madrid | 🟢 | February 2027 | Not stated | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-madrid.md) | AI and Data Intern | Las Rozas, Madrid | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [HP](companies/hp-barcelona.md) | Business Intelligence & Data Analytics Intern | Sant Cugat del Vallès | 🟢 | February 2027 | Not stated | Not stated | 25 Dec |
 | [HP](companies/hp-barcelona.md) | Graduate Software Robotics Engineer | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [HP](companies/hp-barcelona.md) | Data Analytics & Automation Intern | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [HP](companies/hp-barcelona.md) | Data & AI Intern - Intelligent Operations | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 29 Nov |
@@ -1435,6 +1441,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-krakow.md) | Student Internship - Master Data Cross Domain Service | Kraków | 🟢 | – | See the company page | If ABB can't match you to an internship within 6 months, your application is rejected; you are welcome to apply again. | 24 Nov |
 | [Visa](companies/visa-warsaw.md) | Data Analytics Graduate | Warsaw | 🟢 | – | See the company page | Not stated | 4 Dec |
 | [Visa](companies/visa-warsaw.md) | Software Engineer Intern | Warsaw | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Accenture](companies/accenture-poland.md) | Cloud Operations & Database Administration Intern (She/He/They) | Warsaw | 🟢 | – | Not stated | Yes, you can reapply; after a failed online test you wait at least 90 days to take it again, even for another role. | 25 Dec |
+| [Accenture](companies/accenture-poland.md) | Rust Developer Internship Program (She/He/They) | Wrocław | 🟢 | January 2027 | Not stated | Yes, you can reapply; after a failed online test you wait at least 90 days to take it again, even for another role. | 25 Dec |
 | [Accenture](companies/accenture-poland.md) | iOS Developer Internship Program (She/He/They) | Warsaw | 🟢 | – | Not stated | Yes, you can reapply; after a failed online test you wait at least 90 days to take it again, even for another role. | 22 Dec |
 | [Accenture](companies/accenture-poland.md) | Cloud Infrastructure & DevOps Internship Program (He/She/They) | Warsaw | 🟢 | – | Not stated | Yes, you can reapply; after a failed online test you wait at least 90 days to take it again, even for another role. | 22 Dec |
 | [Accenture](companies/accenture-poland.md) | Java Developer Internship Program (She/He/They) | Warsaw | 🟢 | – | See the company page | Yes. Accenture’s hiring page says “you’re welcome to reapply”, and each role needs a new application. If you fail the online test, you must wait at least 90 days before you take the same test again, even for another role. | 22 Dec |
@@ -1453,8 +1461,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Snowflake](companies/snowflake-warsaw.md) | Software Engineer Intern AI/ML - Warsaw (2027) | Warsaw | 🟢 | – | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
 | [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | Warsaw | 🔴 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 24 Dec |
 | [Snowflake](companies/snowflake-warsaw.md) | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | Warsaw | 🟢 | Summer 2027, dates flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Cisco](companies/cisco-krakow.md) | Software Engineer Intern (Frontend) | Kraków | 🟢 | July 2027 | Not stated | Not stated | 25 Dec |
+| [Cisco](companies/cisco-krakow.md) | Software Engineer Intern (Backend) | Kraków | 🟢 | July 2027 | Not stated | Not stated | 25 Dec |
 
-18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+19 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="austria"></a>
 ## 🇦🇹 Austria

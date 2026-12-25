@@ -762,6 +762,20 @@ export const es: Company[] = [
     careersUrl: "https://jobs.hp.com/",
     roles: [
       {
+        title: "Business Intelligence & Data Analytics Intern",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "February 2027",
+        duration: "4 to 12 months",
+        eligibility: "Bachelor's or master's student in computer science, engineering, statistics, data science or similar who can sign an internship agreement with the university; some SQL or Python; Power BI or Tableau.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522",
+        checked: "2026-12-25",
+      },
+      {
         title: "Graduate Software Robotics Engineer",
         kind: "Graduate",
         field: "Software",

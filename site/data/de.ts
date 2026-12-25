@@ -2311,6 +2311,22 @@ export const de: Company[] = [
     careersUrl: "https://www.zeiss.com/career/de/standorte/deutschland/berufseinstieg/studierende.html",
     roles: [
       {
+        title: "Werkstudent in Digital Operations – Data Analytics & Automation (m/w/x)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Student of computer science, business informatics, data science or similar; first experience with Power BI, ideally Python; good English, German a plus.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Mnchen/Werkstudent-in-Digital-Operations---Data-Analytics---Automation--m-w-x-_JR_1055983",
+        checked: "2026-12-25",
+        city: "Munich",
+        language: "German",
+      },
+      {
         title: "Internship / Working Student – Physics Simulation for Medical Soft-Body Modeling (f/m/x)",
         kind: "Internship",
         field: "Other tech",
