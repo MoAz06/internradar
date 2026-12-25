@@ -8,7 +8,7 @@ Careers page: https://jobs.eu.lever.co/prima
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
 | Math, Physics & Engineering Graduates | Open, no deadline listed | Not stated | Not stated | Strong academic background in maths, physics, engineering, data science, computer science or statistics; statistics and probability; fluent English. Python and machine learning are nice to have. | [link](https://jobs.eu.lever.co/prima/7235919b-0049-4a96-8b1f-8c3650a1c823) | 2026-12-13 |
-| Junior Software Engineer | Open, no deadline listed | Not stated | Not stated | Programming foundations in any language and an interest in data, software and ML from coursework, projects or your own work. Python, Spark or Airflow are nice to have. | [link](https://jobs.eu.lever.co/prima/84e32198-04ec-478c-801f-d0aa97b28a7d) | 2026-12-13 |
+| Junior Software Engineer | The posting was taken down by 23 Dec 2026 | Not stated | Not stated | Programming foundations in any language and an interest in data, software and ML from coursework, projects or your own work. Python, Spark or Airflow are nice to have. | [link](https://jobs.eu.lever.co/prima/84e32198-04ec-478c-801f-d0aa97b28a7d) | 2026-12-25 |
 
 ## Process, as the company describes it
 

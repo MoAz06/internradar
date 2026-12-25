@@ -7,7 +7,7 @@ Careers page: https://jobs.sap.com/en/students-and-graduates/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Master of Science (M.Sc.) (m/w/d) Start 2027 Standort München (STAR) | Reviewed on a rolling basis, apply early | 1 March 2027 | 2 years | Bachelor's with GPA 2.5 or better (German scale); admitted to or enrolled at TUM in a listed master's such as Informatics or Data Engineering and Analytics; excellent English | [link](https://careers.sap.com/job/Garching-bei-M%C3%BCnchen-%28Munich%29-Master-of-Science-%28M_Sc_%29-%28mwd%29-Start-2027-Standort-M%C3%BCnchen-%28STAR%29-85748/1443075833/) | 2026-11-17 |
+| Master of Science (M.Sc.) (m/w/d) Start 2027 Standort München (STAR) | The posting was taken down by 23 Dec 2026 | 1 March 2027 | 2 years | Bachelor's with GPA 2.5 or better (German scale); admitted to or enrolled at TUM in a listed master's such as Informatics or Data Engineering and Analytics; excellent English | [link](https://careers.sap.com/job/Garching-bei-M%C3%BCnchen-%28Munich%29-Master-of-Science-%28M_Sc_%29-%28mwd%29-Start-2027-Standort-M%C3%BCnchen-%28STAR%29-85748/1443075833/) | 2026-12-25 |
 | Master of Science (M.Sc.) (m/w/d) Start 2027 Standort Dresden (STAR) | Processed as they come in, no fixed application period | 1 March 2027 | 2 years | Bachelor's with grade average 2.5 or better; admitted to or enrolled in a TU Dresden master's such as Computer Science or Computational Modeling and Simulation; excellent English | [link](https://careers.sap.com/job/Dresden-Master-of-Science-%28M_Sc_%29-%28mwd%29-Start-2027-Standort-Dresden-%28STAR%29-01067/1443081033/) | 2026-11-17 |
 
 ## Process, as the company describes it

@@ -381,7 +381,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Lloyds Banking Group](companies/lloyds-banking-group-leeds.md) | Cyber Security Engineer Graduate Scheme | Leeds | 🟢 until 29 Nov | – | 130-minute online assessment, job insight assessment, virtual assessment day | One application per year | 18 Nov |
 | [HSBC](companies/hsbc-sheffield.md) | Engineering - Graduate | Sheffield and London | 🔴 | 26 July 2027 | Not stated | Not stated | 17 Dec |
 | [HSBC](companies/hsbc-sheffield.md) | Data Analyst - Quantitative Finance - Internship | Sheffield and London | 🔴 | 21 June 2027 | Not stated | Not stated | 17 Dec |
-| [BAE Systems](companies/bae-systems-frimley.md) | Graduate Software Engineer (Graduate Digital Intelligence Software Engineer) | Frimley | 🟢 | 6 September 2027 | Not stated | Not stated | 17 Nov |
+| [BAE Systems](companies/bae-systems-frimley.md) | Graduate Software Engineer (Graduate Digital Intelligence Software Engineer) | Frimley | 🔴 | 6 September 2027 | Not stated | Not stated | 25 Dec |
 | [BAE Systems](companies/bae-systems-frimley.md) | Graduate Software Engineer (Graduate Naval Ships Software Engineer) | Frimley | 🔴 | 6 September 2027 | Not stated | Not stated | 4 Dec |
 | [Databricks](companies/databricks-london.md) | Software Engineering Intern (2027 Start) - London | London | 🟢 | Summer 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [Databricks](companies/databricks-london.md) | Software Engineer - New Grad (2027 Start) - London | London | 🟢 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
@@ -495,7 +495,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TTP](companies/ttp-cambridge.md) | Graduate Consultant - Cyber / AI - 2027 | Melbourn, near Cambridge | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [TTP](companies/ttp-cambridge.md) | Graduate Consultant - Software Engineering - 2027 | Melbourn, near Cambridge | 🔴 | – | See the company page | Not stated | 11 Dec |
 | [TTP](companies/ttp-cambridge.md) | Summer Internship - Cyber / AI Consultant - 2027 | Melbourn, near Cambridge | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [TTP](companies/ttp-cambridge.md) | Summer Internship - Software Engineering Consultant - 2027 | Melbourn, near Cambridge | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [TTP](companies/ttp-cambridge.md) | Summer Internship - Software Engineering Consultant - 2027 | Melbourn, near Cambridge | 🔴 | – | See the company page | Not stated | 25 Dec |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Electronic Engineer - Cambridge | Melbourn | 🔴 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 11 Dec |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Graduate - Digital (Digital & Data) Analyst - London | London | 🔴 | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 11 Dec |
 | [PA Consulting](companies/pa-consulting-uk.md) | 2027 Summer Internship - Digital (Digital Trust & Cyber Security) - London | London | 🟢 until 30 Nov | – | See the company page | You can apply for only one early careers role. If you are rejected at any stage “you will need to wait six months before applying for another role”. | 25 Nov |
@@ -507,7 +507,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Wayve](companies/wayve-london.md) | Research Scientist Intern - Reward Models & Reinforcement Learning | London | 🔴 | – | Recruiter call, programming interview, ML research interview, values interview | Not stated | 19 Dec |
 | [Wayve](companies/wayve-london.md) | Intern, FORGE | London | 🟢 | – | Recruiter call, programming interview, domain interview, values interview | Not stated | 13 Dec |
 | [Prima](companies/prima-london.md) | Math, Physics & Engineering Graduates | London | 🟢 | – | Not stated | Not stated | 13 Dec |
-| [Prima](companies/prima-london.md) | Junior Software Engineer | London | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Prima](companies/prima-london.md) | Junior Software Engineer | London | 🔴 | – | Not stated | Not stated | 25 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-edinburgh.md) | Internship (6 - 7month) - ML&AI for Image Defect search and management | Edinburgh | 🟢 | – | Not stated | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-edinburgh.md) | Product Validation AI Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-edinburgh.md) | Internship (6-7 month) – Hardware deployment, verification & security of ML/AI models | Edinburgh | 🟢 | – | See the company page | Not stated | 16 Dec |
@@ -541,7 +541,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Data Management Fertigung | Abstatt | 🟢 | – | Not stated | Not stated | 16 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Data Management Fertigung | Immenstadt im Allgäu | 🟢 | – | Not stated | Not stated | 16 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Data Science im Qualitätsmanagement | Stuttgart | 🔴 | – | Not stated | Not stated | 21 Dec |
-| [Bosch](companies/bosch.md) | Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung | Reutlingen | 🟢 | From March 2027 | Not stated | Not stated | 16 Dec |
+| [Bosch](companies/bosch.md) | Pflichtpraktikum in der eBike Batterie Hardware und Software-Entwicklung | Reutlingen | 🔴 | From March 2027 | Not stated | Not stated | 25 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Fertigungsausführung KI-Entwicklung | Bühl | 🟢 | – | Not stated | Not stated | 16 Dec |
 | [Bosch](companies/bosch.md) | Praktikum in der fertigungsnahen Softwareintegration, Bildverarbeitung und Prozessbetreuung | Reutlingen | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [Bosch](companies/bosch.md) | Internship IoT, Software & GenAI | Munich | 🟢 | – | See the company page | Not stated | 16 Dec |
@@ -664,7 +664,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Scalable Capital](companies/scalable-capital-munich.md) | Internship Quantitative Trading (Market Making) (m/f/x) | Munich | 🟢 | – | See the company page | Scalable says you can reapply for future openings. For a position you were already rejected for, it would “generally recommend to wait at least 6 months before applying again”. | 23 Dec |
 | [Scalable Capital](companies/scalable-capital-munich.md) | Internship - AI/ML Engineering (m/f/x), Munich | Munich and Berlin | 🔴 | – | Initial interview, optional test assignment, final interview (30-60 min) | Wait at least 6 months before reapplying for a role you were rejected for | 26 Nov |
 | [Scalable Capital](companies/scalable-capital-munich.md) | Internship - AI/ML Engineering (m/f/x), Berlin | Munich and Berlin | 🔴 | – | Initial interview, optional test assignment, final interview (30-60 min) | Wait at least 6 months before reapplying for a role you were rejected for | 26 Nov |
-| [SAP](companies/sap-germany.md) | Master of Science (M.Sc.) (m/w/d) Start 2027 Standort München (STAR) | Garching bei München and Dresden | 🟢 rolling | 1 March 2027 | Cover letter, CV and two most recent transcripts | Not stated | 17 Nov |
+| [SAP](companies/sap-germany.md) | Master of Science (M.Sc.) (m/w/d) Start 2027 Standort München (STAR) | Garching bei München and Dresden | 🔴 | 1 March 2027 | Cover letter, CV and two most recent transcripts | Not stated | 25 Dec |
 | [SAP](companies/sap-germany.md) | Master of Science (M.Sc.) (m/w/d) Start 2027 Standort Dresden (STAR) | Garching bei München and Dresden | 🟢 rolling | 1 March 2027 | Cover letter, CV and the last two school and study certificates | Not stated | 17 Nov |
 | [Rohde & Schwarz](companies/rohde-schwarz-munich.md) | Intern Artificial Intelligence & Machine Learning (m/f/d) | München | 🟢 | As early as possible | Apply online with the reference number | Not stated | 17 Nov |
 | [Rohde & Schwarz](companies/rohde-schwarz-munich.md) | Intern DevOps Automation (m/f/d) | München | 🟢 | As early as possible | Apply online with the reference number | Not stated | 17 Nov |
@@ -673,7 +673,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [CARIAD (Volkswagen Group)](companies/cariad-ingolstadt.md) | Internship - App Store & Companion App Development (m/f/d) | Ingolstadt | 🟢 | – | Online application, a technical assessment for some roles, then a technical interview and an HR interview | Not stated | 17 Nov |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Pflichtpraktikum – Production IT und Cybersecurity | Villingen-Schwenningen | 🟢 | March 2027 | Not stated | Not stated | 16 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme | Villingen-Schwenningen | 🟢 | March 2027 | Not stated | Not stated | 16 Dec |
-| [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - Datenanalyse / Innovationsmanagement | Regensburg | 🟢 | From February 2027 | Not stated | Not stated | 11 Dec |
+| [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - Datenanalyse / Innovationsmanagement | Regensburg | 🔴 | From February 2027 | Not stated | Not stated | 25 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - System-Test bzw. System-Integration von High Performance Computern | Regensburg | 🔴 | – | See the company page | Not stated | 19 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - Analyse Entwicklungsbereich Fahrerassistenzsysteme | Ingolstadt | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [AUMOVIO (former Continental Automotive)](companies/aumovio-ingolstadt.md) | Praktikum - Optoelektronik & digitale Signalverarbeitung | Ingolstadt | 🟢 | – | See the company page | Not stated | 11 Dec |

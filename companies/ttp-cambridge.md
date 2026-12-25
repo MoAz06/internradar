@@ -12,7 +12,7 @@ Careers page: https://www.ttp.com/careers/early-careers
 | Graduate Consultant - Cyber / AI - 2027 | Open, no deadline listed |  |  |  | [link](https://jobs.smartrecruiters.com/TTP1/744000149036450) | 2026-11-25 |
 | Graduate Consultant - Software Engineering - 2027 | The posting was taken down by 9 Dec 2026 |  |  |  | [link](https://jobs.smartrecruiters.com/TTP1/744000149037789) | 2026-12-11 |
 | Summer Internship - Cyber / AI Consultant - 2027 | Open, no deadline listed |  |  |  | [link](https://jobs.smartrecruiters.com/TTP1/744000153148930) | 2026-11-25 |
-| Summer Internship - Software Engineering Consultant - 2027 | Open, no deadline listed |  |  |  | [link](https://jobs.smartrecruiters.com/TTP1/744000149038758) | 2026-11-25 |
+| Summer Internship - Software Engineering Consultant - 2027 | The posting was taken down by 23 Dec 2026 |  |  |  | [link](https://jobs.smartrecruiters.com/TTP1/744000149038758) | 2026-12-25 |
 
 ## Process, as the company describes it
 
