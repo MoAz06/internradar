@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1443-blue) ![checked](https://img.shields.io/badge/last%20checked-25%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1444-blue) ![checked](https://img.shields.io/badge/last%20checked-25%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -960,6 +960,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Thales](companies/thales-velizy.md) | STAGE - Innovation et évaluation Cyber - F/H | Vélizy-Villacoublay | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Thales](companies/thales-velizy.md) | STAGE - Développeur JAVA full stack et migration cloud AWS - F / H | Grenoble | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Thales](companies/thales-velizy.md) | STAGE – Cellule Data, KPIs & Reporting – H/F | Vélizy-Villacoublay | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France | Issy-les-Moulineaux or Lannion | 🟢 | From January 2027 | Not stated | Not stated | 25 Dec |
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - CHERI-Based Prototype for Root of Trust Security -  6 months, Sophia | Sophia Antipolis | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern- AI-Driven Power Modeling for Evaluating Power Consumption in NoC IP Architectures - 6 months, Guyancourt | Guyancourt | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg | Strasbourg | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 19 Nov |

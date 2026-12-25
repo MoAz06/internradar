@@ -1481,7 +1481,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Création d'outils automatisés pour l'analyse de données F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173907019":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
   "stmicroelectronics-france|STAGE - Développement Banc de Test Intelligent - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173907153":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
   "stmicroelectronics-france|STAGE - Développement d'algorithmes prédictifs pour TPMs F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173606119":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
-  "stmicroelectronics-france|STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173904140":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]}
+  "stmicroelectronics-france|STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173904140":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "qualcomm-sophia-antipolis|FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France|https://careers.qualcomm.com/careers/job/446721911135":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]}
 };
 
 /** Per company slug: the day it was added. */

@@ -1783,6 +1783,21 @@ export const fr: Company[] = [
     careersUrl: "https://careers.qualcomm.com/careers?query=intern&location=France",
     roles: [
       {
+        title: "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From January 2027",
+        duration: "6 months",
+        eligibility: "Master's or PhD student in electrical, communication or computer engineering or computer science; radio communication and signal processing; C/C++, MATLAB or Python.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://careers.qualcomm.com/careers/job/446721911135",
+        checked: "2026-12-25",
+        city: "Issy-les-Moulineaux or Lannion",
+      },
+      {
         title: "FY27 Intern - CHERI-Based Prototype for Root of Trust Security -  6 months, Sophia",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -1879,6 +1894,7 @@ export const fr: Company[] = [
       { url: "https://careers.qualcomm.com/careers/job/446722029766", checked: "2026-11-19" },
       { url: "https://careers.qualcomm.com/careers/job/446721986397", checked: "2026-11-19" },
       { url: "https://careers.qualcomm.com/careers/job/446721901932", checked: "2026-11-19" },
+      { url: "https://careers.qualcomm.com/careers/job/446721911135", checked: "2026-12-25" },
     ],
   },
   {

@@ -7,6 +7,7 @@ Careers page: https://careers.qualcomm.com/careers?query=intern&location=France
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France | Open, no deadline listed | From January 2027 | 6 months | Master's or PhD student in electrical, communication or computer engineering or computer science; radio communication and signal processing; C/C++, MATLAB or Python. | [link](https://careers.qualcomm.com/careers/job/446721911135) | 2026-12-25 |
 | FY27 Intern - CHERI-Based Prototype for Root of Trust Security -  6 months, Sophia | Open, no deadline listed |  | 6 months | Pursuing an MS/PhD or engineering programme in computer science, computer engineering or related fields. | [link](https://careers.qualcomm.com/careers/job/446721986397) | 2026-11-20 |
 | FY27 Intern- AI-Driven Power Modeling for Evaluating Power Consumption in NoC IP Architectures - 6 months, Guyancourt | The posting was taken down by 3 December 2026 |  | 6 months |  | [link](https://careers.qualcomm.com/careers/job/446721854346) | 2026-12-03 |
 | FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446721901932) | 2026-11-19 |
@@ -43,5 +44,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.qualcomm.com/careers/job/446722029766 checked 2026-11-19
 - https://careers.qualcomm.com/careers/job/446721986397 checked 2026-11-19
 - https://careers.qualcomm.com/careers/job/446721901932 checked 2026-11-19
+- https://careers.qualcomm.com/careers/job/446721911135 checked 2026-12-25
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
