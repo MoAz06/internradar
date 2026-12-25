@@ -1478,7 +1478,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "accenture-poland|Rust Developer Internship Program (She/He/They)|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Wroclaw-Dominikanski-Center/Rust-Developer-Internship-Program--She-He-They-_R00383723-1":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
   "cisco-krakow|Software Engineer Intern (Frontend)|https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Frontend-_2034846":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
   "cisco-krakow|Software Engineer Intern (Backend)|https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Software-Engineer-Intern--Backend-_2034845":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
-  "stmicroelectronics-france|STAGE - Création d'outils automatisés pour l'analyse de données F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173907019":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]}
+  "stmicroelectronics-france|STAGE - Création d'outils automatisés pour l'analyse de données F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173907019":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "stmicroelectronics-france|STAGE - Développement Banc de Test Intelligent - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173907153":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]}
 };
 
 /** Per company slug: the day it was added. */

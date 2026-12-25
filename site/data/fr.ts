@@ -5023,6 +5023,21 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Développement Banc de Test Intelligent - F/H",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "6 months",
+        eligibility: "Bac+5 student in electronics with a good basis in AI; circuit design and layout (KiCad), Python and lab measurements.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907153",
+        checked: "2026-12-25",
+        city: "Toulouse",
+      },
+      {
         title: "STAGE - Création d'outils automatisés pour l'analyse de données F/H",
         kind: "Internship",
         field: "Data and AI",
@@ -5897,6 +5912,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173633662", checked: "2026-12-18" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781622", checked: "2026-12-21" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907019", checked: "2026-12-25" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907153", checked: "2026-12-25" },
     ],
   },
   {
