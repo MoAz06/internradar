@@ -7,6 +7,7 @@ Careers page: https://jobs.infineon.com/careers?location=Austria
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship - System Engineering (f/m/div) | Open, no deadline listed | Not stated | At least 12 months | Student of automation technology, information technology, mechatronics or similar; programming; fluent English or German. | [link](https://jobs.infineon.com/careers/job/563808972642537) | 2026-12-26 |
 | Internship - R&D Data Management (f/m/div) | Open, no deadline listed | Not stated | At least 1 year, part time | Student in electrical engineering, informatics, software development, microelectronics, physics or similar; Python and SQL, Git a plus. | [link](https://jobs.infineon.com/careers/job/563808972452538) | 2026-12-18 |
 | Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.infineon.com/careers/job/563808972543737) | 2026-12-17 |
 | Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div) | Open, no deadline listed |  | 12 months |  | [link](https://jobs.infineon.com/careers/job/563808971118853) | 2026-12-11 |

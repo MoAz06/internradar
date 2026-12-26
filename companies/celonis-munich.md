@@ -7,6 +7,7 @@ Careers page: https://careers.celonis.com/early-careers/entry-level/galaxy-gradu
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student - Query Engine / Database Systems | Open, no deadline listed | Not stated | Not stated | Master's student in computer science, databases or similar; strong basis in database systems or parallel computing; C++, Java or Python a plus; very good English. | [link](https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003) | 2026-12-26 |
 | Associate Deployment Engineer - Galaxy Graduate Program | The posting was taken down by 5 Dec 2026 | 1 February 2027 | 12 months | Recent graduate or final-year student in CS, Data Science, Engineering or similar; native or proficient English and German | [link](https://job-boards.greenhouse.io/celonis/jobs/7627719003) | 2026-12-06 |
 
 ## Process, as the company describes it

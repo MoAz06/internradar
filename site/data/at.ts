@@ -113,6 +113,20 @@ export const at: Company[] = [
     careersUrl: "https://jobs.infineon.com/careers?location=Austria",
     roles: [
       {
+        title: "Internship - System Engineering (f/m/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "At least 12 months",
+        eligibility: "Student of automation technology, information technology, mechatronics or similar; programming; fluent English or German.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.infineon.com/careers/job/563808972642537",
+        checked: "2026-12-26",
+      },
+      {
         title: "Internship - R&D Data Management (f/m/div)",
         kind: "Internship",
         field: "Data and AI",

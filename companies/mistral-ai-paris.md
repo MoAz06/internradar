@@ -7,6 +7,7 @@ Careers page: https://mistral.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Applied Scientist (Internship), EMEA | Open, no deadline listed | Not stated | At least 6 months preferred | Expert in PyTorch or JAX with clean Python code; a master's or PhD in progress is a plus; you need the right to work in France or the UK. | [link](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | 2026-12-26 |
 | AI Scientist - Physics Models (Internship, Masters or Phd) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) | 2026-11-25 |
 | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) | 2026-11-25 |
 | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | The posting was taken down by 16 Dec 2026 | Not stated | 6 months | Pursuing a degree in AI, data science or a related field at a tier 1 school or university; internship only in France | [link](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) | 2026-12-17 |

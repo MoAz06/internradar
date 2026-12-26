@@ -7,6 +7,8 @@ Careers page: https://www.shell.com/careers/about-careers-at-shell/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Digital Intern | Open, no deadline listed | Not stated | At least 4 months | Master's student in data science, computer science, engineering, maths or similar; can be a master's thesis. | [link](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam---Weena/Digital-Intern_R216971) | 2026-12-26 |
+| Automation Intern | Open, no deadline listed | Not stated | At least 6 months | Master's student in engineering, robotics, automation or similar; not for a thesis. | [link](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam---Weena/Automation-Intern_R216972) | 2026-12-26 |
 | Shell Graduate Programme 2027 - Netherlands | Posted 6 November 2026, no closing date shown | May or November 2027 | 3 years | Graduated before day one; Master's or PhD in the Netherlands within the last three years; less than three years of relevant work experience; live in the Netherlands | [link](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam/Shell-Graduate-Programme-2027---Netherlands_R205055) | 2026-11-17 |
 | Shell Assessed Internship Programme 2027 - Netherlands | Posted 10 September 2026, no closing date shown | Not stated | 3-12 months | Studying towards a Master's in the Netherlands (WO level); lawfully authorized to work in the country you apply in | [link](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Amsterdam/Shell-Assessed-Internship-Programme-2027---Netherlands_R205052) | 2026-11-17 |
 

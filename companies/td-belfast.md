@@ -7,6 +7,7 @@ Careers page: https://careers.td.com/student-new-grads/early-talent-programs/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027 Technology Industry Placement – Belfast (12 Month Placement) | Open, no deadline listed | July 2027 | 12 months | Student in computer science, software or data engineering, AI or similar with a placement year; programming basics; right to work in the UK. | [link](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160) | 2026-12-26 |
 | 2027 Summer Internship - Technology | Closes 13 Dec 2026 | 21 June 2027 | 10 weeks |  | [link](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Summer-Internship---Technology_R_1518241) | 2026-11-25 |
 | 2027 Technology Graduate Programme | Closes 13 Dec 2026 | July 2027 | 12 months |  | [link](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Graduate-Programme_R_1518242) | 2026-11-25 |
 

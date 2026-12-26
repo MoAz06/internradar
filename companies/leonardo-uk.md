@@ -7,6 +7,7 @@ Careers page: https://careers.uk.leonardo.com/gb/en/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate Product Security Advisor | Open, no deadline listed | Not stated | 12 or 18 months | At least a 2:1, or a master's or PhD, in engineering or cyber security; UK security clearance checks. | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-Product-Security-Advisor_R0036126) | 2026-12-26 |
 | Industrial Placement Detector IC Design | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Southampton/Industrial-Placement-Detector-IC-Design_R0034267) | 2026-12-23 |
 | Graduate RF / Microwave Engineer | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-RF---Microwave-Engineer_R0034562) | 2026-12-23 |
 | Graduate Detector IC Design Engineer | Open, no deadline listed |  | Not stated |  | [link](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Southampton/Graduate-Detector-IC-Design-Engineer_R0034823) | 2026-12-23 |

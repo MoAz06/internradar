@@ -762,6 +762,20 @@ export const es: Company[] = [
     careersUrl: "https://jobs.hp.com/",
     roles: [
       {
+        title: "Graduate Electrical Engineer",
+        kind: "Graduate",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Graduated in 2026 in electrical, electronics or telecom engineering, physics or similar; electronic design basics, C or scripting; strong English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Electrical-Engineer_UNI4620-1",
+        checked: "2026-12-26",
+      },
+      {
         title: "Business Intelligence & Data Analytics Intern",
         kind: "Internship",
         field: "Data and AI",
@@ -1323,6 +1337,45 @@ export const es: Company[] = [
     notes: [
       "The Madrid internship is in Marvell's Virtual Platforms team, which builds functional simulations of system-on-chip designs.",
       "It is for master's students in computer science, electronics or telecommunications engineering at a Spanish university.",
+    ],
+  },
+  {
+    slug: "roche-sant-cugat",
+    name: "Roche",
+    country: "ES",
+    city: "Sant Cugat del Vallès",
+    careersUrl: "https://careers.roche.com/es/es",
+    roles: [
+      {
+        title: "Digital Enablement – Procurement (AI & Automation) Intern",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "Not stated",
+        eligibility: "Bachelor's, master's or PhD in IT, data science or similar, finished in the last three years; hands-on AI or scripting; the right to work in Spain.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131",
+        checked: "2026-12-26",
+      },
+    ],
+    process: [
+      "You apply online through the posting. It doesn't describe the interview stages or give a deadline.",
+    ],
+    reapply: "Not stated",
+    pay: [
+      "Pay: the posting gives an expected salary of 30,000 for this position, before the final offer.",
+    ],
+    reports: [],
+    sources: [
+      { url: "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131", checked: "2026-12-26" },
+      { url: "https://roche.wd3.myworkdayjobs.com/roche-ext", checked: "2026-12-26" },
+    ],
+    notes: [
+      "For graduates: you need a completed degree from the last three years (five for candidates with a disability) and full authorization to work in Spain.",
+      "The work is building and testing AI agents, automation and prototypes for the procurement team of Roche Diagnostics.",
     ],
   },
 ];

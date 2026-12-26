@@ -190,6 +190,15 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Stage : Ingénieur/e Système – Défense & Sécurité - Le Plessis-Robinson",
     "Stage : Ingénieur/e plateforme IP V6 – Défense & Sécurité - Le Plessis-Robinson",
     "Stage Ingénieur(e) Urbanisation SI - DSI - Annecy",
+    // databases, cryptography, photonics, hardware-in-the-loop and research titles, left out up to 26 December 2026
+    "Working Student - Query Engine / Database Systems",
+    "Cryptography Intern",
+    "Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation",
+    "Applied Scientist (Internship), EMEA",
+    "FY27 Intern - V&M HW  - 3 - 6  months, Cambridge",
+    "STAGE - Validation de la carte mère HIL F/H",
+    "Internship - High-speed III-V/Si photonic subsystems",
+    "Service Automation Intern",
     // on the list already
     "SoC Physical Design Intern (m/f/d)",
     "STAGE – Ingénieur logiciel (F/H)",

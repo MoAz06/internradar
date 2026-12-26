@@ -7,6 +7,7 @@ Careers page: https://careers.qualcomm.com/careers?query=intern&location=United%
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - V&M HW - 3 - 6 months, Cambridge | Open, no deadline listed | Not stated | 3 to 6 months | Bachelor's student or higher in engineering, computer science or similar; circuit design and measurement basics; PCB design and Python a plus. | [link](https://careers.qualcomm.com/careers/job/446721846554) | 2026-12-26 |
 | FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722069792) | 2026-12-11 |
 | FY27 Intern - GPU Formal Engineer - 6 months, Cambridge | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722595202) | 2026-12-10 |
 | FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722594015) | 2026-12-10 |

@@ -7,6 +7,7 @@ Careers page: https://jobs.hp.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Cryptography Intern | Open, no deadline listed | Not stated | 6 months | PhD, master's or possibly bachelor's student in a relevant subject, with expertise in theoretical or applied cryptography. | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Cryptography-Intern_UNI3784-2) | 2026-12-26 |
 | Software Security Research Intern | Open, no deadline listed |  | 6 months |  | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Software-Security-Research-Intern_UNI3785-1) | 2026-12-23 |
 | Browser Software Engineer Intern | Open, no deadline listed |  | 12 months |  | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Cambridge-Cambridgeshire-United-Kingdom/Browser-Software-Engineer-Intern_3160410-1) | 2026-11-24 |
 

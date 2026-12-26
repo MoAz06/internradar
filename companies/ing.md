@@ -7,6 +7,7 @@ Careers page: https://careers.ing.com/en/nl-working-in-the-netherlands-early-car
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation | Open, no deadline listed | Not stated | At least 6 months | Master's student enrolled at a Dutch university (or an EU one with an EU passport); Python, machine learning, statistics and linear algebra. | [link](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Robust-and-Stable-Evidence-Retrieval-in-Retrieval-Augmented-Generation_REQ-10126422) | 2026-12-26 |
 | Internship - Generative AI Product Testing | Open, no deadline listed |  | Not stated |  | [link](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496) | 2026-12-23 |
 | Internship Model Validation, Agentic AI & Data Science Research | Open, no deadline listed |  | Not stated |  | [link](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686) | 2026-12-23 |
 | Tech Class | Page says the application phase is closed | 1 September 2026 | Not stated | Tech graduates | [link](https://careers.ing.com/en/nl-working-in-the-netherlands-techclass) | 2026-11-16 |

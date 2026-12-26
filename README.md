@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1445-blue) ![checked](https://img.shields.io/badge/last%20checked-26%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1475-blue) ![checked](https://img.shields.io/badge/last%20checked-26%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -87,6 +87,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Google](companies/google-amsterdam.md) | Student Researcher, 2027 | AMS | 🟢 until 13 Dec | – | CV plus English transcript; matched to research teams; reply can take 90+ days | Not stated | 16 Nov |
 | [Google](companies/google-amsterdam.md) | Product Deployment Engineer BS/MS, Intern - 2027 (English) | AMS | 🔴 | May, June or July 2027 | CV plus English transcript; reply can take 90+ days | Not stated | 3 Dec |
 | [Microsoft](companies/microsoft.md) | Cloud Solution Architecture Intern | Schiphol | 🟢 rolling | February 2027 | Virtual initial interview, then a final interview if selected | Not stated | 16 Nov |
+| [ING](companies/ing.md) | Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation | AMS | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [ING](companies/ing.md) | Internship - Generative AI Product Testing | AMS | 🟢 | – | See the company page | No waiting period is stated. The NL FAQ says you can apply to more than one role, and if you are not selected it encourages you to explore other matches. | 23 Dec |
 | [ING](companies/ing.md) | Internship Model Validation, Agentic AI & Data Science Research | AMS | 🟢 | – | See the company page | No waiting period is stated. The NL FAQ says you can apply to more than one role, and if you are not selected it encourages you to explore other matches. | 23 Dec |
 | [ING](companies/ing.md) | Tech Class | AMS | 🔴 | 1 September 2026 | CV, motivation letter and grade lists, screening, online technical assessment, digital selection day | Not stated | 16 Nov |
@@ -95,12 +96,15 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Rabobank](companies/rabobank.md) | Junior DevOps Engineer, Azure Platform Engineering (IT Early Career Program) | Utrecht | 🟢 until 20 Nov | Early January 2027 (estimated) | Assessment, at least 2 interview rounds (first online), reliability screening | Not stated | 16 Nov |
 | [Rabobank](companies/rabobank.md) | Data & Analytics Early Career Program | Utrecht | 🟡 Overview says soon open; no opening date given | 1 April 2027 | Apply, assessment, interview, case day, offer | Not stated | 16 Nov |
 | [Rabobank](companies/rabobank.md) | IT & Engineering Early Career Program | Utrecht | 🔴 | 1 April 2027 | Apply, assessment, interview, case day, security investigation, offer | Not stated | 16 Nov |
+| [Shell](companies/shell.md) | Digital Intern | Rotterdam | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [Shell](companies/shell.md) | Automation Intern | Rotterdam | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Shell](companies/shell.md) | Shell Graduate Programme 2027 - Netherlands | Rotterdam, The Hague, Pernis or Amsterdam | 🟢 | May or November 2027 | Virtual Job Tryout and On-Demand Interview, then a virtual case study and interview with two Shell employees | Repeat applications within 10 months follow the first result | 17 Nov |
 | [Shell](companies/shell.md) | Shell Assessed Internship Programme 2027 - Netherlands | Rotterdam, The Hague, Pernis or Amsterdam | 🟢 | – | Assessments, then a virtual case study with two Shell employees; CV in English plus a motivation letter | Repeat applications within 10 months follow the first result | 17 Nov |
 | [Nebius](companies/nebius.md) | Software Engineer (Early Talent) | AMS | 🔴 | Winter 2027 | Coding interviews are part of the process | Not stated | 11 Dec |
 | [Nebius](companies/nebius.md) | Site Reliability Engineer (SRE) - Early Talent | AMS | 🟢 | January 2027 | Nebius SRE interview page: three technical interviews, then a final interview | Not stated | 17 Nov |
 | [Mendix](companies/mendix.md) | Junior Front-end Developer | Rotterdam | 🟢 | – | Not stated on the posting; see the general process below | Not stated | 17 Nov |
 | [KPN](companies/kpn.md) | Tech & Data Young Talent Program | AMS | 🔴 | 1 March 2027 | Phone introduction, assessment, online first interview, then a second and sometimes third interview on site | Not stated | 23 Nov |
+| [Thales Nederland](companies/thales.md) | Stage: Testopstelling voor Vacuümtesten verbeteren en automatiseren | Hengelo | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Thales Nederland](companies/thales.md) | Internship / Graduation assignment: Software & Real-Time 3D Visualization | Hengelo | 🟢 | – | Apply online with your CV and motivation letter. | Not stated | 5 Dec |
 | [Thales Nederland](companies/thales.md) | Stage-/Afstudeeropdrachten- HBO/WO - computer science, software engineering - Sensor Platform Assignments | Hengelo | 🔴 | – | Apply online; name your chosen assignment in the motivation letter | Not stated | 10 Dec |
 | [Thales Nederland](companies/thales.md) | Stage-/afstudeeropdracht - HBO -Thales Naval Game - Game Developer | Hengelo | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -115,6 +119,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TNO](companies/tno-den-haag.md) | Internship, Operationalising a Mobile 3D Scanning Setup | Den Haag and Soesterberg | 🔴 | – | Apply with CV and cover letter, then an AIVD security screening of about 8 weeks | Not stated | 17 Dec |
 | [TNO](companies/tno-den-haag.md) | Graduation internship, MMIC/RFIC design | Den Haag and Soesterberg | 🔴 | – | Apply with CV and cover letter, then an AIVD security screening of about 8 weeks | Not stated | 25 Nov |
 | [TNO](companies/tno-den-haag.md) | TNO Traineeship | Den Haag and Soesterberg | 🟡 Closed now; applications for the next cohort open in spring 2027 | 1 September 2027 | CV, motivation letter and an assignment on your impact and learning goals | Not stated | 17 Nov |
+| [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Service Automation Intern | Eindhoven | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Sr. Intern, R&D | Eindhoven | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Intern assignment: Image quality improvement of direct detection cameras | Eindhoven | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Intern Software Engineer – AI Escalation Support | Eindhoven | 🟢 | – | Not stated | Not stated | 5 Dec |
 | [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | AI intern autonomous diagnostics | Eindhoven | 🟢 | – | See the company page | Not stated | 5 Dec |
 | [Thermo Fisher Scientific](companies/thermo-fisher-scientific-eindhoven.md) | Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science) | Eindhoven | 🟢 | – | See the company page | Not stated | 26 Nov |
@@ -397,6 +404,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Lloyds Banking Group](companies/lloyds-banking-group-chester.md) | Software Engineer Graduate Scheme | Chester | 🟢 until 28 Nov | – | 130-minute online assessment, job insight assessment, virtual assessment day | One application per year | 18 Nov |
 | [Cadence Design Systems](companies/cadence-edinburgh.md) | Digital Electronics Engineering Intern (3-6 months) | Edinburgh | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Cadence Design Systems](companies/cadence-edinburgh.md) | Intern Software Engineer, Summer 2027, Three Month Duration | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Leonardo](companies/leonardo-uk.md) | Graduate Product Security Advisor | Edinburgh or Luton | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Leonardo](companies/leonardo-uk.md) | Industrial Placement Detector IC Design | Southampton | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 23 Dec |
 | [Leonardo](companies/leonardo-uk.md) | Graduate RF / Microwave Engineer | Edinburgh | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 23 Dec |
 | [Leonardo](companies/leonardo-uk.md) | Graduate Detector IC Design Engineer | Southampton | 🟢 | – | See the company page | Not stated for graduates, placements or summer roles. For apprenticeships Leonardo UK says: “If I am unsuccessful can I apply again next year? Yes, you can apply any year.” | 23 Dec |
@@ -434,6 +442,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Software Tools Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Design Verification Engineering Intern | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Analog Devices](companies/analog-devices-edinburgh.md) | Design Verification Engineering Intern | Newbury | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - V&M HW - 3 - 6 months, Cambridge | Cambridge | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - RF Systems & Cell Validation Engineering - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 11 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Formal Engineer - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
 | [Qualcomm](companies/qualcomm-cambridge.md) | FY27 Intern - GPU Emulation Engineer - 6 months, Cambridge | Cambridge | 🟢 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 10 Dec |
@@ -456,6 +465,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Stripe](companies/stripe-london.md) | Software Engineer, Intern | London | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Adobe](companies/adobe-london.md) | 2027 Intern - Research Scientist | London | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |
 | [Cisco](companies/cisco-uk.md) | Software Engineer - Intern | Harpenden | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [HP](companies/hp-uk.md) | Cryptography Intern | Bristol | 🟢 | – | Cover letter with written answers to two cryptography questions, which you discuss in the next stage. | Not stated | 26 Dec |
 | [HP](companies/hp-uk.md) | Software Security Research Intern | Bristol | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [HP](companies/hp-uk.md) | Browser Software Engineer Intern | Cambridge | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Point72](companies/point72-london.md) | Macro Data Analyst Internship | London | 🟢 | – | See the company page | Not stated | 15 Dec |
@@ -488,6 +498,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Talos](companies/talos-london.md) | Quantitative Analyst Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Talos](companies/talos-london.md) | Software Engineer Intern, Trading | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Talos](companies/talos-london.md) | Software Engineer Intern, Infrastructure | London | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [TD Securities](companies/td-belfast.md) | 2027 Technology Industry Placement – Belfast (12 Month Placement) | Belfast | 🟢 | July 2027 | CV and cover letter; only complete applications are considered. | Not stated | 26 Dec |
 | [TD Securities](companies/td-belfast.md) | 2027 Summer Internship - Technology | Belfast | 🟢 until 13 Dec | 21 June 2027 | See the company page | Not stated | 25 Nov |
 | [TD Securities](companies/td-belfast.md) | 2027 Technology Graduate Programme | Belfast | 🟢 until 13 Dec | July 2027 | See the company page | Not stated | 25 Nov |
 | [TTP](companies/ttp-cambridge.md) | Year In Industry Placement - Electronic Engineering Consultant - 2027 | Melbourn, near Cambridge | 🟢 | – | See the company page | Not stated | 25 Nov |
@@ -519,6 +530,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Celonis](companies/celonis-munich.md) | Working Student - Query Engine / Database Systems | Munich | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Celonis](companies/celonis-munich.md) | Associate Deployment Engineer - Galaxy Graduate Program | Munich | 🔴 | 1 February 2027 | Recruiter call, Galaxy manager interview, challenge exercise with interviews, final interview with senior management | Not stated | 6 Dec |
 | [Helsing](companies/helsing-munich.md) | AI Research Intern (PhD) – 3D Computer Vision | Munich | 🟢 | – | Not stated on the posting; general Helsing process: screen, 1st stage, about 3 technical interviews, final | Wait at least 6 months | 16 Nov |
 | [Helsing](companies/helsing-munich.md) | Early Careers - Electronics and RF Engineering | Munich | 🟢 | – | Form, 10-minute project video, 2 technical interviews (60 min), 30-min final | Wait at least 6 months | 16 Nov |
@@ -651,6 +663,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ZEISS](companies/zeiss-germany.md) | Praktikum im Bereich FPGA-Entwicklung (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Praktikum Softwareentwicklung eingebettete Systeme (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [Allianz Technology](companies/allianz-technology-munich.md) | Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | Unterföhring (Munich) | 🔴 | Immediately | Resume review, then interview or assessment centre | Not stated | 12 Dec |
+| [Airbus](companies/airbus-germany.md) | Praktikum "Verbesserung von Plotauswertungen der internen Entwicklungsumgebung" (d/m/w) | Backnang | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [Airbus](companies/airbus-germany.md) | Master Thesis “Explainability in Global Logistics” | Hamburg | 🟢 | 2027 | Not stated | Not stated | 26 Dec |
 | [Airbus](companies/airbus-germany.md) | Master Thesis - in the field of master of science with focus on AI | Hamburg | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Airbus](companies/airbus-germany.md) | Praktikum/Abschlussarbeit "Softwareentwicklung für Druckprüfstand" (d/m/w) | Stuttgart | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Airbus](companies/airbus-germany.md) | Working Student (d/f/m) – Data Analytics in Master Data Governance | Hamburg | 🟢 until 10 Dec | – | Not stated | Not stated | 29 Nov |
@@ -688,6 +702,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Databricks](companies/databricks-berlin.md) | Software Engineer - New Grad (2027 Start) - Berlin | Berlin | 🔴 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 20 Nov |
 | [Doctolib](companies/doctolib-berlin.md) | Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027 | Berlin | 🔴 | March 2027 | Coding Game (1h), recruiter interview (30 min), feature building interview (1h), behavioral interview (1h) | Not stated | 11 Dec |
 | [Doctolib](companies/doctolib-berlin.md) | AI Engineer Intern (x/f/m) - Berlin | Berlin | 🔴 | March 2027 | Coding Game, recruiter interview, technical interview, behavioral interview | Not stated | 12 Dec |
+| [NXP Semiconductors](companies/nxp-hamburg.md) | Praktikant:in (w/m/d) System Engineering | Dresden | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d) | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 23 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Working Student (f/m/d) Robotics Networking | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 17 Dec |
 | [NXP Semiconductors](companies/nxp-hamburg.md) | Intern (f/m/d) AI-Driven Data Analysis for Non-Volatile Memory Design | Hamburg | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 16 Dec |
@@ -887,6 +902,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Criteo](companies/criteo-paris.md) | Software Engineer Intern - Front-End or Fullstack | Paris and Grenoble | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Criteo](companies/criteo-paris.md) | Machine Learning Engineer Intern | Paris and Grenoble | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Criteo](companies/criteo-paris.md) | Research Intern | Paris and Grenoble | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Mistral AI](companies/mistral-ai-paris.md) | Applied Scientist (Internship), EMEA | Paris or London | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Mistral AI](companies/mistral-ai-paris.md) | AI Scientist - Physics Models (Internship, Masters or Phd) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Mistral AI](companies/mistral-ai-paris.md) | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Mistral AI](companies/mistral-ai-paris.md) | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris | 🔴 | – | Not stated | Not stated | 17 Dec |
@@ -939,6 +955,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Quants XVA Development of quantitative tools and smart assistants F/M | Paris | 🟢 | April 2027 | Call with a recruiter, then meeting the business team | Not stated | 17 Nov |
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Java Microservice Developer F/H | Paris | 🟢 | April 2027 | Call with a recruiter, then meeting the business team | Not stated | 17 Nov |
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Data Scientist - F/M | Paris | 🟢 | January 2027 | Not stated | Not stated | 17 Nov |
+| [Murex](companies/murex-paris.md) | INTERNSHIP - Production Architecture Consultant | Paris | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Murex](companies/murex-paris.md) | INTERNSHIP 2027 - Software Engineer Java | Paris | 🟢 | – | Online test, then a first chat interview and usually one or more further interviews | Not stated | 17 Nov |
 | [Palantir](companies/palantir-paris.md) | Forward Deployed Software Engineer, Internship | Paris | 🟢 | – | 1-2 phone interviews, then onsite round | Not stated | 18 Nov |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Internship: Silicon Validation / Automation Engineer (F/M) | Sophia Antipolis | 🟢 | – | Not stated | Not stated | 21 Dec |
@@ -968,6 +985,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Qualcomm](companies/qualcomm-sophia-antipolis.md) | FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia | Sophia Antipolis | 🔴 | – | See the company page | Not stated. Qualcomm says you can apply to as many positions as you like. | 3 Dec |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| The Core Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
 | [Goldman Sachs](companies/goldman-sachs-paris.md) | 2027 \| EMEA \| Paris \| FICC and Equities (Sales and Trading) Quantitative Strats \| Seasonal/Off Cycle Internship | Paris | 🟢 | – | See the company page | Not stated. To apply to a fifth role, “you must withdraw a current application that has not been turned down”. | 19 Nov |
+| [Airbus](companies/airbus-toulouse.md) | STAGE 2027 - Stage pour le Centre d'Essais - Optimisation d'une Suite d'Outils de Test des Systèmes de Surveillance (h/f) | Toulouse | 🟢 | February or March 2027 | Application review by a recruiter, a short video interview, then an interview with the manager. | Not stated | 26 Dec |
+| [Airbus](companies/airbus-toulouse.md) | ATR- Internship 2027 - Automatic Generator of Aircraft Performance Database | Toulouse | 🟢 | From January 2027 | CV review, then a technical interview with the manager. | Not stated | 26 Dec |
 | [Airbus](companies/airbus-toulouse.md) | STAGE 2027 Déploiement de l'Intelligence Artificielle sur un site de production | Le Bourget | 🟢 | January 2027 | Not stated | Not stated | 25 Dec |
 | [Airbus](companies/airbus-toulouse.md) | Stage 2027 - Développement Digitalisation et industrie 4.0 (H/F) | Le Bourget | 🟢 | February 2027 | Not stated | Not stated | 25 Dec |
 | [Airbus](companies/airbus-toulouse.md) | Stage 2027 - Développement d’un outil de modélisation des risques industriels (All Gender) | Issy-les-Moulineaux | 🟢 | January 2027 | Technical interview and HR interview. | Not stated | 25 Dec |
@@ -994,6 +1013,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur(e) Business Automation - Paris | Courbevoie | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 26 Dec |
@@ -1127,6 +1147,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Shift Technology](companies/shift-technology-paris.md) | Data Scientist Internship (6 months) | Paris | 🟢 | February or March 2027 | Talent acquisition interview (30 min), two technical interviews (60 min each), hiring manager interview (60 min) | Not stated | 13 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Game Developer - Midcore Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 17 Dec |
 | [Voodoo](companies/voodoo-paris.md) | Product Data Analyst - Midcore & Puzzle Games - Internship | Paris | 🔴 | – | Call with a recruiter or the hiring manager, case study, Q&A on the case, final interview with senior leadership | Not stated | 24 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Solution de conception pour l'integration hétérogène en photonic sur silicium - F/H | Grenoble | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Etude de la fiabilité de composants photoniques : modulateur en anneau F/H | Crolles | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Modélisation Prédictive de la Capacité de Stockage F/H | Grenoble | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Validation de la carte mère HIL F/H | Rousset | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H | Tours | 🟢 | – | Not stated | Not stated | 25 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement d'algorithmes prédictifs pour TPMs F/H | Rennes | 🟢 | – | Not stated | Not stated | 25 Dec |
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Développement Banc de Test Intelligent - F/H | Toulouse | 🟢 | – | Not stated | Not stated | 25 Dec |
@@ -1183,8 +1207,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [STMicroelectronics](companies/stmicroelectronics-france.md) | STAGE - Developpement logiciel au cœur des infrastructures cryptographiques sécurisées - F/H | Rousset | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [Ericsson](companies/ericsson-massy.md) | Learning Coordination with Multi-Agent World Models for Physical AI - Internship | Massy | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Ericsson](companies/ericsson-massy.md) | Security Intern | Massy | 🟢 | 2027 | Not stated | Not stated | 16 Dec |
+| [Nokia](companies/nokia-massy.md) | Internship - High-speed III-V/Si photonic subsystems | Massy | 🟢 | – | Not stated | Not stated | 26 Dec |
 
-45 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+46 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden
@@ -1295,8 +1320,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Equinor](companies/equinor-stavanger.md) | 2027 Graduate Programme, IT & Cybernetics | Stavanger | 🔴 | Most graduates start in August or September | Not stated | Not stated | 17 Nov |
 | [Kongsberg](companies/kongsberg-trondheim.md) | Your Summer at Seatex - Kongsberg Discovery (Summer Internship 2027: Resilient Navigation) | Trondheim | 🔴 | June 2027 | Not stated | Not stated | 3 Dec |
 | [Kongsberg](companies/kongsberg-trondheim.md) | Summer Internship 2027 | Trondheim | 🟢 until 28 Feb | – | Not stated | Not stated | 17 Nov |
+| [Accenture](companies/accenture-oslo.md) | Summer Internship 2027 - Trondheim | Trondheim | 🟢 until 17 Jan | 28 June 2027 | Application with cover letter, CV, diploma and transcript; assessed after the deadline. | Not stated | 26 Dec |
+| [Accenture](companies/accenture-oslo.md) | Graduate 2027 - Cybersecurity | Oslo | 🟢 until 10 Jan | 23 August 2027 | Application with cover letter, CV, diploma and transcript; assessed after the deadline. | Not stated | 26 Dec |
 
-4 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+5 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="spain"></a>
 ## 🇪🇸 Spain
@@ -1331,6 +1358,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Stripe](companies/stripe-barcelona.md) | Software Engineer, New Grad - Frontend | Barcelona | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Datadog](companies/datadog-madrid.md) | Software Engineering Intern | Madrid | 🟢 | February 2027 | Not stated | Not stated | 24 Nov |
 | [Hewlett Packard Enterprise](companies/hpe-madrid.md) | AI and Data Intern | Las Rozas, Madrid | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [HP](companies/hp-barcelona.md) | Graduate Electrical Engineer | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [HP](companies/hp-barcelona.md) | Business Intelligence & Data Analytics Intern | Sant Cugat del Vallès | 🟢 | February 2027 | Not stated | Not stated | 25 Dec |
 | [HP](companies/hp-barcelona.md) | Graduate Software Robotics Engineer | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [HP](companies/hp-barcelona.md) | Data Analytics & Automation Intern | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 18 Dec |
@@ -1353,8 +1381,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Fever](companies/fever-madrid.md) | Graduate Software Engineer | Madrid | 🟢 | – | Apply online, interview, case study or technical challenge, offer | Not stated | 13 Dec |
 | [Prima](companies/prima-madrid.md) | Math, Physics & Engineering Graduates | Madrid | 🟢 | – | Not stated | Not stated | 13 Dec |
 | [Marvell Technology](companies/marvell-madrid.md) | Software Engineer Intern | Madrid | 🟢 | – | Not stated | Not stated | 21 Dec |
+| [Roche](companies/roche-sant-cugat.md) | Digital Enablement – Procurement (AI & Automation) Intern | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 26 Dec |
 
-21 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+22 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="portugal"></a>
 ## 🇵🇹 Portugal
@@ -1481,6 +1510,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bitpanda](companies/bitpanda-vienna.md) | Intern, Business Intelligence | Vienna | 🔴 | 1 February 2027 | Not stated | Not stated | 29 Nov |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Upper Austria | Linz and Vienna | 🔴 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Dec |
 | [Dynatrace](companies/dynatrace-linz.md) | Software Engineering - Summer Internships 2027 (m/f/x) / Vienna | Linz and Vienna | 🔴 | Summer 2027 | CV and transcript of grades in English | Not stated | 17 Dec |
+| [Infineon](companies/infineon-villach.md) | Internship - System Engineering (f/m/div) | Villach | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [Infineon](companies/infineon-villach.md) | Internship - R&D Data Management (f/m/div) | Graz | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [Infineon](companies/infineon-villach.md) | Master Thesis - Design and Development of a High-Power, High-Frequency Hybrid Switched-Capacitor (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 17 Dec |
 | [Infineon](companies/infineon-villach.md) | Internship - High Speed and RF LAB Validation Engineer in Development Center Villach (f/m/div) | Villach | 🟢 | – | See the company page | Not stated | 11 Dec |

@@ -7,6 +7,7 @@ Careers page: https://www.murex.com/en/careers/students-graduates
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| INTERNSHIP - Production Architecture Consultant | Open, no deadline listed | Not stated | 6 months | Final-year engineering school student (Bac+5); Linux, Unix and Git; DevOps; good English and French. | [link](https://murex.wd3.myworkdayjobs.com/MurexCareerPage1/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514) | 2026-12-26 |
 | INTERNSHIP 2027 - Software Engineer Java | Open, no deadline listed | Not stated | 6 months | Final-year engineering school student or equivalent Master's in computer science, software engineering or a related field; good Java; fluent English | [link](https://murex.wd3.myworkdayjobs.com/MurexCareerPage1/job/Paris/INTERNSHIP-2027---Software-Engineer-Java_JR103162-2) | 2026-11-17 |
 
 ## Process, as the company describes it

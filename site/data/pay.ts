@@ -36,7 +36,10 @@ export const payRules: Record<string, Rule[]> = {
     { title: /Product Deployment/, pay: { label: "€49,200 (Bachelor's), €49,000 (Master's); the posting doesn't say if this is a year", short: "€49,000+" } },
   ],
   microsoft: [{ pay: { label: "€800 a month base pay", short: "€800/mo", ...paid("MONTH", "EUR", 800) } }],
-  ing: [{ kind: "Internship", pay: { label: "€700 a month", short: "€700/mo", ...paid("MONTH", "EUR", 700) } }],
+  ing: [
+    { kind: "Internship", pay: { label: "€700 a month", short: "€700/mo", ...paid("MONTH", "EUR", 700) } },
+    { kind: "Thesis", pay: { label: "€700 a month", short: "€700/mo", ...paid("MONTH", "EUR", 700) } },
+  ],
   "abn-amro": [{ kind: "Internship", pay: { label: "€750 a month for a 36-hour week", short: "€750/mo", ...paid("MONTH", "EUR", 750) } }],
   "esa-estec": [{ kind: "Graduate", pay: { label: "€2,976.90 a month net in the Netherlands (2026, first step of grade F1)", short: "€2,977/mo net", ...paid("MONTH", "EUR", 2976.9) } }],
   dnb: [{ kind: "Graduate", pay: { label: "€3,840 to €6,170 gross a month for 36 hours", short: "€3,840–6,170/mo", ...paid("MONTH", "EUR", 3840, 6170) } }],
@@ -179,7 +182,8 @@ export const payRules: Record<string, Rule[]> = {
   "stmicroelectronics-graz": [{ kind: "Internship", pay: { label: "€2,781.95 a month gross (full time)", short: "€2,782/mo", ...paid("MONTH", "EUR", 2781.95) } }],
   "hudson-river-trading-dublin": [{ kind: "Graduate", pay: { label: "$100,000 to $150,000 a year base (or local equivalent), plus bonuses", short: "$100–150k/yr" } }],
   "nvidia-germany": [{ kind: "Internship", title: /^Software Engineering Intern - 2027$/, pay: { label: "€52,800 to €91,520 a year (expected annual rate, pro-rated for the internship)", short: "€52.8–91.5k/yr", ...paid("YEAR", "EUR", 52800, 91520) } }],
-  "hp-barcelona": [{ kind: "Graduate", title: /^Graduate Software Robotics Engineer$/, pay: { label: "€33,550 to €38,600 a year base, plus an annual cash bonus", short: "€33.6–38.6k/yr", ...paid("YEAR", "EUR", 33550, 38600) } }],
+  "hp-barcelona": [{ kind: "Graduate", title: /^Graduate (Software Robotics|Electrical) Engineer$/, pay: { label: "€33,550 to €38,600 a year base, plus an annual cash bonus", short: "€33.6–38.6k/yr", ...paid("YEAR", "EUR", 33550, 38600) } }],
+  "roche-sant-cugat": [{ kind: "Internship", pay: { label: "€30,000 expected salary, according to the posting", short: "€30,000" } }],
   "marvell-madrid": [{ kind: "Internship", pay: { label: "€11 to €16 an hour base pay", short: "€11–16/hr" } }],
 };
 
