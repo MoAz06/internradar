@@ -7,7 +7,7 @@ Careers page: https://intel.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Software Solutions Eng Intern | Open, no deadline listed | Not stated | Not stated | Master's or PhD student in computer science, electronics, applied mathematics, statistics, AI or a related field; fluent in Python, with experience building applications on large language models or generative AI frameworks. | [link](https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | 2026-12-04 |
+| Software Solutions Eng Intern | The posting was taken down by 23 Dec 2026 | Not stated | Not stated | Master's or PhD student in computer science, electronics, applied mathematics, statistics, AI or a related field; fluent in Python, with experience building applications on large language models or generative AI frameworks. | [link](https://intel.wd1.myworkdayjobs.com/External/job/Ireland-Leixlip/Software-Solutions-Eng-Intern_JR0289528-1) | 2026-12-26 |
 
 ## Process, as the company describes it
 

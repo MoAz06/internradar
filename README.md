@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1445-blue) ![checked](https://img.shields.io/badge/last%20checked-25%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1445-blue) ![checked](https://img.shields.io/badge/last%20checked-26%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -178,7 +178,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-amsterdam.md) | Scriptiestage Cyber Security | AMS | 🟢 | On the first day of a month | CV and a motivation letter with a research topic, recruiter review, interviews | Not stated | 20 Nov |
 | [Accenture](companies/accenture-amsterdam.md) | Technology Resources Thesis Internship | AMS | 🟢 | February 2027 | CV and motivation letter, recruiter review, interviews, sometimes an online assessment | Not stated | 20 Nov |
 | [Capgemini](companies/capgemini-utrecht.md) | Afstudeerstage Software Developer | Utrecht | 🔴 | From February 2027 | Apply, pick your top 3 assignments, interviews | Not stated | 17 Dec |
-| [Capgemini](companies/capgemini-utrecht.md) | Afstudeerder Software Engineering | Utrecht and Eindhoven | 🟢 | – | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
+| [Capgemini](companies/capgemini-utrecht.md) | Afstudeerder Software Engineering | Utrecht and Eindhoven | 🔴 | – | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 26 Dec |
 | [Capgemini](companies/capgemini-utrecht.md) | Afstudeerstage Data Scientist | Utrecht | 🔴 | February | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 17 Dec |
 | [Capgemini](companies/capgemini-utrecht.md) | Afstudeerstage Data Engineering | Utrecht | 🔴 | February | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 17 Dec |
 | [Capgemini](companies/capgemini-utrecht.md) | Meewerkstage Artificial Intelligence | Utrecht | 🟢 | – | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
@@ -444,9 +444,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [NVIDIA](companies/nvidia-uk.md) | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | Reading | 🟢 | – | Usually phone interviews only; technical roles may include a coding exercise | Not stated | 20 Nov |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Front End Software Engineer - Intern Placement 12 Months - Summer 27 | Glasgow | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Intern C# Developer | Glasgow | 🟢 | – | See the company page | Not stated | 20 Dec |
-| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27 | Glasgow | 🟢 | – | See the company page | Not stated | 16 Dec |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27 | Glasgow | 🔴 | – | See the company page | Not stated | 26 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27 | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
-| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Network Security - Intern Placement 12 Months - Summer 27 | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Network Security - Intern Placement 12 Months - Summer 27 | London | 🔴 | Summer 2027 | Not stated | Not stated | 26 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | London | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer (July 2027 Intake) | Glasgow | 🟢 | July 2027 | Recruiting for this intake starts in February 2027 | Not stated | 20 Nov |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer | Glasgow | 🟢 | January 2027 | See the company page | Not stated | 20 Nov |
@@ -871,7 +871,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Development in Test | Dublin | 🟢 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 25 Nov |
 | [Anduril Industries](companies/anduril-dublin.md) | 2027 Early Career Software Engineer | Dublin | 🟢 | – | See the company page | If you do not hear back, the early careers page says “we highly encourage you to keep building your skills and apply again in the future.” No waiting period is stated. | 19 Dec |
 | [TD Securities](companies/td-securities-dublin.md) | 2027 Technology Graduate Programme - AI-Native Data Platform Engineering | Dublin | 🟢 until 13 Dec | – | Not stated | Not stated | 29 Nov |
-| [Intel](companies/intel-leixlip.md) | Software Solutions Eng Intern | Leixlip | 🟢 | – | Not stated | Not stated | 4 Dec |
+| [Intel](companies/intel-leixlip.md) | Software Solutions Eng Intern | Leixlip | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Hudson River Trading](companies/hudson-river-trading-dublin.md) | Electronic Trading Operations Engineer - 2026/2027 Grads | Dublin | 🟢 | 2026 or 2027 | Not stated | Not stated | 17 Dec |
 
 17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
@@ -890,7 +890,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Mistral AI](companies/mistral-ai-paris.md) | AI Scientist - Physics Models (Internship, Masters or Phd) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Mistral AI](companies/mistral-ai-paris.md) | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Mistral AI](companies/mistral-ai-paris.md) | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris | 🔴 | – | Not stated | Not stated | 17 Dec |
-| [Mistral AI](companies/mistral-ai-paris.md) | Applied Scientist (Internship) | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Mistral AI](companies/mistral-ai-paris.md) | Applied Scientist (Internship) | Paris | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Mistral AI](companies/mistral-ai-paris.md) | AI Scientist - (Internship, Masters or Phd) | Paris | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Google](companies/google-paris.md) | Research Scientist PhD Intern, 2027 | Paris | 🟢 until 14 Dec | May, June or July 2027 | Not stated | Not stated | 17 Nov |
 | [Google](companies/google-paris.md) | Student Researcher, 2027 | Paris | 🟢 until 13 Dec | – | Not stated | Not stated | 17 Nov |
@@ -933,7 +933,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BNP Paribas (CIB)](companies/bnp-paribas-paris.md) | Graduate Programme - CIB Global Markets Paris, Structuring QIS, F/H | Paris | 🟢 | March 2027 or September 2027 intake | CV pre-selection, HR assessment, then one or more interviews with the business | Not stated | 17 Nov |
 | [Société Générale](companies/societe-generale-la-defense.md) | Fullstack Developer Kotlin/Angular | La Defense | 🔴 | 1 March 2027 | Shortlist, interview with one or more managers, offer | Not stated | 26 Nov |
 | [Société Générale](companies/societe-generale-la-defense.md) | Analyste quantitatif risques de marché - périmètre fixed income | La Defense | 🔴 | 1 April 2027 | Shortlist, interview with one or more managers, offer | Not stated | 19 Nov |
-| [Société Générale](companies/societe-generale-la-defense.md) | Analyste IA Agentique – Automatisation de stratégies de trading | La Defense | 🟢 | 1 March 2027 | Shortlist, interview with one or more managers, offer | Not stated | 17 Nov |
+| [Société Générale](companies/societe-generale-la-defense.md) | Analyste IA Agentique – Automatisation de stratégies de trading | La Defense | 🔴 | 1 March 2027 | Shortlist, interview with one or more managers, offer | Not stated | 26 Dec |
 | [Société Générale](companies/societe-generale-la-defense.md) | Recherche appliquée en évaluation des modèles d'IA | La Defense | 🔴 | 1 March 2027 | Shortlist, interview with one or more managers, offer | Not stated | 19 Nov |
 | [Société Générale](companies/societe-generale-la-defense.md) | Ingénieur fiabilité des sites | La Defense | 🔴 | 1 March 2027 | Shortlist, interview with one or more managers, offer | Not stated | 19 Nov |
 | [Natixis CIB](companies/natixis-cib-paris.md) | Internship - 6 months - Quants XVA Development of quantitative tools and smart assistants F/M | Paris | 🟢 | April 2027 | Call with a recruiter, then meeting the business team | Not stated | 17 Nov |
@@ -994,11 +994,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Point72](companies/point72-paris.md) | Quantitative Researcher - Intern | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Internship - Software Engineer (Back, Fullstack) | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pigment](companies/pigment-paris.md) | Data Scientist Internship | Paris | 🟢 | – | See the company page | Not stated | 25 Nov |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 23 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 23 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse | Toulouse | 🟢 | – | Not stated | Not stated | 23 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le Plessis Robinson | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 23 Dec |
-| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse | Toulouse | 🟢 | – | See the company page | Not stated | 23 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Optimisation de l’exécution de modèles d’IA pour les systèmes robotiques - Industrie - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 26 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement et intégration de modèles VLA pour la robotique autonome - Industrie  - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 26 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement et coordination de systèmes multi-robots - Industrie - Toulouse | Toulouse | 🔴 | – | Not stated | Not stated | 26 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Intelligence artificielle & pilotage de la performance en ingénierie - Industrie - Le Plessis Robinson | Le Plessis-Robinson | 🔴 | – | See the company page | Not stated | 26 Dec |
+| [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement d’agents IA pour la Vérification et Validation de logiciels critiques - Industrie - Toulouse | Toulouse | 🔴 | – | See the company page | Not stated | 26 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développement de Solutions IA - Centre de Modernisation du SI - Nantes | Nantes | 🟢 | – | Not stated | Not stated | 22 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage Ingénieur/e vérification et validation - Défense & Sécurité - Le Plessis-Robinson/Rungis | Le Plessis-Robinson | 🟢 | – | See the company page | Not stated | 19 Dec |
 | [Sopra Steria](companies/sopra-steria-france.md) | Stage - Développeur(se) Full Stack & IA agentique - Air Traffic Management - Toulouse | Colomiers | 🟢 | – | Not stated | Not stated | 18 Dec |
@@ -1253,8 +1253,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Novo Nordisk](companies/novo-nordisk-copenhagen.md) | Global Digital Business Graduate Programme | Copenhagen | 🟡 16 December 2026, deadline 5 January 2027 | 1 September 2027 | First interview, virtual business-case assessment, final interview | Not stated | 17 Nov |
 | [Novo Nordisk](companies/novo-nordisk-copenhagen.md) | Data Science Graduate Programme | Copenhagen | 🟡 16 December 2026, deadline 5 January 2027 | 1 September 2027 | First interview, virtual business-case assessment, final interview | Not stated | 17 Nov |
 | [Danske Bank](companies/danske-bank-aarhus.md) | Software Engineering Internship in Aarhus (August start) | Aarhus | 🟡 Apply in March for the August start (October for the February start); posted on the job portal just before P-day at Aarhus University | August | Apply through the job portal; candidates are usually found shortly after P-day | Not stated | 17 Nov |
-| [Netcompany](companies/netcompany-copenhagen.md) | Internship for Bachelor of Engineering students | Copenhagen | 🟢 | 1 February 2027 | Upload CV and motivational letter | Not stated | 17 Nov |
-| [Netcompany](companies/netcompany-copenhagen.md) | Internship for Bachelor of Engineering students, Operations & Infrastructure | Copenhagen | 🟢 | 1 February 2027 | Upload CV and motivational letter | Not stated | 17 Nov |
+| [Netcompany](companies/netcompany-copenhagen.md) | Internship for Bachelor of Engineering students | Copenhagen | 🔴 | 1 February 2027 | Upload CV and motivational letter | Not stated | 26 Dec |
+| [Netcompany](companies/netcompany-copenhagen.md) | Internship for Bachelor of Engineering students, Operations & Infrastructure | Copenhagen | 🔴 | 1 February 2027 | Upload CV and motivational letter | Not stated | 26 Dec |
 | [Databricks](companies/databricks-aarhus.md) | Software Engineering Intern (2027 Start) - Aarhus | Aarhus | 🟢 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [Databricks](companies/databricks-aarhus.md) | Software Engineer - New Grad (2027 Start) - Aarhus | Aarhus | 🟢 | 2027 | Varies by role, your recruiter explains it; SWE interviews test data structures and algorithms | One application per 30 days | 18 Nov |
 | [IMC](companies/imc-aarhus.md) | Working Student - Tech | Aarhus | 🟢 | – | Application, assessment, first and final interview rounds, offer | Not stated | 20 Nov |
@@ -1372,7 +1372,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.) | Ovar | 🔴 | – | See the company page | Not stated | 29 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: AI Software Engineer (f/m/div.) | Aveiro | 🔴 | – | See the company page | Not stated | 6 Dec |
-| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: iOS Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
+| [Bosch](companies/bosch-braga.md) | Extracurricular Internship: iOS Developer (f/m/div.) | Aveiro | 🔴 | – | See the company page | Not stated | 26 Dec |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship: Android Developer (f/m/div.) | Aveiro | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Bosch](companies/bosch-braga.md) | Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.) | Braga | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Bosch](companies/bosch-braga.md) | Estágio Curricular em Engenharia Informática (f/m/div.) | Braga | 🔴 | – | Not stated | Not stated | 3 Dec |
@@ -1399,7 +1399,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | Company | Role | City | Status | Start | Process | Re-apply | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Intel](companies/intel-gdansk.md) | Software Engineering Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 19 Dec |
-| [Intel](companies/intel-gdansk.md) | Linux Graphics Virtualization (SR-IOV) Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 13 Dec |
+| [Intel](companies/intel-gdansk.md) | Linux Graphics Virtualization (SR-IOV) Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Intel](companies/intel-gdansk.md) | Linux Kernel Engineering Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 13 Dec |
 | [Intel](companies/intel-gdansk.md) | Compiler Development Intern | Gdańsk | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Intel](companies/intel-gdansk.md) | Intern C++ Developer - Graphics Compute Driver (AI, HPC) | Gdańsk | 🔴 | – | See the company page | Not stated | 17 Dec |
@@ -1418,7 +1418,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (React/JS) | Kraków | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer | Kraków | 🔴 | – | Not stated | Not stated | 4 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (Java) | Kraków | 🔴 | – | Not stated | Not stated | 3 Dec |
-| [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (JavaScript & React) | Kraków | 🟢 | – | Not stated | Not stated | 17 Nov |
+| [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (JavaScript & React) | Kraków | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Motorola Solutions](companies/motorola-solutions-krakow.md) | Intern Software Developer (Salesforce) | Kraków | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Google](companies/google-warsaw.md) | Software Engineering PhD Intern, 2027 | Warsaw | 🟢 until 14 Dec | May, June or July 2027 | CV and transcript in English | Not stated | 17 Nov |
 | [Google](companies/google-warsaw.md) | Data Science PhD Intern, 2027 | Warsaw | 🟢 until 14 Dec | May to July 2027 | CV and transcript in English | Not stated | 17 Nov |
