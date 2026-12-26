@@ -1414,6 +1414,7 @@ export const pl: Company[] = [
         source: "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
         checked: "2026-12-25",
         auto: true,
+        reviewed: "2026-12-26",
       },
       {
         title: "Applied AI Intern - Warsaw 2027",
