@@ -818,7 +818,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Adobe](companies/adobe-basel.md) | 2027 Intern- Software Engineer | Basel | 🟢 | – | See the company page | Not stated. Adobe says you can apply to several openings at once if you meet the requirements. | 24 Nov |
 | [Marvell Technology](companies/marvell-zurich.md) | Electro-optical Signal Integrity Intern | Adliswil | 🟢 | – | Not stated | Not stated | 15 Dec |
 | [Marvell Technology](companies/marvell-zurich.md) | Silicon Photonics Test & Characterisation Intern | Adliswil | 🟢 | – | See the company page | Not stated | 24 Nov |
-| [Marvell Technology](companies/marvell-zurich.md) | Silicon Photonic Design Intern | Adliswil | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Marvell Technology](companies/marvell-zurich.md) | Silicon Photonic Design Intern | Adliswil | 🔴 | – | See the company page | Not stated | 26 Dec |
 | [Pinterest](companies/pinterest-zurich.md) | Software Engineering Intern 2027 (Zurich) | Zurich | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Pinterest](companies/pinterest-zurich.md) | Machine Learning Intern 2027 (Zurich) | Zurich | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Roche](companies/roche-basel.md) | Internship in Software Engineering (in Basel for 9-12 months) | Basel | 🟢 | – | See the company page | Not stated | 23 Dec |

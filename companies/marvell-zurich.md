@@ -9,7 +9,7 @@ Careers page: https://www.marvell.com/company/careers/university-recruiting.html
 | --- | --- | --- | --- | --- | --- | --- |
 | Electro-optical Signal Integrity Intern | Open, no deadline listed | Not stated | Not stated | Master's or PhD student in electrical engineering, photonics, physics or similar, graduating after the internship. | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Electro-optical-Signal-Integrity_2604622) | 2026-12-15 |
 | Silicon Photonics Test & Characterisation Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240) | 2026-11-24 |
-| Silicon Photonic Design Intern | Open, no deadline listed |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294) | 2026-11-24 |
+| Silicon Photonic Design Intern | The posting was taken down by 23 Dec 2026 |  | Not stated |  | [link](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294) | 2026-12-26 |
 
 ## Process, as the company describes it
 
