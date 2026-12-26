@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1475-blue) ![checked](https://img.shields.io/badge/last%20checked-26%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1476-blue) ![checked](https://img.shields.io/badge/last%20checked-26%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -468,6 +468,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [HP](companies/hp-uk.md) | Cryptography Intern | Bristol | 🟢 | – | Cover letter with written answers to two cryptography questions, which you discuss in the next stage. | Not stated | 26 Dec |
 | [HP](companies/hp-uk.md) | Software Security Research Intern | Bristol | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [HP](companies/hp-uk.md) | Browser Software Engineer Intern | Cambridge | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Point72](companies/point72-london.md) | Quantitative Researcher Intern | London | 🟢 | Spring or summer 2027 | Not stated | Not stated | 26 Dec |
 | [Point72](companies/point72-london.md) | Macro Data Analyst Internship | London | 🟢 | – | See the company page | Not stated | 15 Dec |
 | [Point72](companies/point72-london.md) | Quantitative Researcher - Intern | London | 🟢 | – | See the company page | Not stated | 25 Nov |
 | [Mako](companies/mako-london.md) | Graduate Software Engineer, London | London | 🟢 | – | See the company page | Not stated | 25 Nov |

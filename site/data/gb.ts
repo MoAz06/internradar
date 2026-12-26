@@ -5213,6 +5213,20 @@ export const gb: Company[] = [
     careersUrl: "https://careers.point72.com/?experience=internships",
     roles: [
       {
+        title: "Quantitative Researcher Intern",
+        kind: "Internship",
+        field: "Quant",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Spring or summer 2027",
+        duration: "Not stated",
+        eligibility: "Bachelor's, master's or PhD student in computer science, maths, physics, finance or another quantitative field; statistics and probability.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+        checked: "2026-12-26",
+      },
+      {
         title: "Macro Data Analyst Internship",
         kind: "Internship",
         field: "Data and AI",
@@ -5260,6 +5274,7 @@ export const gb: Company[] = [
       { url: "https://careers.point72.com/CSJobDetail?jobName=quantitative-researcher-intern&jobCode=CSS-0012598&location=London+%7C+Hong+Kong+%7C+Tokyo+%7C+Paris&locale=English&retURL=%2FCSCareerSearch", checked: "2026-11-25" },
       { url: "https://point72.com/blog/tips-for-interviewing-with-cubist/", checked: "2026-11-25" },
       { url: "https://job-boards.greenhouse.io/point72", checked: "2026-11-25" },
+      { url: "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002", checked: "2026-12-26" },
     ],
     notes: [
       "Open to undergraduate, MS and PhD candidates in finance, computer science, mathematics, physics or another quantitative field.",

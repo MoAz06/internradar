@@ -1483,7 +1483,38 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-france|STAGE - Développement d'algorithmes prédictifs pour TPMs F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173606119":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
   "stmicroelectronics-france|STAGE - Développement d’un modèle prédictif basé sur l’Intelligence Artificielle pour l’optimisation des procédés PECVD et des performances produits - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173904140":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
   "qualcomm-sophia-antipolis|FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France|https://careers.qualcomm.com/careers/job/446721911135":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
-  "snowflake-warsaw|Software Engineer Intern - Warsaw Security|https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]}
+  "snowflake-warsaw|Software Engineer Intern - Warsaw Security|https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52":{"added":"2026-12-25","statuses":[["2026-12-25","open"]]},
+  "ing|Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation|https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship---Robust-and-Stable-Evidence-Retrieval-in-Retrieval-Augmented-Generation_REQ-10126422":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "shell|Digital Intern|https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam---Weena/Digital-Intern_R216971":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "shell|Automation Intern|https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam---Weena/Automation-Intern_R216972":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "thales|Stage: Testopstelling voor Vacuümtesten verbeteren en automatiseren|https://thales.wd3.myworkdayjobs.com/Careers/job/Hengelo/Stage--Testopstelling-voor-Vacumtesten-verbeteren-en-automatiseren_R0350802":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "thermo-fisher-scientific-eindhoven|Service Automation Intern|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Service-Automation-Intern_R-01374126":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "thermo-fisher-scientific-eindhoven|Sr. Intern, R&D|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Sr-Intern--R-D_R-01374127":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "thermo-fisher-scientific-eindhoven|Intern assignment: Image quality improvement of direct detection cameras|https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Intern-assignment--Image-quality-improvement-of-direct-detection-cameras_R-01374128":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "leonardo-uk|Graduate Product Security Advisor|https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-Product-Security-Advisor_R0036126":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "qualcomm-cambridge|FY27 Intern - V&M HW - 3 - 6 months, Cambridge|https://careers.qualcomm.com/careers/job/446721846554":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "hp-uk|Cryptography Intern|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Cryptography-Intern_UNI3784-2":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "td-belfast|2027 Technology Industry Placement – Belfast (12 Month Placement)|https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Technology-Industry-Placement---Belfast--12-Month-Placement-_R_1528160":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "celonis-munich|Working Student - Query Engine / Database Systems|https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "airbus-germany|Praktikum \"Verbesserung von Plotauswertungen der internen Entwicklungsumgebung\" (d/m/w)|https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum--Verbesserung-von-Plotauswertungen-der-internen-Entwicklungsumgebung---d-m-w-_JR10455898":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "airbus-germany|Master Thesis “Explainability in Global Logistics”|https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Finkenwerder/Master-Thesis--Expainability-in-Global-Logistics-_JR10464523":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "nxp-hamburg|Praktikant:in (w/m/d) System Engineering|https://nxp.myworkdayjobs.com/careers/job/Dresden/Praktikant-in--w-m-d--System-Engineering_R-10064058":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "mistral-ai-paris|Applied Scientist (Internship), EMEA|https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "murex-paris|INTERNSHIP - Production Architecture Consultant|https://murex.wd3.myworkdayjobs.com/MurexCareerPage1/job/Paris/INTERNSHIP---Production-Architecture-Consultant_JR103514":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "airbus-toulouse|STAGE 2027 - Stage pour le Centre d'Essais - Optimisation d'une Suite d'Outils de Test des Systèmes de Surveillance (h/f)|https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Stage-pour-le-Centre-d-Essais---Optimisation-d-une-Suite-d-Outils-de-Test-des-Systmes-de-Surveillance--h-f-_JR10441165":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "airbus-toulouse|ATR- Internship 2027 - Automatic Generator of Aircraft Performance Database|https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR--Internship-2027---Automatic-Generator-of-Aircraft-Performance-Database_JR10450467":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "sopra-steria-france|Stage Ingénieur(e) Business Automation - Paris|https://jobs.smartrecruiters.com/SopraSteria1/744000158523838":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "stmicroelectronics-france|STAGE - Solution de conception pour l'integration hétérogène en photonic sur silicium - F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173712122":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "stmicroelectronics-france|STAGE - Etude de la fiabilité de composants photoniques : modulateur en anneau F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173783263":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "stmicroelectronics-france|STAGE - Modélisation Prédictive de la Capacité de Stockage F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173853261":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "stmicroelectronics-france|STAGE - Validation de la carte mère HIL F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173851095":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "nokia-massy|Internship - High-speed III-V/Si photonic subsystems|https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43138":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "accenture-oslo|Summer Internship 2027 - Trondheim|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Trondheim/Summer-Internship-2027---Trondheim_R00382939":{"added":"2026-12-26","statuses":[["2026-12-26","open"]],"closes":[["2026-12-26","2027-01-17"]]},
+  "accenture-oslo|Graduate 2027 - Cybersecurity|https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Graduate-2027---Cybersecurity_R00335285":{"added":"2026-12-26","statuses":[["2026-12-26","open"]],"closes":[["2026-12-26","2027-01-10"]]},
+  "hp-barcelona|Graduate Electrical Engineer|https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Electrical-Engineer_UNI4620-1":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "roche-sant-cugat|Digital Enablement – Procurement (AI & Automation) Intern|https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "infineon-villach|Internship - System Engineering (f/m/div)|https://jobs.infineon.com/careers/job/563808972642537":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]},
+  "point72-london|Quantitative Researcher Intern|https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002":{"added":"2026-12-26","statuses":[["2026-12-26","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1845,5 +1876,8 @@ export const companyAdded: Record<string, string> = {
   "marvell-madrid": "2026-12-21",
   "qualcomm-salzburg": "2026-12-21",
   "abb-frosinone": "2026-12-21",
-  "cisco-krakow": "2026-12-25"
+  "cisco-krakow": "2026-12-25",
+  "nokia-massy": "2026-12-26",
+  "accenture-oslo": "2026-12-26",
+  "roche-sant-cugat": "2026-12-26"
 };

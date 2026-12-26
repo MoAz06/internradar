@@ -7,6 +7,7 @@ Careers page: https://careers.point72.com/?experience=internships
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Quantitative Researcher Intern | Open, no deadline listed | Spring or summer 2027 | Not stated | Bachelor's, master's or PhD student in computer science, maths, physics, finance or another quantitative field; statistics and probability. | [link](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | 2026-12-26 |
 | Macro Data Analyst Internship | Open, no deadline listed |  | 10 weeks |  | [link](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | 2026-12-15 |
 | Quantitative Researcher - Intern | Open, no deadline listed |  |  |  | [link](https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002) | 2026-11-25 |
 
@@ -42,5 +43,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://careers.point72.com/CSJobDetail?jobName=quantitative-researcher-intern&jobCode=CSS-0012598&location=London+%7C+Hong+Kong+%7C+Tokyo+%7C+Paris&locale=English&retURL=%2FCSCareerSearch checked 2026-11-25
 - https://point72.com/blog/tips-for-interviewing-with-cubist/ checked 2026-11-25
 - https://job-boards.greenhouse.io/point72 checked 2026-11-25
+- https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002 checked 2026-12-26
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->
