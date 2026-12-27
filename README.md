@@ -454,11 +454,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Front End Software Engineer - Intern Placement 12 Months - Summer 27 | Glasgow | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Intern C# Developer | Glasgow | 🟢 | – | See the company page | Not stated | 20 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27 | Glasgow | 🔴 | – | See the company page | Not stated | 26 Dec |
-| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27 | London | 🟢 | Summer 2027 | Not stated | Not stated | 13 Dec |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27 | London | 🔴 | Summer 2027 | Not stated | Not stated | 27 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Network Security - Intern Placement 12 Months - Summer 27 | London | 🔴 | Summer 2027 | Not stated | Not stated | 26 Dec |
-| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | London | 🟢 | – | See the company page | Not stated | 13 Dec |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27 | London | 🔴 | – | See the company page | Not stated | 27 Dec |
 | [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer (July 2027 Intake) | Glasgow | 🟢 | July 2027 | Recruiting for this intake starts in February 2027 | Not stated | 20 Nov |
-| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer | Glasgow | 🟢 | January 2027 | See the company page | Not stated | 20 Nov |
+| [Motorola Solutions](companies/motorola-solutions-glasgow.md) | Graduate Software Engineer | Glasgow | 🔴 | January 2027 | See the company page | Not stated | 27 Dec |
 | [Shell](companies/shell-uk.md) | Shell Assessed Internship Programme 2027 – United Kingdom | London | 🟢 until 31 Jan | 15 June 2027 | Virtual Job Tryout and recorded interview, then a virtual case study with two Shell staff | Repeat applications within 10 months follow the first result | 20 Nov |
 | [Shell](companies/shell-uk.md) | Information & Digital Technology (IDT) - Shell Graduate Programme 2027 - United Kingdom | London | 🟢 until 15 Dec | September 2027 | Virtual Job Tryout and recorded interview, then a virtual case study and interview with two Shell staff | Repeat applications within 10 months follow the first result | 20 Nov |
 | [Stripe](companies/stripe-london.md) | Software Engineer, New Grad | London | 🔴 | – | Not stated | Not stated | 11 Dec |
@@ -572,7 +572,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung - Computer Vision und AI | Abstatt | 🔴 | – | See the company page | Not stated | 17 Dec |
 | [Bosch](companies/bosch.md) | Praktikum im Bereich Software Engineering | Immenstadt im Allgäu | 🟢 | – | See the company page | Not stated | 3 Dec |
 | [Bosch](companies/bosch.md) | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | Renningen | 🟢 | – | See the company page | Not stated | 1 Dec |
-| [Bosch](companies/bosch.md) | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Bühl | 🟢 | By agreement | Not stated | Not stated | 29 Nov |
+| [Bosch](companies/bosch.md) | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Bühl | 🔴 | By agreement | Not stated | Not stated | 27 Dec |
 | [Bosch](companies/bosch.md) | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Waltenhofen | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Bosch](companies/bosch.md) | Master Thesis AI-based Sensorless Edrive Control | Renningen | 🔴 | – | See the company page | Not stated | 28 Nov |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung und Datenanalyse | Ansbach | 🔴 | – | See the company page | Not stated | 6 Dec |
