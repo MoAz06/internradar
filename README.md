@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1476-blue) ![checked](https://img.shields.io/badge/last%20checked-26%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1476-blue) ![checked](https://img.shields.io/badge/last%20checked-27%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -193,11 +193,11 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Capgemini](companies/capgemini-utrecht.md) | Young Professional Track Java Developer met AI kennis | Groningen | 🟢 | 1 February 2027 | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
 | [Capgemini](companies/capgemini-utrecht.md) | Young Professional Track Cloud | Utrecht | 🟢 | – | CV, optional motivation letter, interviews that can include technical tests, background check | Not stated | 20 Nov |
 | [Vanderlande](companies/vanderlande.md) | Internship: IT Infrastructure & systems | Veghel | 🔴 | – | See the company page | Not stated. | 1 Dec |
-| [Vanderlande](companies/vanderlande.md) | Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande | Veghel | 🔴 | – | See the company page | Not stated. | 26 Nov |
+| [Vanderlande](companies/vanderlande.md) | Internship: Building the Future of Work with Low-Code AI Skills for Vanderlande | Veghel | 🟢 | – | See the company page | Not stated. | 27 Dec |
 | [Vanderlande](companies/vanderlande.md) | Internship/Graduation: Agentic AI Systems for Software Re-engineering | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation: Operational Digital Twin Automation | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 28 Nov |
 | [Vanderlande](companies/vanderlande.md) | Graduation: Supply chain risk assessment through an analytical digital twin | Veghel | 🔴 | January or February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 29 Nov |
-| [Vanderlande](companies/vanderlande.md) | Graduation/Internship: AI Process Optimization in Engineering | Veghel | 🔴 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Nov |
+| [Vanderlande](companies/vanderlande.md) | Graduation/Internship: AI Process Optimization in Engineering | Veghel | 🟢 | February 2027 | Form with CV and cover letter, review, screening, interviews | Not stated | 27 Dec |
 | [TomTom](companies/tomtom-amsterdam.md) | Software & Data Engineer Internship | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 6 Dec |
 | [TomTom](companies/tomtom-amsterdam.md) | Software Engineering Internship - API Management | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
 | [TomTom](companies/tomtom-amsterdam.md) | Platform Engineering Internship - Observability | AMS | 🔴 | – | See the company page | Yes. TomTom's FAQ answers “Absolutely! We’re excited to see all the experience you’ve gained in the last year.” to people who were not selected last year. | 4 Dec |
