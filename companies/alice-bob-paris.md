@@ -9,7 +9,7 @@ Careers page: https://jobs.lever.co/alice-bob
 | --- | --- | --- | --- | --- | --- | --- |
 | Quantum Compilation Intern M/F | Open, no deadline listed | Between January and March 2027 | 6 months | Master's student (M1 or M2) or final-year engineering student in physics, computer science or applied mathematics; quantum computing and compiler basics; Python, with C++ or Rust a plus. | [link](https://jobs.lever.co/alice-bob/849e313f-10df-4f77-9246-26ad78177495) | 2026-12-13 |
 | Quantum Compilation Intern M/F (magic state distillation) | Open, no deadline listed | Between January and March 2027 | Not stated | Master's student (M2) in physics, computer science or quantum engineering; quantum information including the stabilizer formalism; Python for scientific computing. | [link](https://jobs.lever.co/alice-bob/875e6a48-271d-40c3-8923-b5dadc4ac1ec) | 2026-12-13 |
-| Nanofabrication AOI software Intern M/F | Open, no deadline listed | January 2027 (ideally) | 5 to 6 months | Master's student in computer science, microtechnology, electrical engineering or engineering; numerical coding in Python, Julia or similar; cleanroom knowledge is a plus. | [link](https://jobs.lever.co/alice-bob/e291b0c7-adb2-4ac7-8f51-59d650be431c) | 2026-12-13 |
+| Nanofabrication AOI software Intern M/F | The posting was taken down by 26 Dec 2026 | January 2027 (ideally) | 5 to 6 months | Master's student in computer science, microtechnology, electrical engineering or engineering; numerical coding in Python, Julia or similar; cleanroom knowledge is a plus. | [link](https://jobs.lever.co/alice-bob/e291b0c7-adb2-4ac7-8f51-59d650be431c) | 2026-12-28 |
 
 ## Process, as the company describes it
 

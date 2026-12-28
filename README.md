@@ -1176,7 +1176,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Philips](companies/philips-paris.md) | Stage AI Scientist – Medical Synthetic Data Generation | Paris | 🟢 | By April 2027, ideally March or earlier | Not stated | Not stated | 29 Nov |
 | [Alice & Bob](companies/alice-bob-paris.md) | Quantum Compilation Intern M/F | Paris | 🟢 | Between January and March 2027 | Not stated | Not stated | 13 Dec |
 | [Alice & Bob](companies/alice-bob-paris.md) | Quantum Compilation Intern M/F (magic state distillation) | Paris | 🟢 | Between January and March 2027 | Not stated | Not stated | 13 Dec |
-| [Alice & Bob](companies/alice-bob-paris.md) | Nanofabrication AOI software Intern M/F | Aubervilliers | 🟢 | January 2027 (ideally) | Not stated | Not stated | 13 Dec |
+| [Alice & Bob](companies/alice-bob-paris.md) | Nanofabrication AOI software Intern M/F | Aubervilliers | 🔴 | January 2027 (ideally) | Not stated | Not stated | 28 Dec |
 | [Brevo](companies/brevo-paris.md) | Forward Deployed Engineer Intern | Paris | 🟢 | – | Talent acquisition call (30 min), interview with the RevOps manager, take-home assignment and debrief | Not stated | 13 Dec |
 | [Doctrine](companies/doctrine-paris.md) | STAGE - Junior Fullstack Engineer - Productivity | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
 | [Doctrine](companies/doctrine-paris.md) | STAGE - Junior SRE (Foundation squad) | Paris | 🟢 | – | 30-minute talk with talent acquisition, 1 hour with your future manager, one or two technical tests, then a visit to the office | Not stated | 13 Dec |
