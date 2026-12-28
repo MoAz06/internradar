@@ -120,7 +120,7 @@ export const payRules: Record<string, Rule[]> = {
   "nxp-hamburg": [{ title: /Working Student|Werkstudent/i, pay: { label: "€19.40 an hour, up to 18 hours a week; in Hamburg €20.00 from the 7th month", short: "€19.40/hr", month: Math.round((19.4 * 18 * 52) / 12), salary: { currency: "EUR", unit: "HOUR", min: 19.4 } } }],
   "ericsson-milan": [{ kind: "Internship", title: /Engineer|Solution/i, pay: { label: "€1,000 a month plus meal vouchers of €9", short: "€1,000/mo", ...paid("MONTH", "EUR", 1000) } }],
   "thales-madrid": [{ title: /IS-IT/, pay: { label: "€1,150 a month gross, one year full time", short: "€1,150/mo", ...paid("MONTH", "EUR", 1150) } }],
-  "leonardo-uk": [{ kind: "Graduate", pay: { label: "£34,000 a year, plus a £1,000 welcome bonus and a £1,000 exit bonus", short: "£34k/yr", ...paid("YEAR", "GBP", 34000) } }],
+  "leonardo-uk": [{ kind: "Graduate", pay: { label: "£34,000 a year, plus a £1,000 welcome bonus and a £1,000 exit bonus", short: "£34k/yr", ...paid("YEAR", "GBP", 34000) } }, { title: /^Industrial Placement (Antenna|Microwave) Engineer$/, pay: { label: "£26,228 a year", short: "£26.2k/yr", ...paid("YEAR", "GBP", 26228) } }],
   "intel-munich": [
     { title: /Physical Design/, pay: { label: "At least €28,920 a year (master's or PhD)", short: "€28.9k+/yr", ...paid("YEAR", "EUR", 28920, "open") } },
     { kind: "Internship", pay: { label: "At least €11,870 a year", short: "€11.9k+/yr", ...paid("YEAR", "EUR", 11870, "open") } },
@@ -184,6 +184,7 @@ export const payRules: Record<string, Rule[]> = {
   "nvidia-germany": [{ kind: "Internship", title: /^Software Engineering Intern - 2027$/, pay: { label: "€52,800 to €91,520 a year (expected annual rate, pro-rated for the internship)", short: "€52.8–91.5k/yr", ...paid("YEAR", "EUR", 52800, 91520) } }],
   "hp-barcelona": [{ kind: "Graduate", title: /^Graduate (Software Robotics|Electrical) Engineer$/, pay: { label: "€33,550 to €38,600 a year base, plus an annual cash bonus", short: "€33.6–38.6k/yr", ...paid("YEAR", "EUR", 33550, 38600) } }],
   "roche-sant-cugat": [{ kind: "Internship", pay: { label: "€30,000 expected salary, according to the posting", short: "€30,000" } }],
+  "qualcomm-barcelona": [{ kind: "Internship", pay: { label: "€40,116 to €50,400 a year gross, two additional months of pay included", short: "€40.1–50.4k/yr", ...paid("YEAR", "EUR", 40116, 50400) } }],
   "marvell-madrid": [{ kind: "Internship", pay: { label: "€11 to €16 an hour base pay", short: "€11–16/hr" } }],
 };
 

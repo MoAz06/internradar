@@ -7,6 +7,7 @@ Careers page: https://nxp.myworkdayjobs.com/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Working Student / Intern (f/m/d) Technical Product Validation of Transceivers | Open, no deadline listed | Not stated | Not stated | Student in electrical engineering, IT or computer science; C/C++ is a plus. As an intern, mandatory internships only. | [link](https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student---Intern--f-m-d--Technical-Product-Validation-of-Transceivers_R-10068475) | 2026-12-28 |
 | Praktikant:in (w/m/d) System Engineering | Open, no deadline listed | Not stated | Not stated | Student of computer science, electrical or computer engineering or similar; machine learning for audio; models on embedded chips; Python a plus. | [link](https://nxp.myworkdayjobs.com/careers/job/Dresden/Praktikant-in--w-m-d--System-Engineering_R-10064058) | 2026-12-26 |
 | AI/ML Optimization Engineer (Edge AI) (Graduate) (f/m/d) | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468) | 2026-12-23 |
 | Working Student (f/m/d) Robotics Networking | Open, no deadline listed |  | Not stated |  | [link](https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--Robotics-Networking_R-10068541) | 2026-12-17 |

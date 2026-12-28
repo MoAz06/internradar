@@ -7,6 +7,8 @@ Careers page: https://careers.thalesgroup.com/global/en/united-kingdom-graduates
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027 Research and Development Graduate | Closes 6 Jan 2027 | 6 September 2027 | Not stated | Bachelor's in a STEM subject such as computer science, software engineering, mathematics or physics; permanent right to work in the UK and SC clearance. | [link](https://thales.wd3.myworkdayjobs.com/Careers/job/Reading/XMLNAME-2027-Research-and-Development-Graudate_R0337849) | 2026-12-28 |
+| 2027 Development Operations Engineering Graduate | Closes 6 Jan 2027 | 6 September 2027 | Not stated | Bachelor's in computer science, computing, data science or software engineering; permanent right to work in the UK and SC clearance. | [link](https://thales.wd3.myworkdayjobs.com/Careers/job/Glasgow/XMLNAME-2027-Development-Operations-Engineering-Graduate_R0337885) | 2026-12-28 |
 | 2027 Industrial Information Systems Graduate | Closes 6 Jan 2027 |  | Not stated |  | [link](https://thales.wd3.myworkdayjobs.com/Careers/job/Belfast/XMLNAME-2027-Industrial-Information-Systems-Graduate_R0337802-1) | 2026-11-25 |
 | 2027 Software Engineering Graduate | Closes 6 Jan 2027 |  | Not stated |  | [link](https://thales.wd3.myworkdayjobs.com/Careers/job/Glasgow/XMLNAME-2027-Software-Engineering-Graduate_R0337840) | 2026-11-25 |
 

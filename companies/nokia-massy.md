@@ -7,6 +7,7 @@ Careers page: https://www.nokia.com/careers/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship Integrated high-speed circuits design | Open, no deadline listed | Not stated | Not stated | Final-year engineering or research master's student; analog and mixed-signal IC design; Cadence, ADS and HFSS; fluent English. | [link](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42360) | 2026-12-28 |
 | Internship - High-speed III-V/Si photonic subsystems | Open, no deadline listed | Not stated | 4 to 6 months | Bachelor's or master's student in electrical or computer engineering, telecom or physics; photonics background; Python, signal processing and lab work. | [link](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43138) | 2026-12-26 |
 
 ## Process, as the company describes it

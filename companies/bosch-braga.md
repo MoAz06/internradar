@@ -7,6 +7,7 @@ Careers page: https://careers.smartrecruiters.com/BoschGroup
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Extracurricular Internship: Eletronics Reliability Testing (f/m/div.) | Open, no deadline listed | Not stated | 12 months | Electronics and automation; good C/C++ and Python; PLC programming. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164790809) | 2026-12-28 |
 | Extracurricular Internship: Hardware Test Intern (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167843212) | 2026-12-19 |
 | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Open, no deadline listed | Not stated | Not stated | Bachelor's or master's student or recent graduate in computer science, electrical, electronic, mechatronic or computer engineering; TypeScript and React, Python with FastAPI, Git; basics of UART, CAN, USB, SPI or I2C; English. In the eBike software team. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) | 2026-12-03 |
 | Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164291879) | 2026-12-01 |

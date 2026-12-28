@@ -199,6 +199,19 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "STAGE - Validation de la carte mère HIL F/H",
     "Internship - High-speed III-V/Si photonic subsystems",
     "Service Automation Intern",
+    "Analog IC Designer Intern",
+    "Layout Designer Intern",
+    "FY27 Graduate Field Applications Engineer",
+    "Product Applications Intern",
+    "FY27 Intern - Artificial Intelligence Internship: PhD Student Level, Barcelona",
+    "Internship in GenAI Knowledge Assistant for Engineering",
+    "Low Code Engineering Intern (f/m/x)",
+    "Internship - Short-Circuit Measurements on GaN Transistors (f/m/div)",
+    "Product Validation Long Distance Ranging Intern",
+    "Internship Integrated high-speed circuits design",
+    "Industrial Placement Antenna Engineer",
+    "Graduate Microwave Engineer",
+    "2027 Development Operations Engineering Graduate",
     // on the list already
     "SoC Physical Design Intern (m/f/d)",
     "STAGE – Ingénieur logiciel (F/H)",
@@ -219,6 +232,10 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Shell Assessed Internship Programme 2027 - Commercial – Germany",
     "Stage - Juriste protection des données personnelles",
     "Stage - Consultant(e) Développement durable",
+    // designers of other things
+    "Industrial Design Internship",
+    "Product Designer, Internship",
+    "UI Designer Assistant – Stage 6 mois – The Crew Motorfest (F/H/NB)",
   ])
     assert.equal(techTitle(t), false, t);
 });

@@ -7,6 +7,7 @@ Careers page: https://www.anduril.com/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027 Early Career Electrical Engineer | Open, no deadline listed | July 2027 | Not stated | Bachelor's or master's in a technical field such as electronic engineering; full time in the Dublin office from July 2027. | [link](https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007) | 2026-12-28 |
 | 2027 Early Career Software Development in Test | Open, no deadline listed |  | Not stated |  | [link](https://boards.greenhouse.io/andurilindustries/jobs/5270953007?gh_jid=5270953007) | 2026-11-25 |
 | 2027 Early Career Software Engineer | Open, no deadline listed |  | Not stated |  | [link](https://boards.greenhouse.io/andurilindustries/jobs/5272481007?gh_jid=5272481007) | 2026-12-19 |
 

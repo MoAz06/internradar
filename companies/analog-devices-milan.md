@@ -7,6 +7,9 @@ Careers page: https://analogdevices.wd1.myworkdayjobs.com/External
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Power Applications Intern | Open, no deadline listed | Not stated | Not stated | Bachelor's student in electrical engineering, master's preferred; power electronics, circuit simulation and lab equipment. | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Power-Applications-Intern_R268173) | 2026-12-28 |
+| Analog IC Designer Intern | Open, no deadline listed | Not stated | Not stated | Master's in electrical engineering; analog or mixed-signal IC design; Cadence Virtuoso and Spectre, MATLAB. | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-IC-Designer-Intern_R267536-1) | 2026-12-28 |
+| Analog Designer Intern | Open, no deadline listed | Not stated | Not stated | Student in electronic engineering; analog and mixed-signal circuit design. A master's thesis is possible. | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Designer-Intern_R267540-1) | 2026-12-28 |
 | Mixed Signal Design Engineer Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Bari/Mixed-Signal-Design-Engineer-Intern_R268177) | 2026-12-11 |
 | Analog Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-Design-Engineering-Intern_R267031) | 2026-12-11 |
 | Analog Design Engineering Intern | Open, no deadline listed |  | Not stated |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Design-Engineering-Intern_R268180) | 2026-12-11 |

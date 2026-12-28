@@ -7,6 +7,7 @@ Careers page: https://www.accenture.com/se-en/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate & Junior Technology Professionals | Open, no deadline listed | August 2027 | Not stated | Recent or soon-to-be graduates with a bachelor's or master's in IT, engineering or similar; also in Malmö and Gothenburg. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Graduate---Junior-Technology-Professionals_R00381171) | 2026-12-28 |
 | Graduate & Junior AI & Data Professionals | Open, no deadline listed | Early autumn 2027 | Not stated | Graduates with an analytical mind who like solving complex client problems with data; the work includes analyses, interviews and workshops with clients. | [link](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Graduate---Junior-AI---Data-Professionals_R00358899) | 2026-11-29 |
 
 ## Process, as the company describes it

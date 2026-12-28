@@ -7,6 +7,7 @@ Careers page: https://www.janestreet.com/join-jane-street/internships/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Windows Engineer, Summer Internship | Open, no deadline listed | Not stated | Not stated | Strong programmer with .NET (C# or F#); operating systems, computer architecture and basic network protocols. | [link](https://www.janestreet.com/join-jane-street/apply/8755768002?gh_jid=8755768002) | 2026-12-28 |
 | Formal Methods Research and Development, Summer Internship | Open, no deadline listed |  | Not stated |  | [link](https://www.janestreet.com/join-jane-street/apply/8927052002?gh_jid=8927052002) | 2026-12-17 |
 | IT Operations Engineer, Summer Internship | Open, no deadline listed | Summer 2027 | Not stated | Not stated | [link](https://www.janestreet.com/join-jane-street/apply/8651274002?gh_jid=8651274002) | 2026-12-16 |
 | Tools & Compilers Research and Development, Summer Internship | Open, no deadline listed |  | 10-12 weeks |  | [link](https://www.janestreet.com/join-jane-street/apply/5866838002?gh_jid=5866838002) | 2026-12-16 |

@@ -7,6 +7,7 @@ Careers page: https://www.qualcomm.com/company/careers/internships-and-early-in-
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| FY27 Intern - Engineering Systems - 6 Months, Nuremberg | Open, no deadline listed | Not stated | Up to 6 months | Master's or PhD student in electrical engineering, applied mathematics or computer science; communications theory, MATLAB, Python and C++. | [link](https://careers.qualcomm.com/careers/job/446722246976) | 2026-12-28 |
 | FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy | Open, no deadline listed | Not stated | 6 months | PhD student in electrical engineering, computer science or related; signal processing, information, network or communication theory; Python, Matlab and C++. Listed for Nuremberg and remote in Italy. | [link](https://careers.qualcomm.com/careers/job/446722069611) | 2026-12-12 |
 | FY27 Intern - Modem System Test - QCT, 6 months, Sulzbach - Germany | Open, no deadline listed |  | 6 months |  | [link](https://careers.qualcomm.com/careers/job/446722243186) | 2026-12-11 |
 | FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany | Open, no deadline listed |  | Not stated |  | [link](https://careers.qualcomm.com/careers/job/446722334540) | 2026-12-11 |

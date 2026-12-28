@@ -46,6 +46,21 @@ export const pt: Company[] = [
     careersUrl: "https://careers.smartrecruiters.com/BoschGroup",
     roles: [
       {
+        title: "Extracurricular Internship: Eletronics Reliability Testing (f/m/div.)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "12 months",
+        eligibility: "Electronics and automation; good C/C++ and Python; PLC programming.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000164790809",
+        checked: "2026-12-28",
+        city: "Aveiro",
+      },
+      {
         title: "Extracurricular Internship: Hardware Test Intern (f/m/div.)",
         kind: "Internship",
         field: "Hardware and embedded",

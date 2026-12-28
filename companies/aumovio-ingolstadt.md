@@ -7,6 +7,7 @@ Careers page: https://jobs.smartrecruiters.com/Aumovio
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Praktikum - Technologie und Innovation: Adaptive Belichtungssteuerung für Fahrzeugkameras | Open, no deadline listed | Summer semester 2027 | Not stated | Student in computer science, electrical engineering, mechatronics, data science or similar. | [link](https://jobs.smartrecruiters.com/Aumovio/744000166435500) | 2026-12-28 |
 | Pflichtpraktikum – Production IT und Cybersecurity | Open, no deadline listed | March 2027 | 6 months | Compulsory internship (at least 12 weeks of it); studying computer science, business informatics or similar; fluent German and good English. | [link](https://jobs.smartrecruiters.com/Aumovio/744000137620141) | 2026-12-16 |
 | Pflichtpraktikum - Automated Driving / ADAS Vehicle Integration / Radar- und Kamerasysteme | Open, no deadline listed | March 2027 | 6 months | Compulsory internship; studying electrical engineering, vehicle engineering, computer science or similar; C/C++ and embedded software; very good German. | [link](https://jobs.smartrecruiters.com/Aumovio/744000145463874) | 2026-12-16 |
 | Praktikum - Datenanalyse / Innovationsmanagement | The posting was taken down by 23 Dec 2026 | From February 2027 | About 6 months | Studying computer science, information science, business administration or a related subject. | [link](https://jobs.smartrecruiters.com/Aumovio/744000156531809) | 2026-12-25 |

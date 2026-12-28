@@ -1861,6 +1861,19 @@ export const nl: Company[] = [
     careersUrl: "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers",
     roles: [
       {
+        title: "Internship/graduation project for Applied Mathematics/Applied Physics",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Master's student in mathematics, physics or a related technical subject; optics modelling and numerical methods.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Internship-graduation-project-for-Applied-Mathematics-Applied-Physics_R-01374026",
+        checked: "2026-12-28",
+      },
+      {
         title: "Service Automation Intern",
         kind: "Internship",
         field: "Software",

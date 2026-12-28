@@ -479,6 +479,20 @@ export const ie: Company[] = [
     careersUrl: "https://careers.qualcomm.com/careers?query=intern&location=Ireland",
     roles: [
       {
+        title: "EDT - FY27 Intern - Engineering Internship 2027 - 6 months, Cork",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "From January 2027",
+        duration: "6 months",
+        eligibility: "Bachelor's or master's student in electrical or computer engineering, second year completed.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://careers.qualcomm.com/careers/job/446721045034",
+        checked: "2026-12-28",
+      },
+      {
         title: "FY27 Intern - Software Engineering / Secure Systems (QTEE) Internship 2027 - 3 to 6 months, Cork",
         kind: "Internship",
         field: "Software",
@@ -965,6 +979,19 @@ export const ie: Company[] = [
     city: "Dublin",
     careersUrl: "https://www.anduril.com/early-careers",
     roles: [
+      {
+        title: "2027 Early Career Electrical Engineer",
+        kind: "Graduate",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "July 2027",
+        eligibility: "Bachelor's or master's in a technical field such as electronic engineering; full time in the Dublin office from July 2027.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007",
+        checked: "2026-12-28",
+      },
       {
         title: "2027 Early Career Software Development in Test",
         kind: "Graduate",

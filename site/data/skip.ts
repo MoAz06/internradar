@@ -56,4 +56,6 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Stage-2027---Organisation---dveloppement-d-Outils-de-calculs-du-rfrentiel-Risques-Industriels--All-Gender-_JR10449992", why: "Industrial safety study for combustion and fluid mechanics students, not a tech role" },
   { url: "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Summer-Placement---Photonics_R0033873-1", why: "Lens design and laser lab work for physics students, not a tech role" },
   { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Working-Student---Electrical-Engineering---Digitalization---Automation--d-f-m-_JR10464059", why: "Process improvement and reporting support, not a tech role" },
+  { url: "https://jobs.smartrecruiters.com/BoschGroup/744000167203429", why: "Leadership programme in human resources, not a tech role" },
+  { url: "https://jobs.smartrecruiters.com/BoschGroup/744000167203289", why: "Leadership programme in human resources, not a tech role" },
 ];

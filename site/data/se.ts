@@ -995,6 +995,19 @@ export const se: Company[] = [
     careersUrl: "https://www.accenture.com/se-en/careers",
     roles: [
       {
+        title: "Graduate & Junior Technology Professionals",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "August 2027",
+        eligibility: "Recent or soon-to-be graduates with a bachelor's or master's in IT, engineering or similar; also in Malmö and Gothenburg.",
+        process: "Screening on an ongoing basis, then assessments of analytical and problem-solving skills.",
+        reapply: "Not stated",
+        source: "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Graduate---Junior-Technology-Professionals_R00381171",
+        checked: "2026-12-28",
+      },
+      {
         title: "Graduate & Junior AI & Data Professionals",
         kind: "Graduate",
         field: "Data and AI",

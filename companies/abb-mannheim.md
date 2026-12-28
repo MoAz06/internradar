@@ -7,6 +7,7 @@ Careers page: https://careers.abb/dach/de/early-careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Master's Thesis (m/f/d) - Model Predictive Control in Rolling Mill Processes | Open, no deadline listed | Not stated | 6 months | Master's student in mechanical, electrical or automation engineering or similar; MATLAB/Simulink. | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Mannheim-Baden-Wurttemberg-Germany/Master-s-Thesis--m-f-d----Model-Predictive-Control-in-Rolling-Mill-Processes_JR00054790) | 2026-12-28 |
 | Internship mobile robotics software development | Open, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304) | 2026-11-27 |
 | MSc or BSc Thesis / Internship (m/f/d) AI for Intent-Based Networking | Open, no deadline listed |  | Not stated |  | [link](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Mannheim-Baden-Wurttemberg-Germany/MSc-or-BSc-Thesis---Internship--m-f-d--AI-for-Intent-Based-Networking_JR00043251-1) | 2026-11-24 |
 
