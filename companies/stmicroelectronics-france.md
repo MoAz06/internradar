@@ -7,6 +7,7 @@ Careers page: https://stmicroelectronics.eightfold.ai/careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| STAGE - Mise en place d'une structure IA pour documenter les applications complexes F/H | Open, no deadline listed | Not stated | Not stated | Student at ease with AI tools, able to read code in several languages; clear methods and documentation. Posting in French. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173781461) | 2026-12-29 |
 | STAGE – Ingenieur dispositif et modélisation Memoires Ferroelectriques – F/H | Open, no deadline listed | Not stated | Not stated | Master's student in microelectronics, semiconductor physics, embedded systems or computer science; basic C. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173738226) | 2026-12-28 |
 | STAGE - Générateur digital d'horloge en technologie avancée - F/H | Open, no deadline listed | Not stated | Not stated | Final-year engineering or master's student in microelectronics, electrical or electronic engineering. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173738183) | 2026-12-28 |
 | STAGE - Caractérisation de la fiabilité électrique d’un nouveau composant MOS en technologie 28 nm - F/H | Open, no deadline listed | Not stated | 6 months | Looking for a six-month final-year internship; semiconductor devices and electrical characterisation. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173783365) | 2026-12-28 |
@@ -115,5 +116,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173907153 checked 2026-12-25
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173606119 checked 2026-12-25
 - https://stmicroelectronics.eightfold.ai/careers/job/563637173904140 checked 2026-12-25
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173781461 checked 2026-12-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

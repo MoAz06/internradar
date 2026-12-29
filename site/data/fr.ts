@@ -5221,6 +5221,20 @@ export const fr: Company[] = [
     careersUrl: "https://stmicroelectronics.eightfold.ai/careers",
     roles: [
       {
+        title: "STAGE - Mise en place d'une structure IA pour documenter les applications complexes F/H",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Student at ease with AI tools, able to read code in several languages; clear methods and documentation. Posting in French.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781461",
+        checked: "2026-12-29",
+        city: "Crolles",
+      },
+      {
         title: "STAGE – Ingenieur dispositif et modélisation Memoires Ferroelectriques – F/H",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -6252,6 +6266,7 @@ export const fr: Company[] = [
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173907153", checked: "2026-12-25" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173606119", checked: "2026-12-25" },
       { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173904140", checked: "2026-12-25" },
+      { url: "https://stmicroelectronics.eightfold.ai/careers/job/563637173781461", checked: "2026-12-29" },
     ],
   },
   {
