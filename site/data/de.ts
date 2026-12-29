@@ -4640,6 +4640,21 @@ export const de: Company[] = [
     careersUrl: "https://www.jobs.enpal.com/",
     roles: [
       {
+        title: "Intern – Automation, AI & Data Analytics (w/m/d)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f",
+        checked: "2026-12-29",
+        language: "German",
+        auto: true,
+      },
+      {
         title: "Low Code Engineering Intern (f/m/x)",
         kind: "Internship",
         field: "Software",

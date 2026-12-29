@@ -1571,7 +1571,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "stmicroelectronics-italy|Internship - Product & Test Engineer|https://stmicroelectronics.eightfold.ai/careers/job/563637173797913":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
   "analog-devices-milan|Power Applications Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Power-Applications-Intern_R268173":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
   "analog-devices-milan|Analog IC Designer Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-IC-Designer-Intern_R267536-1":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
-  "analog-devices-milan|Analog Designer Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Designer-Intern_R267540-1":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]}
+  "analog-devices-milan|Analog Designer Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Designer-Intern_R267540-1":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
+  "enpal-berlin|Intern – Automation, AI & Data Analytics (w/m/d)|https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */

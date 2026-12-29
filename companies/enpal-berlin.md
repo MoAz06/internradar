@@ -7,6 +7,7 @@ Careers page: https://www.jobs.enpal.com/
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Intern – Automation, AI & Data Analytics (w/m/d) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) | 2026-12-29 |
 | Low Code Engineering Intern (f/m/x) | Open, no deadline listed | Not stated | Not stated | Knows JavaScript, React and SQL as well as low-code tools such as Airtable, Supabase or Make.com. | [link](https://jobs.ashbyhq.com/enpal/0c1a8c7d-77a8-46e4-9a31-b8f041145beb) | 2026-12-28 |
 | Venture Development \| AI Engineering - Internship | The posting was taken down by 17 Dec 2026 | Not stated | Not stated | Enrolled in or finished a technical degree such as engineering, maths or computer science; hands-on experience building and evaluating agentic tools; the basics behind modern AI, such as attention. | [link](https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1) | 2026-12-19 |
 

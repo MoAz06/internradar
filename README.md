@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1533-blue) ![checked](https://img.shields.io/badge/last%20checked-28%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1534-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -776,6 +776,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Tape-Out Engineering | Dresden | 🟢 | As soon as possible | Not stated | Not stated | 11 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Digital Design & Microelectronics | Dresden | 🟢 | From 1 Feb 2027 | Not stated | Not stated | 11 Dec |
 | [Snowflake](companies/snowflake-berlin.md) | Software Engineer Intern - Berlin (2027) | Berlin | 🟢 | February 2027 or later, flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 13 Dec |
+| [Enpal](companies/enpal-berlin.md) | Intern – Automation, AI & Data Analytics (w/m/d) | Berlin | 🟢 | – | See the company page | Not stated | 29 Dec |
 | [Enpal](companies/enpal-berlin.md) | Low Code Engineering Intern (f/m/x) | Berlin | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Enpal](companies/enpal-berlin.md) | Venture Development \| AI Engineering - Internship | Berlin | 🔴 | – | Recruiter call, deep dive, panel interview, final feedback | Not stated | 19 Dec |
 
