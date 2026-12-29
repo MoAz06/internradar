@@ -4653,6 +4653,7 @@ export const de: Company[] = [
         checked: "2026-12-29",
         language: "German",
         auto: true,
+        reviewed: "2026-12-29",
       },
       {
         title: "Low Code Engineering Intern (f/m/x)",
