@@ -7,6 +7,7 @@ Careers page: https://careers.smartrecruiters.com/BoschGroup
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div) | Open, no deadline listed | Not stated | 12 months | Master's degree in computer science, engineering or similar; full-stack development in Python, automation (such as RPA), ideally generative AI. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) | 2026-12-29 |
 | Extracurricular Internship: Eletronics Reliability Testing (f/m/div.) | Open, no deadline listed | Not stated | 12 months | Electronics and automation; good C/C++ and Python; PLC programming. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164790809) | 2026-12-28 |
 | Extracurricular Internship: Hardware Test Intern (f/m/div.) | Open, no deadline listed |  | Not stated |  | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167843212) | 2026-12-19 |
 | Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.) | Open, no deadline listed | Not stated | Not stated | Bachelor's or master's student or recent graduate in computer science, electrical, electronic, mechatronic or computer engineering; TypeScript and React, Python with FastAPI, Git; basics of UART, CAN, USB, SPI or I2C; English. In the eBike software team. | [link](https://jobs.smartrecruiters.com/BoschGroup/744000164239489) | 2026-12-03 |
@@ -54,5 +55,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://www.bosch.pt/carreiras/ofertas-de-emprego/ checked 2026-11-19
 - https://www.bosch.com/careers/faq/ checked 2026-11-19
 - https://jobs.smartrecruiters.com/BoschGroup/744000164239489 checked 2026-12-03
+- https://jobs.smartrecruiters.com/BoschGroup/744000169109629 checked 2026-12-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

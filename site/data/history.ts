@@ -1590,7 +1590,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "amazon-madrid|Graduate Solutions Architect|https://www.amazon.jobs/en/jobs/10599716/graduate-solutions-architect":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
   "airbus-spain|Discover I 2027-2028 / Applying the V-Model in a Real-World Space Mission Development Internship|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028---Applying-the-V-Model-in-a-Real-World-Space-Mission-Development-Internship_JR10456589":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
   "amazon-brussels|Solutions Architect Internship 2027|https://www.amazon.jobs/en/jobs/10551936/solutions-architect-internship-2027":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
-  "amazon-italy|Graduate Solutions Architect, EMEA Cloud Sales Center Technology|https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
+  "amazon-italy|Graduate Solutions Architect, EMEA Cloud Sales Center Technology|https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "bosch-braga|Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div)|https://jobs.smartrecruiters.com/BoschGroup/744000169109629":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */

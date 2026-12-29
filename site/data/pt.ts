@@ -46,6 +46,21 @@ export const pt: Company[] = [
     careersUrl: "https://careers.smartrecruiters.com/BoschGroup",
     roles: [
       {
+        title: "Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div)",
+        kind: "Internship",
+        field: "Data and AI",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        duration: "12 months",
+        eligibility: "Master's degree in computer science, engineering or similar; full-stack development in Python, automation (such as RPA), ideally generative AI.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://jobs.smartrecruiters.com/BoschGroup/744000169109629",
+        checked: "2026-12-29",
+        city: "Aveiro",
+      },
+      {
         title: "Extracurricular Internship: Eletronics Reliability Testing (f/m/div.)",
         kind: "Internship",
         field: "Hardware and embedded",
@@ -302,6 +317,7 @@ export const pt: Company[] = [
       { url: "https://www.bosch.pt/carreiras/ofertas-de-emprego/", checked: "2026-11-19" },
       { url: "https://www.bosch.com/careers/faq/", checked: "2026-11-19" },
       { url: "https://jobs.smartrecruiters.com/BoschGroup/744000164239489", checked: "2026-12-03" },
+      { url: "https://jobs.smartrecruiters.com/BoschGroup/744000169109629", checked: "2026-12-29" },
     ],
   },
   {
