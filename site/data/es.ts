@@ -81,6 +81,20 @@ export const es: Company[] = [
     careersUrl: "https://www.amazon.jobs/content/en/career-programs/university",
     roles: [
       {
+        title: "Graduate Solutions Architect",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Bachelor's or master's in computer science, engineering or mathematics from the last 12 months; one programming language; fluent Spanish and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://www.amazon.jobs/en/jobs/10599716/graduate-solutions-architect",
+        checked: "2026-12-29",
+        workRights: true,
+      },
+      {
         title: "2027 Software Dev Engineer Intern - Spain",
         kind: "Internship",
         field: "Software",
@@ -945,6 +959,20 @@ export const es: Company[] = [
     city: "Getafe",
     careersUrl: "https://www.airbus.com/en/careers/students-and-graduates/graduates/graduates-programmes-in-spain",
     roles: [
+      {
+        title: "Discover I 2027-2028 / Applying the V-Model in a Real-World Space Mission Development Internship",
+        kind: "Internship",
+        field: "Other tech",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "March 2027",
+        duration: "11 months",
+        eligibility: "Recent graduates in electrical, aerospace or telecom engineering; you test satellite software and hardware and code automated tests, next to a master's at Camilo José Cela University.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028---Applying-the-V-Model-in-a-Real-World-Space-Mission-Development-Internship_JR10456589",
+        checked: "2026-12-29",
+      },
       {
         title: "#Discover I 2027-2028 High Energy Rigs SW Engineer Intern.",
         kind: "Internship",

@@ -1172,4 +1172,38 @@ export const ie: Company[] = [
       { url: "https://job-boards.greenhouse.io/wehrtyou", checked: "2026-12-13" },
     ],
   },
+  {
+    slug: "cadence-cork",
+    name: "Cadence Design Systems",
+    country: "IE",
+    city: "Cork",
+    careersUrl: "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+    roles: [
+      {
+        title: "Intern SSG",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Bachelor's or master's student in electrical and electronic engineering or computer science.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CORK-01/Intern-SSG_R55913",
+        checked: "2026-12-29",
+      },
+    ],
+    process: [
+      "Not stated. The posting describes the work and who can apply, not the steps after you apply.",
+    ],
+    reapply: "Not stated",
+    pay: ["Pay, housing and visa: not stated on the posting."],
+    reports: [],
+    sources: [
+      { url: "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CORK-01/Intern-SSG_R55913", checked: "2026-12-29" },
+    ],
+    notes: [
+      "SSG is the business unit: the work is testing chips at system level before they are made, with Cadence's own simulator and emulator.",
+    ],
+  },
 ];

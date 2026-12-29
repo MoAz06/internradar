@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1534-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1551-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -317,6 +317,8 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Susquehanna (SIG)](companies/susquehanna-london.md) | Quantitative Research Internship: Summer 2027 | London | 🟢 rolling | Late June | Not stated | Not stated | 17 Nov |
 | [Susquehanna (SIG)](companies/susquehanna-london.md) | Quantitative Researcher - Graduate: 2027 | London | 🟢 rolling | June 2027 | Not stated | Not stated | 17 Nov |
 | [Two Sigma](companies/two-sigma-london.md) | Software Engineering Full-Time Campus Hire - London | London | 🟢 | – | Hired into a general Software Engineering role, matched to a team 2-3 months before you start | Not stated | 17 Nov |
+| [Amazon](companies/amazon-london.md) | Graduate Solutions Architect | London | 🟢 | – | Not stated | Not stated | 29 Dec |
+| [Amazon](companies/amazon-london.md) | Associate Solutions Architect Internship 2027 | London | 🟢 | 2027 | Not stated | Not stated | 29 Dec |
 | [Amazon](companies/amazon-london.md) | 2027 Software Dev Engineer Intern - Edinburgh | Edinburgh | 🟢 | – | See the company page | Not stated | 12 Dec |
 | [Amazon](companies/amazon-london.md) | System Dev Engineer Internship 2027 | Cambridge | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Amazon](companies/amazon-london.md) | Graduate Devops Engineer, AWS | Thames Valley | 🟢 | – | See the company page | Not stated | 20 Nov |
@@ -340,6 +342,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Goldman Sachs](companies/goldman-sachs-london.md) | FICC and Equities (Sales and Trading) Quantitative Strats Internship 2027 | London | 🟢 | – | HireVue video interview, then a Superday of interviews | Not stated | 17 Nov |
 | [Goldman Sachs](companies/goldman-sachs-london.md) | Asset and Wealth Management Quantitative Strats Summer Analyst 2027 | London | 🟢 | – | HireVue video interview, then a Superday of interviews | Not stated | 17 Nov |
 | [Morgan Stanley](companies/morgan-stanley-london.md) | 2027 Quantitative Finance Off-Cycle Internship (London) | London | 🔴 | – | CV and cover letter in English; a coding assessment may be required | Not stated | 17 Dec |
+| [JPMorgan Chase](companies/jpmorgan-chase-london.md) | 2027 Applied Research Internship - Associate Program | London | 🟢 | – | Not stated | Not stated | 29 Dec |
 | [JPMorgan Chase](companies/jpmorgan-chase-london.md) | 2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship | London | 🟢 | – | See the company page | If you were not selected for a student program and still meet the eligibility rules, “you can submit a new application for the same program in future program years.” | 24 Nov |
 | [JPMorgan Chase](companies/jpmorgan-chase-london.md) | 2027 Machine Learning Center of Excellence (NLP) - Internship | London | 🟢 | June, depending on your academic calendar | Not stated | Not stated | 17 Nov |
 | [JPMorgan Chase](companies/jpmorgan-chase-london.md) | 2027 AI Research Associate Program - Internship | London | 🟢 | – | Not stated | Not stated | 17 Nov |
@@ -406,6 +409,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Lloyds Banking Group](companies/lloyds-banking-group-chester.md) | Software Engineer Graduate Scheme | Chester | 🟢 until 28 Nov | – | 130-minute online assessment, job insight assessment, virtual assessment day | One application per year | 18 Nov |
 | [Cadence Design Systems](companies/cadence-edinburgh.md) | Digital Electronics Engineering Intern (3-6 months) | Edinburgh | 🟢 | – | See the company page | Not stated | 24 Nov |
 | [Cadence Design Systems](companies/cadence-edinburgh.md) | Intern Software Engineer, Summer 2027, Three Month Duration | Edinburgh | 🟢 | – | See the company page | Not stated | 19 Nov |
+| [Leonardo](companies/leonardo-uk.md) | Graduate Power Engineer | Edinburgh | 🟢 | – | Not stated | Not stated | 29 Dec |
 | [Leonardo](companies/leonardo-uk.md) | Industrial Placement Microwave Engineer | Luton | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Leonardo](companies/leonardo-uk.md) | Industrial Placement Antenna Engineer | Luton | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Leonardo](companies/leonardo-uk.md) | Graduate Microwave Engineer | Luton | 🟢 | – | Not stated | Not stated | 28 Dec |
@@ -558,6 +562,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [BMW Group](companies/bmw.md) | Praktikant Data Engineering und Frontend-Entwicklung (w/m/x) | Munich | 🔴 | Earliest 4 Jan 2027 | Selection by the department, interview; no assessment centre or online test for internships | Not stated | 17 Dec |
 | [Siemens](companies/siemens.md) | Siemens Graduate Program Germany, Digital Industries Automation, Research & Development (f/m/d) | Fürth, Regensburg | 🔴 | – | CV screening, initial interview, assessment centre | Not stated | 3 Dec |
 | [Siemens](companies/siemens.md) | Pflichtpraktikum im Bereich Elektronik & Elektrotechnik in der R&D Abteilung | Fürth, Regensburg | 🟢 | – | Not stated | Not stated | 16 Nov |
+| [Bosch](companies/bosch.md) | Praktikum Manufacturing Engineering für Humanoide Robotik | Ansbach | 🟢 | March 2027, or by agreement | Not stated | Not stated | 29 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Künstliche Intelligenz im Projektmanagement – Produktentwicklung Injektoren Direkteinspritzung Benzin & Wasserstoff | Schwieberdingen | 🟢 | From March 2027 | Not stated | Not stated | 28 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Künstliche Intelligenz bei Bosch eBike Systems | Reutlingen | 🟢 | By agreement | Not stated | Not stated | 28 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum in der Entwicklung eines gesundheitsbewussten bidirektionalen Ladealgorithmus für den Zustand (State of Health) (w/m/div.) | Schwieberdingen | 🟢 | By agreement | Not stated | Not stated | 28 Dec |
@@ -653,6 +658,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Mercedes-Benz](companies/mercedes-benz.md) | Praktikant*in KI-gestütztes Testing & Connected Car | Stuttgart area (Sindelfingen, Immendingen) | 🔴 | 1 Mar 2027 | Not stated on posting | Not stated | 17 Dec |
 | [Google (Munich)](companies/google-munich.md) | Research Scientist PhD Intern, 2027 | Munich | 🟢 until 14 Dec | May, June or July 2027 | Not stated | Not stated | 16 Nov |
 | [Google (Munich)](companies/google-munich.md) | Student Researcher, 2027 | Munich | 🟢 until 13 Dec | – | Not stated | Not stated | 16 Nov |
+| [Amazon / AWS (Germany)](companies/amazon-germany.md) | Graduate Solutions Architect - German speaker | Munich | 🟢 | – | Not stated | Not stated | 29 Dec |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | Software Dev Engineer Internship, Amazon Linux | Dresden | 🟢 | – | See the company page | Not stated | 19 Dec |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | Software Dev Engineer Intern | Berlin | 🟢 | – | See the company page | Not stated | 18 Dec |
 | [Amazon / AWS (Germany)](companies/amazon-germany.md) | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin | 🟢 | – | See the company page | Not stated | 27 Nov |
@@ -681,6 +687,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ZEISS](companies/zeiss-germany.md) | Praktikum im Bereich FPGA-Entwicklung (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [ZEISS](companies/zeiss-germany.md) | Praktikum Softwareentwicklung eingebettete Systeme (m/w/x) | Jena, Karlsruhe and Oberkochen | 🟢 | Agreed with the team | CV screening, then an interview with the team | Not stated | 17 Nov |
 | [Allianz Technology](companies/allianz-technology-munich.md) | Intern Innovation Experience Technologist - R&D Center Europe (m/f/d) | Unterföhring (Munich) | 🔴 | Immediately | Resume review, then interview or assessment centre | Not stated | 12 Dec |
+| [Airbus](companies/airbus-germany.md) | PhD student (d/f/m) in the field of Advanced Navigation Payloads | Taufkirchen | 🟢 | As soon as possible | Not stated | Not stated | 29 Dec |
 | [Airbus](companies/airbus-germany.md) | Praktikum: "Entwurf von Hohlleiterecken für komplexe lasergeschweißte Hohlleiterzüge" (d/m/w) | Stuttgart area and Backnang | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Airbus](companies/airbus-germany.md) | Praktikum im Bereich Elektrotechnik / Mechatronik / Automatisierungstechnik: Mixed-Signal-ASIC Teststand (d/m/w) | Stuttgart area | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Airbus](companies/airbus-germany.md) | Praktikum/Abschlussarbeit im Bereich Development-Security-Operations (d/m/w) | Stuttgart area | 🟢 | – | Not stated | Not stated | 28 Dec |
@@ -772,6 +779,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Analog Devices](companies/analog-devices-munich.md) | Applications Engineering - Field Applications Intern | Munich | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Analog Devices](companies/analog-devices-munich.md) | Analog Design Engineering Intern | Munich | 🟢 | – | See the company page | Not stated | 11 Dec |
 | [Analog Devices](companies/analog-devices-munich.md) | RF & Embedded Software Intern | Munich | 🟢 | – | Not stated | Not stated | 3 Dec |
+| [GlobalFoundries](companies/globalfoundries-dresden.md) | Working Student for Smart Analog Product Definition | Munich | 🟢 | Immediately | Not stated | Not stated | 29 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich TCAD – Machine Learning & KI | Dresden | 🟢 | – | See the company page | Not stated | 16 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Tape-Out Engineering | Dresden | 🟢 | As soon as possible | Not stated | Not stated | 11 Dec |
 | [GlobalFoundries](companies/globalfoundries-dresden.md) | Werkstudent*in im Bereich Digital Design & Microelectronics | Dresden | 🟢 | From 1 Feb 2027 | Not stated | Not stated | 11 Dec |
@@ -867,8 +875,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [ABB](companies/abb-baden-dattwil.md) | Internship in Machine Learning for Sensing Electronics f/m/d (80-100%) | Baden-Dättwil | 🟢 | – | Not stated | Not stated | 3 Dec |
 | [Hewlett Packard Enterprise](companies/hpe-wallisellen.md) | OpenCLIC GPU Engineer - Phd Intern | Wallisellen, near Zurich | 🟢 | – | Not stated | Not stated | 12 Dec |
 | [Snowflake](companies/snowflake-zurich.md) | Software Engineer Intern - Zurich (2027) | Zurich | 🔴 | January 2027 or later, flexible | Coding assessment, then technical interviews | Next seasonal internship programme | 17 Dec |
+| [ZEISS](companies/zeiss-zurich.md) | Praktikum Manufacturing Engineering Schwerpunkt Robotik in Zürich (m/w/x) | Zurich | 🟢 | – | Not stated | Not stated | 29 Dec |
 
-24 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+25 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="ireland"></a>
 ## 🇮🇪 Ireland
@@ -921,8 +930,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [TD Securities](companies/td-securities-dublin.md) | 2027 Technology Graduate Programme - AI-Native Data Platform Engineering | Dublin | 🟢 until 13 Dec | – | Not stated | Not stated | 29 Nov |
 | [Intel](companies/intel-leixlip.md) | Software Solutions Eng Intern | Leixlip | 🔴 | – | Not stated | Not stated | 26 Dec |
 | [Hudson River Trading](companies/hudson-river-trading-dublin.md) | Electronic Trading Operations Engineer - 2026/2027 Grads | Dublin | 🟢 | 2026 or 2027 | Not stated | Not stated | 17 Dec |
+| [Cadence Design Systems](companies/cadence-cork.md) | Intern SSG | Cork | 🟢 | – | Not stated | Not stated | 29 Dec |
 
-17 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+18 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="france"></a>
 ## 🇫🇷 France
@@ -1007,6 +1017,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : Application de l'Intelligence Artificielle à l'intégration de blocs RTL (ASIC/FPGA) (H/F) | Sophia Antipolis | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 25 Nov |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage ingénieur : Simulation CEM de cartes électroniques (H/F) | Toulouse | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [NXP Semiconductors](companies/nxp-sophia-antipolis.md) | Stage Ingénieur : Ingénieur d’application – Hardware-in-the-Loop et technologie GaN 48 V F/M | Toulouse | 🟢 | – | See the company page | No waiting period is stated. NXP's FAQ: “If you were not selected for a particular role, you may always reapply to a similar or alternate role at any time.” NXP's application system may not let you apply again for the same vacancy. | 19 Nov |
+| [Cadence Design Systems](companies/cadence-sophia-antipolis.md) | Internship – Design Engineer | Paris | 🟢 | – | Not stated | Not stated | 29 Dec |
 | [Thales](companies/thales-velizy.md) | Intern: AI for Smarter ATE Test Development & Debug | Vélizy-Villacoublay | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Thales](companies/thales-velizy.md) | Intern: AI for Silicon Test Data Analytics & Failure Analysis | Vélizy-Villacoublay | 🟢 | – | See the company page | Not stated | 20 Nov |
 | [Thales](companies/thales-velizy.md) | STAGE - Innovation et évaluation Cyber - F/H | Vélizy-Villacoublay | 🟢 | – | See the company page | Not stated | 19 Nov |
@@ -1251,8 +1262,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Ericsson](companies/ericsson-massy.md) | Security Intern | Massy | 🟢 | 2027 | Not stated | Not stated | 16 Dec |
 | [Nokia](companies/nokia-massy.md) | Internship Integrated high-speed circuits design | Palaiseau | 🟢 | – | Not stated | Not stated | 28 Dec |
 | [Nokia](companies/nokia-massy.md) | Internship - High-speed III-V/Si photonic subsystems | Massy | 🟢 | – | Not stated | Not stated | 26 Dec |
+| [Amazon / AWS (France)](companies/amazon-france.md) | Graduate Solutions Architect (French speaker) | Courbevoie | 🟢 | – | Not stated | Not stated | 29 Dec |
 
-46 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+47 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="sweden"></a>
 ## 🇸🇪 Sweden
@@ -1311,8 +1323,10 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Accenture](companies/accenture-sweden.md) | Graduate & Junior Technology Professionals | Stockholm | 🟢 | August 2027 | Screening on an ongoing basis, then assessments of analytical and problem-solving skills. | Not stated | 28 Dec |
 | [Accenture](companies/accenture-sweden.md) | Graduate & Junior AI & Data Professionals | Stockholm | 🟢 | Early autumn 2027 | Screening on an ongoing basis, then assessments of analytical and problem-solving skills. | Not stated | 29 Nov |
 | [Visa](companies/visa-stockholm.md) | Data Science Graduate | Stockholm | 🟢 | – | Not stated | Not stated | 29 Nov |
+| [Amazon / AWS (Sweden)](companies/amazon-stockholm.md) | Graduate Solutions Architect - Nordics | Stockholm | 🟢 | – | Not stated | Not stated | 29 Dec |
+| [Amazon / AWS (Sweden)](companies/amazon-stockholm.md) | Associate Solutions Architect Internship 2027 | Stockholm | 🟢 | 2027 | Not stated | Not stated | 29 Dec |
 
-11 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+12 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="denmark"></a>
 ## 🇩🇰 Denmark
@@ -1377,6 +1391,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Glovo](companies/glovo-barcelona.md) | Tech Internship Program (They/She/He) | Barcelona | 🔴 | Intakes in April and October; the posting still names 20 April 2026 as the kick-off | Not stated | Not stated | 16 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Data Intern | Barcelona | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Glovo](companies/glovo-barcelona.md) | Data Analyst Intern | Barcelona | 🔴 | – | Not stated | Not stated | 30 Nov |
+| [Amazon](companies/amazon-madrid.md) | Graduate Solutions Architect | Madrid and Barcelona | 🟢 | – | Not stated | Not stated | 29 Dec |
 | [Amazon](companies/amazon-madrid.md) | 2027 Software Dev Engineer Intern - Spain | Madrid and Barcelona | 🟢 | – | Online assessment first (coding, workstyles, survey), then interviews | Not stated | 17 Nov |
 | [Amazon](companies/amazon-madrid.md) | Software Development Engineer - 2027 | Madrid and Barcelona | 🟢 | – | Online assessment first (coding, workstyles, work simulation), then interviews | Not stated | 17 Nov |
 | [Amazon](companies/amazon-madrid.md) | 2027 Applied Scientist Internship - PhD, Amazon University Talent Acquisition | Madrid and Barcelona | 🟢 rolling | Throughout the year | One application, matched to a science team; recruiter confirms team preferences before interviews | Not stated | 17 Nov |
@@ -1413,6 +1428,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [HP](companies/hp-barcelona.md) | Data Analytics & Automation Intern | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 18 Dec |
 | [HP](companies/hp-barcelona.md) | Data & AI Intern - Intelligent Operations | Sant Cugat del Vallès | 🟢 | – | Not stated | Not stated | 29 Nov |
 | [HP](companies/hp-barcelona.md) | Data Science Intern | Sant Cugat del Vallès | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Airbus](companies/airbus-spain.md) | Discover I 2027-2028 / Applying the V-Model in a Real-World Space Mission Development Internship | Getafe | 🟢 | March 2027 | Not stated | Not stated | 29 Dec |
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 High Energy Rigs SW Engineer Intern. | Getafe | 🟢 | – | See the company page | Not stated | 23 Dec |
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 Data Analytics for SA Internship | Getafe | 🟢 | – | See the company page | Not stated | 1 Dec |
 | [Airbus](companies/airbus-spain.md) | #Discover I 2027-2028 - Digital Transformation & Data Strategy Internship | Getafe | 🟢 | Early March 2027 | Selection is run with Randstad between October 2026 and January 2027. | Not stated | 29 Nov |
@@ -1622,8 +1638,9 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Nokia](companies/nokia-antwerp.md) | Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms | Antwerp | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [Nokia](companies/nokia-antwerp.md) | Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing | Antwerp | 🟢 | – | Not stated | Not stated | 21 Dec |
 | [Nokia](companies/nokia-antwerp.md) | Internship on AI-based signal processing in passive optical networks | Antwerp | 🟢 | – | Not stated | Not stated | 17 Dec |
+| [Amazon / AWS (Belgium)](companies/amazon-brussels.md) | Solutions Architect Internship 2027 | Brussels | 🟢 | 2027 | Not stated | Not stated | 29 Dec |
 
-10 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
+11 companies. Eligibility, pay, visa and the full process are on the company pages. [⬆ back to top](#internradar)
 
 <a id="italy"></a>
 ## 🇮🇹 Italy

@@ -7,6 +7,8 @@ Careers page: https://www.amazon.jobs/content/en/career-programs/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate Solutions Architect | Open, no deadline listed | Not stated | Not stated | Bachelor's or master's in computer science, engineering or mathematics from the last 12 months; one programming language; fluent English. | [link](https://www.amazon.jobs/en/jobs/10599708/graduate-solutions-architect) | 2026-12-29 |
+| Associate Solutions Architect Internship 2027 | Open, no deadline listed | 2027 | 3 or 6 months | Penultimate- or final-year bachelor's or master's student in computer science or engineering, graduating in 2027 or 2028; one programming language; fluent English. | [link](https://www.amazon.jobs/en/jobs/10581249/associate-solutions-architect-internship-2027) | 2026-12-29 |
 | 2027 Software Dev Engineer Intern - Edinburgh | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) | 2026-12-12 |
 | System Dev Engineer Internship 2027 | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027) | 2026-12-11 |
 | Graduate Devops Engineer, AWS | Open, no deadline listed |  | Not stated | UK nationals only, able to get UK government security clearance; Linux administration, scripting (Bash, Python, Perl) and network basics; 24/7 on-call rotation | [link](https://www.amazon.jobs/en/jobs/3087178/graduate-devops-engineer-aws) | 2026-11-20 |

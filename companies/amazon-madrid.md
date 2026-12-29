@@ -7,6 +7,7 @@ Careers page: https://www.amazon.jobs/content/en/career-programs/university
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate Solutions Architect | Open, no deadline listed | Not stated | Not stated | Bachelor's or master's in computer science, engineering or mathematics from the last 12 months; one programming language; fluent Spanish and English. | [link](https://www.amazon.jobs/en/jobs/10599716/graduate-solutions-architect) | 2026-12-29 |
 | 2027 Software Dev Engineer Intern - Spain | Open, no deadline listed | Not stated | Not stated | Enrolled in a Bachelor's or higher in CS, Computer Engineering or related; at least one term of study left after the internship | [link](https://www.amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain) | 2026-11-17 |
 | Software Development Engineer - 2027 | Open, no deadline listed | Not stated | Not stated | Has or is finishing a Bachelor's or higher in CS, Computer Engineering, Data Science, Information Systems or related STEM field | [link](https://www.amazon.jobs/en/jobs/10590145/software-development-engineer-2027) | 2026-11-17 |
 | 2027 Applied Scientist Internship - PhD, Amazon University Talent Acquisition | Reviewed on a rolling basis | Throughout the year | 3 to 6 months | Enrolled in a PhD in CS, machine learning, engineering or related; fluent English | [link](https://www.amazon.jobs/en/jobs/10567744/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition) | 2026-11-17 |

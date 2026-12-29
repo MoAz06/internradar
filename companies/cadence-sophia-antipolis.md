@@ -7,6 +7,7 @@ Careers page: https://cadence.wd1.myworkdayjobs.com/External_Careers
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship – Design Engineer | Open, no deadline listed | Not stated | 6 months | Final-year master's or engineering student in computer engineering, embedded systems, cybersecurity or microelectronics; C and Python. | [link](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PARIS-FRANCE/Internship---Design-Engineer_R57218) | 2026-12-29 |
 
 ## Process, as the company describes it
 

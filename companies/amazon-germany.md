@@ -7,6 +7,7 @@ Careers page: https://www.amazon.jobs/en/search?base_query=intern&country=DEU
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Graduate Solutions Architect - German speaker | Open, no deadline listed | Not stated | Not stated | Bachelor's or master's in computer science, engineering or mathematics from the last 12 months; one programming language; fluent German and English. | [link](https://www.amazon.jobs/en/jobs/10599711/graduate-solutions-architect-german-speaker) | 2026-12-29 |
 | Software Dev Engineer Internship, Amazon Linux | Open, no deadline listed |  | 5-6 months |  | [link](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) | 2026-12-19 |
 | Software Dev Engineer Intern | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-intern) | 2026-12-18 |
 | 2027 Software Dev Engineer Internship, AWS EC2 | Open, no deadline listed |  | Not stated |  | [link](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) | 2026-11-27 |

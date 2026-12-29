@@ -58,4 +58,7 @@ export const skip: { url: string; why: string }[] = [
   { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Working-Student---Electrical-Engineering---Digitalization---Automation--d-f-m-_JR10464059", why: "Process improvement and reporting support, not a tech role" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000167203429", why: "Leadership programme in human resources, not a tech role" },
   { url: "https://jobs.smartrecruiters.com/BoschGroup/744000167203289", why: "Leadership programme in human resources, not a tech role" },
+  { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027---Project-Management-for-SOC-services--All-Gender-_JR10449605", why: "Project management office work for a security team, not a tech role" },
+  { url: "https://thales.wd3.myworkdayjobs.com/Careers/job/Vlizy-Villacoublay/STAGE---Assistant-Communication---Sensibilisation--la-cyberscurit---H-F_R0348291-1", why: "Communication and awareness work, not a tech role" },
+  { url: "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-im-Operativen-Einkauf-fr-Elektronik--d-m-w-_JR10411843", why: "Purchasing, not a tech role" },
 ];

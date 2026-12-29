@@ -1895,4 +1895,37 @@ export const ch: Company[] = [
       "Required coursework: algorithms, data structures and operating systems.",
     ],
   },
+  {
+    slug: "zeiss-zurich",
+    name: "ZEISS",
+    country: "CH",
+    city: "Zurich",
+    careersUrl: "https://zeissgroup.wd3.myworkdayjobs.com/External",
+    roles: [
+      {
+        title: "Praktikum Manufacturing Engineering Schwerpunkt Robotik in Zürich (m/w/x)",
+        kind: "Internship",
+        field: "Hardware and embedded",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Bachelor's or master's student in robotics, mechatronics, automation or mechanical engineering; programming of technical systems; good German and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Zurich/Praktikum-Manufacturing-Engineering-Schwerpunkt-Robotik-in-Zrich--m-w-x-_JR_1055639",
+        checked: "2026-12-29",
+        language: "German",
+      },
+    ],
+    process: ["Apply online with your full application: CV, certificates and so on. The steps after that are not stated on the posting."],
+    reapply: "Not stated",
+    pay: ["Pay, housing and visa: not stated on the posting."],
+    reports: [],
+    sources: [
+      { url: "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Zurich/Praktikum-Manufacturing-Engineering-Schwerpunkt-Robotik-in-Zrich--m-w-x-_JR_1055639", checked: "2026-12-29" },
+    ],
+    notes: [
+      "The internship is in the part of ZEISS that makes optics and equipment for chip production.",
+    ],
+  },
 ];

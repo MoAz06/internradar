@@ -127,7 +127,7 @@ export const payRules: Record<string, Rule[]> = {
   ],
   "intel-leixlip": [{ pay: { label: "At least €35,100 a year", short: "€35.1k+/yr", ...paid("YEAR", "EUR", 35100, "open") } }],
   "bending-spoons-milan": [{ kind: "Graduate", pay: { label: "Typical offers €66,065 to €107,837 a year outside London", short: "€66–108k/yr", ...paid("YEAR", "EUR", 66065, 107837) } }],
-  "amazon-italy": [{ pay: { label: "€1,800 a month", short: "€1,800/mo", ...paid("MONTH", "EUR", 1800) } }],
+  "amazon-italy": [{ kind: "Internship", pay: { label: "€1,800 a month", short: "€1,800/mo", ...paid("MONTH", "EUR", 1800) } }],
   "doctolib-milan": [{ title: /AI Engineer Intern/, pay: { label: "€1,000 a month gross", short: "€1,000/mo", ...paid("MONTH", "EUR", 1000) } }],
   "stripe-dublin": [
     { kind: "Internship", pay: { label: "€52,800 a year", short: "€52,800/yr", ...paid("YEAR", "EUR", 52800) } },

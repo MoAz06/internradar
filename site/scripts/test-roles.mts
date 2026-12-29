@@ -211,6 +211,9 @@ test("tech titles: C++, Linux, site reliability and French titles", () => {
     "Internship Integrated high-speed circuits design",
     "Industrial Placement Antenna Engineer",
     "Graduate Microwave Engineer",
+    "Graduate Solutions Architect (French speaker)",
+    "Working Student for Smart Analog Product Definition",
+    "Praktikum Manufacturing Engineering Schwerpunkt Robotik in Zürich (m/w/x)",
     "2027 Development Operations Engineering Graduate",
     // on the list already
     "SoC Physical Design Intern (m/f/d)",

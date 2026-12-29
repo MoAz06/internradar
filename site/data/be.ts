@@ -752,4 +752,37 @@ export const be: Company[] = [
       "The Antwerp internship is at Nokia Bell Labs, on AI for signal processing in passive optical networks, for 6 weeks to 6 months.",
     ],
   },
+  {
+    slug: "amazon-brussels",
+    name: "Amazon / AWS (Belgium)",
+    country: "BE",
+    city: "Brussels",
+    careersUrl: "https://www.amazon.jobs/en/search?base_query=solutions%20architect&country=BEL",
+    roles: [
+      {
+        title: "Solutions Architect Internship 2027",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "2027",
+        duration: "6 months",
+        eligibility: "Enrolled in a bachelor's degree or higher in computer science, computer engineering or similar; one programming language.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://www.amazon.jobs/en/jobs/10551936/solutions-architect-internship-2027",
+        checked: "2026-12-29",
+      },
+    ],
+    process: ["Not stated. The postings describe the work and who can apply, not the steps after you apply."],
+    reapply: "Not stated",
+    pay: ["Pay: not stated on the postings."],
+    reports: [],
+    sources: [
+      { url: "https://www.amazon.jobs/en/jobs/10551936/solutions-architect-internship-2027", checked: "2026-12-29" },
+    ],
+    notes: [
+      "The internship is at Amazon Web Services: designing cloud and generative AI solutions, with mentors.",
+    ],
+  },
 ];
