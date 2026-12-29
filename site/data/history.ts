@@ -1572,7 +1572,25 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "analog-devices-milan|Power Applications Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Power-Applications-Intern_R268173":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
   "analog-devices-milan|Analog IC Designer Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Catania/Analog-IC-Designer-Intern_R267536-1":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
   "analog-devices-milan|Analog Designer Intern|https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Analog-Designer-Intern_R267540-1":{"added":"2026-12-28","statuses":[["2026-12-28","open"]]},
-  "enpal-berlin|Intern – Automation, AI & Data Analytics (w/m/d)|https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
+  "enpal-berlin|Intern – Automation, AI & Data Analytics (w/m/d)|https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-london|Graduate Solutions Architect|https://www.amazon.jobs/en/jobs/10599708/graduate-solutions-architect":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-london|Associate Solutions Architect Internship 2027|https://www.amazon.jobs/en/jobs/10581249/associate-solutions-architect-internship-2027":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "jpmorgan-chase-london|2027 Applied Research Internship - Associate Program|https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "leonardo-uk|Graduate Power Engineer|https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Graduate-Power-Engineer_R0034566":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "bosch|Praktikum Manufacturing Engineering für Humanoide Robotik|https://jobs.smartrecruiters.com/BoschGroup/744000151330650":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-germany|Graduate Solutions Architect - German speaker|https://www.amazon.jobs/en/jobs/10599711/graduate-solutions-architect-german-speaker":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "airbus-germany|PhD student (d/f/m) in the field of Advanced Navigation Payloads|https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/PhD-student--d-f-m--in-the-field-of-Advanced-Navigation-Payloads_JR10367305":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "globalfoundries-dresden|Working Student for Smart Analog Product Definition|https://globalfoundries.wd1.myworkdayjobs.com/External/job/DEU---Bavaria---Munich/Werkstudent-in-im-Bereich-ISC-fr-Power-Technology-Design_JR-2604052":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "zeiss-zurich|Praktikum Manufacturing Engineering Schwerpunkt Robotik in Zürich (m/w/x)|https://zeissgroup.wd3.myworkdayjobs.com/External/job/Zurich/Praktikum-Manufacturing-Engineering-Schwerpunkt-Robotik-in-Zrich--m-w-x-_JR_1055639":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "cadence-cork|Intern SSG|https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CORK-01/Intern-SSG_R55913":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "cadence-sophia-antipolis|Internship – Design Engineer|https://cadence.wd1.myworkdayjobs.com/External_Careers/job/PARIS-FRANCE/Internship---Design-Engineer_R57218":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-france|Graduate Solutions Architect (French speaker)|https://www.amazon.jobs/en/jobs/10616349/graduate-solutions-architect-french-speaker":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-stockholm|Graduate Solutions Architect - Nordics|https://www.amazon.jobs/en/jobs/10600955/graduate-solutions-architect-nordics":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-stockholm|Associate Solutions Architect Internship 2027|https://www.amazon.jobs/en/jobs/10582540/associate-solutions-architect-internship-2027":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-madrid|Graduate Solutions Architect|https://www.amazon.jobs/en/jobs/10599716/graduate-solutions-architect":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "airbus-spain|Discover I 2027-2028 / Applying the V-Model in a Real-World Space Mission Development Internship|https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/Discover-I-2027-2028---Applying-the-V-Model-in-a-Real-World-Space-Mission-Development-Internship_JR10456589":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-brussels|Solutions Architect Internship 2027|https://www.amazon.jobs/en/jobs/10551936/solutions-architect-internship-2027":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "amazon-italy|Graduate Solutions Architect, EMEA Cloud Sales Center Technology|https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
@@ -1939,5 +1957,10 @@ export const companyAdded: Record<string, string> = {
   "accenture-oslo": "2026-12-26",
   "roche-sant-cugat": "2026-12-26",
   "nokia-cambridge": "2026-12-28",
-  "qualcomm-barcelona": "2026-12-28"
+  "qualcomm-barcelona": "2026-12-28",
+  "zeiss-zurich": "2026-12-29",
+  "cadence-cork": "2026-12-29",
+  "amazon-france": "2026-12-29",
+  "amazon-stockholm": "2026-12-29",
+  "amazon-brussels": "2026-12-29"
 };

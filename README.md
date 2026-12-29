@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1551-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1552-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1652,6 +1652,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bending Spoons](companies/bending-spoons-milan.md) | Graduate AI software engineer | Milan | 🟢 | Flexible start date | Resume screening, tests, then interviews | Wait at least one year after an application without an offer | 17 Nov |
 | [Bending Spoons](companies/bending-spoons-milan.md) | Graduate security engineer | Milan | 🟢 | Flexible start date | Resume screening, tests, then interviews | Wait at least one year after an application without an offer | 17 Nov |
 | [Bending Spoons](companies/bending-spoons-milan.md) | Graduate data scientist | Milan | 🟢 | – | Resume screening, tests, then interviews | Wait at least one year after an application without an offer | 17 Nov |
+| [Amazon](companies/amazon-italy.md) | Graduate Solutions Architect, EMEA Cloud Sales Center Technology | Milan | 🟢 | – | Not stated | Not stated | 29 Dec |
 | [Amazon](companies/amazon-italy.md) | 2027 Software Dev Engineer Intern - Italy | Turin and Milan | 🟢 | – | Not stated | Not stated | 17 Nov |
 | [Amazon](companies/amazon-italy.md) | Business Intelligence Intern Italy | Turin and Milan | 🟢 | Start dates vary through the year | Not stated | Not stated | 17 Nov |
 | [STMicroelectronics](companies/stmicroelectronics-italy.md) | Internship - Product & Test Engineer | Catania | 🟢 | – | Not stated | Not stated | 28 Dec |

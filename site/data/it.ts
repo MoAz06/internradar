@@ -110,6 +110,20 @@ export const it: Company[] = [
     careersUrl: "https://www.amazon.jobs/content/en/career-programs/university/internships-for-students",
     roles: [
       {
+        title: "Graduate Solutions Architect, EMEA Cloud Sales Center Technology",
+        kind: "Graduate",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "Not stated",
+        eligibility: "Bachelor's or master's in computer science, engineering or mathematics from the last 12 months; one programming language; fluent Italian and English.",
+        process: "Not stated",
+        reapply: "Not stated",
+        source: "https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology",
+        checked: "2026-12-29",
+        city: "Milan",
+      },
+      {
         title: "2027 Software Dev Engineer Intern - Italy",
         kind: "Internship",
         field: "Software",
@@ -153,6 +167,7 @@ export const it: Company[] = [
       { url: "https://www.amazon.jobs/en/jobs/10555867/2027-software-dev-engineer-intern-italy", checked: "2026-11-17" },
       { url: "https://www.amazon.jobs/en/jobs/10579728/business-intelligence-intern-italy", checked: "2026-11-17" },
       { url: "https://www.amazon.jobs/content/en/how-we-hire/interviewing-at-amazon", checked: "2026-11-17" },
+      { url: "https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology", checked: "2026-12-29" },
     ],
   },
   {
