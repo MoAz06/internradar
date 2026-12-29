@@ -7,6 +7,7 @@ Careers page: https://www.st.com/content/st_com/en/about/careers/students-and-gr
 
 | Role | Applications | Start | Duration | Who can apply | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| Internship - MEMS Design | Open, no deadline listed | Not stated | Not stated | Master's student; MATLAB and FEM simulation (Ansys or COMSOL). It is a master's thesis on modelling heat in MEMS sensors. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173591382) | 2026-12-29 |
 | Internship - Product & Test Engineer | Open, no deadline listed | Not stated | Not stated | Solid programming basics; interest in embedded systems and low-level software; basic digital electronics. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173797913) | 2026-12-28 |
 | Data Scientist (Intern) | Open, no deadline listed |  | Not stated |  | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637173879198) | 2026-12-18 |
 | Internship - Secure Sw Designer | Open, no deadline listed | Not stated | Not stated | Finishing a master's in engineering, computer science, physics or IT; C or C++, plus Java or Python. | [link](https://stmicroelectronics.eightfold.ai/careers/job/563637169409367) | 2026-12-16 |
@@ -44,5 +45,6 @@ None yet. Went through this process? [Share what it looked like](https://internr
 - https://stmicroelectronics.eightfold.ai/careers/job/563637170372948 checked 2026-11-17
 - https://stmicroelectronics.eightfold.ai/careers/job/563637170237956 checked 2026-11-17
 - https://stmicroelectronics.eightfold.ai/careers/job/563637169409367 checked 2026-12-16
+- https://stmicroelectronics.eightfold.ai/careers/job/563637173591382 checked 2026-12-29
 
 <!-- Generated from site/data. Edit the data file, then run npm run gen in site/. -->

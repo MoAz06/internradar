@@ -1592,7 +1592,8 @@ export const roleHistory: Record<string, { added: string; statuses: [string, str
   "amazon-brussels|Solutions Architect Internship 2027|https://www.amazon.jobs/en/jobs/10551936/solutions-architect-internship-2027":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
   "amazon-italy|Graduate Solutions Architect, EMEA Cloud Sales Center Technology|https://www.amazon.jobs/en/jobs/10636376/graduate-solutions-architect-emea-cloud-sales-center-technology":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
   "bosch-braga|Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div)|https://jobs.smartrecruiters.com/BoschGroup/744000169109629":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
-  "stmicroelectronics-france|STAGE - Mise en place d'une structure IA pour documenter les applications complexes F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173781461":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
+  "stmicroelectronics-france|STAGE - Mise en place d'une structure IA pour documenter les applications complexes F/H|https://stmicroelectronics.eightfold.ai/careers/job/563637173781461":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]},
+  "stmicroelectronics-italy|Internship - MEMS Design|https://stmicroelectronics.eightfold.ai/careers/job/563637173591382":{"added":"2026-12-29","statuses":[["2026-12-29","open"]]}
 };
 
 /** Per company slug: the day it was added. */
