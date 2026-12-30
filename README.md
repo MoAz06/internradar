@@ -568,7 +568,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Pflichtpraktikum in der Entwicklung eines gesundheitsbewussten bidirektionalen Ladealgorithmus für den Zustand (State of Health) (w/m/div.) | Schwieberdingen | 🟢 | By agreement | Not stated | Not stated | 28 Dec |
 | [Bosch](companies/bosch.md) | Internship MEMS Sensor Characterization and Testing | Kusterdingen | 🟢 | March 2027 | Not stated | Not stated | 28 Dec |
 | [Bosch](companies/bosch.md) | Internship in GenAI Knowledge Assistant for Engineering | Wernau (Neckar) | 🟢 | By agreement | Not stated | Not stated | 28 Dec |
-| [Bosch](companies/bosch.md) | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.) | Lollar | 🟢 | – | See the company page | Not stated | 22 Dec |
+| [Bosch](companies/bosch.md) | Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.) | Lollar | 🔴 | – | See the company page | Not stated | 30 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship Model Based Systems Engineering | Wernau | 🟢 | – | See the company page | Not stated | 17 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum im Bereich Full-Stack Developer | Stuttgart | 🟢 | From March 2027 | Not stated | Not stated | 16 Dec |
 | [Bosch](companies/bosch.md) | Pflichtpraktikum Data Management Fertigung | Abstatt | 🟢 | – | Not stated | Not stated | 16 Dec |
