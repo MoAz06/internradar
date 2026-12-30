@@ -593,7 +593,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Bosch](companies/bosch.md) | Praktikum im Bereich Software Engineering | Immenstadt im Allgäu | 🟢 | – | See the company page | Not stated | 3 Dec |
 | [Bosch](companies/bosch.md) | Master Thesis AI-Based Prediction of Nonlinear Coupled Dynamic Systems | Renningen | 🟢 | – | See the company page | Not stated | 1 Dec |
 | [Bosch](companies/bosch.md) | Mandatory Internship Simulation & Digital Twin in Manufacturing - Electrified Motion | Bühl | 🔴 | By agreement | Not stated | Not stated | 27 Dec |
-| [Bosch](companies/bosch.md) | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Waltenhofen | 🟢 | – | See the company page | Not stated | 24 Nov |
+| [Bosch](companies/bosch.md) | Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.) | Waltenhofen | 🔴 | – | See the company page | Not stated | 30 Dec |
 | [Bosch](companies/bosch.md) | Master Thesis AI-based Sensorless Edrive Control | Renningen | 🔴 | – | See the company page | Not stated | 28 Nov |
 | [Bosch](companies/bosch.md) | Praktikum Softwareentwicklung und Datenanalyse | Ansbach | 🔴 | – | See the company page | Not stated | 6 Dec |
 | [Bosch](companies/bosch.md) | Praktikum Elektrotechnik, hardwarenahe Softwareentwicklung auf embedded Systems | Ansbach | 🔴 | – | See the company page | Not stated | 17 Dec |
