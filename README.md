@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-29%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-30%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -177,7 +177,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Deloitte](companies/deloitte-amsterdam.md) | Scriptiestage Technology Transformation | AMS | 🔴 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 26 Nov |
 | [Deloitte](companies/deloitte-amsterdam.md) | Junior Consultant - Artificial Intelligence & Automation | AMS | 🔴 | – | CV and motivation letter, online assessment, interview rounds on 1, 8 and 10 December | Not stated | 25 Nov |
 | [Deloitte](companies/deloitte-amsterdam.md) | Junior Engineer next-generation Customer Solutions | AMS | 🟢 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 20 Nov |
-| [Deloitte](companies/deloitte-amsterdam.md) | Junior Software Engineer (Cloud) | AMS | 🟢 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 20 Nov |
+| [Deloitte](companies/deloitte-amsterdam.md) | Junior Software Engineer (Cloud) | AMS | 🔴 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 30 Dec |
 | [Deloitte](companies/deloitte-amsterdam.md) | Data & Technology Analyst | AMS | 🔴 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 16 Dec |
 | [Deloitte](companies/deloitte-amsterdam.md) | Junior Consultant Enterprise Data Management | AMS | 🟢 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 20 Nov |
 | [Accenture](companies/accenture-amsterdam.md) | AI & Data – Data Science/ML Engineering Thesis Internship | AMS | 🟢 | – | See the company page | You can apply again: “Yes, you're welcome to reapply or look for a role that may be a better fit.” A failed assessment can be retaken after 90 days at the earliest. | 5 Dec |
