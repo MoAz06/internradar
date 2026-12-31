@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-30%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-215-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-31%20Dec%202026-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -172,7 +172,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Achmea](companies/achmea.md) | Hbo Meewerkstagiair Software Testing & Quality Assurance | Tilburg | 🔴 | February 2027, earlier by agreement | Reply within 5 working days, a first meeting, then the assignment is agreed | Not stated | 17 Dec |
 | [Achmea](companies/achmea.md) | Hbo/wo Meewerkstagiair Datagovernance & Dataproducten | Apeldoorn | 🔴 | February 2027 | Reply within 5 working days, a first meeting, then the assignment is agreed | Not stated | 17 Dec |
 | [Prosus](companies/prosus.md) | AI Automation Intern (Sustainability) | AMS | 🔴 | – | See the company page | Not stated. | 27 Nov |
-| [Prosus](companies/prosus.md) | (MSc/PhD) AI Research Intern - LLMs, Causal Inference & Decision Making | AMS | 🔴 | As soon as possible | Not stated | Not stated | 11 Dec |
+| [Prosus](companies/prosus.md) | (MSc/PhD) AI Research Intern - LLMs, Causal Inference & Decision Making | AMS | 🟢 | As soon as possible | Not stated | Not stated | 31 Dec |
 | [Prosus](companies/prosus.md) | ML Engineering Intern - LLM Research & Development | AMS | 🔴 | As soon as possible | Not stated | Not stated | 11 Dec |
 | [Deloitte](companies/deloitte-amsterdam.md) | Scriptiestage Technology Transformation | AMS | 🔴 | – | CV and motivation letter, online assessment of 4 games, interviews, sometimes a case | Not stated | 26 Nov |
 | [Deloitte](companies/deloitte-amsterdam.md) | Junior Consultant - Artificial Intelligence & Automation | AMS | 🔴 | – | CV and motivation letter, online assessment, interview rounds on 1, 8 and 10 December | Not stated | 25 Nov |
