@@ -118,7 +118,7 @@ export default function NetherlandsPage() {
           <div className="mt-7 border border-line bg-surface px-4 py-3.5">
             <h2 className="text-[18px] font-bold">Every Monday in your inbox</h2>
             <p className="mt-1 text-[15px] leading-normal text-muted">
-              {`What closes that week and what is new in ${links.mailEditions ? `the ${NAME}` : "all of Europe"}, in one email. Or put every Dutch deadline in your calendar.`}
+              {`What is new and what closes that week in ${links.mailEditions ? `the ${NAME}` : "all of Europe"}, in one email. Or put every Dutch deadline in your calendar.`}
             </p>
             <EmailSignup id="nl-email" track="nl-email" edition={NAME} className="mt-3" />
             <a href="/calendar/netherlands.ics" className="link inline-flex min-h-11 items-center text-[15px]" data-track="nl-calendar">

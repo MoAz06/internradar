@@ -6,7 +6,7 @@ import { buildItems } from "@/lib/buildItems";
 import { today, upcoming } from "@/lib/live";
 import { og } from "@/lib/og";
 
-const blurb = "Your saved deadlines, what closes this week, what's new since your last visit and what opens next.";
+const blurb = "Your saved deadlines, what's new since your last visit, what closes this week and what opens next.";
 
 export const metadata: Metadata = {
   title: "Today",

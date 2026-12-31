@@ -3,7 +3,10 @@
  * DeepMind, Microsoft Research and Citadel Securities hire on their own, so they stay apart. */
 const sameAs: Record<string, string> = {
   "Amazon / AWS": "Amazon",
+  "Amazon / AWS (Belgium)": "Amazon",
+  "Amazon / AWS (France)": "Amazon",
   "Amazon / AWS (Germany)": "Amazon",
+  "Amazon / AWS (Sweden)": "Amazon",
   "Apple (Munich)": "Apple",
   "BNP Paribas (CIB)": "BNP Paribas",
   "Google (Munich)": "Google",

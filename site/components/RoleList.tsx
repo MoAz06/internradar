@@ -15,18 +15,21 @@ export default function RoleList({
   empty,
   showWhen = true,
   fullHow = false,
+  cap,
 }: {
   list: Item[];
   empty: string;
-  /** false under a heading that already says the day */
-  showWhen?: boolean;
+  /** false under a heading that already says the day; "dated" only shows a day, not that there is none */
+  showWhen?: boolean | "dated";
   /** the whole "how they hire" line instead of one line ending in "…" */
   fullHow?: boolean;
+  /** shows this many rows; the country choice on the edition page counts again (EditionCountry) */
+  cap?: number;
 }) {
   if (list.length === 0) return <p className="mt-2 text-[16px] text-muted">{empty}</p>;
   return (
-    <ul className="mt-1">
-      {toRows(list).map((r) => {
+    <ul className="mt-1" data-cap={cap}>
+      {toRows(list).map((r, i) => {
         const x = r.items[0];
         // the country only when every role in the row is in it
         const oneCountry = new Set(r.items.map((y) => y.countryName)).size === 1;
@@ -35,12 +38,12 @@ export default function RoleList({
         const { label, note } = soonLabel(x);
         return (
           // data-c: the countries in the row, for the country choice on the edition page
-          <li key={r.id} data-c={[...new Set(r.items.map((y) => y.country))].join(" ")} className="border-t border-line py-2.5 first:border-t-0">
+          <li key={r.id} hidden={cap !== undefined && i >= cap} data-c={[...new Set(r.items.map((y) => y.country))].join(" ")} className="border-t border-line py-2.5 first:border-t-0">
             <p className="flex flex-wrap items-baseline justify-between gap-x-3">
               <Link href={`/companies/${x.slug}/`} className="font-display text-[17px] leading-snug font-bold hover:underline">
                 {x.company}
               </Link>
-              {showWhen && <span className="font-sans text-[13px] font-semibold text-soon">{label}</span>}
+              {(showWhen === "dated" ? x.daysLeft !== null : showWhen) && <span className="font-sans text-[13px] font-semibold text-soon">{label}</span>}
             </p>
             {r.items.length === 1 ? (
               <p className="mt-0.5 font-serif text-[16px] leading-snug">

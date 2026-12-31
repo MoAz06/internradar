@@ -1,8 +1,8 @@
 // The Monday email, one edition per country plus one for all of Europe.
 //
-// Each edition answers three questions in this order: what closes this week, what is new, and what opens soon.
-// The subject names the biggest deadline and how many companies close that week, the first line the next ones,
-// so the inbox alone already tells the reader what is going on. Built from the same data as the site, so every
+// Each edition answers three questions in this order: what is new this week, what closes this week, and what opens
+// soon. Few roles name a deadline and new ones come in every day, so the subject says how many are new and where, and
+// the first line the deadlines, so the inbox alone already tells the reader what is going on. Built from the same data as the site, so every
 // line links to the role's own page with its process and re-apply rule.
 
 import type { Company } from "../data/types.ts";
@@ -58,6 +58,8 @@ export type MailEdition = {
   preheader: string;
   /** The line written by hand for the top of this week's mail (data/mailNotes.ts), or "". */
   note: string;
+  /** Every open role that is new this week, also the ones that close this week. */
+  freshCount: number;
   closing: Group[];
   closingMore: number;
   fresh: Group[];
@@ -139,7 +141,7 @@ function group(items: Item[], byDeadline: boolean): Group[] {
   return [...out.values()];
 }
 
-/** The line the subject leads with: the first deadline of the company with the most role pages closing this week,
+/** The deadline the subject or the first line names: the first deadline of the company with the most role pages closing this week,
  * so a programme in five cities comes before one role in one town. The sooner one when they're as big. */
 export function leadOf(closing: Group[]): Group | undefined {
   const pages = new Map<string, number>();
@@ -152,31 +154,40 @@ const where = (g: Group) => (g.cities.length <= 2 ? and(g.cities) : `${g.cities.
 
 // ---------- the words ----------
 
-/** With something closing: the biggest deadline and how many other companies close this week,
- * "Google closes Sunday, and 6 more companies this week". */
-export function subjectOf(lead: Group | undefined, companies: number, fresh: Group[], coming: Group[]): string {
+/** How many roles are new and the companies with the most of them, "79 new tech roles this week: Bosch, Airbus and SAP".
+ * With nothing new: the biggest deadline and how many other companies close this week, "Google closes Sunday, and 6
+ * more companies this week". */
+export function subjectOf(freshCount: number, fresh: Group[], lead: Group | undefined, companies: number, coming: Group[]): string {
+  if (fresh.length) {
+    const head = `${freshCount} new tech ${freshCount === 1 ? "role" : "roles"} this week`;
+    // as many names as fit, three at most
+    for (let n = Math.min(3, fresh.length); n > 0; n--) {
+      const s = `${head}: ${and(fresh.slice(0, n).map((g) => g.company))}`;
+      if (s.length <= 90) return s;
+    }
+    return head;
+  }
   if (lead) {
     const first = `${lead.company} closes ${dayWord(lead.daysLeft!, lead.closes!)}`;
     const more = companies - 1;
     const long = `${first}, and ${more} more ${more === 1 ? "company" : "companies"} this week`;
     return more > 0 && long.length <= 90 ? long : first;
   }
-  if (fresh.length) return `New: ${and(fresh.slice(0, 3).map((g) => g.company))}`;
   const c = coming.find((g) => g.opens);
   return c ? `${c.company} opens ${openWord(c.opens!)}` : `${coming[0].company}: ${coming[0].when}`;
 }
 
-export function preheaderOf(lead: Group | undefined, closing: Group[], fresh: Group[], coming: Group[]): string {
+export function preheaderOf(fresh: Group[], lead: Group | undefined, closing: Group[], coming: Group[]): string {
   const parts: string[] = [];
   if (lead) {
-    // the next two companies by deadline; the subject already has the lead's
+    // two companies by deadline: the lead's and the first other one, or the next two when the subject has the lead's
     const others: Group[] = [];
     for (const g of closing) if (g.company !== lead.company && !others.some((o) => o.company === g.company)) others.push(g);
-    const [p, q] = others.map((g) => ({ name: g.company, day: dayWord(g.daysLeft!, g.closes!) }));
+    const two = fresh.length ? [lead, ...others.slice(0, 1)].sort((a, b) => a.daysLeft! - b.daysLeft!) : others;
+    const [p, q] = two.map((g) => ({ name: g.company, day: dayWord(g.daysLeft!, g.closes!) }));
     if (p && q) parts.push(p.day === q.day ? `${p.name} and ${q.name} close ${p.day}.` : `${p.name} closes ${p.day}, ${q.name} ${q.day}.`);
     else if (p) parts.push(`${p.name} closes ${p.day}.`);
   }
-  if (fresh.length && lead) parts.push(`New roles at ${and(fresh.slice(0, 3).map((g) => g.company))}.`);
   // with nothing closing the subject names the companies, so the first line names the roles
   if (fresh.length && !lead) {
     const roles = fresh.flatMap((g) => g.roles.map((r) => `${r.title} at ${g.company}`));
@@ -261,13 +272,13 @@ function render(m: Omit<MailEdition, "html">, perCountry: boolean): string {
   const all = e.code === "EU" ? `${site}/` : `${site}/?country=${countries.find((c) => c.code === e.code)!.slug}`;
   const button = e.code === "EU" ? "Every role on internradar" : `Every role in ${e.name === "Netherlands" || e.name === "United Kingdom" ? `the ${e.name}` : e.name}`;
   const parts: string[] = [];
-  if (m.closing.length) {
-    parts.push(label("CLOSES THIS WEEK", closed, false), ...m.closing.map(closingRow));
-    if (m.closingMore) parts.push(`<div style="margin-top:10px;font-family:${serif};font-size:14px;color:${dim};">And ${m.closingMore} more this week, ${a(all, "all on the site")}.</div>`);
-  }
   if (m.fresh.length) {
-    parts.push(label("NEW", signal, parts.length > 0), ...m.fresh.map(freshRow));
-    if (m.freshMore) parts.push(`<div style="margin-top:10px;font-family:${serif};font-size:14px;color:${dim};">And new roles at ${m.freshMore} more ${m.freshMore === 1 ? "company" : "companies"}.</div>`);
+    parts.push(label("NEW THIS WEEK", signal, false), ...m.fresh.map(freshRow));
+    if (m.freshMore) parts.push(`<div style="margin-top:10px;font-family:${serif};font-size:14px;color:${dim};">And new roles at ${m.freshMore} more ${m.freshMore === 1 ? "company" : "companies"}, ${a(`${all}${all.includes("?") ? "&" : "?"}status=new`, "all on the site")}.</div>`);
+  }
+  if (m.closing.length) {
+    parts.push(label("CLOSES THIS WEEK", closed, parts.length > 0), ...m.closing.map(closingRow));
+    if (m.closingMore) parts.push(`<div style="margin-top:10px;font-family:${serif};font-size:14px;color:${dim};">And ${m.closingMore} more this week, ${a(all, "all on the site")}.</div>`);
   }
   if (m.coming.length) parts.push(label("OPENS SOON", dim, parts.length > 0), ...m.coming.map(comingRow));
 
@@ -318,8 +329,9 @@ export function mailEditions(now = today(), perCountry = true, notes: Record<str
       open.filter((x) => x.fresh && !closingIds.has(x.id)),
       false,
     ).sort((p, q) => q.roles.length - p.roles.length || p.company.localeCompare(q.company));
+    // an opening day that has passed without the role going up says nothing about when it opens
     const comingAll = group(
-      mine.filter((x) => x.status === "soon").sort((p, q) => (p.opens ?? "9999").localeCompare(q.opens ?? "9999") || p.company.localeCompare(q.company)),
+      mine.filter((x) => x.status === "soon" && !(x.opens && x.opens.length === 10 && x.opens < now)).sort((p, q) => (p.opens ?? "9999").localeCompare(q.opens ?? "9999") || p.company.localeCompare(q.company)),
       false,
     );
 
@@ -327,7 +339,8 @@ export function mailEditions(now = today(), perCountry = true, notes: Record<str
     const closing = closingAll.slice(0, cap);
     // the line the subject names is always in the mail, in place of the last one (it closes as late or later)
     if (lead && !closing.includes(lead)) closing[cap - 1] = lead;
-    const fresh = freshAll.slice(0, 4);
+    const fresh = freshAll.slice(0, cap + 2);
+    const freshCount = open.filter((x) => x.fresh).length;
     // openings with a date first; the vaguer ones only when there is little else
     const dated = comingAll.filter((g) => g.opens);
     const coming = (dated.length >= 2 ? dated : [...dated, ...comingAll.filter((g) => !g.opens)]).slice(0, 4);
@@ -337,9 +350,10 @@ export function mailEditions(now = today(), perCountry = true, notes: Record<str
       edition: e,
       key: `${e.code.toLowerCase()}-${year}-w${week}`,
       week,
-      subject: subjectOf(lead, new Set(closingAll.map((g) => g.company)).size, fresh, coming),
-      preheader: preheaderOf(lead, closing, fresh, coming),
+      subject: subjectOf(freshCount, fresh, lead, new Set(closingAll.map((g) => g.company)).size, coming),
+      preheader: preheaderOf(fresh, lead, closing, coming),
       note,
+      freshCount,
       closing,
       closingMore: closingAll.filter((g) => !closing.includes(g)).reduce((n, g) => n + g.roles.length, 0),
       fresh,

@@ -84,7 +84,7 @@ function text(page: string): Preview {
     return {
       kicker: `Week ${e.week}, ${e.year}`,
       head: e.title,
-      sub: `${e.closingThis.length} closing this week, ${e.closingNext.length} the week after, ${e.opening.length} opening soon.`,
+      sub: `${e.fresh.length} new this week, ${e.closingThis.length} closing this week, ${e.opening.length} opening soon.`,
     };
   }
   if (page === "radar") {

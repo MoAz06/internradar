@@ -35,7 +35,7 @@ export default function AlertsPage() {
           <>
             <h2 className="mt-8 border-t-2 border-ink pt-3 text-[20px] font-bold">By email</h2>
             <p className="mt-1 text-[16px] leading-[1.55] text-muted">
-              One email on Monday{links.mailEditions ? " for the country you pick" : ""}: what closes that week, what is new and what opens soon. Nothing else, and you can leave with one click. Your address is kept by Buttondown, see{" "}
+              One email on Monday{links.mailEditions ? " for the country you pick" : ""}: what is new, what closes that week and what opens soon. Nothing else, and you can leave with one click. Your address is kept by Buttondown, see{" "}
               <Link href="/privacy/" className="link">
                 privacy
               </Link>
@@ -84,7 +84,7 @@ export default function AlertsPage() {
             <a href="/feed.xml" className="link font-semibold" data-track="feed-edition">
               The weekly edition
             </a>
-            <span className="text-[14px] text-muted">, one post each Monday with what closes this week and next</span>
+            <span className="text-[14px] text-muted">, one post each Monday with what is new and what closes this week and next</span>
           </li>
         </ul>
         <h3 className="mt-5 text-[15px] font-bold">Per country</h3>

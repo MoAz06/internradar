@@ -36,7 +36,7 @@ function daysBetween(from: string, to: string): number {
 const said = (s?: string) => (s && !/^not stated/i.test(s) ? s : null);
 
 /** Every role, with its status as of the build date, sorted the way the list shows it:
- * open roles by deadline (soonest first, no deadline last), then the ones opening soon, then closed. */
+ * open roles by deadline (soonest first), the ones without a deadline after those with the newest on top, then the ones opening soon, then closed. */
 let cache: { now: string; items: Item[] } | null = null;
 
 export function buildItems(now = today()): Item[] {
@@ -116,5 +116,6 @@ export function buildItems(now = today()): Item[] {
     });
   }
   const rank = (x: Item) => (x.status === "open" || x.status === "rolling" ? 0 : x.status === "soon" ? 1 : 2);
-  return items.sort((a, b) => rank(a) - rank(b) || (a.daysLeft ?? 9999) - (b.daysLeft ?? 9999) || a.company.localeCompare(b.company));
+  const newest = (a: Item, b: Item) => (rank(a) === 0 && a.daysLeft === null ? b.added.localeCompare(a.added) : 0);
+  return items.sort((a, b) => rank(a) - rank(b) || (a.daysLeft ?? 9999) - (b.daysLeft ?? 9999) || newest(a, b) || a.company.localeCompare(b.company));
 }

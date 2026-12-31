@@ -58,8 +58,8 @@ function merged(list: TodayItem[]): (TodayItem & { cities: string })[] {
   return out;
 }
 
-/** The start screen of the installed app: your own deadlines first, then what closes this week, what's new
- * since your last visit and what opens next. Saved roles live in this browser, so that part fills in after load. */
+/** The start screen of the installed app: your own deadlines first, then what's new since your last
+ * visit, what closes this week and what opens next. Saved roles live in this browser, so that part fills in after load. */
 export default function Today({
   items,
   next,
@@ -245,18 +245,18 @@ export default function Today({
         </ul>
       )}
 
-      {head(`Closing this week · ${closing.length}`, closing.length > SHOW ? { href: "/", label: "All open roles" } : undefined)}
-      {closing.length === 0 ? (
-        <p className="py-3 text-[15px] text-muted">Nothing on the list closes in the next 7 days.</p>
-      ) : (
-        <ul>{closing.slice(0, SHOW).map((x) => row(x.id, roleHref(x.key), top(x.company, x.cities), x.title, due(x), hot(x), x))}</ul>
-      )}
-
       {head(`${newTitle} · ${fresh.length}`, fresh.length > SHOW ? { href: "/?status=new", label: "All new" } : undefined)}
       {fresh.length === 0 ? (
         <p className="py-3 text-[15px] text-muted">No new roles since then. The list is checked every day.</p>
       ) : (
         <ul>{fresh.slice(0, SHOW).map((x) => row(x.id, roleHref(x.key), top(x.company, x.cities), x.title, due(x), hot(x), x))}</ul>
+      )}
+
+      {head(`Closing this week · ${closing.length}`, closing.length > SHOW ? { href: "/", label: "All open roles" } : undefined)}
+      {closing.length === 0 ? (
+        <p className="py-3 text-[15px] text-muted">Nothing on the list closes in the next 7 days.</p>
+      ) : (
+        <ul>{closing.slice(0, SHOW).map((x) => row(x.id, roleHref(x.key), top(x.company, x.cities), x.title, due(x), hot(x), x))}</ul>
       )}
 
       {next.length > 0 && (

@@ -9,8 +9,8 @@ import type { Item } from "@/lib/items";
 import { rolesFor, universities } from "@/lib/universities";
 import { weekOf } from "@/lib/week";
 
-// A square image for the week, for Instagram, LinkedIn or a group chat: what closes in the next seven days, else what
-// is new. One for Europe, one per country and one per university. Made again every night, so it is always this week.
+// A square image for the week, for Instagram, LinkedIn or a group chat: what is new this week, with what closes in
+// the next seven days under it. One for Europe, one per country and one per university. Made again every night, so it is always this week.
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -60,7 +60,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ file: s
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", background: paper, color: ink, padding: "56px 64px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", fontFamily: "Source Serif", fontSize: 24, color: muted }}>
-          <span>{`${shortDate(now)} to ${shortDate(end)}`}</span>
+          <span>{w.news ? shortDate(now) : `${shortDate(now)} to ${shortDate(end)}`}</span>
           <span style={{ fontFamily: "Libre Baskerville", fontWeight: 700, fontSize: 60, color: ink, lineHeight: 1 }}>internradar</span>
         </div>
         <div style={{ display: "flex", marginTop: 20, borderTop: `3px solid ${ink}`, borderBottom: `1px solid ${ink}`, height: 8 }} />

@@ -11,6 +11,7 @@ const line = (i: Item) => `<li>${x(i.when)}: <a href="${x(i.source)}">${x(i.comp
 export function GET() {
   const e = edition();
   const body = [
+    `<h2>New this week</h2><ul>${e.fresh.map(line).join("") || "<li>Nothing</li>"}</ul>`,
     `<h2>Closing this week</h2><ul>${e.closingThis.map(line).join("") || "<li>Nothing</li>"}</ul>`,
     `<h2>Closing next week</h2><ul>${e.closingNext.map(line).join("") || "<li>Nothing</li>"}</ul>`,
     `<h2>Opening soon</h2><ul>${e.opening.map(line).join("") || "<li>Nothing</li>"}</ul>`,
@@ -22,11 +23,11 @@ export function GET() {
 <title>internradar, the weekly edition</title>
 <link>${site}/edition/</link>
 <atom:link href="${site}/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Tech internship deadlines in Europe that close this week and next, and what opens soon.</description>
+<description>Tech internships in Europe that are new this week, what closes this week and next, and what opens soon.</description>
 <language>en</language>
 <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 <item>
-<title>${x(e.title)}: ${e.closingThis.length} closing this week</title>
+<title>${x(e.title)}: ${e.fresh.length} new, ${e.closingThis.length} closing this week</title>
 <link>${site}/edition/</link>
 <guid isPermaLink="false">internradar-edition-${e.year}-w${e.week}</guid>
 <pubDate>${pub}</pubDate>

@@ -50,8 +50,8 @@ function MondayMail({ week, id }: { week: Week; id: string }) {
     <>
       <p className="mt-2 font-serif text-[14.5px] leading-[1.45] text-muted">
         One email every Monday morning:{" "}
-        <b className="font-semibold text-ink">{week.closing}</b> {week.closing === 1 ? "role closes" : "roles close"} that week and{" "}
-        <b className="font-semibold text-ink">{week.fresh}</b> {week.fresh === 1 ? "is" : "are"} newly opened.{" "}
+        <b className="font-semibold text-ink">{week.fresh}</b> {week.fresh === 1 ? "role is" : "roles are"} new this week and{" "}
+        <b className="font-semibold text-ink">{week.closing}</b> {week.closing === 1 ? "closes" : "close"} within seven days.{" "}
         <Link href="/edition/" className="link">
           See this week&apos;s
         </Link>
@@ -207,7 +207,10 @@ export default function Home() {
           <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
             <p className="mono text-[12px] tracking-[0.04em] uppercase text-muted">
               <b className="font-semibold text-ink">{totalCompanies}</b> companies ·{" "}
-              <b className="font-semibold text-ink">{fresh}</b> new this week ·{" "}
+              <a href="/?status=new" className="text-link hover:underline">
+                <b className="font-semibold">{fresh}</b> new this week
+              </a>{" "}
+              ·{" "}
               <Link href="/countries/" className="text-link hover:underline">
                 {options.length} countries
               </Link>

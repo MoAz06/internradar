@@ -539,7 +539,7 @@ export default async function CompanyPage({ params }: { params: Promise<Params> 
                   The Monday email
                 </h2>
                 <p className="mt-1.5 font-serif text-[14.5px] leading-[1.45] text-muted">
-                  One email on Monday with what closes, what is new and what opens soon{links.mailEditions ? ", for the country you pick" : ""}.
+                  One email on Monday with what is new, what closes and what opens soon{links.mailEditions ? ", for the country you pick" : ""}.
                 </p>
                 <EmailSignup id="company-email" track="company-email" edition={countries.find((k) => k.code === c.country)?.name} className="mt-3" />
               </Card>

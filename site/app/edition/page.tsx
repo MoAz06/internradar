@@ -13,10 +13,14 @@ import type { Item } from "@/lib/items";
 import { og } from "@/lib/og";
 
 export const metadata: Metadata = {
-  title: "Tech internships closing this week in Europe",
-  description: "Internship deadlines that close this week and next, and what opens soon, across Europe. A new edition every Monday.",
-  ...og("This week on internradar", "Internship deadlines that close this week and next, and what opens soon, across Europe.", "edition", "/edition/"),
+  title: "New tech internships in Europe this week",
+  description: "Tech internships and graduate roles that are new this week, what closes this week and next, and what opens soon, across Europe. A new edition every Monday.",
+  ...og("This week on internradar", "What is new this week, what closes this week and next, and what opens soon, across Europe.", "edition", "/edition/"),
 };
+
+/** Rows under "New this week"; the rest is one link to the list. */
+const NEW_SHOWN = 12;
+const RADAR_SHOWN = 8;
 
 const weekdays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -50,7 +54,7 @@ export default function Edition() {
   const e = edition();
   const countryOf = (slug: string) => companies.find((c) => c.slug === slug)?.country ?? "";
   // the countries with something on the page, the Netherlands first, then the most roles
-  const roles = [...e.closingThis, ...e.closingNext, ...e.opening];
+  const roles = [...new Set([...e.fresh, ...e.closingThis, ...e.closingNext, ...e.opening])];
   const options: CountryOption[] = countries
     .map((k) => ({ code: k.code, slug: k.slug, name: k.name, n: roles.filter((x) => x.country === k.code).length }))
     .filter((o) => o.n > 0)
@@ -65,7 +69,7 @@ export default function Edition() {
           </p>
           <h1 className="mt-1 text-[28px] leading-tight font-bold sm:text-[40px]">{e.title}</h1>
           <p className="mt-3 max-w-[720px] text-[17px] leading-[1.6] text-muted">
-            What closes this week and next, what opens soon, and what&apos;s on the radar. This page changes every night.
+            What&apos;s new this week, what closes this week and next, and what opens soon. This page changes every night.
             Follow it with the{" "}
             <a href="/feed.xml" className="link">
               RSS feed
@@ -83,9 +87,9 @@ export default function Edition() {
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
             <CopyWeek
               track="copy-week"
-              text={groupChatText(`Internship deadlines this week and next (week ${e.week}):`, [...e.closingThis, ...e.closingNext], "https://internradar.eu/edition/?ref=groupchat")}
+              text={groupChatText(`Tech internships this week (week ${e.week}), closing first, then new:`, [...new Set([...e.closingThis, ...e.closingNext, ...e.fresh])], "https://internradar.eu/edition/?ref=groupchat")}
             />
-            <span className="text-[15px] leading-[1.5] text-muted">Five deadlines and one link, as plain text for WhatsApp or Signal.</span>
+            <span className="text-[15px] leading-[1.5] text-muted">Five roles and one link, as plain text for WhatsApp or Signal.</span>
           </div>
         </div>
         <UnlessConfirmed>
@@ -96,33 +100,45 @@ export default function Edition() {
       <div className="mt-7 grid grid-cols-1 gap-8 border-t-2 border-ink pt-4 lg:grid-cols-2 lg:gap-0">
         <div className="lg:border-r lg:border-line lg:pr-7">
           <section data-sec>
-            <h2 className="text-[20px] font-bold">Closing this week</h2>
-            <ByDay list={e.closingThis} empty="Nothing with a deadline in the next seven days." />
+            <h2 className="text-[20px] font-bold">New this week</h2>
+            <RoleList list={e.fresh} empty="No new roles in the last seven days." showWhen="dated" cap={NEW_SHOWN} />
             <None />
+            {e.fresh.length > 0 && (
+              <p className="mt-2 border-t border-line pt-3 text-[16px]">
+                <a href="/?status=new" className="link font-semibold">
+                  Every new role on the list
+                </a>
+              </p>
+            )}
           </section>
           <UnlessConfirmed>
             <MondayBox id="edition-email-phone" anchor className="mt-7 xl:hidden" />
           </UnlessConfirmed>
+        </div>
+        <div className="lg:pl-7">
+          <section data-sec>
+            <h2 className="text-[20px] font-bold">Closing this week</h2>
+            <ByDay list={e.closingThis} empty="Nothing with a deadline in the next seven days." />
+            <None />
+          </section>
           <section data-sec>
             <h2 className="mt-7 border-t border-ink pt-3 text-[20px] font-bold">Closing next week</h2>
             <ByDay list={e.closingNext} empty="Nothing with a deadline the week after." />
             <None />
           </section>
-        </div>
-        <div className="lg:pl-7">
           <section data-sec>
-            <h2 className="text-[20px] font-bold">Opening soon</h2>
+            <h2 className="mt-7 border-t border-ink pt-3 text-[20px] font-bold">Opening soon</h2>
             <RoleList list={e.opening} empty="No role is marked as opening soon." fullHow />
             <None />
           </section>
           <section data-sec>
             <h2 className="mt-7 border-t border-ink pt-3 text-[20px] font-bold">On the radar</h2>
-            <ul data-radar className="mt-1">
+            <ul data-cap={RADAR_SHOWN} className="mt-1">
               {e.radarAll.map((r, i) => (
                 <li
                   key={r.sortKey + r.role}
                   data-c={countryOf(r.slug)}
-                  hidden={i >= 8}
+                  hidden={i >= RADAR_SHOWN}
                   className="border-t border-line py-2.5 text-[16px] leading-snug first:border-t-0"
                 >
                   <span className="font-semibold">{r.opens}</span>

@@ -5,12 +5,11 @@ import { useEffect, useState } from "react";
 export type CountryOption = { code: string; slug: string; name: string; n: number };
 
 const KEY = "edition-country";
-const RADAR_SHOWN = 8;
 
 /**
  * Shows only the roles in one country. The page is static, so this hides rows that are already there: every row
  * carries data-c with its countries, every day a data-day, every section a data-sec with a data-none note for when
- * nothing is left. The choice goes in the URL (?country=netherlands, as on the home page) so a link keeps it.
+ * nothing is left. A list with data-cap shows that many of the rows that are left. The choice goes in the URL (?country=netherlands, as on the home page) so a link keeps it.
  */
 export default function EditionCountry({ options, total }: { options: CountryOption[]; total: number }) {
   const [code, setCode] = useState("");
@@ -30,10 +29,11 @@ export default function EditionCountry({ options, total }: { options: CountryOpt
     if (!main) return;
     const shows = (el: Element) => !code || (el.getAttribute("data-c") ?? "").split(" ").includes(code);
     main.querySelectorAll<HTMLElement>("[data-c]").forEach((el) => (el.hidden = !shows(el)));
-    // the radar list shows the first eight that are left
-    let n = 0;
-    main.querySelectorAll<HTMLElement>("[data-radar] > li").forEach((el) => {
-      if (!el.hidden) el.hidden = n++ >= RADAR_SHOWN;
+    main.querySelectorAll<HTMLElement>("ul[data-cap]").forEach((ul) => {
+      let n = 0;
+      ul.querySelectorAll<HTMLElement>(":scope > li").forEach((el) => {
+        if (!el.hidden) el.hidden = n++ >= Number(ul.dataset.cap);
+      });
     });
     main.querySelectorAll<HTMLElement>("[data-day]").forEach((el) => (el.hidden = !el.querySelector("[data-c]:not([hidden])")));
     main.querySelectorAll<HTMLElement>("[data-sec]").forEach((sec) => {

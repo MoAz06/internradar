@@ -26,6 +26,8 @@ export function edition(now = today()) {
     week,
     monday,
     title: `The week of ${longDate(monday)}`,
+    /** the newest first */
+    fresh: open.filter((x) => x.fresh).sort((a, b) => b.added.localeCompare(a.added)),
     closingThis: open.filter((x) => x.daysLeft !== null && x.daysLeft <= 6),
     closingNext: open.filter((x) => x.daysLeft !== null && x.daysLeft >= 7 && x.daysLeft <= 13),
     opening: items.filter((x) => x.status === "soon"),

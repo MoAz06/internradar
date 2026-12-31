@@ -21,7 +21,7 @@ export default function MondayBox({
     <Card id={anchor ? "monday-email" : undefined} className={`max-w-[500px] scroll-mt-16 rounded-[2px] p-4 ${className}`}>
       <h2 className="mono text-[12px] font-semibold tracking-[0.06em] uppercase text-accent">The Monday email</h2>
       <p className="mt-1.5 font-serif text-[14.5px] leading-[1.45] text-muted">
-        {`One email on Monday with what closes that week, what is new and what opens soon, ${links.mailEditions ? "for the country you pick" : "in all of Europe"}.`}
+        {`One email on Monday with what is new, what closes that week and what opens soon, ${links.mailEditions ? "for the country you pick" : "in all of Europe"}.`}
       </p>
       <EmailSignup id={id} track={id} edition={edition} className="mt-3" />
     </Card>
@@ -33,7 +33,7 @@ export function MondayLink({ className }: { className: string }) {
   if (!links.newsletter) return null;
   return (
     <p className={`mt-2 text-[15px] text-muted ${className}`}>
-      Deadlines by email?{" "}
+      New roles by email?{" "}
       <a href="#monday-email" className="link">
         Every Monday
       </a>

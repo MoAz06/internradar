@@ -297,12 +297,17 @@ test("universities: unique pages, each with roles near it, and the week in one i
   if (rolesNear(universities.find((u) => u.slug === "chalmers")!, items).length < FEW) assert.equal(chalmers.where, "in Sweden");
 
   const w = weekOf(items, "2026-11-26");
-  assert.match(w.head, /^\d+ tech (roles close|role closes|new|roles open|role open)/);
+  assert.match(w.head, /^\d+ (new tech roles?|tech (roles close|role closes|roles open|role open)) /);
   assert.ok(w.rows.length <= 6, "six rows at most");
-  // the head says what closes: the rows show those first, tagged, at most two per company
-  if (w.closing) assert.ok(w.rows[0].tag === "closes" && w.rows.filter((r) => r.tag === "closes").length >= Math.min(w.closing, 2));
+  // the head says what is new: the rows show those first, tagged, at most two per company, with room for what closes
+  assert.ok(w.news > 0 && w.closing > 0, "that week has both");
+  assert.match(w.head, /new/);
+  assert.equal(w.rows[0].tag, "new");
+  assert.ok(w.rows.filter((r) => r.tag === "closes").length >= Math.min(w.closing, 2));
+  const quiet = weekOf(items.filter((x) => !x.fresh), "2026-11-26");
+  assert.ok(/closes? this week/.test(quiet.head) && quiet.rows[0].tag === "closes", "nothing new: what closes leads");
   for (const r of w.rows) assert.ok(r.tag !== "closes" || r.x.closes, "a closes tag has a date");
-  for (const r of w.rows) assert.ok(w.rows.filter((y) => y.x.company === r.x.company).length <= 2);
+  for (const r of w.rows) assert.ok(w.rows.filter((y) => companyOf(y.x.company) === companyOf(r.x.company)).length <= 2);
   assert.equal(weekOf([], "2026-11-26").head, "0 tech roles open now");
 });
 
@@ -507,7 +512,7 @@ test("weekly mail: one edition per country, short lines, links to role pages", (
     if (g.reapplyTag) for (const r of g.roles) assert.equal(byHref.get(r.href)?.reapplyTag, g.reapplyTag, r.href);
 });
 
-test("weekly mail: the biggest deadline leads, one line per programme, tidy titles, links that say they came from the mail", () => {
+test("weekly mail: what is new leads, then the biggest deadline, one line per programme, tidy titles, links that say they came from the mail", () => {
   // the job boards' other tags go too, and a "Stage 2027 -" in front; with too little left the title stays
   assert.equal(mailTitle("Software Engineer Intern (f/m/div.)", "Munich", "X"), "Software Engineer Intern");
   assert.equal(mailTitle("Werkstudent Data (w/m/div) - Berlin", "Berlin", "X"), "Werkstudent Data");
@@ -519,8 +524,8 @@ test("weekly mail: the biggest deadline leads, one line per programme, tidy titl
   assert.equal(mailTitle("Backstage Engineer (m/f/d)", "Berlin", "X"), "Backstage Engineer");
   assert.equal(mailTitle("Ingénieur(e) logiciel", "Paris", "X"), "Ingénieur(e) logiciel");
 
-  // the subject leads with the company that has the most role pages closing, at its first deadline; the sooner one
-  // when they're as big
+  // the deadline named is the one of the company that has the most role pages closing, at its first deadline; the
+  // sooner one when they're as big
   const line = (company: string, daysLeft: number, closes: string, pages = 1): Group => ({
     company, slug: company.toLowerCase(), cities: ["Paris"], roles: [{ title: "Intern", href: "https://internradar.eu/roles/x/" }],
     daysLeft, closes, when: "", process: "", reapplyTag: "", pages,
@@ -533,15 +538,24 @@ test("weekly mail: the biggest deadline leads, one line per programme, tidy titl
   assert.equal(leadOf([ericsson, line("Google", 3, "2026-12-10", 2), line("Bosch", 5, "2026-12-12", 3), line("Google", 7, "2026-12-14", 2)])?.closes, "2026-12-10");
   assert.equal(leadOf([ericsson, abb]), ericsson);
   assert.equal(leadOf([]), undefined);
-  assert.equal(subjectOf(google, 7, [], []), "Google closes Sunday, and 6 more companies this week");
-  assert.equal(subjectOf(google, 2, [], []), "Google closes Sunday, and 1 more company this week");
-  assert.equal(subjectOf(google, 1, [], []), "Google closes Sunday");
-  assert.equal(subjectOf(line("A company with a name long enough to make the subject too long for a phone", 6, "2026-12-13"), 3, [], []), "A company with a name long enough to make the subject too long for a phone closes Sunday");
+  // the subject says how many are new and where; with nothing new it's the biggest deadline
+  const long = "A company with a name long enough to make the subject too long for a phone";
+  assert.equal(subjectOf(79, [google, abb, airbus, ericsson], ericsson, 3, []), "79 new tech roles this week: Google, ABB and Airbus");
+  assert.equal(subjectOf(1, [abb], undefined, 0, []), "1 new tech role this week: ABB");
+  assert.equal(subjectOf(9, [abb, line(long, 0, "2026-12-07")], undefined, 0, []), "9 new tech roles this week: ABB");
+  assert.equal(subjectOf(9, [line(long, 0, "2026-12-07")], undefined, 0, []), "9 new tech roles this week");
+  assert.equal(subjectOf(0, [], google, 7, []), "Google closes Sunday, and 6 more companies this week");
+  assert.equal(subjectOf(0, [], google, 2, []), "Google closes Sunday, and 1 more company this week");
+  assert.equal(subjectOf(0, [], google, 1, []), "Google closes Sunday");
+  assert.equal(subjectOf(0, [], line("A company with a name long enough to make the subject too long for a phone", 6, "2026-12-13"), 3, []), "A company with a name long enough to make the subject too long for a phone closes Sunday");
   // the first line names the next companies, not the lead's again
-  assert.equal(preheaderOf(google, [ericsson, airbus, google], [], []), "Ericsson closes today, Airbus Thursday.");
-  assert.equal(preheaderOf(google, [ericsson, abb, google], [], []), "Ericsson and ABB close today.");
-  assert.equal(preheaderOf(ericsson, [ericsson, line("Ericsson", 2, "2026-12-09")], [], []), "Intern, Paris.");
-  assert.equal(preheaderOf(ericsson, [ericsson, airbus], [google], []), "Airbus closes Thursday. New roles at Google.");
+  assert.equal(preheaderOf([], google, [ericsson, airbus, google], []), "Ericsson closes today, Airbus Thursday.");
+  assert.equal(preheaderOf([], google, [ericsson, abb, google], []), "Ericsson and ABB close today.");
+  assert.equal(preheaderOf([], ericsson, [ericsson, line("Ericsson", 2, "2026-12-09")], []), "Intern, Paris.");
+  // with new roles in the subject, the first line has the deadlines, the lead's with it
+  assert.equal(preheaderOf([abb], google, [ericsson, airbus, google], []), "Ericsson closes today, Google Sunday.");
+  assert.equal(preheaderOf([abb], google, [google], []), "Google closes Sunday.");
+  assert.equal(preheaderOf([abb], undefined, [], []), "Intern at ABB.");
 
   // ?ref=mail on the links to the site only, so the unsubscribe link stays Buttondown's own
   assert.equal(fromMail("https://internradar.eu/roles/abc/"), "https://internradar.eu/roles/abc/?ref=mail");
@@ -556,14 +570,24 @@ test("weekly mail: the biggest deadline leads, one line per programme, tidy titl
       // Google (Munich) is in the Google line, and a company closes once a day
       for (const g of groups) assert.equal(companyOf(g.company), g.company, `${m.key} ${g.company}`);
       assert.equal(new Set(m.closing.map((g) => `${g.company}|${g.closes}`)).size, m.closing.length, m.key);
+      // the new ones come first, in the subject and in the mail
+      if (m.fresh.length) {
+        assert.match(m.subject, new RegExp(`^${m.freshCount} new tech roles? this week`), m.key);
+        const at = (h: string) => m.html.indexOf(`>${h}</div>`);
+        assert.ok(at("NEW THIS WEEK") > 0 && (!m.closing.length || at("NEW THIS WEEK") < at("CLOSES THIS WEEK")), m.key);
+      }
+      // an opening day that has passed is left out
+      for (const g of m.coming) assert.ok(!g.opens || g.opens.length < 10 || g.opens >= day, `${m.key} ${g.company} ${g.opens}`);
       if (m.closing.length) {
-        const lead = m.closing.find((g) => m.subject.startsWith(`${g.company} closes ${dayWord(g.daysLeft!, g.closes!)}`));
-        assert.ok(lead, `${m.key}: ${m.subject}`);
+        const said = m.fresh.length ? m.preheader : m.subject;
+        const lead = leadOf(m.closing)!;
+        const days = dayWord(lead.daysLeft!, lead.closes!);
+        assert.ok(said.includes(lead.company) && said.includes(days), `${m.key}: ${said}`);
         // at the company's first deadline
         for (const g of m.closing) if (g.company === lead.company) assert.ok(g.daysLeft! >= lead.daysLeft!, `${m.key} ${g.company}`);
       }
       // a new role is title, company and city: no hiring line, but a re-apply rule stays
-      const fresh = m.html.split(">NEW</div>")[1]?.split(">OPENS SOON</div>")[0].split("<table")[0] ?? "";
+      const fresh = m.html.split(">NEW THIS WEEK</div>")[1]?.split(">CLOSES THIS WEEK</div>")[0].split(">OPENS SOON</div>")[0].split("<table")[0] ?? "";
       for (const g of m.fresh) {
         if (g.process) assert.ok(!fresh.includes(esc(g.process)), `${m.key} ${g.company}`);
         if (g.reapplyTag) assert.ok(fresh.includes(`Re-apply: ${esc(g.reapplyTag)}.`), `${m.key} ${g.company}`);
@@ -595,6 +619,20 @@ test("weekly mail: the biggest deadline leads, one line per programme, tidy titl
   const paths = (yml: string) => [...yml.matchAll(/path: (.*linkcheck.*)$/gm)].map((x) => x[1].trim());
   assert.deepEqual(paths(mailYml), ["site/.linkcheck.json"]);
   assert.ok(paths(deployYml).length >= 2 && paths(deployYml).every((p) => p === "site/.linkcheck.json"));
+});
+
+test("the list: deadlines first, then the newest on top", () => {
+  const open = buildItems("2026-12-31").filter((x) => x.status === "open" || x.status === "rolling");
+  const firstWithout = open.findIndex((x) => x.daysLeft === null);
+  assert.ok(open.slice(firstWithout).every((x) => x.daysLeft === null));
+  const added = open.slice(firstWithout).map((x) => x.added);
+  assert.deepEqual(added, [...added].sort().reverse());
+});
+
+test("company names: an entry named after its country counts as the company itself", () => {
+  const names = companies.map((c) => companyOf(c.name));
+  const known = countries.map((k) => k.name);
+  for (const n of names) assert.ok(!known.some((k) => n.endsWith(`(${k})`)), `${n} belongs in sameAs (lib/companyNames.ts)`);
 });
 
 test("home list: one row per role in several cities or per programme, headings by deadline", () => {
