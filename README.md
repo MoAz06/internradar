@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-31%20Dec%202026-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-1%20Jan%202027-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -1505,7 +1505,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Intel](companies/intel-gdansk.md) | Intern Software QA Test Engineer | Gdańsk | 🟢 | – | See the company page | Not stated | 19 Nov |
 | [Intel](companies/intel-gdansk.md) | DevOps Software Engineering Intern | Gdańsk | 🔴 | – | See the company page | Not stated | 4 Dec |
 | [Intel](companies/intel-gdansk.md) | Automation Developer - Graphics Software Internship | Gdańsk | 🔴 | – | Not stated | Not stated | 16 Dec |
-| [Intel](companies/intel-gdansk.md) | AI Software Development Intern | Gdańsk | 🟢 | – | Not stated | Not stated | 18 Nov |
+| [Intel](companies/intel-gdansk.md) | AI Software Development Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 1 Jan |
 | [Intel](companies/intel-gdansk.md) | Compiler Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 17 Dec |
 | [Intel](companies/intel-gdansk.md) | GPU Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 28 Nov |
 | [Intel](companies/intel-gdansk.md) | Middleware Software Engineering Intern | Gdańsk | 🔴 | – | Not stated | Not stated | 10 Dec |
