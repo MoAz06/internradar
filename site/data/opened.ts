@@ -792,6 +792,8 @@ export const opened: Record<string, string> = {
   "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429": "2026-12-16",
   "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Digital-Enablement-Specialist---Procurement--AI---Automation--Intern_202612-133131": "2026-12-23",
   "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1": "2026-11-20",
+  "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam---Weena/Automation-Intern_R216972": "2026-12-24",
+  "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam---Weena/Digital-Intern_R216971": "2026-12-24",
   "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Rotterdam/Shell-Graduate-Programme-2027---Netherlands_R205055": "2026-11-06",
   "https://stmicroelectronics.eightfold.ai/careers/job/563637169409367": "2025-12-12",
   "https://stmicroelectronics.eightfold.ai/careers/job/563637170237956": "2026-11-30",
