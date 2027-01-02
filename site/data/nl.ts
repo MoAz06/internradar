@@ -1067,6 +1067,21 @@ export const nl: Company[] = [
     careersUrl: "https://careers.ing.com/en/nl-working-in-the-netherlands-early-careers",
     roles: [
       {
+        title: "Internship - Azure Devops CICD",
+        kind: "Internship",
+        field: "Software",
+        status: "open",
+        applications: "Open, no deadline listed",
+        start: "",
+        duration: "6 months",
+        eligibility: "",
+        process: "",
+        reapply: "",
+        source: "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/HBP-Amsterdam---Haarlerbergpark/Internship---Azure-Devops-CICD_REQ-10126768",
+        checked: "2027-01-02",
+        auto: true,
+      },
+      {
         title: "Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation",
         kind: "Thesis",
         field: "Data and AI",

@@ -3,7 +3,7 @@
 Tech internships and new grad roles in Europe, with the part nobody writes down: when it opens, what the test is, and when you can try again.
 
 <!-- gen:badges -->
-![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1555-blue) ![checked](https://img.shields.io/badge/last%20checked-1%20Jan%202027-green)
+![companies](https://img.shields.io/badge/companies-212-blue) ![roles](https://img.shields.io/badge/roles-1556-blue) ![checked](https://img.shields.io/badge/last%20checked-2%20Jan%202027-green)
 <!-- /gen:badges -->
 
 Every line comes from the company's own careers page or from a candidate who went through it, with a date next to it. Netherlands first, because that is where I study. Other countries are welcome, see [Contributing](CONTRIBUTING.md).
@@ -87,6 +87,7 @@ What opens next. Put it in your calendar now, most of these close within weeks.
 | [Google](companies/google-amsterdam.md) | Student Researcher, 2027 | AMS | 🟢 until 13 Dec | – | CV plus English transcript; matched to research teams; reply can take 90+ days | Not stated | 16 Nov |
 | [Google](companies/google-amsterdam.md) | Product Deployment Engineer BS/MS, Intern - 2027 (English) | AMS | 🔴 | May, June or July 2027 | CV plus English transcript; reply can take 90+ days | Not stated | 3 Dec |
 | [Microsoft](companies/microsoft.md) | Cloud Solution Architecture Intern | Schiphol | 🟢 rolling | February 2027 | Virtual initial interview, then a final interview if selected | Not stated | 16 Nov |
+| [ING](companies/ing.md) | Internship - Azure Devops CICD | AMS | 🟢 | – | See the company page | No waiting period is stated. The NL FAQ says you can apply to more than one role, and if you are not selected it encourages you to explore other matches. | 2 Jan |
 | [ING](companies/ing.md) | Internship - Robust and Stable Evidence Retrieval in Retrieval-Augmented Generation | AMS | 🟢 | – | Not stated | Not stated | 26 Dec |
 | [ING](companies/ing.md) | Internship - Generative AI Product Testing | AMS | 🟢 | – | See the company page | No waiting period is stated. The NL FAQ says you can apply to more than one role, and if you are not selected it encourages you to explore other matches. | 23 Dec |
 | [ING](companies/ing.md) | Internship Model Validation, Agentic AI & Data Science Research | AMS | 🟢 | – | See the company page | No waiting period is stated. The NL FAQ says you can apply to more than one role, and if you are not selected it encourages you to explore other matches. | 23 Dec |
